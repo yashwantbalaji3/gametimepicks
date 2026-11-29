@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "artifact": "offered-window-matrix",
   "dataClass": "INTERNAL_DERIVED",
-  "generatedAt": "2026-11-29T17:01:15Z",
+  "generatedAt": "2026-11-29T18:22:19Z",
   "date": "2026-11-29",
   "state": "COMPLETE",
   "sports": [
@@ -37,20 +37,20 @@
       "sport": "nfl",
       "state": "COMPLETE",
       "horizonHours": 336,
-      "population": 24,
+      "population": 25,
       "counts": {
         "JOIN_FAILED": 0,
         "SOURCE_STALE": 0,
         "SETTLED": 0,
-        "STARTED": 0,
+        "STARTED": 6,
         "REFUSED": 0,
-        "PUBLISHED": 11,
+        "PUBLISHED": 5,
         "FORECAST_READY": 0,
         "OFFERED_PRICED": 0,
         "OFFERED_UNPRICED": 0,
         "NOT_YET_CAPTURED": 0,
         "ACQUISITION_UNSCHEDULED": 0,
-        "ACQUISITION_UNAUTHORIZED": 13,
+        "ACQUISITION_UNAUTHORIZED": 14,
         "NOT_OFFERED": 0
       },
       "owed": [],
@@ -69,8 +69,8 @@
           "settlementId": "401873087",
           "sourceAgeHours": null,
           "nextDeadlineUtc": null,
-          "state": "PUBLISHED",
-          "reason": "reached a public surface"
+          "state": "STARTED",
+          "reason": "the event has begun; nothing new may be generated for it"
         },
         {
           "sport": "nfl",
@@ -84,8 +84,8 @@
           "settlementId": "401873088",
           "sourceAgeHours": null,
           "nextDeadlineUtc": null,
-          "state": "PUBLISHED",
-          "reason": "reached a public surface"
+          "state": "STARTED",
+          "reason": "the event has begun; nothing new may be generated for it"
         },
         {
           "sport": "nfl",
@@ -99,8 +99,8 @@
           "settlementId": "401873089",
           "sourceAgeHours": null,
           "nextDeadlineUtc": null,
-          "state": "PUBLISHED",
-          "reason": "reached a public surface"
+          "state": "STARTED",
+          "reason": "the event has begun; nothing new may be generated for it"
         },
         {
           "sport": "nfl",
@@ -114,8 +114,8 @@
           "settlementId": "401873084",
           "sourceAgeHours": null,
           "nextDeadlineUtc": null,
-          "state": "PUBLISHED",
-          "reason": "reached a public surface"
+          "state": "STARTED",
+          "reason": "the event has begun; nothing new may be generated for it"
         },
         {
           "sport": "nfl",
@@ -129,8 +129,8 @@
           "settlementId": "401873090",
           "sourceAgeHours": null,
           "nextDeadlineUtc": null,
-          "state": "PUBLISHED",
-          "reason": "reached a public surface"
+          "state": "STARTED",
+          "reason": "the event has begun; nothing new may be generated for it"
         },
         {
           "sport": "nfl",
@@ -144,8 +144,8 @@
           "settlementId": "401873085",
           "sourceAgeHours": null,
           "nextDeadlineUtc": null,
-          "state": "PUBLISHED",
-          "reason": "reached a public surface"
+          "state": "STARTED",
+          "reason": "the event has begun; nothing new may be generated for it"
         },
         {
           "sport": "nfl",
@@ -416,6 +416,21 @@
           "nextDeadlineUtc": "2026-11-30T15:00:00.000Z",
           "state": "ACQUISITION_UNAUTHORIZED",
           "reason": "the NFL odds authorization has lapsed (docs/receipts/ODDS_AUTHORIZATION_P171.md): expiry: this receipt expires at Program 171 and nothing here can confirm that program is still open — a renewal is required before another paid call (Program 171 close OR the 3,000-credit cumulative ceiling, whichever first). Its scheduled capture still runs and refuses, spending nothing."
+        },
+        {
+          "sport": "nfl",
+          "providerEventId": "401873108",
+          "canonicalId": "nfl-401873108",
+          "startUtc": "2026-12-08T01:15Z",
+          "marketFamilies": [],
+          "acquisitionAt": "2026-10-11T11:41:55Z",
+          "forecastRevision": null,
+          "publicRoute": "/nfl/game/401873108/",
+          "settlementId": "401873108",
+          "sourceAgeHours": null,
+          "nextDeadlineUtc": "2026-11-30T15:00:00.000Z",
+          "state": "ACQUISITION_UNAUTHORIZED",
+          "reason": "the NFL odds authorization has lapsed (docs/receipts/ODDS_AUTHORIZATION_P171.md): expiry: this receipt expires at Program 171 and nothing here can confirm that program is still open — a renewal is required before another paid call (Program 171 close OR the 3,000-credit cumulative ceiling, whichever first). Its scheduled capture still runs and refuses, spending nothing."
         }
       ],
       "conserved": true,
@@ -457,7 +472,7 @@
           "forecastRevision": null,
           "publicRoute": "/ufc/",
           "settlementId": "401933595",
-          "sourceAgeHours": 22.17972222222222,
+          "sourceAgeHours": 23.530833333333334,
           "nextDeadlineUtc": "2026-11-30T13:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -504,7 +519,7 @@
           "forecastRevision": null,
           "publicRoute": "/ufc/",
           "settlementId": "401933598",
-          "sourceAgeHours": 22.17972222222222,
+          "sourceAgeHours": 23.530833333333334,
           "nextDeadlineUtc": "2026-11-30T13:00:00.000Z",
           "state": "REFUSED",
           "reason": "Neither fighter has enough UFC history in our corpus to build a read from."
@@ -521,7 +536,7 @@
           "forecastRevision": null,
           "publicRoute": "/ufc/",
           "settlementId": "401933599",
-          "sourceAgeHours": 22.17972222222222,
+          "sourceAgeHours": 23.530833333333334,
           "nextDeadlineUtc": "2026-11-30T13:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -538,7 +553,7 @@
           "forecastRevision": null,
           "publicRoute": "/ufc/",
           "settlementId": "401933600",
-          "sourceAgeHours": 22.17972222222222,
+          "sourceAgeHours": 23.530833333333334,
           "nextDeadlineUtc": "2026-11-30T13:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -555,7 +570,7 @@
           "forecastRevision": null,
           "publicRoute": "/ufc/",
           "settlementId": "401933601",
-          "sourceAgeHours": 22.17972222222222,
+          "sourceAgeHours": 23.530833333333334,
           "nextDeadlineUtc": "2026-11-30T13:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -572,7 +587,7 @@
           "forecastRevision": null,
           "publicRoute": "/ufc/",
           "settlementId": "401933602",
-          "sourceAgeHours": 22.17972222222222,
+          "sourceAgeHours": 23.530833333333334,
           "nextDeadlineUtc": "2026-11-30T13:00:00.000Z",
           "state": "REFUSED",
           "reason": "Neither fighter has enough UFC history in our corpus to build a read from."
@@ -604,7 +619,7 @@
           "forecastRevision": null,
           "publicRoute": "/ufc/",
           "settlementId": "401933604",
-          "sourceAgeHours": 22.17972222222222,
+          "sourceAgeHours": 23.530833333333334,
           "nextDeadlineUtc": "2026-11-30T13:00:00.000Z",
           "state": "REFUSED",
           "reason": "Neither fighter has enough UFC history in our corpus to build a read from."
@@ -651,7 +666,7 @@
           "forecastRevision": null,
           "publicRoute": "/ufc/",
           "settlementId": "401936244",
-          "sourceAgeHours": 22.17972222222222,
+          "sourceAgeHours": 23.530833333333334,
           "nextDeadlineUtc": "2026-11-30T13:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -712,7 +727,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#arsenal-v-manchester-city-2026-11-29",
           "settlementId": "soccer:epl:arsenal-v-manchester-city:20261129t1630",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": null,
           "state": "STARTED",
           "reason": "the event has begun; nothing new may be generated for it"
@@ -730,7 +745,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#everton-v-liverpool-2026-11-29",
           "settlementId": "soccer:epl:everton-v-liverpool:20261129t1200",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": null,
           "state": "STARTED",
           "reason": "the event has begun; nothing new may be generated for it"
@@ -748,7 +763,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#fulham-v-bournemouth-2026-11-29",
           "settlementId": "soccer:epl:bournemouth-v-fulham:20261129t1405",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": null,
           "state": "STARTED",
           "reason": "the event has begun; nothing new may be generated for it"
@@ -766,7 +781,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#brighton-and-hove-albion-v-newcastle-united-2026-11-29",
           "settlementId": "soccer:epl:brighton-hove-albion-v-newcastle-united:20261129t1405",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": null,
           "state": "STARTED",
           "reason": "the event has begun; nothing new may be generated for it"
@@ -784,7 +799,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#sunderland-v-tottenham-hotspur-2026-11-29",
           "settlementId": "soccer:epl:sunderland-v-tottenham-hotspur:20261129t1405",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": null,
           "state": "STARTED",
           "reason": "the event has begun; nothing new may be generated for it"
@@ -802,7 +817,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#crystal-palace-v-hull-city-2026-11-29",
           "settlementId": "soccer:epl:crystal-palace-v-hull-city:20261129t1405",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": null,
           "state": "STARTED",
           "reason": "the event has begun; nothing new may be generated for it"
@@ -820,7 +835,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#liverpool-v-sunderland-2026-12-02",
           "settlementId": "soccer:epl:liverpool-v-sunderland:20261202t1930",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -838,7 +853,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#hull-city-v-nottingham-forest-2026-12-02",
           "settlementId": "soccer:epl:hull-city-v-nottingham-forest:20261202t1930",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -856,7 +871,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#chelsea-v-crystal-palace-2026-12-02",
           "settlementId": "soccer:epl:chelsea-v-crystal-palace:20261202t1930",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -874,7 +889,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#aston-villa-v-everton-2026-12-02",
           "settlementId": "soccer:epl:aston-villa-v-everton:20261202t2015",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -892,7 +907,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#brentford-v-arsenal-2026-12-02",
           "settlementId": "soccer:epl:arsenal-v-brentford:20261202t2015",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -910,7 +925,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#coventry-city-v-ipswich-town-2026-12-01",
           "settlementId": "soccer:epl:coventry-city-v-ipswich-town:20261201t2000",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -928,7 +943,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#manchester-city-v-leeds-united-2026-12-02",
           "settlementId": "soccer:epl:leeds-united-v-manchester-city:20261202t1930",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -946,7 +961,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#newcastle-united-v-manchester-united-2026-12-02",
           "settlementId": "soccer:epl:manchester-united-v-newcastle-united:20261202t2015",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -964,7 +979,7 @@
           "forecastRevision": null,
           "publicRoute": "/epl/#bournemouth-v-brighton-and-hove-albion-2026-12-02",
           "settlementId": "soccer:epl:bournemouth-v-brighton-hove-albion:20261202t2015",
-          "sourceAgeHours": 37.895,
+          "sourceAgeHours": 39.24611111111111,
           "nextDeadlineUtc": "2026-11-29T21:00:00.000Z",
           "state": "PUBLISHED",
           "reason": "reached a public surface"
@@ -987,7 +1002,7 @@
     }
   ],
   "totals": {
-    "events": 53,
+    "events": 54,
     "owed": 0,
     "findings": 0
   }
