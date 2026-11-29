@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-11-29T16:26:35Z",
+  "generatedAt": "2026-11-29T17:17:26Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
     "upcomingEvents": 11,
     "eventsWhereTeamForecastIsBlindToAnExclusion": 11,
-    "eventsWithAMaterialExclusion": 6,
+    "eventsWithAMaterialExclusion": 7,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
@@ -28,9 +28,9 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "748f8d27a4f2de9c",
-        "excludedCount": 8,
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "79dfc8c3b04d6617",
+        "excludedCount": 10,
         "materialExclusions": [],
         "excluded": [
           {
@@ -50,6 +50,14 @@
             ]
           },
           {
+            "name": "Tee Higgins",
+            "team": "CIN",
+            "state": "Out",
+            "families": [
+              "targets"
+            ]
+          },
+          {
             "name": "Erick All Jr.",
             "team": "CIN",
             "state": "Injured Reserve",
@@ -62,6 +70,15 @@
             "team": "CIN",
             "state": "roster day-to-day",
             "families": [
+              "targets"
+            ]
+          },
+          {
+            "name": "CJ Donaldson",
+            "team": "NO",
+            "state": "Out",
+            "families": [
+              "rushAttempts",
               "targets"
             ]
           },
@@ -117,15 +134,15 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "ed6f14bb9fe6b39d",
-        "excludedCount": 9,
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "0cc778b975af5500",
+        "excludedCount": 10,
         "materialExclusions": [
           {
             "name": "Jaxson Dart",
             "team": "NYG",
             "state": "roster day-to-day",
-            "statedAt": "2026-11-29T16:26:35Z",
+            "statedAt": "2026-11-29T17:17:26Z",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -135,7 +152,7 @@
             "name": "Gunner Olszewski",
             "team": "NYG",
             "state": "roster day-to-day",
-            "statedAt": "2026-11-29T16:26:35Z",
+            "statedAt": "2026-11-29T17:17:26Z",
             "families": [
               "passAttempts",
               "targets"
@@ -203,6 +220,14 @@
             ]
           },
           {
+            "name": "Theo Johnson",
+            "team": "NYG",
+            "state": "Out",
+            "families": [
+              "targets"
+            ]
+          },
+          {
             "name": "Braxton Berrios",
             "team": "NYG",
             "state": "roster day-to-day",
@@ -237,9 +262,9 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "2a18b4c28b2f6e7b",
-        "excludedCount": 5,
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "fce1f1527ab5f06f",
+        "excludedCount": 6,
         "materialExclusions": [
           {
             "name": "Malik Willis",
@@ -255,7 +280,7 @@
             "name": "Bradley Pinion",
             "team": "MIA",
             "state": "Out",
-            "statedAt": "2026-11-28T02:23Z",
+            "statedAt": "2026-11-29T16:41Z",
             "families": [
               "passAttempts"
             ]
@@ -297,6 +322,14 @@
             ]
           },
           {
+            "name": "Jelani Woods",
+            "team": "NYJ",
+            "state": "Out",
+            "families": [
+              "targets"
+            ]
+          },
+          {
             "name": "Arian Smith",
             "team": "NYJ",
             "state": "roster day-to-day",
@@ -323,11 +356,60 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "c5225f9ae33f5646",
-        "excludedCount": 7,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "fec89acdd904d3fe",
+        "excludedCount": 10,
+        "materialExclusions": [
+          {
+            "name": "Carson Wentz",
+            "team": "MIN",
+            "state": "Out",
+            "statedAt": "2026-11-29T16:47Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
+          {
+            "name": "Max Brosmer",
+            "team": "MIN",
+            "state": "Out",
+            "statedAt": "2026-11-29T16:35Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
+          {
+            "name": "Jack Strand",
+            "team": "ATL",
+            "state": "Out",
+            "statedAt": "2026-11-29T17:02Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
+          {
+            "name": "Carson Wentz",
+            "team": "MIN",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
+          {
+            "name": "Max Brosmer",
+            "team": "MIN",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
           {
             "name": "Demond Claiborne",
             "team": "MIN",
@@ -352,6 +434,15 @@
             "state": "roster day-to-day",
             "families": [
               "targets"
+            ]
+          },
+          {
+            "name": "Jack Strand",
+            "team": "ATL",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
             ]
           },
           {
@@ -407,8 +498,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "28ace571fbb43369",
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "ead2f584e6987dfb",
         "excludedCount": 5,
         "materialExclusions": [],
         "excluded": [
@@ -474,9 +565,9 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "8da45076c5b428af",
-        "excludedCount": 7,
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "b2f645883482cf99",
+        "excludedCount": 8,
         "materialExclusions": [
           {
             "name": "Lamar Jackson",
@@ -551,6 +642,14 @@
             ]
           },
           {
+            "name": "Elijah Sarratt",
+            "team": "BAL",
+            "state": "Out",
+            "families": [
+              "targets"
+            ]
+          },
+          {
             "name": "Durham Smythe",
             "team": "BAL",
             "state": "roster day-to-day",
@@ -577,8 +676,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "63182688407a4086",
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "7dcb88ede5b13df2",
         "excludedCount": 12,
         "materialExclusions": [
           {
@@ -595,7 +694,7 @@
             "name": "Trey Lance",
             "team": "LAC",
             "state": "roster day-to-day",
-            "statedAt": "2026-11-29T16:26:35Z",
+            "statedAt": "2026-11-29T17:17:26Z",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -734,8 +833,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "21d1cf35e71e4d28",
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "d2e40c6a12fb54b4",
         "excludedCount": 12,
         "materialExclusions": [
           {
@@ -882,8 +981,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "e1ad584aa2dbc15d",
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "9faa6a44b14a1c2a",
         "excludedCount": 11,
         "materialExclusions": [
           {
@@ -1007,8 +1106,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "db9a43a4eaa2ad09",
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "3c91284abdaae536",
         "excludedCount": 1,
         "materialExclusions": [],
         "excluded": [
@@ -1040,8 +1139,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T16:26:35Z",
-        "participationInputHash": "f767e184977e11a4",
+        "snapshotAsOf": "2026-11-29T17:17:26Z",
+        "participationInputHash": "66de757ca6e060af",
         "excludedCount": 3,
         "materialExclusions": [],
         "excluded": [
