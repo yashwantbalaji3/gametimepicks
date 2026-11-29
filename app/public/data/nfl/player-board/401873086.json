@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "artifact": "nfl-player-board",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-11-28T22:06:10Z",
- "sourceGeneratedAt": "2026-11-28T22:06:10Z",
+ "generatedAt": "2026-11-29T01:54:21Z",
+ "sourceGeneratedAt": "2026-11-29T01:54:21Z",
  "forecastInputHash": "2e1951792189a0a8",
  "providerEventId": "401873086",
  "matchup": "LV @ CLE",
@@ -12,8 +12,8 @@
  "week": 12,
  "participationBasis": "Availability refreshes until kickoff.",
  "availability": {
-  "injuriesCapturedAt": "2026-11-28T22:06:10Z",
-  "roleEvidenceAt": "2026-11-28T22:06:10Z",
+  "injuriesCapturedAt": "2026-11-29T01:54:21Z",
+  "roleEvidenceAt": "2026-11-29T01:54:21Z",
   "injuries": "FRESH",
   "rosters": "FRESH"
  },
@@ -108,21 +108,21 @@
    "player_rush_yds"
   ],
   "rows": 70,
-  "rosterDropped": 50,
+  "rosterDropped": 51,
   "withoutEspnId": 0
  },
  "marketCoverage": {
   "probed": false,
   "priced": 0,
-  "absent": 61,
+  "absent": 58,
   "referenceBook": "draftkings"
  },
  "coverage": {
   "LV": {
    "counts": {
-    "PROJECTED": 11,
+    "PROJECTED": 10,
     "EXCLUDED_UNAVAILABLE": 0,
-    "EXCLUDED_NO_CURRENT_ROLE": 0,
+    "EXCLUDED_NO_CURRENT_ROLE": 1,
     "WITHHELD_ROLE_UNCERTAIN": 0,
     "NOT_MODELED_BY_FAMILY": 0,
     "WITHHELD_POOL_OVER_ALLOCATED": 0
@@ -235,17 +235,6 @@
      "participation": "AVAILABLE_ROLE_UNCERTAIN"
     },
     {
-     "playerId": "nfl-athlete-4241983",
-     "name": "Cody White",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td",
-      "player_reception_yds",
-      "player_receptions"
-     ],
-     "participation": "AVAILABLE_ROLE_UNCERTAIN"
-    },
-    {
      "playerId": "nfl-athlete-4686658",
      "name": "Mike Washington Jr.",
      "state": "PROJECTED",
@@ -254,6 +243,12 @@
       "player_rush_yds"
      ],
      "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4241983",
+     "name": "Cody White",
+     "state": "EXCLUDED_NO_CURRENT_ROLE",
+     "reason": "not on LV's current roster"
     }
    ]
   },
@@ -447,10 +442,10 @@
     "markets": [
      "player_receptions"
     ],
-    "sum": 0.8596,
-    "originalSum": 0.8596,
-    "residualOther": 0.1404,
-    "joined": 7,
+    "sum": 0.806,
+    "originalSum": 0.806,
+    "residualOther": 0.194,
+    "joined": 6,
     "missed": 0,
     "state": "CONSERVED"
    },
@@ -478,12 +473,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 17.734,
+     "mean": 17.637,
      "p10": 0,
-     "p25": 2.51,
-     "median": 12.61,
-     "p75": 27.43,
-     "p90": 42.84,
+     "p25": 3.02,
+     "median": 12.59,
+     "p75": 26.52,
+     "p90": 42.22,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -515,17 +510,19 @@
    },
    "eligibility": {
     "state": "ELIGIBLE",
-    "reasons": [],
+    "reasons": [
+     "ROSTER_ACTIVE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-11-15T23:37Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -537,12 +534,12 @@
    "participation": "QUESTIONABLE",
    "markets": {
     "player_reception_yds": {
-     "mean": 53.368,
-     "p10": 10.8,
-     "p25": 25.21,
-     "median": 46.97,
-     "p75": 74.25,
-     "p90": 103.5,
+     "mean": 56.917,
+     "p10": 12.66,
+     "p25": 28.14,
+     "median": 50.68,
+     "p75": 79.19,
+     "p90": 108.46,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -570,11 +567,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-11-27T20:47Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -586,12 +583,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 35.844,
-     "p10": 4.66,
-     "p25": 14.91,
-     "median": 30.07,
-     "p75": 51.02,
-     "p90": 73.61,
+     "mean": 37.74,
+     "p10": 5.08,
+     "p25": 15.7,
+     "median": 32.6,
+     "p75": 53.77,
+     "p90": 76.45,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -629,11 +626,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-23T01:44Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -645,12 +642,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 35.323,
-     "p10": 0,
-     "p25": 10.68,
-     "median": 27.73,
-     "p75": 52.48,
-     "p90": 78.94,
+     "mean": 36.859,
+     "p10": 1.38,
+     "p25": 12.42,
+     "median": 29.67,
+     "p75": 53.49,
+     "p90": 81.27,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -675,11 +672,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-23T03:52Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -691,12 +688,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_pass_yds": {
-     "mean": 122.621,
-     "p10": 15.82,
-     "p25": 52.92,
-     "median": 112.94,
-     "p75": 179.32,
-     "p90": 239.55,
+     "mean": 127.11,
+     "p10": 18.36,
+     "p25": 54.75,
+     "median": 116.26,
+     "p75": 185.27,
+     "p90": 247.44,
      "tier": "A_CLUB_HISTORY",
      "pricingState": "NOT_PROBED"
     },
@@ -720,17 +717,19 @@
    },
    "eligibility": {
     "state": "ELIGIBLE",
-    "reasons": [],
+    "reasons": [
+     "ROSTER_ACTIVE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-11-16T00:06Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -742,12 +741,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 29.214,
-     "p10": 0.28,
-     "p25": 9.33,
-     "median": 23.41,
-     "p75": 43.08,
-     "p90": 64.65,
+     "mean": 31.227,
+     "p10": 1.63,
+     "p25": 10.84,
+     "median": 25.7,
+     "p75": 45.55,
+     "p90": 66.99,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -766,17 +765,19 @@
    },
    "eligibility": {
     "state": "ELIGIBLE",
-    "reasons": [],
+    "reasons": [
+     "ROSTER_ACTIVE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-11-23T01:31Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -788,12 +789,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 26.011,
+     "mean": 26.806,
      "p10": 0,
-     "p25": 7.8,
-     "median": 20.61,
-     "p75": 38.12,
-     "p90": 57.83,
+     "p25": 7.99,
+     "median": 21,
+     "p75": 39.22,
+     "p90": 60.32,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -831,11 +832,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-16T04:43Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -847,12 +848,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 44.531,
-     "p10": 6.71,
-     "p25": 18.95,
-     "median": 38.13,
-     "p75": 63.09,
-     "p90": 91.01,
+     "mean": 45.08,
+     "p10": 7.02,
+     "p25": 18.83,
+     "median": 38.47,
+     "p75": 64.16,
+     "p90": 91.58,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -877,11 +878,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-26T22:24Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -893,12 +894,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 40.764,
-     "p10": 5.97,
-     "p25": 16.94,
-     "median": 34.62,
-     "p75": 57.94,
-     "p90": 83.25,
+     "mean": 40.854,
+     "p10": 6.13,
+     "p25": 17.3,
+     "median": 34.93,
+     "p75": 57.49,
+     "p90": 83.52,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -923,11 +924,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-16T01:18Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -939,12 +940,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 18.701,
+     "mean": 20.06,
      "p10": 0,
-     "p25": 2.73,
-     "median": 13.46,
-     "p75": 28.54,
-     "p90": 45.13,
+     "p25": 3.84,
+     "median": 14.86,
+     "p75": 30.08,
+     "p90": 46.97,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -969,11 +970,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-23T04:25Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -985,12 +986,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 26.565,
+     "mean": 28.275,
      "p10": 0,
-     "p25": 7.65,
-     "median": 21.06,
-     "p75": 39.36,
-     "p90": 60.13,
+     "p25": 8.62,
+     "median": 22.48,
+     "p75": 41.77,
+     "p90": 63.05,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -1015,11 +1016,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-23T02:20Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -1031,12 +1032,12 @@
    "participation": "QUESTIONABLE",
    "markets": {
     "player_reception_yds": {
-     "mean": 40.246,
-     "p10": 3.59,
-     "p25": 15.52,
-     "median": 33.91,
-     "p75": 58.22,
-     "p90": 84.57,
+     "mean": 40.622,
+     "p10": 4.26,
+     "p25": 15.6,
+     "median": 33.79,
+     "p75": 58.81,
+     "p90": 85.79,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -1064,11 +1065,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-11-27T17:13Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -1105,11 +1106,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-23T02:44Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -1121,12 +1122,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 15.282,
+     "mean": 15.554,
      "p10": 0,
      "p25": 0,
-     "median": 9.85,
-     "p75": 23.46,
-     "p90": 40.1,
+     "median": 10.23,
+     "p75": 23.9,
+     "p90": 39.86,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -1164,11 +1165,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-28T19:09Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -1180,12 +1181,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_pass_yds": {
-     "mean": 132.281,
-     "p10": 25.38,
-     "p25": 66.55,
-     "median": 124.41,
-     "p75": 187.48,
-     "p90": 247.1,
+     "mean": 131.804,
+     "p10": 28.01,
+     "p25": 69.07,
+     "median": 125.54,
+     "p75": 186.71,
+     "p90": 240.6,
      "tier": "A_CLUB_HISTORY",
      "pricingState": "NOT_PROBED"
     },
@@ -1215,59 +1216,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-23T02:09Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-4241983",
-   "name": "Cody White",
-   "team": "LV",
-   "participation": "AVAILABLE_ROLE_UNCERTAIN",
-   "markets": {
-    "player_reception_yds": {
-     "mean": 12.093,
-     "p10": 0,
-     "p25": 0,
-     "median": 4.67,
-     "p75": 18.95,
-     "p90": 35.31,
-     "pricingState": "NOT_PROBED"
-    },
-    "player_receptions": {
-     "mean": 1.0699,
-     "p10": 0,
-     "p25": 0,
-     "median": 1,
-     "p75": 2,
-     "p90": 3,
-     "pricingState": "NOT_PROBED"
-    },
-    "anytime_td": {
-     "probability": 0.1127,
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [
-     "ROSTER_ACTIVE"
-    ],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": null,
-      "statedAt": null,
-      "fetchedAt": "2026-11-28T22:06:10Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -1279,12 +1232,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 12.944,
+     "mean": 13.636,
      "p10": 0,
      "p25": 0,
-     "median": 6.6,
-     "p75": 19.97,
-     "p90": 36.04,
+     "median": 7.56,
+     "p75": 20.91,
+     "p90": 36.84,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -1311,11 +1264,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -1354,11 +1307,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -1370,12 +1323,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_reception_yds": {
-     "mean": 25.977,
+     "mean": 26.329,
      "p10": 0,
-     "p25": 5.48,
-     "median": 19.31,
-     "p75": 38.79,
-     "p90": 61.54,
+     "p25": 6,
+     "median": 19.83,
+     "p75": 39.33,
+     "p90": 61.53,
      "pricingState": "NOT_PROBED"
     },
     "player_receptions": {
@@ -1400,11 +1353,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-16T01:53Z",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
@@ -1443,11 +1396,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-11-28T22:06:10Z"
+      "fetchedAt": "2026-11-29T01:54:21Z"
      }
     }
    }
