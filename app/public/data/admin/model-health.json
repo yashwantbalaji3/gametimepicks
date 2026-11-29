@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "model-health",
  "dataClass": "INTERNAL_OPS",
- "generatedAt": "2026-11-28T09:27:19Z",
+ "generatedAt": "2026-11-29T09:27:41Z",
  "worst": "BREACHED",
  "counts": {
   "INSUFFICIENT_SAMPLE": 3,
@@ -224,28 +224,28 @@
    "label": "EPL match result (home/draw/away)",
    "baseline": "even odds (log loss 1.0986)",
    "state": "HOLDING",
-   "n": 93,
+   "n": 95,
    "judgement": {
     "state": "HOLDING",
-    "n": 93,
+    "n": 95,
     "needed": 60,
-    "meanDiff": -0.0643,
-    "lo95": -0.1558,
-    "hi95": 0.0315
+    "meanDiff": -0.0673,
+    "lo95": -0.1526,
+    "hi95": 0.0202
    },
    "context": {
-    "modelLogLoss": 1.0343,
+    "modelLogLoss": 1.0313,
     "market": {
      "model": {
-      "logLoss": 1.036551,
-      "brier": 0.630468
+      "logLoss": 1.03308,
+      "brier": 0.627862
      },
      "market": {
-      "logLoss": 1.014057,
-      "brier": 0.608885
+      "logLoss": 1.008865,
+      "brier": 0.605214
      },
-     "logLossDelta": 0.022494,
-     "brierDelta": 0.021583
+     "logLossDelta": 0.024215,
+     "brierDelta": 0.022648
     },
     "marketComparisonState": "MODEL_BEHIND",
     "stoppingRule": "STOP_AND_DEMOTE"
@@ -721,16 +721,16 @@
    "label": "EPL blind forward test · match model vs the one it replaced",
    "baseline": "the previous model (epl-model-v1-split-poisson), paired per match",
    "state": "INSUFFICIENT_SAMPLE",
-   "n": 57,
+   "n": 59,
    "judgement": {
     "receiptState": "ACCUMULATING",
     "watch": false,
     "needed": 60,
-    "meanDiff": -0.1695,
+    "meanDiff": -0.1617,
     "lo95": null,
     "hi95": null,
-    "modelLogLoss": 1.0191,
-    "controlLogLoss": 1.1886,
+    "modelLogLoss": 1.0147,
+    "controlLogLoss": 1.1764,
     "modelId": "epl-model-v2-elo-poisson"
    },
    "context": null,
@@ -747,11 +747,11 @@
    "label": "EPL totals SHADOW (research, not public) · club-specific total vs live P304",
    "baseline": "live P304 constant total, paired per match",
    "state": "INSUFFICIENT_SAMPLE",
-   "n": 57,
+   "n": 59,
    "judgement": {
     "receiptState": "ACCUMULATING",
     "needed": 60,
-    "meanDiff": -0.0061,
+    "meanDiff": -0.0062,
     "lo95": null,
     "hi95": null,
     "failedBars": null,
