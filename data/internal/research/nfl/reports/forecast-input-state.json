@@ -2,334 +2,17 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-11-29T21:17:57Z",
+  "generatedAt": "2026-11-29T21:55:45Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
-    "upcomingEvents": 4,
-    "eventsWhereTeamForecastIsBlindToAnExclusion": 4,
-    "eventsWithAMaterialExclusion": 2,
+    "upcomingEvents": 2,
+    "eventsWhereTeamForecastIsBlindToAnExclusion": 2,
+    "eventsWithAMaterialExclusion": 0,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
-    {
-      "sport": "nfl",
-      "eventId": "401873092",
-      "matchup": "WSH @ ARI",
-      "kickoffUtc": "2026-11-29T21:25Z",
-      "forecastSnapshot": {
-        "model": "nfl-regular-season-public-v1",
-        "version": 2,
-        "inputHash": "d5e2ef9679a019d1",
-        "simulations": 10000,
-        "generatedAt": "2026-11-29T21:10:43Z"
-      },
-      "availability": {
-        "consumedByTeamForecast": false,
-        "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T21:17:57Z",
-        "participationInputHash": "381e6074b522078a",
-        "excludedCount": 14,
-        "materialExclusions": [
-          {
-            "name": "Carson Beck",
-            "team": "ARI",
-            "state": "Out",
-            "statedAt": "2026-11-29T20:01Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Gardner Minshew II",
-            "team": "ARI",
-            "state": "Injured Reserve",
-            "statedAt": "2026-11-18T04:40Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Athan Kaliakmanis",
-            "team": "WSH",
-            "state": "Out",
-            "statedAt": "2026-11-29T20:07Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          }
-        ],
-        "excluded": [
-          {
-            "name": "Carson Beck",
-            "team": "ARI",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Gardner Minshew II",
-            "team": "ARI",
-            "state": "Injured Reserve",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Jeremiyah Love",
-            "team": "ARI",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "James Conner",
-            "team": "ARI",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Trey Benson",
-            "team": "ARI",
-            "state": "roster day-to-day",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Michael Wilson",
-            "team": "ARI",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Kendrick Bourne",
-            "team": "ARI",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Xavier Weaver",
-            "team": "ARI",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Tip Reiman",
-            "team": "ARI",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Athan Kaliakmanis",
-            "team": "WSH",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Jeremy McNichols",
-            "team": "WSH",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Robert Henry Jr.",
-            "team": "WSH",
-            "state": "Out",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Terry McLaurin",
-            "team": "WSH",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Dyami Brown",
-            "team": "WSH",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          }
-        ]
-      },
-      "coherent": false
-    },
-    {
-      "sport": "nfl",
-      "eventId": "401873091",
-      "matchup": "SEA @ SF",
-      "kickoffUtc": "2026-11-29T21:25Z",
-      "forecastSnapshot": {
-        "model": "nfl-regular-season-public-v1",
-        "version": 2,
-        "inputHash": "77398c69590bfc23",
-        "simulations": 10000,
-        "generatedAt": "2026-11-29T21:10:43Z"
-      },
-      "availability": {
-        "consumedByTeamForecast": false,
-        "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T21:17:57Z",
-        "participationInputHash": "6a27458a8257ce56",
-        "excludedCount": 13,
-        "materialExclusions": [
-          {
-            "name": "Brock Purdy",
-            "team": "SF",
-            "state": "Out",
-            "statedAt": "2026-11-29T15:14Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          }
-        ],
-        "excluded": [
-          {
-            "name": "Brock Purdy",
-            "team": "SF",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Isaac Guerendo",
-            "team": "SF",
-            "state": "roster day-to-day",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Ricky Pearsall",
-            "team": "SF",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Jake Tonges",
-            "team": "SF",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Jordan Watkins",
-            "team": "SF",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Brandin Cooks",
-            "team": "SF",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Emanuel Wilson",
-            "team": "SEA",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "George Holani",
-            "team": "SEA",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Jacardia Wright",
-            "team": "SEA",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Jalen Milroe",
-            "team": "SEA",
-            "state": "Out",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Elijah Arroyo",
-            "team": "SEA",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Jake Bobo",
-            "team": "SEA",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Robbie Ouzts",
-            "team": "SEA",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          }
-        ]
-      },
-      "coherent": false
-    },
     {
       "sport": "nfl",
       "eventId": "401873086",
@@ -340,13 +23,13 @@
         "version": 2,
         "inputHash": "2e1951792189a0a8",
         "simulations": 10000,
-        "generatedAt": "2026-11-29T21:10:43Z"
+        "generatedAt": "2026-11-29T21:55:45Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T21:17:57Z",
-        "participationInputHash": "7ff0041c95dc65c5",
+        "snapshotAsOf": "2026-11-29T21:55:45Z",
+        "participationInputHash": "224bec6ed1f38297",
         "excludedCount": 1,
         "materialExclusions": [],
         "excluded": [
@@ -373,13 +56,13 @@
         "version": 2,
         "inputHash": "64017046f54bb7cf",
         "simulations": 10000,
-        "generatedAt": "2026-11-29T21:10:43Z"
+        "generatedAt": "2026-11-29T21:55:45Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T21:17:57Z",
-        "participationInputHash": "99b5b29c2ba0796b",
+        "snapshotAsOf": "2026-11-29T21:55:45Z",
+        "participationInputHash": "ec93c5ef9252faf7",
         "excludedCount": 3,
         "materialExclusions": [],
         "excluded": [
