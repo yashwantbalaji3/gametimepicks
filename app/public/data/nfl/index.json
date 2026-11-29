@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-11-29T22:07:31Z",
+ "generatedAt": "2026-11-29T23:35:14Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -22,7 +22,7 @@
   "forecastsUpcoming": 2,
   "forecastsStarted": 14,
   "marketEvents": 14,
-  "settled": 9
+  "settled": 11
  },
  "nextKickoffUtc": "2026-11-30T01:20Z",
  "nextMatchup": "LV @ CLE",
@@ -33,17 +33,17 @@
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-11-29T21:55:45Z",
+  "generatedAt": "2026-11-29T22:07:31Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
-  "settledForecasts": 172,
-  "decisive": 171,
-  "winnerAccuracy": 0.6199,
-  "marginMAE": 9.8081,
-  "totalMAE": 11.2558,
-  "marginInterval80Coverage": 0.7965,
-  "totalInterval80Coverage": 0.7907,
+  "settledForecasts": 174,
+  "decisive": 173,
+  "winnerAccuracy": 0.6185,
+  "marginMAE": 9.7816,
+  "totalMAE": 11.1954,
+  "marginInterval80Coverage": 0.7989,
+  "totalInterval80Coverage": 0.7931,
   "cohorts": {
    "preseason": {
     "label": "preseason",
@@ -57,13 +57,13 @@
    },
    "regular-season": {
     "label": "regular-season",
-    "settledForecasts": 172,
-    "decisive": 171,
-    "winnerAccuracy": 0.6199,
-    "marginMAE": 9.8081,
-    "totalMAE": 11.2558,
-    "marginInterval80Coverage": 0.7965,
-    "totalInterval80Coverage": 0.7907
+    "settledForecasts": 174,
+    "decisive": 173,
+    "winnerAccuracy": 0.6185,
+    "marginMAE": 9.7816,
+    "totalMAE": 11.1954,
+    "marginInterval80Coverage": 0.7989,
+    "totalInterval80Coverage": 0.7931
    }
   },
   "unknownSeasonTypeRows": 0,
@@ -411,10 +411,10 @@
     "name": "Baltimore Ravens"
    },
    "kickoffUtc": "2026-11-29T18:00Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 25,
@@ -534,10 +534,10 @@
     "name": "New York Jets"
    },
    "kickoffUtc": "2026-11-29T18:00Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 24,
