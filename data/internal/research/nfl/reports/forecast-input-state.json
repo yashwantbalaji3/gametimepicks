@@ -2,182 +2,17 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-11-29T20:48:45Z",
+  "generatedAt": "2026-11-29T21:10:43Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
-    "upcomingEvents": 5,
-    "eventsWhereTeamForecastIsBlindToAnExclusion": 5,
-    "eventsWithAMaterialExclusion": 3,
+    "upcomingEvents": 4,
+    "eventsWhereTeamForecastIsBlindToAnExclusion": 4,
+    "eventsWithAMaterialExclusion": 2,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
-    {
-      "sport": "nfl",
-      "eventId": "401873093",
-      "matchup": "NE @ LAC",
-      "kickoffUtc": "2026-11-29T21:05Z",
-      "forecastSnapshot": {
-        "model": "nfl-regular-season-public-v1",
-        "version": 2,
-        "inputHash": "02f909caf5e16da2",
-        "simulations": 10000,
-        "generatedAt": "2026-11-29T20:15:33Z"
-      },
-      "availability": {
-        "consumedByTeamForecast": false,
-        "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T20:48:45Z",
-        "participationInputHash": "131ca8558cf90995",
-        "excludedCount": 13,
-        "materialExclusions": [
-          {
-            "name": "Justin Herbert",
-            "team": "LAC",
-            "state": "Out",
-            "statedAt": "2026-11-29T19:37Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Trey Lance",
-            "team": "LAC",
-            "state": "roster day-to-day",
-            "statedAt": "2026-11-29T20:48:45Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Drake Maye",
-            "team": "NE",
-            "state": "Out",
-            "statedAt": "2026-11-29T19:42Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          }
-        ],
-        "excluded": [
-          {
-            "name": "Justin Herbert",
-            "team": "LAC",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Trey Lance",
-            "team": "LAC",
-            "state": "roster day-to-day",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Keaton Mitchell",
-            "team": "LAC",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Amar Johnson",
-            "team": "LAC",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Brenen Thompson",
-            "team": "LAC",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Theo Wease Jr.",
-            "team": "LAC",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Alec Ingold",
-            "team": "LAC",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Trevor Penning",
-            "team": "LAC",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Drake Maye",
-            "team": "NE",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "TreVeyon Henderson",
-            "team": "NE",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Terrell Jennings",
-            "team": "NE",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "A.J. Brown",
-            "team": "NE",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Romeo Doubs",
-            "team": "NE",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          }
-        ]
-      },
-      "coherent": false
-    },
     {
       "sport": "nfl",
       "eventId": "401873092",
@@ -188,13 +23,13 @@
         "version": 2,
         "inputHash": "d5e2ef9679a019d1",
         "simulations": 10000,
-        "generatedAt": "2026-11-29T20:15:33Z"
+        "generatedAt": "2026-11-29T21:10:43Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T20:48:45Z",
-        "participationInputHash": "c7ac0e9620dd58c7",
+        "snapshotAsOf": "2026-11-29T21:10:43Z",
+        "participationInputHash": "f960e20a8346142a",
         "excludedCount": 14,
         "materialExclusions": [
           {
@@ -363,13 +198,13 @@
         "version": 2,
         "inputHash": "77398c69590bfc23",
         "simulations": 10000,
-        "generatedAt": "2026-11-29T20:15:33Z"
+        "generatedAt": "2026-11-29T21:10:43Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T20:48:45Z",
-        "participationInputHash": "4f97f604a8c7c2e9",
+        "snapshotAsOf": "2026-11-29T21:10:43Z",
+        "participationInputHash": "15e26ffde692cd50",
         "excludedCount": 13,
         "materialExclusions": [
           {
@@ -505,13 +340,13 @@
         "version": 2,
         "inputHash": "2e1951792189a0a8",
         "simulations": 10000,
-        "generatedAt": "2026-11-29T20:15:33Z"
+        "generatedAt": "2026-11-29T21:10:43Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T20:48:45Z",
-        "participationInputHash": "446650f0cf9751c3",
+        "snapshotAsOf": "2026-11-29T21:10:43Z",
+        "participationInputHash": "2caf5d1edb7c2393",
         "excludedCount": 1,
         "materialExclusions": [],
         "excluded": [
@@ -538,13 +373,13 @@
         "version": 2,
         "inputHash": "64017046f54bb7cf",
         "simulations": 10000,
-        "generatedAt": "2026-11-29T20:15:33Z"
+        "generatedAt": "2026-11-29T21:10:43Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T20:48:45Z",
-        "participationInputHash": "378c087b028071cc",
+        "snapshotAsOf": "2026-11-29T21:10:43Z",
+        "participationInputHash": "e76468aec359560f",
         "excludedCount": 3,
         "materialExclusions": [],
         "excluded": [
