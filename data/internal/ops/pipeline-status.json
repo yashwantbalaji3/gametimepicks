@@ -10,10 +10,16 @@
  },
  "state": "ATTENTION",
  "counts": {
-  "CRON_SLOT_MISSED": 11,
+  "CRON_SLOT_MISSED": 12,
   "RUN_ZOMBIE": 3
  },
  "conditions": [
+  {
+   "key": "CRON_SLOT_MISSED:report-stale:2026-11-27T22:57:22Z",
+   "kind": "CRON_SLOT_MISSED",
+   "detail": "cron-watchdog's cron-slot report is older than 26 h (generated 2026-11-27T22:57:22Z) — the watchdog is not publishing",
+   "since": "2026-11-29T01:02:44Z"
+  },
   {
    "key": "CRON_SLOT_MISSED:sport-schedules.yml:2026-11-23T09:07:00.000Z",
    "kind": "CRON_SLOT_MISSED",
