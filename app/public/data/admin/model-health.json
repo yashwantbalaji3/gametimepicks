@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "model-health",
  "dataClass": "INTERNAL_OPS",
- "generatedAt": "2026-11-30T09:28:20Z",
+ "generatedAt": "2026-11-30T23:01:32Z",
  "worst": "BREACHED",
  "counts": {
   "INSUFFICIENT_SAMPLE": 3,
@@ -105,14 +105,14 @@
    "label": "NFL receptions 80% range",
    "baseline": "8 in 10 inside the published range",
    "state": "BREACHED",
-   "n": 2063,
+   "n": 2073,
    "judgement": {
     "state": "BREACHED",
-    "n": 2063,
+    "n": 2073,
     "needed": 150,
-    "rate": 0.904,
+    "rate": 0.9045,
     "target": 0.8,
-    "z": 11.8119,
+    "z": 11.8932,
     "direction": "ranges too wide"
    },
    "context": null,
@@ -122,7 +122,7 @@
     "checks": [
      {
       "measure": "coverage80",
-      "value": 0.8037,
+      "value": 0.8039,
       "bar": [
        0.72,
        0.88
@@ -134,20 +134,20 @@
      "ece",
      "level"
     ],
-    "n": 2063,
+    "n": 2073,
     "needed": 300,
     "model": "nfl-player-share-level-v1",
     "modelsOnGradedBoards": {
      "player-props-v1": 32,
-     "nfl-player-share-level-v1": 145
+     "nfl-player-share-level-v1": 146
     },
     "source": "data/internal/research/nfl/reports/player-props-share-level-preregistration.json#/frozenBars/perFamily/coverage80",
     "measures": {
-     "coverage80": 0.8037,
-     "coverageInclusive": 0.904,
-     "coverageMidP": 0.8037,
-     "onEndpoint": 414,
-     "n": 2063
+     "coverage80": 0.8039,
+     "coverageInclusive": 0.9045,
+     "coverageMidP": 0.8039,
+     "onEndpoint": 417,
+     "n": 2073
     }
    }
   },
@@ -188,14 +188,14 @@
    "label": "NFL passing yards 80% range",
    "baseline": "8 in 10 inside the published range",
    "state": "WATCH",
-   "n": 322,
+   "n": 324,
    "judgement": {
     "state": "WATCH",
-    "n": 322,
+    "n": 324,
     "needed": 150,
-    "rate": 0.854,
+    "rate": 0.8519,
     "target": 0.8,
-    "z": 2.4242,
+    "z": 2.3333,
     "direction": "ranges too wide"
    },
    "context": null,
@@ -205,7 +205,7 @@
     "reason": "published as an ESTIMATE below its bar — there is no accepted bar to live up to; the generic 80% floor stays as a floor",
     "model": null,
     "modelsOnGradedBoards": {
-     "player-props-v1": 30,
+     "player-props-v1": 31,
      "nfl-player-share-level-v1": 147
     },
     "source": null,
@@ -266,17 +266,17 @@
    "label": "Ligue 1 match result (home/draw/away)",
    "baseline": "even odds (log loss 1.0986)",
    "state": "HOLDING",
-   "n": 79,
+   "n": 81,
    "judgement": {
     "state": "HOLDING",
-    "n": 79,
+    "n": 81,
     "needed": 60,
-    "meanDiff": -0.1934,
-    "lo95": -0.2814,
-    "hi95": -0.105
+    "meanDiff": -0.1894,
+    "lo95": -0.2787,
+    "hi95": -0.1004
    },
    "context": {
-    "modelLogLoss": 0.9052
+    "modelLogLoss": 0.9092
    },
    "source": "app/public/data/soccer/ligue-1/results/graded.json",
    "bar": {
@@ -328,14 +328,14 @@
    "label": "NFL touchdown chances",
    "baseline": "expected scorers = actual scorers",
    "state": "HOLDING",
-   "n": 2707,
+   "n": 2721,
    "judgement": {
     "state": "HOLDING",
-    "n": 2707,
+    "n": 2721,
     "needed": 150,
-    "expected": 640.9756,
-    "actual": 634,
-    "z": -0.3354,
+    "expected": 644.0448,
+    "actual": 636,
+    "z": -0.3858,
     "direction": null
    },
    "context": null,
@@ -345,13 +345,13 @@
     "checks": [
      {
       "measure": "ece",
-      "value": 0.0213,
+      "value": 0.0224,
       "bar": "≤ 0.04",
       "pass": true
      },
      {
       "measure": "level",
-      "value": 1.011,
+      "value": 1.0126,
       "bar": [
        0.9,
        1.1
@@ -360,18 +360,18 @@
      }
     ],
     "notComputable": [],
-    "n": 2707,
+    "n": 2721,
     "needed": 1000,
     "model": null,
     "modelsOnGradedBoards": {
      "player-props-v1": 16,
-     "nfl-anytime-td-opportunity-v1": 161
+     "nfl-anytime-td-opportunity-v1": 162
     },
     "source": "data/internal/research/nfl/reports/anytime-td-forward-protocol.json#/frozen/eceMax",
     "measures": {
-     "ece": 0.0213,
-     "level": 1.011,
-     "n": 2707
+     "ece": 0.0224,
+     "level": 1.0126,
+     "n": 2721
     }
    }
   },
@@ -456,14 +456,14 @@
    "label": "NFL winning margin 80% range",
    "baseline": "8 in 10 inside the published range",
    "state": "HOLDING",
-   "n": 177,
+   "n": 178,
    "judgement": {
     "state": "HOLDING",
-    "n": 177,
+    "n": 178,
     "needed": 48,
-    "rate": 0.7966,
+    "rate": 0.7978,
     "target": 0.8,
-    "z": -0.1127,
+    "z": -0.075,
     "direction": null
    },
    "context": null,
@@ -473,7 +473,7 @@
     "checks": [
      {
       "measure": "coverage80",
-      "value": 0.7966,
+      "value": 0.7978,
       "bar": [
        0.75,
        0.85
@@ -482,14 +482,14 @@
      }
     ],
     "notComputable": [],
-    "n": 177,
+    "n": 178,
     "needed": 64,
     "model": null,
     "modelsOnGradedBoards": null,
     "source": "data/internal/research/nfl/regular-season-evaluation-contract.json#/bars/marginHead/requirement",
     "measures": {
-     "coverage80": 0.7966,
-     "n": 177
+     "coverage80": 0.7978,
+     "n": 178
     }
    }
   },
@@ -499,14 +499,14 @@
    "label": "NFL receiving yards 80% range",
    "baseline": "8 in 10 inside the published range",
    "state": "HOLDING",
-   "n": 1948,
+   "n": 1958,
    "judgement": {
     "state": "HOLDING",
-    "n": 1948,
+    "n": 1958,
     "needed": 150,
-    "rate": 0.8111,
+    "rate": 0.811,
     "target": 0.8,
-    "z": 1.2235,
+    "z": 1.2204,
     "direction": null
    },
    "context": null,
@@ -516,7 +516,7 @@
     "checks": [
      {
       "measure": "coverage80",
-      "value": 0.8111,
+      "value": 0.811,
       "bar": [
        0.72,
        0.88
@@ -527,20 +527,20 @@
     "notComputable": [
      "ece"
     ],
-    "n": 1948,
+    "n": 1958,
     "needed": 300,
     "model": "player-props-v1",
     "modelsOnGradedBoards": {
-     "player-props-v1": 145,
+     "player-props-v1": 146,
      "nfl-player-share-level-v1": 32
     },
     "source": "data/internal/research/nfl/reports/player-props-v1-evaluation.json#/promotionPolicy/0",
     "measures": {
-     "coverage80": 0.8111,
-     "coverageInclusive": 0.8111,
-     "coverageMidP": 0.7608,
-     "onEndpoint": 196,
-     "n": 1948
+     "coverage80": 0.811,
+     "coverageInclusive": 0.811,
+     "coverageMidP": 0.7607,
+     "onEndpoint": 197,
+     "n": 1958
     }
    }
   },
@@ -550,14 +550,14 @@
    "label": "NFL rushing yards 80% range",
    "baseline": "8 in 10 inside the published range",
    "state": "HOLDING",
-   "n": 1073,
+   "n": 1081,
    "judgement": {
     "state": "HOLDING",
-    "n": 1073,
+    "n": 1081,
     "needed": 150,
-    "rate": 0.8024,
+    "rate": 0.8039,
     "target": 0.8,
-    "z": 0.1984,
+    "z": 0.3194,
     "direction": null
    },
    "context": null,
@@ -567,7 +567,7 @@
     "checks": [
      {
       "measure": "coverage80",
-      "value": 0.8663,
+      "value": 0.8689,
       "bar": [
        0.72,
        0.88
@@ -578,20 +578,20 @@
     "notComputable": [
      "ece"
     ],
-    "n": 404,
+    "n": 412,
     "needed": 300,
     "model": "player-props-v1",
     "modelsOnGradedBoards": {
      "player-props-v1": 115,
-     "nfl-player-share-level-v1": 62
+     "nfl-player-share-level-v1": 63
     },
     "source": "data/internal/research/nfl/reports/player-props-v1-evaluation.json#/promotionPolicy/0",
     "measures": {
-     "coverage80": 0.8663,
-     "coverageInclusive": 0.8663,
-     "coverageMidP": 0.8156,
-     "onEndpoint": 41,
-     "n": 404
+     "coverage80": 0.8689,
+     "coverageInclusive": 0.8689,
+     "coverageMidP": 0.8167,
+     "onEndpoint": 43,
+     "n": 412
     }
    }
   },
@@ -601,14 +601,14 @@
    "label": "NFL total points 80% range",
    "baseline": "8 in 10 inside the published range",
    "state": "HOLDING",
-   "n": 177,
+   "n": 178,
    "judgement": {
     "state": "HOLDING",
-    "n": 177,
+    "n": 178,
     "needed": 48,
-    "rate": 0.7966,
+    "rate": 0.7978,
     "target": 0.8,
-    "z": -0.1127,
+    "z": -0.075,
     "direction": null
    },
    "context": null,
@@ -618,7 +618,7 @@
     "checks": [
      {
       "measure": "coverage80",
-      "value": 0.7966,
+      "value": 0.7978,
       "bar": [
        0.75,
        0.85
@@ -627,14 +627,14 @@
      }
     ],
     "notComputable": [],
-    "n": 177,
+    "n": 178,
     "needed": 64,
     "model": null,
     "modelsOnGradedBoards": null,
     "source": "data/internal/research/nfl/regular-season-evaluation-contract.json#/bars/totalHead/requirement",
     "measures": {
-     "coverage80": 0.7966,
-     "n": 177
+     "coverage80": 0.7978,
+     "n": 178
     }
    }
   },
@@ -644,18 +644,18 @@
    "label": "NFL winner",
    "baseline": "coin flip (log loss 0.6931)",
    "state": "HOLDING",
-   "n": 176,
+   "n": 177,
    "judgement": {
     "state": "HOLDING",
-    "n": 176,
+    "n": 177,
     "needed": 48,
-    "meanDiff": -0.0725,
-    "lo95": -0.1176,
-    "hi95": -0.0274
+    "meanDiff": -0.0704,
+    "lo95": -0.1139,
+    "hi95": -0.0255
    },
    "context": {
     "hits": 110,
-    "expectedHits": 111.7597
+    "expectedHits": 112.3852
    },
    "source": "app/public/data/nfl/reconciliation/<week>.json",
    "bar": {
