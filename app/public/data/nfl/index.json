@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-11-30T01:05:18Z",
+ "generatedAt": "2026-11-30T02:29:30Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -17,33 +17,33 @@
   }
  },
  "counts": {
-  "scheduledUpcoming": 16,
+  "scheduledUpcoming": 15,
   "forecastsTotal": 16,
-  "forecastsUpcoming": 2,
-  "forecastsStarted": 14,
+  "forecastsUpcoming": 1,
+  "forecastsStarted": 15,
   "marketEvents": 14,
-  "settled": 11
+  "settled": 13
  },
- "nextKickoffUtc": "2026-11-30T01:20Z",
- "nextMatchup": "LV @ CLE",
- "nextForecastUtc": "2026-11-30T01:20Z",
- "nextForecastMatchup": "LV @ CLE",
+ "nextKickoffUtc": "2026-12-01T01:15Z",
+ "nextMatchup": "CAR @ TB",
+ "nextForecastUtc": "2026-12-01T01:15Z",
+ "nextForecastMatchup": "CAR @ TB",
  "marketCapturedAt": "2026-10-11T11:41:55Z",
  "experimentalRecord": {
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-11-30T00:26:58Z",
+  "generatedAt": "2026-11-30T01:05:18Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
-  "settledForecasts": 174,
-  "decisive": 173,
-  "winnerAccuracy": 0.6185,
-  "marginMAE": 9.7816,
-  "totalMAE": 11.1954,
-  "marginInterval80Coverage": 0.7989,
-  "totalInterval80Coverage": 0.7931,
+  "settledForecasts": 176,
+  "decisive": 175,
+  "winnerAccuracy": 0.6229,
+  "marginMAE": 9.8409,
+  "totalMAE": 11.0966,
+  "marginInterval80Coverage": 0.7955,
+  "totalInterval80Coverage": 0.7955,
   "cohorts": {
    "preseason": {
     "label": "preseason",
@@ -57,60 +57,19 @@
    },
    "regular-season": {
     "label": "regular-season",
-    "settledForecasts": 174,
-    "decisive": 173,
-    "winnerAccuracy": 0.6185,
-    "marginMAE": 9.7816,
-    "totalMAE": 11.1954,
-    "marginInterval80Coverage": 0.7989,
-    "totalInterval80Coverage": 0.7931
+    "settledForecasts": 176,
+    "decisive": 175,
+    "winnerAccuracy": 0.6229,
+    "marginMAE": 9.8409,
+    "totalMAE": 11.0966,
+    "marginInterval80Coverage": 0.7955,
+    "totalInterval80Coverage": 0.7955
    }
   },
   "unknownSeasonTypeRows": 0,
   "note": "Experimental forecast accuracy only — not a betting record, and separate from every product ledger. Scope: regular-season cohort; season types never share an aggregate."
  },
  "events": [
-  {
-   "providerEventId": "401873086",
-   "canonicalEventId": "nfl-401873086",
-   "matchup": "LV @ CLE",
-   "home": {
-    "abbr": "CLE",
-    "name": "Cleveland Browns"
-   },
-   "away": {
-    "abbr": "LV",
-    "name": "Las Vegas Raiders"
-   },
-   "kickoffUtc": "2026-11-30T01:20Z",
-   "lifecycle": "UPCOMING",
-   "locked": false,
-   "state": "PUBLIC_EXPERIMENTAL",
-   "stateMeaning": "An early model forecast, not validated to out-predict the sportsbook market.",
-   "lean": null,
-   "projectedScore": {
-    "home": 25,
-    "away": 18,
-    "convention": "scores-derived-from-total-and-margin-v1"
-   },
-   "winProbability": {
-    "home": 0.6255,
-    "away": 0.345
-   },
-   "total": {
-    "median": 43,
-    "p10": 26,
-    "p90": 60,
-    "head": "matchup-totals-v3-play-efficiency"
-   },
-   "hasMarket": false,
-   "receipt": {
-    "model": "nfl-regular-season-public-v1",
-    "version": 2,
-    "inputHash": "2e1951792189a0a8",
-    "generatedAt": "2026-11-30T00:26:58Z"
-   }
-  },
   {
    "providerEventId": "401873094",
    "canonicalEventId": "nfl-401873094",
@@ -149,7 +108,7 @@
     "model": "nfl-regular-season-public-v1",
     "version": 2,
     "inputHash": "64017046f54bb7cf",
-    "generatedAt": "2026-11-30T00:26:58Z"
+    "generatedAt": "2026-11-30T02:29:30Z"
    }
   },
   {
@@ -616,10 +575,10 @@
     "name": "New England Patriots"
    },
    "kickoffUtc": "2026-11-29T21:05Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 21,
@@ -698,10 +657,10 @@
     "name": "Washington Commanders"
    },
    "kickoffUtc": "2026-11-29T21:25Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 23,
@@ -724,6 +683,47 @@
     "version": 2,
     "inputHash": "d5e2ef9679a019d1",
     "generatedAt": "2026-11-29T01:54:21Z"
+   }
+  },
+  {
+   "providerEventId": "401873086",
+   "canonicalEventId": "nfl-401873086",
+   "matchup": "LV @ CLE",
+   "home": {
+    "abbr": "CLE",
+    "name": "Cleveland Browns"
+   },
+   "away": {
+    "abbr": "LV",
+    "name": "Las Vegas Raiders"
+   },
+   "kickoffUtc": "2026-11-30T01:20Z",
+   "lifecycle": "STARTED",
+   "locked": true,
+   "state": "STARTED",
+   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "lean": null,
+   "projectedScore": {
+    "home": 25,
+    "away": 18,
+    "convention": "scores-derived-from-total-and-margin-v1"
+   },
+   "winProbability": {
+    "home": 0.6255,
+    "away": 0.345
+   },
+   "total": {
+    "median": 43,
+    "p10": 26,
+    "p90": 60,
+    "head": "matchup-totals-v3-play-efficiency"
+   },
+   "hasMarket": false,
+   "receipt": {
+    "model": "nfl-regular-season-public-v1",
+    "version": 2,
+    "inputHash": "2e1951792189a0a8",
+    "generatedAt": "2026-11-30T00:26:58Z"
    }
   }
  ],
