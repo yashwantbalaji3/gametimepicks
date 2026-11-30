@@ -1,0 +1,94 @@
+{
+ "schemaVersion": 1,
+ "artifact": "soccer-dc-v2-shadow-forecasts",
+ "dataClass": "PRIVATE_RESEARCH",
+ "public": false,
+ "league": "laliga",
+ "season": "2026-27",
+ "date": "2026-11-30",
+ "modelId": "soccer-dixon-coles-v2",
+ "preregistration": "data/internal/research/soccer/preregistration-dixon-coles-v2.json",
+ "preregistrationSha256": "e670858640e70fc29deb1b117fcf7c0fb5046876ffe976265287fe06844171f0",
+ "rule": "one forecast per match, the first one written; never overwritten; scored only if the match kicked off after frozenAt",
+ "firstWrittenAt": "2026-11-30T22:56:25.000Z",
+ "runs": [
+  {
+   "at": "2026-11-30T22:56:25.000Z",
+   "added": 1
+  }
+ ],
+ "rows": [
+  {
+   "pairingKey": "2026-27|Barcelona|Ath Madrid",
+   "league": "laliga",
+   "season": "2026-27",
+   "eventId": "soccer:laliga:401882700",
+   "providerEventId": "401882700",
+   "kickoffUtc": "2026-12-02T20:30:00.000Z",
+   "matchup": "Barcelona v Atlético Madrid",
+   "homeClub": "Barcelona",
+   "awayClub": "Atlético Madrid",
+   "historyNames": {
+    "home": "Barcelona",
+    "away": "Ath Madrid"
+   },
+   "espnTeamIds": {
+    "home": "83",
+    "away": "1068"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-11-30T22:56:25.000Z",
+   "probs": {
+    "home": 0.647659,
+    "draw": 0.184003,
+    "away": 0.168338
+   },
+   "over25": 0.685005,
+   "under25": 0.314995,
+   "expectedGoals": {
+    "home": 2.3842,
+    "away": 1.1473
+   },
+   "lambdas": {
+    "home": 2.3846,
+    "away": 1.1473
+   },
+   "rho": -0.001073,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 158,
+    "away": 158
+   },
+   "fit": {
+    "cutoffIso": "2026-11-30T22:56:25.000Z",
+    "matchesFitted": 1579,
+    "lastFoldedUtc": "2026-09-20T19:00:00.000Z",
+    "sweeps": 24,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 20
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.597811,
+     "draw": 0.222548,
+     "away": 0.179641
+    },
+    "empirical": {
+     "home": 0.462705,
+     "draw": 0.253477,
+     "away": 0.283818
+    }
+   }
+  }
+ ],
+ "counts": {
+  "forecasts": 1
+ }
+}
