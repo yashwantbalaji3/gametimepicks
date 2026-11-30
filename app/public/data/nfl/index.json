@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-11-30T02:29:30Z",
+ "generatedAt": "2026-11-30T22:27:57Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -22,7 +22,7 @@
   "forecastsUpcoming": 1,
   "forecastsStarted": 15,
   "marketEvents": 14,
-  "settled": 13
+  "settled": 14
  },
  "nextKickoffUtc": "2026-12-01T01:15Z",
  "nextMatchup": "CAR @ TB",
@@ -33,17 +33,17 @@
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-11-30T01:05:18Z",
+  "generatedAt": "2026-11-30T02:29:30Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
-  "settledForecasts": 176,
-  "decisive": 175,
-  "winnerAccuracy": 0.6229,
-  "marginMAE": 9.8409,
-  "totalMAE": 11.0966,
-  "marginInterval80Coverage": 0.7955,
-  "totalInterval80Coverage": 0.7955,
+  "settledForecasts": 177,
+  "decisive": 176,
+  "winnerAccuracy": 0.625,
+  "marginMAE": 9.7853,
+  "totalMAE": 11.0847,
+  "marginInterval80Coverage": 0.7966,
+  "totalInterval80Coverage": 0.7966,
   "cohorts": {
    "preseason": {
     "label": "preseason",
@@ -57,13 +57,13 @@
    },
    "regular-season": {
     "label": "regular-season",
-    "settledForecasts": 176,
-    "decisive": 175,
-    "winnerAccuracy": 0.6229,
-    "marginMAE": 9.8409,
-    "totalMAE": 11.0966,
-    "marginInterval80Coverage": 0.7955,
-    "totalInterval80Coverage": 0.7955
+    "settledForecasts": 177,
+    "decisive": 176,
+    "winnerAccuracy": 0.625,
+    "marginMAE": 9.7853,
+    "totalMAE": 11.0847,
+    "marginInterval80Coverage": 0.7966,
+    "totalInterval80Coverage": 0.7966
    }
   },
   "unknownSeasonTypeRows": 0,
@@ -94,7 +94,7 @@
     "convention": "scores-derived-from-total-and-margin-v1"
    },
    "winProbability": {
-    "home": 0.5748,
+    "home": 0.5747,
     "away": 0.3974
    },
    "total": {
@@ -107,8 +107,8 @@
    "receipt": {
     "model": "nfl-regular-season-public-v1",
     "version": 2,
-    "inputHash": "64017046f54bb7cf",
-    "generatedAt": "2026-11-30T02:29:30Z"
+    "inputHash": "3e1b5ced706e4964",
+    "generatedAt": "2026-11-30T22:27:57Z"
    }
   },
   {
@@ -616,10 +616,10 @@
     "name": "Seattle Seahawks"
    },
    "kickoffUtc": "2026-11-29T21:25Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 25,
