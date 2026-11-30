@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-11-29T23:35:14Z",
+  "generatedAt": "2026-11-30T00:26:58Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
     "upcomingEvents": 2,
     "eventsWhereTeamForecastIsBlindToAnExclusion": 2,
-    "eventsWithAMaterialExclusion": 0,
+    "eventsWithAMaterialExclusion": 1,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
@@ -23,22 +23,67 @@
         "version": 2,
         "inputHash": "2e1951792189a0a8",
         "simulations": 10000,
-        "generatedAt": "2026-11-29T21:55:45Z"
+        "generatedAt": "2026-11-30T00:26:58Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T23:35:14Z",
-        "participationInputHash": "d43204349f60d74d",
-        "excludedCount": 1,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-11-30T00:26:58Z",
+        "participationInputHash": "33002786ca058729",
+        "excludedCount": 5,
+        "materialExclusions": [
+          {
+            "name": "Dillon Gabriel",
+            "team": "CLE",
+            "state": "Out",
+            "statedAt": "2026-11-30T00:08Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
+          {
+            "name": "Dillon Gabriel",
+            "team": "CLE",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
           {
             "name": "Michael Burton",
             "team": "CLE",
             "state": "Injured Reserve",
             "families": [
               "rushAttempts",
+              "targets"
+            ]
+          },
+          {
+            "name": "Denzel Boston",
+            "team": "CLE",
+            "state": "Out",
+            "families": [
+              "targets"
+            ]
+          },
+          {
+            "name": "Brock Bowers",
+            "team": "LV",
+            "state": "Out",
+            "families": [
+              "rushAttempts",
+              "targets"
+            ]
+          },
+          {
+            "name": "Dont'e Thornton Jr.",
+            "team": "LV",
+            "state": "Out",
+            "families": [
               "targets"
             ]
           }
@@ -56,13 +101,13 @@
         "version": 2,
         "inputHash": "64017046f54bb7cf",
         "simulations": 10000,
-        "generatedAt": "2026-11-29T21:55:45Z"
+        "generatedAt": "2026-11-30T00:26:58Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-11-29T23:35:14Z",
-        "participationInputHash": "2d87a2fd1024555f",
+        "snapshotAsOf": "2026-11-30T00:26:58Z",
+        "participationInputHash": "afcf0a017883dae6",
         "excludedCount": 3,
         "materialExclusions": [],
         "excluded": [
