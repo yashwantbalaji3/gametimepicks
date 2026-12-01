@@ -343,14 +343,25 @@
    "state": "JOIN_FAILED",
    "reason": "6 provider event(s) naming a fighter from this card matched no bout — this bout may be one of them",
    "nextCheck": "the next scheduled ufc-odds-refresh slot"
+  },
+  {
+   "boutId": "401937586",
+   "red": "Robert Bryczek",
+   "blue": "Anvarbek Daniyalbekov",
+   "matchup": "Robert Bryczek vs Anvarbek Daniyalbekov",
+   "weightClass": "Middleweight",
+   "startUtc": "2026-12-05T15:00Z",
+   "state": "ADDED_AFTER_CAPTURE",
+   "reason": "added to the card after the last price capture (2026-11-28T18:50:28Z) — not yet checked against any market",
+   "nextCheck": "the next scheduled ufc-odds-refresh slot"
   }
  ],
  "coverage": {
-  "cardBouts": 13,
+  "cardBouts": 14,
   "priced": 8,
   "marketNotOpen": 0,
   "joinFailed": 5,
-  "addedAfterCapture": 0,
+  "addedAfterCapture": 1,
   "unmatchedProviderEvents": 6
  },
  "aliasJoins": [],
@@ -389,7 +400,8 @@
  "oddsReady": false,
  "partiallyPriced": true,
  "blockers": [
-  "5 bout(s) could not be joined to a provider event that exists — a defect, not a closed market"
+  "5 bout(s) could not be joined to a provider event that exists — a defect, not a closed market",
+  "1 bout(s) were added to the card after the last price capture and have not been priced"
  ],
  "creditCost": 1,
  "derivedFrom": null,
@@ -401,8 +413,8 @@
  },
  "note": "Fight-winner prices only, median across posted US books. Paper-only; no wagers are placed.",
  "coverageRecomputed": {
-  "at": "2026-11-29T21:15:12Z",
-  "againstCardGeneratedAt": "2026-11-29T21:15:04Z",
+  "at": "2026-12-01T03:42:29Z",
+  "againstCardGeneratedAt": "2026-12-01T03:42:19Z",
   "providerCalls": 0,
   "creditsSpent": 0,
   "pricesFrom": "2026-11-28T18:50:28Z"
