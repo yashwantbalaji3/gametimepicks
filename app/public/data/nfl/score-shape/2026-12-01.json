@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": 1,
+  "artifact": "nfl-score-shape",
+  "dataClass": "PUBLIC_DERIVED",
+  "generatedAt": "2026-12-01T00:30:13Z",
+  "date": "2026-12-01",
+  "runs": 20000,
+  "engine": {
+    "id": "nfl-full-game-v2-regular-season",
+    "parameters": {
+      "SCORING_CHANCES": 11,
+      "P_TD": 0.226,
+      "P_FG": 0.154,
+      "GAME_FLOW_KAPPA": 0.11,
+      "P_XP_GOOD": 0.94,
+      "P_TWO_POINT_GOOD": 0.035,
+      "P_SAFETY": 0.008,
+      "OT": {
+        "homeFg": 0.47,
+        "awayFg": 0.47
+      },
+      "MODEL_VERSION": "nfl-full-game-v2-regular-season"
+    },
+    "fittedOn": "816 regular-season finals (2023, 2024, 2025)",
+    "fitCommand": "node scripts/nfl/fit-nfl-score-engine.mjs --phase 2",
+    "what": "An event-based score simulation — touchdowns and field goals, not a normal draw — so final scores are lumpy the way football's are and margins can cluster on 3 and 7.",
+    "centreOwner": "The published forecast owns the median margin and median total; this engine is solved onto them and supplies only the SHAPE around that centre."
+  },
+  "keyNumberAccuracy": {
+    "sampleGames": 816,
+    "seasons": "2023, 2024, 2025",
+    "byNumber": {
+      "3": 0.1422,
+      "7": 0.0833,
+      "10": 0.0417,
+      "14": 0.0441
+    },
+    "share": 0.3113
+  },
+  "eventCount": 1,
+  "games": [
+    {
+      "providerEventId": "401873094",
+      "canonicalEventId": "nfl-401873094",
+      "matchup": "CAR @ TB",
+      "kickoffUtc": "2026-12-01T01:15Z",
+      "away": "CAR",
+      "home": "TB",
+      "centre": {
+        "marginMedian": 2,
+        "totalMedian": 46,
+        "simulatedMarginMedian": 2,
+        "simulatedTotalMedian": 46,
+        "iterations": 2
+      },
+      "finalScores": [
+        {
+          "away": 17,
+          "home": 20,
+          "probability": 0.0077
+        },
+        {
+          "away": 20,
+          "home": 23,
+          "probability": 0.00705
+        },
+        {
+          "away": 24,
+          "home": 27,
+          "probability": 0.00675
+        },
+        {
+          "away": 20,
+          "home": 17,
+          "probability": 0.0065
+        },
+        {
+          "away": 23,
+          "home": 20,
+          "probability": 0.0062
+        },
+        {
+          "away": 17,
+          "home": 24,
+          "probability": 0.006
+        }
+      ],
+      "keyNumbers": {
+        "numbers": [
+          3,
+          7,
+          10,
+          14
+        ],
+        "share": 0.27955,
+        "byNumber": [
+          {
+            "number": 3,
+            "probability": 0.10505
+          },
+          {
+            "number": 7,
+            "probability": 0.06975
+          },
+          {
+            "number": 10,
+            "probability": 0.05595
+          },
+          {
+            "number": 14,
+            "probability": 0.0488
+          }
+        ]
+      },
+      "marginDistribution": [
+        {
+          "value": -36,
+          "label": "-36",
+          "count": 25,
+          "probability": 0.00125
+        },
+        {
+          "value": -35,
+          "label": "-35",
+          "count": 33,
+          "probability": 0.00165
+        },
+        {
+          "value": -34,
+          "label": "-34",
+          "count": 38,
+          "probability": 0.0019
+        },
+        {
+          "value": -33,
+          "label": "-33",
+          "count": 22,
+          "probability": 0.0011
+        },
+        {
+          "value": -32,
+          "label": "-32",
+          "count": 28,
+          "probability": 0.0014
+        },
+        {
+          "value": -31,
+          "label": "-31",
+          "count": 72,
+          "probability": 0.0036
+        },
+        {
+          "value": -30,
+          "label": "-30",
+          "count": 39,
+          "probability": 0.00195
+        },
+        {
+          "value": -29,
+          "label": "-29",
+          "count": 38,
+          "probability": 0.0019
+        },
+        {
+          "value": -28,
+          "label": "-28",
+          "count": 96,
+          "probability": 0.0048
+        },
+        {
+          "value": -27,
+          "label": "-27",
+          "count": 90,
+          "probability": 0.0045
+        },
+        {
+          "value": -26,
+          "label": "-26",
+          "count": 55,
+          "probability": 0.00275
+        },
+        {
+          "value": -25,
+          "label": "-25",
+          "count": 131,
+          "probability": 0.00655
+        },
+        {
+          "value": -24,
+          "label": "-24",
+          "count": 173,
+          "probability": 0.00865
+        },
+        {
+          "value": -23,
+          "label": "-23",
+          "count": 96,
+          "probability": 0.0048
+        },
+        {
+          "value": -22,
+          "label": "-22",
+          "count": 122,
+          "probability": 0.0061
+        },
+        {
+          "value": -21,
+          "label": "-21",
+          "count": 233,
+          "probability": 0.01165
+        },
+        {
+          "value": -20,
+          "label": "-20",
+          "count": 193,
+          "probability": 0.00965
+        },
+        {
+          "value": -19,
+          "label": "-19",
+          "count": 102,
+          "probability": 0.0051
+        },
+        {
+          "value": -18,
+          "label": "-18",
+          "count": 277,
+          "probability": 0.01385
+        },
+        {
+          "value": -17,
+          "label": "-17",
+          "count": 348,
+          "probability": 0.0174
+        },
+        {
+          "value": -16,
+          "label": "-16",
+          "count": 216,
+          "probability": 0.0108
+        },
+        {
+          "value": -15,
+          "label": "-15",
+          "count": 220,
+          "probability": 0.011
+        },
+        {
+          "value": -14,
+          "label": "-14",
+          "count": 449,
+          "probability": 0.02245
+        },
+        {
+          "value": -13,
+          "label": "-13",
+          "count": 316,
+          "probability": 0.0158
+        },
+        {
+          "value": -12,
+          "label": "-12",
+          "count": 218,
+          "probability": 0.0109
+        },
+        {
+          "value": -11,
+          "label": "-11",
+          "count": 443,
+          "probability": 0.02215
+        },
+        {
+          "value": -10,
+          "label": "-10",
+          "count": 535,
+          "probability": 0.02675
+        },
+        {
+          "value": -9,
+          "label": "-9",
+          "count": 264,
+          "probability": 0.0132
+        },
+        {
+          "value": -8,
+          "label": "-8",
+          "count": 419,
+          "probability": 0.02095
+        },
+        {
+          "value": -7,
+          "label": "-7",
+          "count": 670,
+          "probability": 0.0335
+        },
+        {
+          "value": -6,
+          "label": "-6",
+          "count": 465,
+          "probability": 0.02325
+        },
+        {
+          "value": -5,
+          "label": "-5",
+          "count": 335,
+          "probability": 0.01675
+        },
+        {
+          "value": -4,
+          "label": "-4",
+          "count": 636,
+          "probability": 0.0318
+        },
+        {
+          "value": -3,
+          "label": "-3",
+          "count": 985,
+          "probability": 0.04925
+        },
+        {
+          "value": -2,
+          "label": "-2",
+          "count": 349,
+          "probability": 0.01745
+        },
+        {
+          "value": -1,
+          "label": "-1",
+          "count": 506,
+          "probability": 0.0253
+        },
+        {
+          "value": 0,
+          "label": "0",
+          "count": 39,
+          "probability": 0.00195
+        },
+        {
+          "value": 1,
+          "label": "1",
+          "count": 478,
+          "probability": 0.0239
+        },
+        {
+          "value": 2,
+          "label": "2",
+          "count": 393,
+          "probability": 0.01965
+        },
+        {
+          "value": 3,
+          "label": "3",
+          "count": 1116,
+          "probability": 0.0558
+        },
+        {
+          "value": 4,
+          "label": "4",
+          "count": 625,
+          "probability": 0.03125
+        },
+        {
+          "value": 5,
+          "label": "5",
+          "count": 347,
+          "probability": 0.01735
+        },
+        {
+          "value": 6,
+          "label": "6",
+          "count": 472,
+          "probability": 0.0236
+        },
+        {
+          "value": 7,
+          "label": "7",
+          "count": 725,
+          "probability": 0.03625
+        },
+        {
+          "value": 8,
+          "label": "8",
+          "count": 414,
+          "probability": 0.0207
+        },
+        {
+          "value": 9,
+          "label": "9",
+          "count": 328,
+          "probability": 0.0164
+        },
+        {
+          "value": 10,
+          "label": "10",
+          "count": 584,
+          "probability": 0.0292
+        },
+        {
+          "value": 11,
+          "label": "11",
+          "count": 472,
+          "probability": 0.0236
+        },
+        {
+          "value": 12,
+          "label": "12",
+          "count": 249,
+          "probability": 0.01245
+        },
+        {
+          "value": 13,
+          "label": "13",
+          "count": 418,
+          "probability": 0.0209
+        },
+        {
+          "value": 14,
+          "label": "14",
+          "count": 527,
+          "probability": 0.02635
+        },
+        {
+          "value": 15,
+          "label": "15",
+          "count": 250,
+          "probability": 0.0125
+        },
+        {
+          "value": 16,
+          "label": "16",
+          "count": 251,
+          "probability": 0.01255
+        },
+        {
+          "value": 17,
+          "label": "17",
+          "count": 399,
+          "probability": 0.01995
+        },
+        {
+          "value": 18,
+          "label": "18",
+          "count": 349,
+          "probability": 0.01745
+        },
+        {
+          "value": 19,
+          "label": "19",
+          "count": 178,
+          "probability": 0.0089
+        },
+        {
+          "value": 20,
+          "label": "20",
+          "count": 261,
+          "probability": 0.01305
+        },
+        {
+          "value": 21,
+          "label": "21",
+          "count": 295,
+          "probability": 0.01475
+        },
+        {
+          "value": 22,
+          "label": "22",
+          "count": 135,
+          "probability": 0.00675
+        },
+        {
+          "value": 23,
+          "label": "23",
+          "count": 131,
+          "probability": 0.00655
+        },
+        {
+          "value": 24,
+          "label": "24",
+          "count": 212,
+          "probability": 0.0106
+        },
+        {
+          "value": 25,
+          "label": "25",
+          "count": 131,
+          "probability": 0.00655
+        },
+        {
+          "value": 26,
+          "label": "26",
+          "count": 72,
+          "probability": 0.0036
+        },
+        {
+          "value": 27,
+          "label": "27",
+          "count": 117,
+          "probability": 0.00585
+        },
+        {
+          "value": 28,
+          "label": "28",
+          "count": 132,
+          "probability": 0.0066
+        },
+        {
+          "value": 29,
+          "label": "29",
+          "count": 50,
+          "probability": 0.0025
+        },
+        {
+          "value": 30,
+          "label": "30",
+          "count": 51,
+          "probability": 0.00255
+        },
+        {
+          "value": 31,
+          "label": "31",
+          "count": 86,
+          "probability": 0.0043
+        },
+        {
+          "value": 32,
+          "label": "32",
+          "count": 66,
+          "probability": 0.0033
+        },
+        {
+          "value": 33,
+          "label": "33",
+          "count": 46,
+          "probability": 0.0023
+        },
+        {
+          "value": 34,
+          "label": "34",
+          "count": 55,
+          "probability": 0.00275
+        },
+        {
+          "value": 35,
+          "label": "35",
+          "count": 58,
+          "probability": 0.0029
+        },
+        {
+          "value": 36,
+          "label": "36",
+          "count": 22,
+          "probability": 0.0011
+        },
+        {
+          "value": 37,
+          "label": "37",
+          "count": 23,
+          "probability": 0.00115
+        },
+        {
+          "value": 38,
+          "label": "38",
+          "count": 28,
+          "probability": 0.0014
+        },
+        {
+          "value": 39,
+          "label": "39",
+          "count": 22,
+          "probability": 0.0011
+        },
+        {
+          "value": 41,
+          "label": "41",
+          "count": 23,
+          "probability": 0.00115
+        }
+      ],
+      "totalDistribution": [
+        {
+          "value": 13,
+          "label": "13",
+          "count": 35,
+          "probability": 0.00175
+        },
+        {
+          "value": 16,
+          "label": "16",
+          "count": 58,
+          "probability": 0.0029
+        },
+        {
+          "value": 17,
+          "label": "17",
+          "count": 62,
+          "probability": 0.0031
+        },
+        {
+          "value": 18,
+          "label": "18",
+          "count": 20,
+          "probability": 0.001
+        },
+        {
+          "value": 19,
+          "label": "19",
+          "count": 85,
+          "probability": 0.00425
+        },
+        {
+          "value": 20,
+          "label": "20",
+          "count": 106,
+          "probability": 0.0053
+        },
+        {
+          "value": 21,
+          "label": "21",
+          "count": 55,
+          "probability": 0.00275
+        },
+        {
+          "value": 22,
+          "label": "22",
+          "count": 81,
+          "probability": 0.00405
+        },
+        {
+          "value": 23,
+          "label": "23",
+          "count": 256,
+          "probability": 0.0128
+        },
+        {
+          "value": 24,
+          "label": "24",
+          "count": 149,
+          "probability": 0.00745
+        },
+        {
+          "value": 25,
+          "label": "25",
+          "count": 100,
+          "probability": 0.005
+        },
+        {
+          "value": 26,
+          "label": "26",
+          "count": 217,
+          "probability": 0.01085
+        },
+        {
+          "value": 27,
+          "label": "27",
+          "count": 320,
+          "probability": 0.016
+        },
+        {
+          "value": 28,
+          "label": "28",
+          "count": 93,
+          "probability": 0.00465
+        },
+        {
+          "value": 29,
+          "label": "29",
+          "count": 307,
+          "probability": 0.01535
+        },
+        {
+          "value": 30,
+          "label": "30",
+          "count": 495,
+          "probability": 0.02475
+        },
+        {
+          "value": 31,
+          "label": "31",
+          "count": 319,
+          "probability": 0.01595
+        },
+        {
+          "value": 32,
+          "label": "32",
+          "count": 179,
+          "probability": 0.00895
+        },
+        {
+          "value": 33,
+          "label": "33",
+          "count": 511,
+          "probability": 0.02555
+        },
+        {
+          "value": 34,
+          "label": "34",
+          "count": 433,
+          "probability": 0.02165
+        },
+        {
+          "value": 35,
+          "label": "35",
+          "count": 268,
+          "probability": 0.0134
+        },
+        {
+          "value": 36,
+          "label": "36",
+          "count": 463,
+          "probability": 0.02315
+        },
+        {
+          "value": 37,
+          "label": "37",
+          "count": 798,
+          "probability": 0.0399
+        },
+        {
+          "value": 38,
+          "label": "38",
+          "count": 432,
+          "probability": 0.0216
+        },
+        {
+          "value": 39,
+          "label": "39",
+          "count": 367,
+          "probability": 0.01835
+        },
+        {
+          "value": 40,
+          "label": "40",
+          "count": 645,
+          "probability": 0.03225
+        },
+        {
+          "value": 41,
+          "label": "41",
+          "count": 745,
+          "probability": 0.03725
+        },
+        {
+          "value": 42,
+          "label": "42",
+          "count": 331,
+          "probability": 0.01655
+        },
+        {
+          "value": 43,
+          "label": "43",
+          "count": 693,
+          "probability": 0.03465
+        },
+        {
+          "value": 44,
+          "label": "44",
+          "count": 771,
+          "probability": 0.03855
+        },
+        {
+          "value": 45,
+          "label": "45",
+          "count": 469,
+          "probability": 0.02345
+        },
+        {
+          "value": 46,
+          "label": "46",
+          "count": 384,
+          "probability": 0.0192
+        },
+        {
+          "value": 47,
+          "label": "47",
+          "count": 696,
+          "probability": 0.0348
+        },
+        {
+          "value": 48,
+          "label": "48",
+          "count": 550,
+          "probability": 0.0275
+        },
+        {
+          "value": 49,
+          "label": "49",
+          "count": 414,
+          "probability": 0.0207
+        },
+        {
+          "value": 50,
+          "label": "50",
+          "count": 595,
+          "probability": 0.02975
+        },
+        {
+          "value": 51,
+          "label": "51",
+          "count": 766,
+          "probability": 0.0383
+        },
+        {
+          "value": 52,
+          "label": "52",
+          "count": 393,
+          "probability": 0.01965
+        },
+        {
+          "value": 53,
+          "label": "53",
+          "count": 387,
+          "probability": 0.01935
+        },
+        {
+          "value": 54,
+          "label": "54",
+          "count": 538,
+          "probability": 0.0269
+        },
+        {
+          "value": 55,
+          "label": "55",
+          "count": 519,
+          "probability": 0.02595
+        },
+        {
+          "value": 56,
+          "label": "56",
+          "count": 292,
+          "probability": 0.0146
+        },
+        {
+          "value": 57,
+          "label": "57",
+          "count": 457,
+          "probability": 0.02285
+        },
+        {
+          "value": 58,
+          "label": "58",
+          "count": 487,
+          "probability": 0.02435
+        },
+        {
+          "value": 59,
+          "label": "59",
+          "count": 301,
+          "probability": 0.01505
+        },
+        {
+          "value": 60,
+          "label": "60",
+          "count": 246,
+          "probability": 0.0123
+        },
+        {
+          "value": 61,
+          "label": "61",
+          "count": 365,
+          "probability": 0.01825
+        },
+        {
+          "value": 62,
+          "label": "62",
+          "count": 251,
+          "probability": 0.01255
+        },
+        {
+          "value": 63,
+          "label": "63",
+          "count": 183,
+          "probability": 0.00915
+        },
+        {
+          "value": 64,
+          "label": "64",
+          "count": 257,
+          "probability": 0.01285
+        },
+        {
+          "value": 65,
+          "label": "65",
+          "count": 331,
+          "probability": 0.01655
+        },
+        {
+          "value": 66,
+          "label": "66",
+          "count": 160,
+          "probability": 0.008
+        },
+        {
+          "value": 67,
+          "label": "67",
+          "count": 141,
+          "probability": 0.00705
+        },
+        {
+          "value": 68,
+          "label": "68",
+          "count": 196,
+          "probability": 0.0098
+        },
+        {
+          "value": 69,
+          "label": "69",
+          "count": 155,
+          "probability": 0.00775
+        },
+        {
+          "value": 70,
+          "label": "70",
+          "count": 75,
+          "probability": 0.00375
+        },
+        {
+          "value": 71,
+          "label": "71",
+          "count": 141,
+          "probability": 0.00705
+        },
+        {
+          "value": 72,
+          "label": "72",
+          "count": 132,
+          "probability": 0.0066
+        },
+        {
+          "value": 73,
+          "label": "73",
+          "count": 77,
+          "probability": 0.00385
+        },
+        {
+          "value": 74,
+          "label": "74",
+          "count": 66,
+          "probability": 0.0033
+        },
+        {
+          "value": 75,
+          "label": "75",
+          "count": 85,
+          "probability": 0.00425
+        },
+        {
+          "value": 76,
+          "label": "76",
+          "count": 62,
+          "probability": 0.0031
+        },
+        {
+          "value": 77,
+          "label": "77",
+          "count": 50,
+          "probability": 0.0025
+        },
+        {
+          "value": 78,
+          "label": "78",
+          "count": 54,
+          "probability": 0.0027
+        },
+        {
+          "value": 79,
+          "label": "79",
+          "count": 53,
+          "probability": 0.00265
+        },
+        {
+          "value": 80,
+          "label": "80",
+          "count": 20,
+          "probability": 0.001
+        },
+        {
+          "value": 82,
+          "label": "82",
+          "count": 25,
+          "probability": 0.00125
+        },
+        {
+          "value": 83,
+          "label": "83",
+          "count": 23,
+          "probability": 0.00115
+        }
+      ],
+      "teamPointsDistribution": [
+        {
+          "value": 0,
+          "label": "0",
+          "count": 253,
+          "probability": 0.006325
+        },
+        {
+          "value": 3,
+          "label": "3",
+          "count": 564,
+          "probability": 0.0141
+        },
+        {
+          "value": 6,
+          "label": "6",
+          "count": 682,
+          "probability": 0.01705
+        },
+        {
+          "value": 7,
+          "label": "7",
+          "count": 755,
+          "probability": 0.018875
+        },
+        {
+          "value": 8,
+          "label": "8",
+          "count": 40,
+          "probability": 0.001
+        },
+        {
+          "value": 9,
+          "label": "9",
+          "count": 530,
+          "probability": 0.01325
+        },
+        {
+          "value": 10,
+          "label": "10",
+          "count": 1754,
+          "probability": 0.04385
+        },
+        {
+          "value": 11,
+          "label": "11",
+          "count": 60,
+          "probability": 0.0015
+        },
+        {
+          "value": 12,
+          "label": "12",
+          "count": 319,
+          "probability": 0.007975
+        },
+        {
+          "value": 13,
+          "label": "13",
+          "count": 2042,
+          "probability": 0.05105
+        },
+        {
+          "value": 14,
+          "label": "14",
+          "count": 1368,
+          "probability": 0.0342
+        },
+        {
+          "value": 15,
+          "label": "15",
+          "count": 234,
+          "probability": 0.00585
+        },
+        {
+          "value": 16,
+          "label": "16",
+          "count": 1612,
+          "probability": 0.0403
+        },
+        {
+          "value": 17,
+          "label": "17",
+          "count": 2865,
+          "probability": 0.071625
+        },
+        {
+          "value": 18,
+          "label": "18",
+          "count": 264,
+          "probability": 0.0066
+        },
+        {
+          "value": 19,
+          "label": "19",
+          "count": 818,
+          "probability": 0.02045
+        },
+        {
+          "value": 20,
+          "label": "20",
+          "count": 2913,
+          "probability": 0.072825
+        },
+        {
+          "value": 21,
+          "label": "21",
+          "count": 1505,
+          "probability": 0.037625
+        },
+        {
+          "value": 22,
+          "label": "22",
+          "count": 476,
+          "probability": 0.0119
+        },
+        {
+          "value": 23,
+          "label": "23",
+          "count": 2055,
+          "probability": 0.051375
+        },
+        {
+          "value": 24,
+          "label": "24",
+          "count": 2703,
+          "probability": 0.067575
+        },
+        {
+          "value": 25,
+          "label": "25",
+          "count": 410,
+          "probability": 0.01025
+        },
+        {
+          "value": 26,
+          "label": "26",
+          "count": 1026,
+          "probability": 0.02565
+        },
+        {
+          "value": 27,
+          "label": "27",
+          "count": 2439,
+          "probability": 0.060975
+        },
+        {
+          "value": 28,
+          "label": "28",
+          "count": 1189,
+          "probability": 0.029725
+        },
+        {
+          "value": 29,
+          "label": "29",
+          "count": 469,
+          "probability": 0.011725
+        },
+        {
+          "value": 30,
+          "label": "30",
+          "count": 1465,
+          "probability": 0.036625
+        },
+        {
+          "value": 31,
+          "label": "31",
+          "count": 1740,
+          "probability": 0.0435
+        },
+        {
+          "value": 32,
+          "label": "32",
+          "count": 355,
+          "probability": 0.008875
+        },
+        {
+          "value": 33,
+          "label": "33",
+          "count": 596,
+          "probability": 0.0149
+        },
+        {
+          "value": 34,
+          "label": "34",
+          "count": 1434,
+          "probability": 0.03585
+        },
+        {
+          "value": 35,
+          "label": "35",
+          "count": 643,
+          "probability": 0.016075
+        },
+        {
+          "value": 36,
+          "label": "36",
+          "count": 299,
+          "probability": 0.007475
+        },
+        {
+          "value": 37,
+          "label": "37",
+          "count": 721,
+          "probability": 0.018025
+        },
+        {
+          "value": 38,
+          "label": "38",
+          "count": 862,
+          "probability": 0.02155
+        },
+        {
+          "value": 39,
+          "label": "39",
+          "count": 156,
+          "probability": 0.0039
+        },
+        {
+          "value": 40,
+          "label": "40",
+          "count": 244,
+          "probability": 0.0061
+        },
+        {
+          "value": 41,
+          "label": "41",
+          "count": 562,
+          "probability": 0.01405
+        },
+        {
+          "value": 42,
+          "label": "42",
+          "count": 269,
+          "probability": 0.006725
+        },
+        {
+          "value": 43,
+          "label": "43",
+          "count": 117,
+          "probability": 0.002925
+        },
+        {
+          "value": 44,
+          "label": "44",
+          "count": 249,
+          "probability": 0.006225
+        },
+        {
+          "value": 45,
+          "label": "45",
+          "count": 278,
+          "probability": 0.00695
+        },
+        {
+          "value": 46,
+          "label": "46",
+          "count": 59,
+          "probability": 0.001475
+        },
+        {
+          "value": 47,
+          "label": "47",
+          "count": 90,
+          "probability": 0.00225
+        },
+        {
+          "value": 48,
+          "label": "48",
+          "count": 166,
+          "probability": 0.00415
+        },
+        {
+          "value": 49,
+          "label": "49",
+          "count": 85,
+          "probability": 0.002125
+        },
+        {
+          "value": 51,
+          "label": "51",
+          "count": 50,
+          "probability": 0.00125
+        },
+        {
+          "value": 52,
+          "label": "52",
+          "count": 73,
+          "probability": 0.001825
+        }
+      ],
+      "scoringRates": {
+        "awayTouchdowns": 2.5,
+        "homeTouchdowns": 2.6,
+        "awayFieldGoals": 1.7,
+        "homeFieldGoals": 1.8
+      },
+      "overtimeProbability": 0.03855,
+      "tieProbability": 0.00195
+    }
+  ],
+  "refused": [],
+  "disclaimer": "Educational and paper-only — not betting advice."
+}
