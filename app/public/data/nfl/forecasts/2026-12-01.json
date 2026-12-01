@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-forecasts",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-01T04:55:36Z",
+ "generatedAt": "2026-12-01T05:40:28Z",
  "date": "2026-12-01",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -38,7 +38,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "b22a6b45d8939ecd",
+    "inputHash": "fc77c96ebd5b646e",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -49,20 +49,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -70,10 +70,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -84,10 +84,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.5982,
+     "home": 0.5983,
      "away": 0.3744,
-     "tieMass": 0.0274,
-     "homeUnrounded": 0.5982079149615855,
+     "tieMass": 0.0273,
+     "homeUnrounded": 0.5982694210190564,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -110,7 +110,7 @@
     "distribution": {
      "marginMean": 3.09,
      "marginSigma": 13.03,
-     "totalMean": 44.4703,
+     "totalMean": 44.4514,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -122,7 +122,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -139,7 +139,7 @@
     "publishedSide": "HOME",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -163,7 +163,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "95ba9a690693412d",
+    "inputHash": "354f6eb2517b1d03",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -174,20 +174,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -195,10 +195,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -210,9 +210,9 @@
     },
     "winProbability": {
      "home": 0.2636,
-     "away": 0.707,
-     "tieMass": 0.0294,
-     "homeUnrounded": 0.2635567170031871,
+     "away": 0.7073,
+     "tieMass": 0.0291,
+     "homeUnrounded": 0.2636381790010245,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -235,7 +235,7 @@
     "distribution": {
      "marginMean": -5.38,
      "marginSigma": 13.03,
-     "totalMean": 49.3431,
+     "totalMean": 49.3242,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -247,7 +247,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -264,7 +264,7 @@
     "publishedSide": "AWAY",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -288,7 +288,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "082f5f2d63c84354",
+    "inputHash": "25f738e355463334",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -299,20 +299,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -320,10 +320,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -334,10 +334,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.5657,
+     "home": 0.5658,
      "away": 0.4032,
-     "tieMass": 0.0311,
-     "homeUnrounded": 0.5657028539340655,
+     "tieMass": 0.031,
+     "homeUnrounded": 0.5657612400269475,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -360,7 +360,7 @@
     "distribution": {
      "marginMean": 3.34,
      "marginSigma": 13.03,
-     "totalMean": 48.6003,
+     "totalMean": 48.5814,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -372,7 +372,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -389,7 +389,7 @@
     "publishedSide": "HOME",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -413,7 +413,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "c84b538285eb0fc1",
+    "inputHash": "a64b36e9231512f4",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -424,20 +424,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -445,10 +445,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -459,10 +459,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.3098,
-     "away": 0.6611,
-     "tieMass": 0.0291,
-     "homeUnrounded": 0.3098173131933658,
+     "home": 0.3096,
+     "away": 0.6605,
+     "tieMass": 0.0299,
+     "homeUnrounded": 0.30956203061992393,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -485,7 +485,7 @@
     "distribution": {
      "marginMean": -1.82,
      "marginSigma": 13.03,
-     "totalMean": 45.1061,
+     "totalMean": 45.0871,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -497,7 +497,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "BLIND_TO_STARTING_QB_ABSENCE",
     "absences": [
      {
@@ -523,7 +523,7 @@
     "publishedSide": "AWAY",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -547,7 +547,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "efe34e683d9886f8",
+    "inputHash": "9863170edbf9d8ec",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -558,20 +558,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -579,10 +579,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -593,10 +593,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.274,
+     "home": 0.2741,
      "away": 0.6994,
-     "tieMass": 0.0266,
-     "homeUnrounded": 0.274033219614585,
+     "tieMass": 0.0265,
+     "homeUnrounded": 0.2740613717842598,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -619,7 +619,7 @@
     "distribution": {
      "marginMean": -6,
      "marginSigma": 13.03,
-     "totalMean": 48.1097,
+     "totalMean": 48.0908,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -631,7 +631,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -648,7 +648,7 @@
     "publishedSide": "AWAY",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -672,7 +672,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "46d559b11456c953",
+    "inputHash": "f4426bb947f0ffbe",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -683,20 +683,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -704,10 +704,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -718,10 +718,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.3431,
-     "away": 0.6271,
-     "tieMass": 0.0298,
-     "homeUnrounded": 0.34314812191855676,
+     "home": 0.343,
+     "away": 0.6269,
+     "tieMass": 0.0301,
+     "homeUnrounded": 0.34304201551103713,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -744,7 +744,7 @@
     "distribution": {
      "marginMean": -3.87,
      "marginSigma": 13.03,
-     "totalMean": 43.799,
+     "totalMean": 43.7801,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -756,7 +756,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -773,7 +773,7 @@
     "publishedSide": "AWAY",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -797,7 +797,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "b30fbc1f7e58b2d0",
+    "inputHash": "a8fc12489caac990",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -808,20 +808,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -829,10 +829,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -869,7 +869,7 @@
     "distribution": {
      "marginMean": -5.84,
      "marginSigma": 13.03,
-     "totalMean": 48.9366,
+     "totalMean": 48.9177,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -881,7 +881,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "BLIND_TO_STARTING_QB_ABSENCE",
     "absences": [
      {
@@ -907,7 +907,7 @@
     "publishedSide": "AWAY",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -931,7 +931,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "7ba0b07586b36e9e",
+    "inputHash": "7f6fe8fea446b488",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -942,20 +942,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -963,47 +963,47 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
    "forecastSummary": {
     "projectedScore": {
-     "home": 23,
+     "home": 24,
      "away": 20,
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.6944,
-     "away": 0.2751,
-     "tieMass": 0.0305,
-     "homeUnrounded": 0.6944140101468982,
+     "home": 0.6512,
+     "away": 0.3171,
+     "tieMass": 0.0317,
+     "homeUnrounded": 0.6511905508364603,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
      "median": 3,
-     "p10": -13,
+     "p10": -14,
      "p90": 20
     },
     "total": {
-     "median": 43,
-     "p10": 26,
-     "p90": 60,
+     "median": 44,
+     "p10": 27,
+     "p90": 61,
      "head": "matchup-totals-v3-play-efficiency"
     },
     "scoreRange": {
      "homeP10": 11,
      "homeP90": 35,
      "awayP10": 8,
-     "awayP90": 32
+     "awayP90": 33
     },
     "distribution": {
-     "marginMean": 3.43,
+     "marginMean": 2.77,
      "marginSigma": 13.03,
-     "totalMean": 43.1422,
+     "totalMean": 43.9262,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -1015,7 +1015,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "BLIND_TO_STARTING_QB_ABSENCE",
     "absences": [
      {
@@ -1041,7 +1041,7 @@
     "publishedSide": "HOME",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -1065,7 +1065,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "9f4b77b8dbbeff5c",
+    "inputHash": "c3a2baf438af2060",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -1076,20 +1076,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -1097,10 +1097,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -1111,10 +1111,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.8501,
+     "home": 0.8506,
      "away": 0.1306,
-     "tieMass": 0.0193,
-     "homeUnrounded": 0.8501351338947004,
+     "tieMass": 0.0188,
+     "homeUnrounded": 0.8505685667150811,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -1137,7 +1137,7 @@
     "distribution": {
      "marginMean": 13.2,
      "marginSigma": 13.03,
-     "totalMean": 42.0706,
+     "totalMean": 42.0517,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -1149,7 +1149,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -1166,7 +1166,7 @@
     "publishedSide": "HOME",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -1190,7 +1190,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "79cc690a49d06c30",
+    "inputHash": "a702c72a1d07aaf3",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -1201,20 +1201,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -1222,10 +1222,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -1236,10 +1236,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.4179,
-     "away": 0.5492,
-     "tieMass": 0.0329,
-     "homeUnrounded": 0.4179068774876336,
+     "home": 0.4177,
+     "away": 0.5489,
+     "tieMass": 0.0334,
+     "homeUnrounded": 0.41769081561322163,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -1262,7 +1262,7 @@
     "distribution": {
      "marginMean": -4.39,
      "marginSigma": 13.03,
-     "totalMean": 45.234,
+     "totalMean": 45.2151,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -1274,7 +1274,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "BLIND_TO_STARTING_QB_ABSENCE",
     "absences": [
      {
@@ -1300,7 +1300,7 @@
     "publishedSide": "AWAY",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -1324,7 +1324,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "3838b8095d85b005",
+    "inputHash": "f8d2dab746991909",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -1335,20 +1335,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -1356,10 +1356,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -1370,33 +1370,33 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.7292,
-     "away": 0.2464,
-     "tieMass": 0.0244,
-     "homeUnrounded": 0.7292461893764475,
+     "home": 0.6886,
+     "away": 0.286,
+     "tieMass": 0.0254,
+     "homeUnrounded": 0.6886292209092211,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
-     "median": 8,
+     "median": 7,
      "p10": -9,
      "p90": 24
     },
     "total": {
      "median": 42,
-     "p10": 25,
+     "p10": 26,
      "p90": 59,
      "head": "matchup-totals-v3-play-efficiency"
     },
     "scoreRange": {
      "homeP10": 13,
      "homeP90": 37,
-     "awayP10": 5,
+     "awayP10": 6,
      "awayP90": 29
     },
     "distribution": {
-     "marginMean": 8.07,
+     "marginMean": 7.41,
      "marginSigma": 13.03,
-     "totalMean": 41.6979,
+     "totalMean": 42.1464,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -1408,7 +1408,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -1425,7 +1425,7 @@
     "publishedSide": "HOME",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -1449,7 +1449,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "9300f85634fdfeeb",
+    "inputHash": "51254689cb24fd12",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -1460,20 +1460,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -1481,10 +1481,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -1495,10 +1495,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.3215,
-     "away": 0.6496,
-     "tieMass": 0.0289,
-     "homeUnrounded": 0.3214572960597029,
+     "home": 0.3216,
+     "away": 0.6498,
+     "tieMass": 0.0286,
+     "homeUnrounded": 0.32155660322561574,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -1521,7 +1521,7 @@
     "distribution": {
      "marginMean": -3.01,
      "marginSigma": 13.03,
-     "totalMean": 47.3251,
+     "totalMean": 47.3061,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -1533,7 +1533,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -1550,7 +1550,7 @@
     "publishedSide": "AWAY",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -1574,7 +1574,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "85596db826b859cb",
+    "inputHash": "38f97b9a2fbb3c65",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -1585,20 +1585,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -1606,10 +1606,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -1620,10 +1620,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.5673,
-     "away": 0.4022,
-     "tieMass": 0.0305,
-     "homeUnrounded": 0.567348018488335,
+     "home": 0.5675,
+     "away": 0.4023,
+     "tieMass": 0.0302,
+     "homeUnrounded": 0.5675235774419674,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -1646,7 +1646,7 @@
     "distribution": {
      "marginMean": 3.23,
      "marginSigma": 13.03,
-     "totalMean": 43.5739,
+     "totalMean": 43.555,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -1658,7 +1658,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -1675,7 +1675,7 @@
     "publishedSide": "HOME",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   },
   {
@@ -1699,7 +1699,7 @@
     "id": "nfl-regular-season-public-v1",
     "version": 2,
     "launchState": "PUBLIC_EXPERIMENTAL",
-    "inputHash": "f5ebcb261a3c5b43",
+    "inputHash": "57fcc049cd2ed23c",
     "simulations": 10000,
     "derivedFrom": [
      "nfl-win-elo-mov-v1@v1",
@@ -1710,20 +1710,20 @@
     "totalsHead": {
      "id": "matchup-totals-v3-play-efficiency",
      "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
-     "gamesFolded": 7454,
-     "foldedThrough": "2026-11-29",
+     "gamesFolded": 7455,
+     "foldedThrough": "2026-11-30",
      "sigma": 13.32677
     },
     "winHead": {
      "id": "nfl-win-elo-mov-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
-     "foldedThrough": "2026-11-29"
+     "gamesFolded": 7439,
+     "foldedThrough": "2026-11-30"
     },
     "marginHead": {
      "id": "nfl-margin-elo-hfa-v1",
      "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
-     "gamesFolded": 7438,
+     "gamesFolded": 7439,
      "sigma": 13.03176
     }
    },
@@ -1731,10 +1731,10 @@
     "state": "APPLIED",
     "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
    },
-   "generatedAt": "2026-12-01T04:55:36Z",
+   "generatedAt": "2026-12-01T05:40:28Z",
    "evidence": {
     "schedule": "2026-11-30T22:22:54Z",
-    "strengthCutoff": "2026-12-01T04:55:36Z",
+    "strengthCutoff": "2026-12-01T05:40:28Z",
     "strengthGamesFolded": 881,
     "regressedToSeason": null
    },
@@ -1745,10 +1745,10 @@
      "convention": "scores-derived-from-total-and-margin-v1"
     },
     "winProbability": {
-     "home": 0.7556,
+     "home": 0.7554,
      "away": 0.2198,
-     "tieMass": 0.0246,
-     "homeUnrounded": 0.7555621302114307,
+     "tieMass": 0.0248,
+     "homeUnrounded": 0.7554072066661751,
      "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
     },
     "margin": {
@@ -1771,7 +1771,7 @@
     "distribution": {
      "marginMean": 8.55,
      "marginSigma": 13.03,
-     "totalMean": 51.7904,
+     "totalMean": 51.7715,
      "totalSigma": 13.33,
      "source": "nfl-gamesim-v1-joint-normal"
     }
@@ -1783,7 +1783,7 @@
    "teamInputs": {
     "version": 1,
     "consumedByModel": false,
-    "participationAsOf": "2026-12-01T04:55:36Z",
+    "participationAsOf": "2026-12-01T05:40:28Z",
     "state": "NO_STARTING_QB_ABSENCE",
     "absences": [],
     "comparisonWithheld": false,
@@ -1800,7 +1800,7 @@
     "publishedSide": "HOME",
     "rule": "MODEL_FAVORED_V1",
     "abstention": null,
-    "frozenAt": "2026-12-01T04:55:36Z"
+    "frozenAt": "2026-12-01T05:40:28Z"
    }
   }
  ],
