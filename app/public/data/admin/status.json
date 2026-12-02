@@ -1,6 +1,6 @@
 {
   "_note": "Machine-readable ops status derived from CANONICAL data. Read-only; never a source of truth for money. Regenerate with build-admin-status.mjs.",
-  "generatedAt": "2026-12-02T04:03:10.607Z",
+  "generatedAt": "2026-12-02T05:51:27.224Z",
   "canonical": {
     "record": "47-52",
     "bankroll": 14065.4,
@@ -8,7 +8,7 @@
     "drawdown": 6400,
     "profit": 13965.4,
     "roiMultiple": 139.65,
-    "portfolioMd5": "b81ffab374b26243356318bb5591aba8"
+    "portfolioMd5": "b6059609fa57ea5aeada67726e882f08"
   },
   "moneyGate": {
     "crownMinusDrawdownEqualsBankroll": true,
@@ -17,7 +17,7 @@
   },
   "slate": {
     "date": "2026-12-01",
-    "dailyPortfolioDate": "2026-12-01",
+    "dailyPortfolioDate": "2026-12-02",
     "activeBankroll": 14065.4,
     "openExposure": 0,
     "worldCupGames": 0,
@@ -32,14 +32,14 @@
         "state": "STALE",
         "artifactDate": "2026-10-28",
         "generatedAt": "2026-10-28T09:32:41.507Z",
-        "ageDays": 34
+        "ageDays": 35
       },
       {
         "source": "mlb/player-props",
         "state": "STALE",
         "artifactDate": "2026-10-28",
         "generatedAt": "2026-10-28T09:32:42.405Z",
-        "ageDays": 34
+        "ageDays": 35
       }
     ]
   },
@@ -105,7 +105,7 @@
     "forwardCoverage": {
       "present": true,
       "date": "2026-12-01",
-      "generatedAt": "2026-12-02T00:25:02Z",
+      "generatedAt": "2026-12-02T04:06:43Z",
       "sports": [
         {
           "sport": "epl",
@@ -215,28 +215,28 @@
     "pendingApprovals": 4
   },
   "workflowHealth": {
-    "lastRunAt": "2026-12-02T04:03:09.960Z",
+    "lastRunAt": "2026-12-02T05:51:26.538Z",
     "ageHours": 0,
     "ok": true,
     "status": "pass",
-    "phase": "mlb-daily-production"
+    "phase": "nightly-settle"
   },
   "todayReadiness": {
     "_note": "Answers 'is TODAY's slate ready?' — distinct from workflowHealth, which answers 'did the last workflow finish?'.",
-    "etDate": "2026-12-01",
-    "etTime": "23:03",
+    "etDate": "2026-12-02",
+    "etTime": "24:51",
     "stages": [
       {
         "stage": "schedule",
-        "present": true,
-        "state": "ready",
+        "present": false,
+        "state": "late",
         "dueEt": "06:47",
         "producedBy": "morning-projections"
       },
       {
         "stage": "board",
-        "present": true,
-        "state": "ready",
+        "present": false,
+        "state": "late",
         "dueEt": "06:47",
         "producedBy": "morning-projections"
       },
@@ -256,24 +256,24 @@
       },
       {
         "stage": "simulations",
-        "present": true,
-        "state": "ready",
+        "present": false,
+        "state": "late",
         "dueEt": "07:17",
         "producedBy": "mlb-daily-production"
       },
       {
         "stage": "predictions",
-        "present": true,
-        "state": "ready",
+        "present": false,
+        "state": "late",
         "dueEt": "07:17",
         "producedBy": "mlb-daily-production"
       }
     ],
-    "readyCount": 4,
+    "readyCount": 0,
     "totalStages": 6,
-    "lateCount": 2,
+    "lateCount": 6,
     "signal": "RED",
-    "summary": "2 stage(s) overdue: teamMarkets (due 07:17 ET via mlb-daily-production), playerProps (due 07:17 ET via mlb-daily-production)"
+    "summary": "6 stage(s) overdue: schedule (due 06:47 ET via morning-projections), board (due 06:47 ET via morning-projections), teamMarkets (due 07:17 ET via mlb-daily-production), playerProps (due 07:17 ET via mlb-daily-production), simulations (due 07:17 ET via mlb-daily-production), predictions (due 07:17 ET via mlb-daily-production)"
   },
   "learningLoop": {
     "signal": "GREEN",
@@ -304,9 +304,10 @@
   },
   "warnings": [
     "World Cup board is empty (dormant or needs a refresh).",
-    "Sportsbook source mlb/team-markets is STALE (34d old).",
-    "Sportsbook source mlb/player-props is STALE (34d old).",
-    "MLB board is empty (dormant or needs a refresh)."
+    "Sportsbook source mlb/team-markets is STALE (35d old).",
+    "Sportsbook source mlb/player-props is STALE (35d old).",
+    "MLB board is empty (dormant or needs a refresh).",
+    "Slate (2026-12-01) is behind today (2026-12-02) — refresh/roll forward."
   ],
   "dailyChecklist": [
     {
@@ -315,7 +316,7 @@
     },
     {
       "step": "Slate is current",
-      "done": true
+      "done": false
     },
     {
       "step": "Products generated (WC or MLB)",
@@ -334,9 +335,9 @@
     "date": "2026-07-07",
     "matches": 0
   },
-  "nextSettlementDate": "2026-12-01",
-  "nextRefreshDate": "2026-12-02",
-  "nextAction": "No active Bank Builder lane for 2026-12-01 — review the daily proposal and approve a card or confirm the no-play.",
+  "nextSettlementDate": "2026-12-02",
+  "nextRefreshDate": "2026-12-03",
+  "nextAction": "No active Bank Builder lane for 2026-12-02 — review the daily proposal and approve a card or confirm the no-play.",
   "gates": {
     "note": "Authoritative gates: verify-money-integrity.mjs · forensic-money-audit.mjs · health-check.mjs · smoke-test-production.mjs. This file reports a lightweight cross-check only."
   }
