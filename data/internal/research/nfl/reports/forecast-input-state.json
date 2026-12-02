@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-12-01T09:51:45Z",
+  "generatedAt": "2026-12-02T06:54:15Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
     "upcomingEvents": 14,
     "eventsWhereTeamForecastIsBlindToAnExclusion": 14,
-    "eventsWithAMaterialExclusion": 6,
+    "eventsWithAMaterialExclusion": 8,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
@@ -21,15 +21,15 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "fc77c96ebd5b646e",
+        "inputHash": "fd44bd54e0f6ee3e",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "ebd3999490c30fb9",
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "04caaa0e8e1e7e19",
         "excludedCount": 10,
         "materialExclusions": [],
         "excluded": [
@@ -127,16 +127,16 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "354f6eb2517b1d03",
+        "inputHash": "a9f2461e495fd222",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "b1069fa6a854e8fc",
-        "excludedCount": 5,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "31f1c53422b7fc90",
+        "excludedCount": 3,
         "materialExclusions": [],
         "excluded": [
           {
@@ -145,23 +145,6 @@
             "state": "Injured Reserve",
             "families": [
               "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Zachariah Branch",
-            "team": "ATL",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Jahan Dotson",
-            "team": "ATL",
-            "state": "Out",
-            "families": [
               "targets"
             ]
           },
@@ -193,31 +176,22 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "25f738e355463334",
+        "inputHash": "36dd773a1cfacec2",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "0a8bf8036a4b38c5",
-        "excludedCount": 8,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "006926a28144ff99",
+        "excludedCount": 5,
         "materialExclusions": [],
         "excluded": [
           {
             "name": "Salvon Ahmed",
             "team": "CHI",
             "state": "Active",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Roschon Johnson",
-            "team": "CHI",
-            "state": "Out",
             "families": [
               "rushAttempts",
               "targets"
@@ -249,24 +223,6 @@
             ]
           },
           {
-            "name": "Bhayshul Tuten",
-            "team": "JAX",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Parker Washington",
-            "team": "JAX",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
             "name": "Tim Jones",
             "team": "JAX",
             "state": "roster practice-squad",
@@ -286,22 +242,22 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "a64b36e9231512f4",
+        "inputHash": "85c92fe03f47c9f0",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "cae20fae00b50cc3",
-        "excludedCount": 8,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "edf757045b6ab4f3",
+        "excludedCount": 5,
         "materialExclusions": [
           {
             "name": "Deshaun Watson",
             "team": "CLE",
-            "state": "Out",
-            "statedAt": "2026-11-30T12:29Z",
+            "state": "Injured Reserve",
+            "statedAt": "2026-12-01T20:57Z",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -312,7 +268,7 @@
           {
             "name": "Deshaun Watson",
             "team": "CLE",
-            "state": "Out",
+            "state": "Injured Reserve",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -328,35 +284,11 @@
             ]
           },
           {
-            "name": "Denzel Boston",
-            "team": "CLE",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
             "name": "Kendall Milton",
             "team": "CIN",
             "state": "roster practice-squad",
             "families": [
               "rushAttempts"
-            ]
-          },
-          {
-            "name": "Ke'Shawn Williams",
-            "team": "CIN",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Tee Higgins",
-            "team": "CIN",
-            "state": "Out",
-            "families": [
-              "targets"
             ]
           },
           {
@@ -387,16 +319,16 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "9863170edbf9d8ec",
+        "inputHash": "719205061d97664d",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "28097a504a3b6747",
-        "excludedCount": 5,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "b6a4374bcddd8d43",
+        "excludedCount": 6,
         "materialExclusions": [],
         "excluded": [
           {
@@ -412,6 +344,14 @@
             "name": "Wan'Dale Robinson",
             "team": "TEN",
             "state": "Injured Reserve",
+            "families": [
+              "targets"
+            ]
+          },
+          {
+            "name": "James Proche II",
+            "team": "TEN",
+            "state": "roster practice-squad",
             "families": [
               "targets"
             ]
@@ -453,32 +393,44 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "f4426bb947f0ffbe",
+        "inputHash": "1f009b2519b7f0f3",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "0072d19f2f4ed2f1",
-        "excludedCount": 10,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "f1f633d1056c222a",
+        "excludedCount": 9,
+        "materialExclusions": [
+          {
+            "name": "Tyler Shough",
+            "team": "NO",
+            "state": "Out",
+            "statedAt": "2026-12-01T19:45Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
+          {
+            "name": "Tyler Shough",
+            "team": "NO",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
           {
             "name": "Mason Tipton",
             "team": "NO",
             "state": "roster day-to-day",
             "families": [
               "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Juwan Johnson",
-            "team": "NO",
-            "state": "Out",
-            "families": [
               "targets"
             ]
           },
@@ -495,15 +447,6 @@
             "team": "NO",
             "state": "roster day-to-day",
             "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Josh Jacobs",
-            "team": "GB",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
               "targets"
             ]
           },
@@ -561,22 +504,22 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "a8fc12489caac990",
+        "inputHash": "8cba24a87a0e05fd",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "6085ee9b86791237",
-        "excludedCount": 11,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "0b215c66c1fcedc5",
+        "excludedCount": 9,
         "materialExclusions": [
           {
             "name": "Jaxson Dart",
             "team": "NYG",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-01T09:51:45Z",
+            "statedAt": "2026-12-02T06:54:15Z",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -586,20 +529,10 @@
             "name": "Gunner Olszewski",
             "team": "NYG",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-01T09:51:45Z",
+            "statedAt": "2026-12-02T06:54:15Z",
             "families": [
               "passAttempts",
               "targets"
-            ]
-          },
-          {
-            "name": "Brock Purdy",
-            "team": "SF",
-            "state": "Out",
-            "statedAt": "2026-11-30T21:19Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
             ]
           }
         ],
@@ -648,15 +581,6 @@
             ]
           },
           {
-            "name": "Brock Purdy",
-            "team": "SF",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
             "name": "Isaac Guerendo",
             "team": "SF",
             "state": "roster day-to-day",
@@ -681,14 +605,6 @@
             ]
           },
           {
-            "name": "Jordan Watkins",
-            "team": "SF",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
             "name": "Brandin Cooks",
             "team": "SF",
             "state": "roster practice-squad",
@@ -708,32 +624,22 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "7f6fe8fea446b488",
+        "inputHash": "1d70f32728adb695",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "8d4db6b7896218fb",
-        "excludedCount": 8,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "b2bb40058bedb75a",
+        "excludedCount": 6,
         "materialExclusions": [
-          {
-            "name": "Justin Herbert",
-            "team": "LAC",
-            "state": "Out",
-            "statedAt": "2026-11-30T23:41Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
           {
             "name": "Trey Lance",
             "team": "LAC",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-01T09:51:45Z",
+            "statedAt": "2026-12-02T06:54:15Z",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -750,30 +656,12 @@
             ]
           },
           {
-            "name": "Justin Herbert",
-            "team": "LAC",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
             "name": "Trey Lance",
             "team": "LAC",
             "state": "roster day-to-day",
             "families": [
               "passAttempts",
               "rushAttempts"
-            ]
-          },
-          {
-            "name": "Keaton Mitchell",
-            "team": "LAC",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
             ]
           },
           {
@@ -821,15 +709,15 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "c3a2baf438af2060",
+        "inputHash": "170b35cc09f7fb8b",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "dfd0dc3eb708adcb",
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "895d87c7a27c1297",
         "excludedCount": 9,
         "materialExclusions": [
           {
@@ -840,15 +728,6 @@
             "families": [
               "passAttempts",
               "rushAttempts"
-            ]
-          },
-          {
-            "name": "Bradley Pinion",
-            "team": "MIA",
-            "state": "Out",
-            "statedAt": "2026-11-30T16:28Z",
-            "families": [
-              "passAttempts"
             ]
           }
         ],
@@ -869,6 +748,14 @@
             "families": [
               "rushAttempts",
               "targets"
+            ]
+          },
+          {
+            "name": "Cody Schrader",
+            "team": "DEN",
+            "state": "roster practice-squad",
+            "families": [
+              "rushAttempts"
             ]
           },
           {
@@ -905,14 +792,6 @@
             ]
           },
           {
-            "name": "Bradley Pinion",
-            "team": "MIA",
-            "state": "Out",
-            "families": [
-              "passAttempts"
-            ]
-          },
-          {
             "name": "De'Von Achane",
             "team": "MIA",
             "state": "roster day-to-day",
@@ -924,7 +803,7 @@
           {
             "name": "Malik Washington",
             "team": "MIA",
-            "state": "Out",
+            "state": "Injured Reserve",
             "families": [
               "rushAttempts",
               "targets"
@@ -942,27 +821,17 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "a702c72a1d07aaf3",
+        "inputHash": "d5082a1384d34952",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "bc26894ae83014ba",
-        "excludedCount": 13,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "73ffc4d78a016752",
+        "excludedCount": 11,
         "materialExclusions": [
-          {
-            "name": "Carson Beck",
-            "team": "ARI",
-            "state": "Out",
-            "statedAt": "2026-11-30T22:06Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
           {
             "name": "Gardner Minshew II",
             "team": "ARI",
@@ -977,7 +846,7 @@
             "name": "Jalen Hurts",
             "team": "PHI",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-01T09:51:45Z",
+            "statedAt": "2026-12-02T06:54:15Z",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -985,15 +854,6 @@
           }
         ],
         "excluded": [
-          {
-            "name": "Carson Beck",
-            "team": "ARI",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
           {
             "name": "Gardner Minshew II",
             "team": "ARI",
@@ -1073,15 +933,6 @@
             ]
           },
           {
-            "name": "Elijah Mitchell",
-            "team": "PHI",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
             "name": "Dontayvion Wicks",
             "team": "PHI",
             "state": "Injured Reserve",
@@ -1109,31 +960,22 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "f8d2dab746991909",
+        "inputHash": "cb8b4be0088bcf39",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "c80cf2b4ee49be92",
-        "excludedCount": 5,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "1b79f3af2532fc49",
+        "excludedCount": 4,
         "materialExclusions": [],
         "excluded": [
           {
             "name": "Demond Claiborne",
             "team": "MIN",
             "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Jordan Addison",
-            "team": "MIN",
-            "state": "Out",
             "families": [
               "rushAttempts",
               "targets"
@@ -1176,15 +1018,15 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "51254689cb24fd12",
+        "inputHash": "9dba6afeea8ccb64",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "80e1c34a2cfb1ecc",
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "e2c081a233b2db01",
         "excludedCount": 7,
         "materialExclusions": [
           {
@@ -1269,16 +1111,16 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "38f97b9a2fbb3c65",
+        "inputHash": "4fe3b13ec17d90f3",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "a4d4001507d1cb83",
-        "excludedCount": 7,
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "bf20c1ec0edc6af1",
+        "excludedCount": 5,
         "materialExclusions": [],
         "excluded": [
           {
@@ -1320,22 +1162,6 @@
             "families": [
               "targets"
             ]
-          },
-          {
-            "name": "Kayshon Boutte",
-            "team": "HOU",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Brevin Jordan",
-            "team": "HOU",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
           }
         ]
       },
@@ -1349,18 +1175,38 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "57fcc049cd2ed23c",
+        "inputHash": "ee1a44f29b61804b",
         "simulations": 10000,
-        "generatedAt": "2026-12-01T09:51:45Z"
+        "generatedAt": "2026-12-02T06:54:15Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-01T09:51:45Z",
-        "participationInputHash": "ca4aee50279930e3",
-        "excludedCount": 12,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-12-02T06:54:15Z",
+        "participationInputHash": "444c6c008c63bf16",
+        "excludedCount": 11,
+        "materialExclusions": [
+          {
+            "name": "Drew Lock",
+            "team": "SEA",
+            "state": "Injured Reserve",
+            "statedAt": "2026-12-01T22:08Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
+          {
+            "name": "Drew Lock",
+            "team": "SEA",
+            "state": "Injured Reserve",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
           {
             "name": "George Holani",
             "team": "SEA",
@@ -1435,22 +1281,6 @@
             "state": "roster practice-squad",
             "families": [
               "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Jake Ferguson",
-            "team": "DAL",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Jonathan Mingo",
-            "team": "DAL",
-            "state": "Out",
-            "families": [
               "targets"
             ]
           },
