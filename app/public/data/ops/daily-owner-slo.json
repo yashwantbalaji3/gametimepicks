@@ -1,9 +1,9 @@
 {
   "kind": "daily-owner-slo",
   "date": "2026-12-03",
-  "checkedAt": "2026-12-03T13:45:17.603Z",
-  "treeHead": "5a03c8af1",
-  "state": "STALE",
+  "checkedAt": "2026-12-03T14:49:30.109Z",
+  "treeHead": "3b6729e61",
+  "state": "INCIDENT",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
   "owners": [
@@ -55,8 +55,8 @@
     },
     {
       "id": "settlement",
-      "state": "DUE",
-      "reason": "past 2026-12-03T12:00:00.000Z, inside grace",
+      "state": "INCIDENT",
+      "reason": "no receipt for 2026-12-03; due 2026-12-03T12:00:00.000Z plus 120m grace has passed",
       "dueAtIso": "2026-12-03T12:00:00.000Z",
       "label": "Nightly settlement (previous day)",
       "workflow": "nightly-settle",
@@ -66,7 +66,7 @@
     {
       "id": "schedules",
       "state": "STALE",
-      "reason": "receipt is 30.9h old against a 24h bound",
+      "reason": "receipt is 32.0h old against a 24h bound",
       "dueAtIso": "2026-12-03T13:00:00.000Z",
       "receiptAt": "2026-12-02T06:48:50Z",
       "label": "Schedule capture (NFL) + injury capture",
@@ -100,8 +100,8 @@
     },
     {
       "id": "ufc-card",
-      "state": "HEALTHY",
-      "reason": "receipt present",
+      "state": "STALE",
+      "reason": "receipt is 30.2h old against a 30h bound",
       "dueAtIso": "2026-12-03T13:00:00.000Z",
       "receiptAt": "2026-12-02T08:37:46Z",
       "label": "UFC card + model read",
@@ -111,8 +111,8 @@
     },
     {
       "id": "ufc-lane",
-      "state": "HEALTHY",
-      "reason": "receipt present",
+      "state": "STALE",
+      "reason": "receipt is 30.2h old against a 30h bound",
       "dueAtIso": "2026-12-03T13:00:00.000Z",
       "receiptAt": "2026-12-02T08:38:42Z",
       "label": "UFC lane status",
@@ -136,7 +136,7 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1274.1h old against a 48h bound",
+      "reason": "receipt is 1275.1h old against a 48h bound",
       "dueAtIso": "2026-12-03T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
