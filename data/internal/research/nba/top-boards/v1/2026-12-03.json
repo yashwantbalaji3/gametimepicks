@@ -14295,6 +14295,6396 @@
      "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
     }
    }
+  },
+  {
+   "edition": 3,
+   "frozenAt": "2026-12-03T19:13:02Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2026-12-03.json",
+    "sha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+    "artifactGeneratedAt": "2026-12-03T16:46:07Z",
+    "artifactInputAsOf": "2026-12-03T16:46:07Z",
+    "runs": 3,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401910086",
+     "tipoffUtc": "2026-12-04T00:30Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Miami Heat",
+      "abbr": "MIA",
+      "espnAbbr": "MIA",
+      "providerTeamId": "14"
+     },
+     "away": {
+      "name": "Washington Wizards",
+      "abbr": "WAS",
+      "espnAbbr": "WSH",
+      "providerTeamId": "27"
+     },
+     "forecastGeneratedAt": "2026-12-03T16:46:07Z",
+     "forecastInputAsOf": "2026-12-03T16:46:07Z",
+     "gamePayloadSha256": "9fe255770db769f85636c0121e317c68b40317178a87cc703e096f08a26540ec",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401910087",
+     "tipoffUtc": "2026-12-04T01:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Chicago Bulls",
+      "abbr": "CHI",
+      "espnAbbr": "CHI",
+      "providerTeamId": "4"
+     },
+     "away": {
+      "name": "Cleveland Cavaliers",
+      "abbr": "CLE",
+      "espnAbbr": "CLE",
+      "providerTeamId": "5"
+     },
+     "forecastGeneratedAt": "2026-12-03T17:09:04Z",
+     "forecastInputAsOf": "2026-12-03T17:09:04Z",
+     "gamePayloadSha256": "0f871fc2deb4b0a510214ecaede03601a011fca5f6984594ce732044436042ff",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401910089",
+     "tipoffUtc": "2026-12-04T03:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Portland Trail Blazers",
+      "abbr": "POR",
+      "espnAbbr": "POR",
+      "providerTeamId": "22"
+     },
+     "away": {
+      "name": "Utah Jazz",
+      "abbr": "UTA",
+      "espnAbbr": "UTAH",
+      "providerTeamId": "26"
+     },
+     "forecastGeneratedAt": "2026-12-03T19:13:02Z",
+     "forecastInputAsOf": "2026-12-03T19:13:02Z",
+     "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-03|v1|e3|points|401910089|4683021",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 25,
+        "mean": 25.52
+       },
+       "range": {
+        "p10": 14,
+        "p25": 19,
+        "p75": 32,
+        "p90": 37
+       },
+       "playRate": 0.9695,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 8.36,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.52,
+        "expectedMinutes": 34.09,
+        "p90": 37
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-03|v1|e3|points|401910089|4433627",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keyonte George",
+        "providerAthleteId": "4433627"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.01
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 32
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 36.75,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.01,
+        "expectedMinutes": 36.75,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-03|v1|e3|points|401910089|3995",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jrue Holiday",
+        "providerAthleteId": "3995"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.66
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9769,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.02,
+       "minutesSd": 6.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.66,
+        "expectedMinutes": 31.02,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-03|v1|e3|points|401910089|5041955",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Darryn Peterson",
+        "providerAthleteId": "5041955"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.64
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 7.97,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.64,
+        "expectedMinutes": 34.09,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-03|v1|e3|points|401910089|4873138",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ace Bailey",
+        "providerAthleteId": "4873138"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.19
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 20,
+        "p90": 24
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.06,
+       "minutesSd": 7.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.19,
+        "expectedMinutes": 33.06,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-03|v1|e3|points|401910089|4431736",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Toumani Camara",
+        "providerAthleteId": "4431736"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.45
+       },
+       "range": {
+        "p10": 6,
+        "p25": 10,
+        "p75": 19,
+        "p90": 23
+       },
+       "playRate": 0.9756,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.23,
+       "minutesSd": 7.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.45,
+        "expectedMinutes": 34.23,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-03|v1|e3|points|401910089|4683678",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 14.06
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 23
+       },
+       "playRate": 0.9713,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.17,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.06,
+        "expectedMinutes": 26.17,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-03|v1|e3|points|401910089|5105565",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.57
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 17,
+        "p90": 22
+       },
+       "playRate": 0.9755,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.97,
+       "minutesSd": 7.34,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.57,
+        "expectedMinutes": 28.97,
+        "p90": 22
+       }
+      }
+     ],
+     "eligibleCount": 8,
+     "shownCount": 8,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "AVAILABILITY_OUT": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 14,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 9,
+       "TEAM_POOL_FALLBACK_RATES": 9,
+       "MISSING_DISTRIBUTION": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3102530",
+        "name": "Jusuf Nurkic",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3133602",
+        "name": "Svi Mykhailiuk",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065663",
+        "name": "Josh Okogie",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066336",
+        "name": "Lauri Markkanen",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277919",
+        "name": "Mo Bamba",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277961",
+        "name": "Jaren Jackson Jr.",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397077",
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4432174",
+        "name": "Cam Thomas",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432811",
+        "name": "Josh Green",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433618",
+        "name": "Harrison Ingram",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683736",
+        "name": "Kobe Bufkin",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683766",
+        "name": "Isaiah Collier",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4684682",
+        "name": "Jonas Aidoo",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4684793",
+        "name": "Kyle Filipowski",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5081727",
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5105839",
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-03|v1|e3|rebounds|401910089|5105565",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.57
+       },
+       "range": {
+        "p10": 6,
+        "p25": 8,
+        "p75": 15,
+        "p90": 18
+       },
+       "playRate": 0.9755,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.97,
+       "minutesSd": 7.34,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.57,
+        "expectedMinutes": 28.97,
+        "p90": 18
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-03|v1|e3|rebounds|401910089|4683021",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 6.96
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.9695,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 8.36,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.96,
+        "expectedMinutes": 34.09,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-03|v1|e3|rebounds|401910089|4873138",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ace Bailey",
+        "providerAthleteId": "4873138"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 5.51
+       },
+       "range": {
+        "p10": 2,
+        "p25": 4,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.06,
+       "minutesSd": 7.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.51,
+        "expectedMinutes": 33.06,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-03|v1|e3|rebounds|401910089|5041955",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Darryn Peterson",
+        "providerAthleteId": "5041955"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.95
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 7.97,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.95,
+        "expectedMinutes": 34.09,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-03|v1|e3|rebounds|401910089|4431736",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Toumani Camara",
+        "providerAthleteId": "4431736"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.93
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9756,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.23,
+       "minutesSd": 7.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.93,
+        "expectedMinutes": 34.23,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-03|v1|e3|rebounds|401910089|3995",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jrue Holiday",
+        "providerAthleteId": "3995"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.52
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9769,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.02,
+       "minutesSd": 6.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.52,
+        "expectedMinutes": 31.02,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-03|v1|e3|rebounds|401910089|4433627",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keyonte George",
+        "providerAthleteId": "4433627"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.13
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 6,
+        "p90": 7
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 36.75,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.13,
+        "expectedMinutes": 36.75,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-03|v1|e3|rebounds|401910089|4683678",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.9
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9713,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.17,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.9,
+        "expectedMinutes": 26.17,
+        "p90": 5
+       }
+      }
+     ],
+     "eligibleCount": 8,
+     "shownCount": 8,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "AVAILABILITY_OUT": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 14,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 9,
+       "TEAM_POOL_FALLBACK_RATES": 9,
+       "MISSING_DISTRIBUTION": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3102530",
+        "name": "Jusuf Nurkic",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3133602",
+        "name": "Svi Mykhailiuk",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065663",
+        "name": "Josh Okogie",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066336",
+        "name": "Lauri Markkanen",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277919",
+        "name": "Mo Bamba",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277961",
+        "name": "Jaren Jackson Jr.",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397077",
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4432174",
+        "name": "Cam Thomas",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432811",
+        "name": "Josh Green",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433618",
+        "name": "Harrison Ingram",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683736",
+        "name": "Kobe Bufkin",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683766",
+        "name": "Isaiah Collier",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4684682",
+        "name": "Jonas Aidoo",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4684793",
+        "name": "Kyle Filipowski",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5081727",
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5105839",
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-03|v1|e3|assists|401910089|4683021",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 6.83
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.9695,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 8.36,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.83,
+        "expectedMinutes": 34.09,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-03|v1|e3|assists|401910089|4433627",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keyonte George",
+        "providerAthleteId": "4433627"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 5.88
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 8,
+        "p90": 9
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 36.75,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.88,
+        "expectedMinutes": 36.75,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-03|v1|e3|assists|401910089|3995",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jrue Holiday",
+        "providerAthleteId": "3995"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 5.83
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9769,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.02,
+       "minutesSd": 6.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.83,
+        "expectedMinutes": 31.02,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-03|v1|e3|assists|401910089|5041955",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Darryn Peterson",
+        "providerAthleteId": "5041955"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 3.82
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 7.97,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.82,
+        "expectedMinutes": 34.09,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-03|v1|e3|assists|401910089|4683678",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.07
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.9713,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.17,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.07,
+        "expectedMinutes": 26.17,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-03|v1|e3|assists|401910089|5105565",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.5
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9755,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.97,
+       "minutesSd": 7.34,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.5,
+        "expectedMinutes": 28.97,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-03|v1|e3|assists|401910089|4431736",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Toumani Camara",
+        "providerAthleteId": "4431736"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.32
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9756,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.23,
+       "minutesSd": 7.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.32,
+        "expectedMinutes": 34.23,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-03|v1|e3|assists|401910089|4873138",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ace Bailey",
+        "providerAthleteId": "4873138"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.06
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.06,
+       "minutesSd": 7.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.06,
+        "expectedMinutes": 33.06,
+        "p90": 4
+       }
+      }
+     ],
+     "eligibleCount": 8,
+     "shownCount": 8,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "AVAILABILITY_OUT": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 14,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 9,
+       "TEAM_POOL_FALLBACK_RATES": 9,
+       "MISSING_DISTRIBUTION": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3102530",
+        "name": "Jusuf Nurkic",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3133602",
+        "name": "Svi Mykhailiuk",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065663",
+        "name": "Josh Okogie",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066336",
+        "name": "Lauri Markkanen",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277919",
+        "name": "Mo Bamba",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277961",
+        "name": "Jaren Jackson Jr.",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397077",
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4432174",
+        "name": "Cam Thomas",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432811",
+        "name": "Josh Green",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433618",
+        "name": "Harrison Ingram",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683736",
+        "name": "Kobe Bufkin",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683766",
+        "name": "Isaiah Collier",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4684682",
+        "name": "Jonas Aidoo",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4684793",
+        "name": "Kyle Filipowski",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5081727",
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5105839",
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-03|v1|e3|threes|401910089|4431736",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Toumani Camara",
+        "providerAthleteId": "4431736"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.73
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9756,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.23,
+       "minutesSd": 7.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.73,
+        "expectedMinutes": 34.23,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-03|v1|e3|threes|401910089|4433627",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keyonte George",
+        "providerAthleteId": "4433627"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.71
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 36.75,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.71,
+        "expectedMinutes": 36.75,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-03|v1|e3|threes|401910089|3995",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jrue Holiday",
+        "providerAthleteId": "3995"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.55
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9769,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.02,
+       "minutesSd": 6.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.55,
+        "expectedMinutes": 31.02,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-03|v1|e3|threes|401910089|4873138",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ace Bailey",
+        "providerAthleteId": "4873138"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.22
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.06,
+       "minutesSd": 7.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.22,
+        "expectedMinutes": 33.06,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-03|v1|e3|threes|401910089|5041955",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Darryn Peterson",
+        "providerAthleteId": "5041955"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.11
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 7.97,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.11,
+        "expectedMinutes": 34.09,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-03|v1|e3|threes|401910089|4683021",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9695,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 8.36,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2,
+        "expectedMinutes": 34.09,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-03|v1|e3|threes|401910089|4683678",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.71
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9713,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.17,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.71,
+        "expectedMinutes": 26.17,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-03|v1|e3|threes|401910089|5105565",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.18
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9755,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.97,
+       "minutesSd": 7.34,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.18,
+        "expectedMinutes": 28.97,
+        "p90": 3
+       }
+      }
+     ],
+     "eligibleCount": 8,
+     "shownCount": 8,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "AVAILABILITY_OUT": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 14,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 9,
+       "TEAM_POOL_FALLBACK_RATES": 9,
+       "MISSING_DISTRIBUTION": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3102530",
+        "name": "Jusuf Nurkic",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3133602",
+        "name": "Svi Mykhailiuk",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065663",
+        "name": "Josh Okogie",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066336",
+        "name": "Lauri Markkanen",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277919",
+        "name": "Mo Bamba",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277961",
+        "name": "Jaren Jackson Jr.",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397077",
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4432174",
+        "name": "Cam Thomas",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432811",
+        "name": "Josh Green",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433618",
+        "name": "Harrison Ingram",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683736",
+        "name": "Kobe Bufkin",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683766",
+        "name": "Isaiah Collier",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4684682",
+        "name": "Jonas Aidoo",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4684793",
+        "name": "Kyle Filipowski",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5081727",
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5105839",
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-03|v1|e3|pra|401910089|4683021",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 39,
+        "mean": 39.3
+       },
+       "range": {
+        "p10": 24,
+        "p25": 31,
+        "p75": 47,
+        "p90": 55
+       },
+       "playRate": 0.9695,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 8.36,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 39.3,
+        "expectedMinutes": 34.09,
+        "p90": 55
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-03|v1|e3|pra|401910089|4433627",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keyonte George",
+        "providerAthleteId": "4433627"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.03
+       },
+       "range": {
+        "p10": 19,
+        "p25": 25,
+        "p75": 39,
+        "p90": 45
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 36.75,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.03,
+        "expectedMinutes": 36.75,
+        "p90": 45
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-03|v1|e3|pra|401910089|5105565",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 27,
+        "mean": 27.64
+       },
+       "range": {
+        "p10": 15,
+        "p25": 21,
+        "p75": 34,
+        "p90": 41
+       },
+       "playRate": 0.9755,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.97,
+       "minutesSd": 7.34,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 27.64,
+        "expectedMinutes": 28.97,
+        "p90": 41
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-03|v1|e3|pra|401910089|3995",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jrue Holiday",
+        "providerAthleteId": "3995"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 26,
+        "mean": 27.01
+       },
+       "range": {
+        "p10": 16,
+        "p25": 20,
+        "p75": 33,
+        "p90": 39
+       },
+       "playRate": 0.9769,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.02,
+       "minutesSd": 6.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 27.01,
+        "expectedMinutes": 31.02,
+        "p90": 39
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-03|v1|e3|pra|401910089|5041955",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Darryn Peterson",
+        "providerAthleteId": "5041955"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 25,
+        "mean": 25.42
+       },
+       "range": {
+        "p10": 14,
+        "p25": 19,
+        "p75": 31,
+        "p90": 38
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 7.97,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.42,
+        "expectedMinutes": 34.09,
+        "p90": 38
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-03|v1|e3|pra|401910089|4873138",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ace Bailey",
+        "providerAthleteId": "4873138"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.76
+       },
+       "range": {
+        "p10": 12,
+        "p25": 17,
+        "p75": 28,
+        "p90": 34
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.06,
+       "minutesSd": 7.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.76,
+        "expectedMinutes": 33.06,
+        "p90": 34
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-03|v1|e3|pra|401910089|4431736",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Toumani Camara",
+        "providerAthleteId": "4431736"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.7
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 32
+       },
+       "playRate": 0.9756,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.23,
+       "minutesSd": 7.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.7,
+        "expectedMinutes": 34.23,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-03|v1|e3|pra|401910089|4683678",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 20.03
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 25,
+        "p90": 31
+       },
+       "playRate": 0.9713,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.17,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.03,
+        "expectedMinutes": 26.17,
+        "p90": 31
+       }
+      }
+     ],
+     "eligibleCount": 8,
+     "shownCount": 8,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "AVAILABILITY_OUT": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 14,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 9,
+       "TEAM_POOL_FALLBACK_RATES": 9,
+       "MISSING_DISTRIBUTION": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3102530",
+        "name": "Jusuf Nurkic",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3133602",
+        "name": "Svi Mykhailiuk",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065663",
+        "name": "Josh Okogie",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066336",
+        "name": "Lauri Markkanen",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277919",
+        "name": "Mo Bamba",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277961",
+        "name": "Jaren Jackson Jr.",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397077",
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4432174",
+        "name": "Cam Thomas",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432811",
+        "name": "Josh Green",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433618",
+        "name": "Harrison Ingram",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683736",
+        "name": "Kobe Bufkin",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683766",
+        "name": "Isaiah Collier",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4684682",
+        "name": "Jonas Aidoo",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4684793",
+        "name": "Kyle Filipowski",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5081727",
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5105839",
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-03|v1|e3|ptsReb|401910089|4683021",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.47
+       },
+       "range": {
+        "p10": 19,
+        "p25": 25,
+        "p75": 40,
+        "p90": 46
+       },
+       "playRate": 0.9695,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 8.36,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.47,
+        "expectedMinutes": 34.09,
+        "p90": 46
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-03|v1|e3|ptsReb|401910089|4433627",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keyonte George",
+        "providerAthleteId": "4433627"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.15
+       },
+       "range": {
+        "p10": 15,
+        "p25": 20,
+        "p75": 32,
+        "p90": 38
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 36.75,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.15,
+        "expectedMinutes": 36.75,
+        "p90": 38
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-03|v1|e3|ptsReb|401910089|5105565",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 24,
+        "mean": 25.14
+       },
+       "range": {
+        "p10": 14,
+        "p25": 19,
+        "p75": 31,
+        "p90": 37
+       },
+       "playRate": 0.9755,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.97,
+       "minutesSd": 7.34,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.14,
+        "expectedMinutes": 28.97,
+        "p90": 37
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-03|v1|e3|ptsReb|401910089|5041955",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Darryn Peterson",
+        "providerAthleteId": "5041955"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.6
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 32
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 7.97,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.6,
+        "expectedMinutes": 34.09,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-03|v1|e3|ptsReb|401910089|3995",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jrue Holiday",
+        "providerAthleteId": "3995"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.18
+       },
+       "range": {
+        "p10": 12,
+        "p25": 15,
+        "p75": 26,
+        "p90": 32
+       },
+       "playRate": 0.9769,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.02,
+       "minutesSd": 6.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.18,
+        "expectedMinutes": 31.02,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-03|v1|e3|ptsReb|401910089|4873138",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ace Bailey",
+        "providerAthleteId": "4873138"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.7
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 26,
+        "p90": 31
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.06,
+       "minutesSd": 7.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.7,
+        "expectedMinutes": 33.06,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-03|v1|e3|ptsReb|401910089|4431736",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Toumani Camara",
+        "providerAthleteId": "4431736"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.38
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 24,
+        "p90": 30
+       },
+       "playRate": 0.9756,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.23,
+       "minutesSd": 7.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.38,
+        "expectedMinutes": 34.23,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-03|v1|e3|ptsReb|401910089|4683678",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.96
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9713,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.17,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.96,
+        "expectedMinutes": 26.17,
+        "p90": 27
+       }
+      }
+     ],
+     "eligibleCount": 8,
+     "shownCount": 8,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "AVAILABILITY_OUT": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 14,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 9,
+       "TEAM_POOL_FALLBACK_RATES": 9,
+       "MISSING_DISTRIBUTION": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3102530",
+        "name": "Jusuf Nurkic",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3133602",
+        "name": "Svi Mykhailiuk",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065663",
+        "name": "Josh Okogie",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066336",
+        "name": "Lauri Markkanen",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277919",
+        "name": "Mo Bamba",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277961",
+        "name": "Jaren Jackson Jr.",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397077",
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4432174",
+        "name": "Cam Thomas",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432811",
+        "name": "Josh Green",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433618",
+        "name": "Harrison Ingram",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683736",
+        "name": "Kobe Bufkin",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683766",
+        "name": "Isaiah Collier",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4684682",
+        "name": "Jonas Aidoo",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4684793",
+        "name": "Kyle Filipowski",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5081727",
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5105839",
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-03|v1|e3|ptsAst|401910089|4683021",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.35
+       },
+       "range": {
+        "p10": 19,
+        "p25": 25,
+        "p75": 39,
+        "p90": 46
+       },
+       "playRate": 0.9695,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 8.36,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.35,
+        "expectedMinutes": 34.09,
+        "p90": 46
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-03|v1|e3|ptsAst|401910089|4433627",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keyonte George",
+        "providerAthleteId": "4433627"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 27,
+        "mean": 27.9
+       },
+       "range": {
+        "p10": 16,
+        "p25": 21,
+        "p75": 34,
+        "p90": 40
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 36.75,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 27.9,
+        "expectedMinutes": 36.75,
+        "p90": 40
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-03|v1|e3|ptsAst|401910089|3995",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jrue Holiday",
+        "providerAthleteId": "3995"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.49
+       },
+       "range": {
+        "p10": 12,
+        "p25": 17,
+        "p75": 28,
+        "p90": 34
+       },
+       "playRate": 0.9769,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.02,
+       "minutesSd": 6.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.49,
+        "expectedMinutes": 31.02,
+        "p90": 34
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-03|v1|e3|ptsAst|401910089|5041955",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Darryn Peterson",
+        "providerAthleteId": "5041955"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.47
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 26,
+        "p90": 31
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.09,
+       "minutesSd": 7.97,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.47,
+        "expectedMinutes": 34.09,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-03|v1|e3|ptsAst|401910089|4873138",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ace Bailey",
+        "providerAthleteId": "4873138"
+       },
+       "team": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.25
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.06,
+       "minutesSd": 7.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.25,
+        "expectedMinutes": 33.06,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-03|v1|e3|ptsAst|401910089|4683678",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.13
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9713,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.17,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.13,
+        "expectedMinutes": 26.17,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-03|v1|e3|ptsAst|401910089|4431736",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Toumani Camara",
+        "providerAthleteId": "4431736"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.77
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9756,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.23,
+       "minutesSd": 7.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.77,
+        "expectedMinutes": 34.23,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-03|v1|e3|ptsAst|401910089|5105565",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Utah Jazz",
+        "abbr": "UTA",
+        "espnAbbr": "UTAH",
+        "providerTeamId": "26"
+       },
+       "homeAway": "home",
+       "eventId": "401910089",
+       "tipoffUtc": "2026-12-04T03:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 16.07
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9755,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.97,
+       "minutesSd": 7.34,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-03T19:13:02Z",
+        "generatedAt": "2026-12-03T19:13:02Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "ec59f0403a767664d9a2f4f5525a0ec11d0bb321e76cf6d260b5b56a12f84c79",
+        "gamePayloadSha256": "e0949857eaf3bc5d29818b838df5e405d439dcf85461d8b9398c52726994ffb2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.07,
+        "expectedMinutes": 28.97,
+        "p90": 25
+       }
+      }
+     ],
+     "eligibleCount": 8,
+     "shownCount": 8,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "AVAILABILITY_OUT": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 14,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 9,
+       "TEAM_POOL_FALLBACK_RATES": 9,
+       "MISSING_DISTRIBUTION": 9,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3102530",
+        "name": "Jusuf Nurkic",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3133602",
+        "name": "Svi Mykhailiuk",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065663",
+        "name": "Josh Okogie",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066336",
+        "name": "Lauri Markkanen",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277919",
+        "name": "Mo Bamba",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277961",
+        "name": "Jaren Jackson Jr.",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397077",
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4432174",
+        "name": "Cam Thomas",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432811",
+        "name": "Josh Green",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433618",
+        "name": "Harrison Ingram",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683736",
+        "name": "Kobe Bufkin",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683766",
+        "name": "Isaiah Collier",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4684682",
+        "name": "Jonas Aidoo",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4684793",
+        "name": "Kyle Filipowski",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5081727",
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5105839",
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "eventId": "401910089",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910089",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
   }
  ]
 }
