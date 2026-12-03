@@ -3,14 +3,14 @@
  "artifact": "nfl-end-zone-vault",
  "dataClass": "PUBLIC_DERIVED",
  "date": "2026-12-03",
- "generatedAt": "2026-12-03T16:49:17Z",
+ "generatedAt": "2026-12-03T20:53:07Z",
  "product": {
   "id": "end-zone-vault",
   "version": 2,
   "objective": "Surface the players our model thinks are most likely to score a touchdown, with honest uncertainty."
  },
  "state": "WATCHLIST_ONLY",
- "reason": "151 model candidates · no current comparable touchdown price is available",
+ "reason": "146 model candidates · no current comparable touchdown price is available",
  "isCard": false,
  "selections": [],
  "watchlist": [
@@ -66,27 +66,6 @@
    "providerEventId": "401873108",
    "kickoffUtc": "2026-12-08T01:15Z",
    "tdProbability": 0.7711,
-   "probabilitySource": "the game's player board — the published anytime-touchdown family",
-   "probabilityRange": {
-    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
-   },
-   "roleState": "ACTIVE_EXPECTED",
-   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
-   "marketPrice": null,
-   "pricingState": "NOT_PROBED",
-   "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
-   "modelVersion": "nfl-anytime-td-opportunity-v1"
-  },
-  {
-   "playerId": "nfl-athlete-4379399",
-   "name": "James Cook III",
-   "position": "RB",
-   "team": "BUF",
-   "opponent": "NE",
-   "event": "BUF @ NE",
-   "providerEventId": "401873105",
-   "kickoffUtc": "2026-12-06T21:25Z",
-   "tdProbability": 0.7584,
    "probabilitySource": "the game's player board — the published anytime-touchdown family",
    "probabilityRange": {
     "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
@@ -265,9 +244,30 @@
    "pricingState": "NOT_PROBED",
    "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
    "modelVersion": "nfl-anytime-td-opportunity-v1"
+  },
+  {
+   "playerId": "nfl-athlete-4241389",
+   "name": "CeeDee Lamb",
+   "position": "WR",
+   "team": "DAL",
+   "opponent": "SEA",
+   "event": "DAL @ SEA",
+   "providerEventId": "401873108",
+   "kickoffUtc": "2026-12-08T01:15Z",
+   "tdProbability": 0.5644,
+   "probabilitySource": "the game's player board — the published anytime-touchdown family",
+   "probabilityRange": {
+    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
+   },
+   "roleState": "ACTIVE_EXPECTED",
+   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+   "marketPrice": null,
+   "pricingState": "NOT_PROBED",
+   "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
+   "modelVersion": "nfl-anytime-td-opportunity-v1"
   }
  ],
- "candidateCount": 151,
+ "candidateCount": 146,
  "withheld": [
   {
    "event": "DET @ ATL",
@@ -516,9 +516,39 @@
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
+   "event": "CAR @ MIN",
+   "team": "CAR",
+   "player": "Tommy Tremble",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
    "event": "BUF @ NE",
    "team": "NE",
    "player": "Mack Hollins",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "BUF @ NE",
+   "team": "BUF",
+   "player": "James Cook III",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "HOU @ PIT",
+   "team": "PIT",
+   "player": "DK Metcalf",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "HOU @ PIT",
+   "team": "PIT",
+   "player": "Pat Freiermuth",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "HOU @ PIT",
+   "team": "PIT",
+   "player": "Michael Pittman Jr.",
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
@@ -556,7 +586,7 @@
   ],
   "tdMarketOffered": true,
   "pricedCandidates": 0,
-  "roleReadyCandidates": 151,
+  "roleReadyCandidates": 146,
   "cardActivation": "FOUNDER_DECISION_PENDING"
  },
  "disclaimer": "Model touchdown probabilities. Educational."
