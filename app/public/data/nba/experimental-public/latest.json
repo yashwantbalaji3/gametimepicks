@@ -6,12 +6,12 @@
  "dataClass": "PUBLIC_EXPERIMENTAL",
  "validation": "NOT_VALIDATED — the preregistered shadow bars are unmet; this lane never counts toward them",
  "productEligible": false,
- "date": "2026-12-03",
- "generatedAt": "2026-12-03T12:19:22Z",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T10:37:03Z",
  "source": {
   "family": "v0.1",
-  "file": "nba/experimental-v0.1/forecasts/2026-12-03.json",
-  "commit": "45f24674fa6a6b1b4ebea01b49d6a22405216338"
+  "file": "nba/experimental-v0.1/forecasts/2026-12-04.json",
+  "commit": "0df22c7a98d64f90a2eabb608b1a05875e029df5"
  },
  "withheld": {
   "teamScores": "Not shown: this model's team score is a sum of player simulations that ignores the opponent, can contradict the Elo side, and has not met its historical checks.",
@@ -20,42 +20,42 @@
  },
  "games": [
   {
-   "providerEventId": "401910086",
-   "etDate": "2026-12-03",
-   "tipUtc": "2026-12-04T00:30Z",
+   "providerEventId": "401909450",
+   "etDate": "2026-12-04",
+   "tipUtc": "2026-12-05T00:00Z",
    "away": {
-    "abbr": "WSH",
-    "name": "Washington Wizards"
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers"
    },
    "home": {
-    "abbr": "MIA",
-    "name": "Miami Heat"
+    "abbr": "ATL",
+    "name": "Atlanta Hawks"
    },
-   "frozenAt": "2026-12-03T11:19:11Z",
+   "frozenAt": "2026-12-04T10:34:29Z",
    "receipt": {
     "schema": "nba-forecast-receipt@1",
     "family": "v0.1",
     "modelVersion": "nba-preseason-experimental-v0.1",
-    "payloadSha256": "a3b79be0cf03ab6909c9867ee252dfb3b288ab8cdb6cb2a00fe446337acef91e"
+    "payloadSha256": "576ec1118207a08f959cde39bf9ae01a1f3b02048e2b104d52b94c752c8bde55"
    },
    "engine": {
     "simulation": "nba-preseason-experimental-v0",
     "simulations": 10000
    },
    "elo": {
-    "favoured": "MIA",
+    "favoured": "ATL",
     "state": "FAVOURED",
     "rule": "nba-winner-side@1",
     "source": "Elo team rating — the published winner side (founder N2) and its Elo-derived game-winner estimate",
     "winProbability": {
-     "home": 0.8207,
-     "away": 0.1793,
+     "home": 0.6182,
+     "away": 0.3818,
      "provenance": {
       "source": "nba-winner-side@1 Elo",
       "rule": "nba-winner-side@1",
       "field": "forecast.elo.pHome / forecast.elo.pAway",
-      "frozenAt": "2026-12-03T11:19:11Z",
-      "receiptPayloadSha256": "a3b79be0cf03ab6909c9867ee252dfb3b288ab8cdb6cb2a00fe446337acef91e"
+      "frozenAt": "2026-12-04T10:34:29Z",
+      "receiptPayloadSha256": "576ec1118207a08f959cde39bf9ae01a1f3b02048e2b104d52b94c752c8bde55"
      }
     }
    },
@@ -67,1539 +67,989 @@
     "source": "v0.1 roster-gated player simulation (nba-preseason-experimental-v0.1) — medians of 10000 simulated games",
     "comboSource": "PRA, P+R and P+A: sum over the same simulated draws (v0 engine; components independent within a player)",
     "positionSource": {
-     "file": "nba/rosters/2026-12-03.json",
-     "sha256": "b405860c6133eb8ba179a032dedbd149ef98e2492ac4b64943554628a4c5fa3c"
+     "file": "nba/rosters/2026-12-04.json",
+     "sha256": "6237eb5dd44b94e9d8510c99137fc8c8d3745daf7314a7390f347cac63ccdd24"
     },
     "away": [
      {
-      "providerAthleteId": "5144126",
-      "name": "Will Riley",
+      "providerAthleteId": "4431678",
+      "name": "Tyrese Maxey",
       "position": "G",
-      "expectedMinutes": 25.9,
+      "expectedMinutes": 33.2,
       "injuryStatus": null,
       "medians": {
-       "pts": 14.2,
-       "reb": 3.2,
-       "ast": 2.6,
-       "threePm": 1.2
-      },
-      "comboMedians": {
-       "pra": 20.1,
-       "ptsReb": 17.4,
-       "ptsAst": 16.8
-      }
-     },
-     {
-      "providerAthleteId": "6583",
-      "name": "Anthony Davis",
-      "position": "F",
-      "expectedMinutes": 24.8,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 15.4,
-       "reb": 8.4,
-       "ast": 2.1,
-       "threePm": 0.4
-      },
-      "comboMedians": {
-       "pra": 26.2,
-       "ptsReb": 24,
-       "ptsAst": 17.6
-      }
-     },
-     {
-      "providerAthleteId": "2581184",
-      "name": "Anthony Gill",
-      "position": "F",
-      "expectedMinutes": 24.6,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 9.4,
-       "reb": 2.9,
-       "ast": 1.5,
-       "threePm": 0.5
-      },
-      "comboMedians": {
-       "pra": 14,
-       "ptsReb": 12.4,
-       "ptsAst": 11.1
-      }
-     },
-     {
-      "providerAthleteId": "5174563",
-      "name": "Kyshawn George",
-      "position": "F",
-      "expectedMinutes": 23,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 11.1,
-       "reb": 3.9,
-       "ast": 3.4,
-       "threePm": 1.5
-      },
-      "comboMedians": {
-       "pra": 18.6,
-       "ptsReb": 15.1,
-       "ptsAst": 14.6
-      }
-     },
-     {
-      "providerAthleteId": "4278129",
-      "name": "Deandre Ayton",
-      "position": "C",
-      "expectedMinutes": 22.6,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 7.7,
-       "reb": 7.4,
-       "ast": 0.7,
-       "threePm": 0
-      },
-      "comboMedians": {
-       "pra": 15.8,
-       "ptsReb": 15.1,
-       "ptsAst": 8.4
-      }
-     },
-     {
-      "providerAthleteId": "4845374",
-      "name": "Bub Carrington",
-      "position": "G",
-      "expectedMinutes": 22.1,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 11.1,
-       "reb": 1.4,
-       "ast": 4.3,
-       "threePm": 2.2
-      },
-      "comboMedians": {
-       "pra": 17,
-       "ptsReb": 12.6,
-       "ptsAst": 15.4
-      }
-     },
-     {
-      "providerAthleteId": "5160992",
-      "name": "Alex Sarr",
-      "position": "C",
-      "expectedMinutes": 21.6,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 12.5,
-       "reb": 5.7,
-       "ast": 2.1,
-       "threePm": 0.8
-      },
-      "comboMedians": {
-       "pra": 20.4,
-       "ptsReb": 18.3,
-       "ptsAst": 14.7
-      }
-     },
-     {
-      "providerAthleteId": "6609",
-      "name": "Khris Middleton",
-      "position": "F",
-      "expectedMinutes": 19.3,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 8,
-       "reb": 3,
-       "ast": 2.5,
-       "threePm": 0.8
-      },
-      "comboMedians": {
-       "pra": 13.6,
-       "ptsReb": 11,
-       "ptsAst": 10.5
-      }
-     },
-     {
-      "providerAthleteId": "5238230",
-      "name": "Tre Johnson",
-      "position": "G",
-      "expectedMinutes": 18.6,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 8.1,
-       "reb": 2.8,
-       "ast": 2,
-       "threePm": 1
-      },
-      "comboMedians": {
-       "pra": 12.9,
-       "ptsReb": 10.9,
-       "ptsAst": 10.1
-      }
-     },
-     {
-      "providerAthleteId": "5104155",
-      "name": "Bilal Coulibaly",
-      "position": "G",
-      "expectedMinutes": 17.6,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 12.1,
-       "reb": 3.1,
-       "ast": 1.5,
-       "threePm": 1
-      },
-      "comboMedians": {
-       "pra": 16.9,
-       "ptsReb": 15.3,
-       "ptsAst": 13.8
-      }
-     },
-     {
-      "providerAthleteId": "4277905",
-      "name": "Trae Young",
-      "position": "G",
-      "expectedMinutes": 16.3,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 12,
-       "reb": 2.4,
-       "ast": 4.9,
-       "threePm": 1.4
-      },
-      "comboMedians": {
-       "pra": 19.2,
-       "ptsReb": 14.4,
-       "ptsAst": 16.9
-      }
-     }
-    ],
-    "home": [
-     {
-      "providerAthleteId": "4278053",
-      "name": "Davion Mitchell",
-      "position": "G",
-      "expectedMinutes": 26.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 10.5,
-       "reb": 2.3,
-       "ast": 4.7,
-       "threePm": 1.4
-      },
-      "comboMedians": {
-       "pra": 17.7,
-       "ptsReb": 12.9,
-       "ptsAst": 15.3
-      }
-     },
-     {
-      "providerAthleteId": "4066261",
-      "name": "Bam Adebayo",
-      "position": "C",
-      "expectedMinutes": 26.1,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 13.8,
-       "reb": 8.4,
-       "ast": 3.4,
-       "threePm": 1.2
-      },
-      "comboMedians": {
-       "pra": 26.2,
-       "ptsReb": 22.6,
-       "ptsAst": 17.4
-      }
-     },
-     {
-      "providerAthleteId": "3059319",
-      "name": "Andrew Wiggins",
-      "position": "F",
-      "expectedMinutes": 24.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 11.4,
-       "reb": 3,
-       "ast": 1.8,
+       "pts": 19.6,
+       "reb": 3.4,
+       "ast": 4.6,
        "threePm": 2
       },
       "comboMedians": {
-       "pra": 16.4,
-       "ptsReb": 14.5,
-       "ptsAst": 13.3
+       "pra": 27.8,
+       "ptsReb": 23.1,
+       "ptsAst": 24.3
       }
      },
      {
-      "providerAthleteId": "4601025",
-      "name": "Pelle Larsson",
-      "position": "G",
-      "expectedMinutes": 24.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 11,
-       "reb": 3.3,
-       "ast": 2.9,
-       "threePm": 0.5
-      },
-      "comboMedians": {
-       "pra": 17.3,
-       "ptsReb": 14.3,
-       "ptsAst": 14
-      }
-     },
-     {
-      "providerAthleteId": "3032977",
-      "name": "Giannis Antetokounmpo",
-      "position": "F",
-      "expectedMinutes": 23.5,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 21.7,
-       "reb": 7.7,
-       "ast": 4.2,
-       "threePm": 0.3
-      },
-      "comboMedians": {
-       "pra": 34.1,
-       "ptsReb": 29.6,
-       "ptsAst": 26.2
-      }
-     },
-     {
-      "providerAthleteId": "3064482",
-      "name": "Bobby Portis",
-      "position": "F",
-      "expectedMinutes": 19.7,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 10.8,
-       "reb": 5,
-       "ast": 1.2,
-       "threePm": 1.5
-      },
-      "comboMedians": {
-       "pra": 17.3,
-       "ptsReb": 15.9,
-       "ptsAst": 12.1
-      }
-     },
-     {
-      "providerAthleteId": "2528210",
-      "name": "Tim Hardaway Jr.",
-      "position": "G",
-      "expectedMinutes": 19,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 8.2,
-       "reb": 2.2,
-       "ast": 0.9,
-       "threePm": 1.3
-      },
-      "comboMedians": {
-       "pra": 11.6,
-       "ptsReb": 10.6,
-       "ptsAst": 9.2
-      }
-     },
-     {
-      "providerAthleteId": "4278076",
-      "name": "Nick Richards",
-      "position": "C",
-      "expectedMinutes": 18.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 7.3,
-       "reb": 5.9,
-       "ast": 0.3,
-       "threePm": 0.2
-      },
-      "comboMedians": {
-       "pra": 13.7,
-       "ptsReb": 13.4,
-       "ptsAst": 7.6
-      }
-     },
-     {
-      "providerAthleteId": "6475",
-      "name": "Klay Thompson",
-      "position": "G",
-      "expectedMinutes": 14.8,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 7.8,
-       "reb": 0.9,
-       "ast": 1.3,
-       "threePm": 1.8
-      },
-      "comboMedians": {
-       "pra": 10.1,
-       "ptsReb": 8.8,
-       "ptsAst": 9.2
-      }
-     },
-     {
-      "providerAthleteId": "4997528",
-      "name": "Nikola Jovic",
-      "position": "F",
-      "expectedMinutes": 14.1,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 5.2,
-       "reb": 2.3,
-       "ast": 1.5,
-       "threePm": 0.7
-      },
-      "comboMedians": {
-       "pra": 9.7,
-       "ptsReb": 7.8,
-       "ptsAst": 7
-      }
-     },
-     {
-      "providerAthleteId": "4431786",
-      "name": "Keshad Johnson",
-      "position": "F",
-      "expectedMinutes": 10.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 2,
-       "reb": 0.6,
-       "ast": 0.3,
-       "threePm": 0
-      },
-      "comboMedians": {
-       "pra": 5.8,
-       "ptsReb": 5.2,
-       "ptsAst": 2.7
-      }
-     }
-    ],
-    "unavailable": {
-     "away": [
-      {
-       "providerAthleteId": "4432187",
-       "name": "Reece Beekman",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "INSUFFICIENT_HISTORY"
-      },
-      {
-       "providerAthleteId": "4432819",
-       "name": "Tre Mann",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4432907",
-       "name": "Justin Champagnie",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "4606840",
-       "name": "Jamir Watkins",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "4997537",
-       "name": "Tristan Vukcevic",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "5105841",
-       "name": "Felix Okpara",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      },
-      {
-       "providerAthleteId": "5142718",
-       "name": "AJ Dybantsa",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      }
-     ],
-     "home": [
-      {
-       "providerAthleteId": "3899664",
-       "name": "Simone Fontecchio",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4066993",
-       "name": "Dru Smith",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4431772",
-       "name": "Myron Gardner",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4700818",
-       "name": "Vladislav Goldin",
-       "position": "C",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4837356",
-       "name": "Tre Donaldson",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      },
-      {
-       "providerAthleteId": "5107157",
-       "name": "Ryan Conwell",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "providerEventId": "401910087",
-   "etDate": "2026-12-03",
-   "tipUtc": "2026-12-04T01:00Z",
-   "away": {
-    "abbr": "CLE",
-    "name": "Cleveland Cavaliers"
-   },
-   "home": {
-    "abbr": "CHI",
-    "name": "Chicago Bulls"
-   },
-   "frozenAt": "2026-12-03T11:19:11Z",
-   "receipt": {
-    "schema": "nba-forecast-receipt@1",
-    "family": "v0.1",
-    "modelVersion": "nba-preseason-experimental-v0.1",
-    "payloadSha256": "00f1ca209995337cae3dac1e7944ef29b91858c6c85344cbece61f62d729657d"
-   },
-   "engine": {
-    "simulation": "nba-preseason-experimental-v0",
-    "simulations": 10000
-   },
-   "elo": {
-    "favoured": "CLE",
-    "state": "FAVOURED",
-    "rule": "nba-winner-side@1",
-    "source": "Elo team rating — the published winner side (founder N2) and its Elo-derived game-winner estimate",
-    "winProbability": {
-     "home": 0.358,
-     "away": 0.642,
-     "provenance": {
-      "source": "nba-winner-side@1 Elo",
-      "rule": "nba-winner-side@1",
-      "field": "forecast.elo.pHome / forecast.elo.pAway",
-      "frozenAt": "2026-12-03T11:19:11Z",
-      "receiptPayloadSha256": "00f1ca209995337cae3dac1e7944ef29b91858c6c85344cbece61f62d729657d"
-     }
-    }
-   },
-   "teamScores": {
-    "state": "WITHHELD",
-    "reason": "Not shown: this model's team score is a sum of player simulations that ignores the opponent, can contradict the Elo side, and has not met its historical checks."
-   },
-   "players": {
-    "source": "v0.1 roster-gated player simulation (nba-preseason-experimental-v0.1) — medians of 10000 simulated games",
-    "comboSource": "PRA, P+R and P+A: sum over the same simulated draws (v0 engine; components independent within a player)",
-    "positionSource": {
-     "file": "nba/rosters/2026-12-03.json",
-     "sha256": "b405860c6133eb8ba179a032dedbd149ef98e2492ac4b64943554628a4c5fa3c"
-    },
-    "away": [
-     {
-      "providerAthleteId": "3908809",
-      "name": "Donovan Mitchell",
-      "position": "G",
-      "expectedMinutes": 48,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 34.8,
-       "reb": 6.1,
-       "ast": 4,
-       "threePm": 3.4
-      },
-      "comboMedians": {
-       "pra": 45.2,
-       "ptsReb": 41.1,
-       "ptsAst": 39
-      }
-     },
-     {
-      "providerAthleteId": "3992",
-      "name": "James Harden",
-      "position": "G",
-      "expectedMinutes": 48,
-      "injuryStatus": "Day-To-Day",
-      "medians": {
-       "pts": 21.6,
-       "reb": 5.7,
-       "ast": 5.9,
-       "threePm": 2.3
-      },
-      "comboMedians": {
-       "pra": 33.5,
-       "ptsReb": 27.4,
-       "ptsAst": 27.6
-      }
-     },
-     {
-      "providerAthleteId": "4066328",
-      "name": "Jarrett Allen",
-      "position": "C",
-      "expectedMinutes": 40.6,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 18.8,
-       "reb": 8.7,
-       "ast": 1.5,
-       "threePm": 0
-      },
-      "comboMedians": {
-       "pra": 29.3,
-       "ptsReb": 27.6,
-       "ptsAst": 20.4
-      }
-     },
-     {
-      "providerAthleteId": "4576087",
-      "name": "Peyton Watson",
-      "position": "G",
-      "expectedMinutes": 38.4,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 17.3,
-       "reb": 5.7,
-       "ast": 2.4,
-       "threePm": 1.8
-      },
-      "comboMedians": {
-       "pra": 26.1,
-       "ptsReb": 23.4,
-       "ptsAst": 19.9
-      }
-     },
-     {
-      "providerAthleteId": "4066757",
-      "name": "Sam Merrill",
-      "position": "G",
-      "expectedMinutes": 27.3,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 10.9,
-       "reb": 1.1,
-       "ast": 1.4,
-       "threePm": 2.5
-      },
-      "comboMedians": {
-       "pra": 13.5,
-       "ptsReb": 12.1,
-       "ptsAst": 12.3
-      }
-     },
-     {
-      "providerAthleteId": "4683747",
-      "name": "Jaylon Tyson",
-      "position": "G",
-      "expectedMinutes": 12.7,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 2.1,
-       "reb": 2.2,
-       "ast": 0.6,
-       "threePm": 0.1
-      },
-      "comboMedians": {
-       "pra": 5.9,
-       "ptsReb": 5,
-       "ptsAst": 3
-      }
-     },
-     {
-      "providerAthleteId": "5177362",
-      "name": "Riley Minix",
-      "position": "F",
-      "expectedMinutes": 10.8,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 3.6,
-       "reb": 0.2,
-       "ast": 0.4,
-       "threePm": 0.1
-      },
-      "comboMedians": {
-       "pra": 6.1,
-       "ptsReb": 4.9,
-       "ptsAst": 4.7
-      }
-     }
-    ],
-    "home": [
-     {
-      "providerAthleteId": "4871145",
-      "name": "Josh Giddey",
-      "position": "G",
-      "expectedMinutes": 27.9,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 8.2,
-       "reb": 6.9,
-       "ast": 7.8,
-       "threePm": 0.7
-      },
-      "comboMedians": {
-       "pra": 22.9,
-       "ptsReb": 15.1,
-       "ptsAst": 16
-      }
-     },
-     {
-      "providerAthleteId": "4711294",
-      "name": "Matas Buzelis",
-      "position": "F",
-      "expectedMinutes": 26.3,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 14,
-       "reb": 6.9,
-       "ast": 2,
-       "threePm": 1.3
-      },
-      "comboMedians": {
-       "pra": 23.2,
-       "ptsReb": 21.1,
-       "ptsAst": 16.2
-      }
-     },
-     {
-      "providerAthleteId": "5044385",
-      "name": "Leonard Miller",
-      "position": "F",
-      "expectedMinutes": 25.3,
-      "injuryStatus": "Day-To-Day",
-      "medians": {
-       "pts": 13.1,
-       "reb": 6.2,
-       "ast": 1.3,
-       "threePm": 1.3
-      },
-      "comboMedians": {
-       "pra": 20.8,
-       "ptsReb": 19.3,
-       "ptsAst": 14.6
-      }
-     },
-     {
-      "providerAthleteId": "4432822",
-      "name": "Isaac Okoro",
-      "position": "F",
-      "expectedMinutes": 23.8,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 9.1,
-       "reb": 2.5,
-       "ast": 1.4,
-       "threePm": 1
-      },
-      "comboMedians": {
-       "pra": 13.3,
-       "ptsReb": 11.8,
-       "ptsAst": 10.7
-      }
-     },
-     {
-      "providerAthleteId": "4395626",
-      "name": "Tre Jones",
-      "position": "G",
-      "expectedMinutes": 23.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 17.3,
-       "reb": 3.5,
-       "ast": 4.4,
-       "threePm": 0.8
-      },
-      "comboMedians": {
-       "pra": 25.3,
-       "ptsReb": 20.9,
-       "ptsAst": 21.7
-      }
-     },
-     {
-      "providerAthleteId": "4431687",
-      "name": "Patrick Williams",
-      "position": "F",
-      "expectedMinutes": 22.3,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 6.4,
-       "reb": 3.2,
-       "ast": 1.9,
-       "threePm": 1
-      },
-      "comboMedians": {
-       "pra": 11.9,
-       "ptsReb": 9.9,
-       "ptsAst": 8.4
-      }
-     },
-     {
-      "providerAthleteId": "4278067",
-      "name": "Nic Claxton",
-      "position": "C",
-      "expectedMinutes": 19.8,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 9.4,
-       "reb": 4.7,
-       "ast": 2.3,
-       "threePm": 0
-      },
-      "comboMedians": {
-       "pra": 16.4,
-       "ptsReb": 14.2,
-       "ptsAst": 11.7
-      }
-     },
-     {
-      "providerAthleteId": "4683750",
-      "name": "Jordan Hawkins",
-      "position": "G",
-      "expectedMinutes": 19.1,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 9.4,
-       "reb": 2.3,
-       "ast": 1.5,
-       "threePm": 1.6
-      },
-      "comboMedians": {
-       "pra": 13.5,
-       "ptsReb": 11.9,
-       "ptsAst": 11
-      }
-     },
-     {
-      "providerAthleteId": "4397189",
-      "name": "Jalen Smith",
-      "position": "F",
-      "expectedMinutes": 18.1,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 8.4,
-       "reb": 5.4,
-       "ast": 1,
-       "threePm": 1.2
-      },
-      "comboMedians": {
-       "pra": 15.2,
-       "ptsReb": 14.1,
-       "ptsAst": 9.6
-      }
-     },
-     {
-      "providerAthleteId": "4066650",
-      "name": "Zach Collins",
-      "position": "F",
-      "expectedMinutes": 16.1,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 8.3,
-       "reb": 4.8,
-       "ast": 1.3,
-       "threePm": 0.8
-      },
-      "comboMedians": {
-       "pra": 14.4,
-       "ptsReb": 13.1,
-       "ptsAst": 9.6
-      }
-     }
-    ],
-    "unavailable": {
-     "away": [
-      {
-       "providerAthleteId": "2995706",
-       "name": "Mario Hezonja",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "INSUFFICIENT_HISTORY"
-      },
-      {
-       "providerAthleteId": "3934723",
-       "name": "Thomas Bryant",
-       "position": "C",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4432158",
-       "name": "Evan Mobley",
-       "position": "C",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "4701233",
-       "name": "Craig Porter Jr.",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4702099",
-       "name": "Zack Austin",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "INSUFFICIENT_HISTORY"
-      },
-      {
-       "providerAthleteId": "4702134",
-       "name": "Norchad Omier",
-       "position": "C",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "4997530",
-       "name": "Khalifa Diop",
-       "position": "C",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      },
-      {
-       "providerAthleteId": "5023693",
-       "name": "Tyrese Proctor",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "5041951",
-       "name": "Meleek Thomas",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      },
-      {
-       "providerAthleteId": "5106261",
-       "name": "Ernest Udeh Jr.",
-       "position": "C",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      },
-      {
-       "providerAthleteId": "5106268",
-       "name": "Nae'Qwan Tomlin",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      }
-     ],
-     "home": [
-      {
-       "providerAthleteId": "2595516",
-       "name": "Norman Powell",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "2990984",
-       "name": "Buddy Hield",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4593049",
-       "name": "Orlando Robinson",
-       "position": "C",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4848625",
-       "name": "Dailyn Swain",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      },
-      {
-       "providerAthleteId": "4898010",
-       "name": "Jaylin Sellers",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      },
-      {
-       "providerAthleteId": "5095151",
-       "name": "Caleb Wilson",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "5105555",
-       "name": "Tobe Awaka",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
-      },
-      {
-       "providerAthleteId": "5242496",
-       "name": "Noa Essengue",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "providerEventId": "401910089",
-   "etDate": "2026-12-03",
-   "tipUtc": "2026-12-04T03:00Z",
-   "away": {
-    "abbr": "UTAH",
-    "name": "Utah Jazz"
-   },
-   "home": {
-    "abbr": "POR",
-    "name": "Portland Trail Blazers"
-   },
-   "frozenAt": "2026-12-03T11:19:11Z",
-   "receipt": {
-    "schema": "nba-forecast-receipt@1",
-    "family": "v0.1",
-    "modelVersion": "nba-preseason-experimental-v0.1",
-    "payloadSha256": "83cb7cd1af3b56c5237a1098755b80631219205272f9897b31d9c2fbce50ec29"
-   },
-   "engine": {
-    "simulation": "nba-preseason-experimental-v0",
-    "simulations": 10000
-   },
-   "elo": {
-    "favoured": "POR",
-    "state": "FAVOURED",
-    "rule": "nba-winner-side@1",
-    "source": "Elo team rating — the published winner side (founder N2) and its Elo-derived game-winner estimate",
-    "winProbability": {
-     "home": 0.8088,
-     "away": 0.1912,
-     "provenance": {
-      "source": "nba-winner-side@1 Elo",
-      "rule": "nba-winner-side@1",
-      "field": "forecast.elo.pHome / forecast.elo.pAway",
-      "frozenAt": "2026-12-03T11:19:11Z",
-      "receiptPayloadSha256": "83cb7cd1af3b56c5237a1098755b80631219205272f9897b31d9c2fbce50ec29"
-     }
-    }
-   },
-   "teamScores": {
-    "state": "WITHHELD",
-    "reason": "Not shown: this model's team score is a sum of player simulations that ignores the opponent, can contradict the Elo side, and has not met its historical checks."
-   },
-   "players": {
-    "source": "v0.1 roster-gated player simulation (nba-preseason-experimental-v0.1) — medians of 10000 simulated games",
-    "comboSource": "PRA, P+R and P+A: sum over the same simulated draws (v0 engine; components independent within a player)",
-    "positionSource": {
-     "file": "nba/rosters/2026-12-03.json",
-     "sha256": "b405860c6133eb8ba179a032dedbd149ef98e2492ac4b64943554628a4c5fa3c"
-    },
-    "away": [
-     {
-      "providerAthleteId": "4433627",
-      "name": "Keyonte George",
-      "position": "G",
-      "expectedMinutes": 31.1,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 21.9,
-       "reb": 3.3,
-       "ast": 5.7,
-       "threePm": 2.3
-      },
-      "comboMedians": {
-       "pra": 31,
-       "ptsReb": 25.3,
-       "ptsAst": 27.6
-      }
-     },
-     {
-      "providerAthleteId": "4873138",
-      "name": "Ace Bailey",
-      "position": "G",
-      "expectedMinutes": 29.5,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 15.4,
-       "reb": 4.5,
-       "ast": 2,
-       "threePm": 1.6
-      },
-      "comboMedians": {
-       "pra": 21.8,
-       "ptsReb": 19.8,
-       "ptsAst": 17.3
-      }
-     },
-     {
-      "providerAthleteId": "5105839",
-      "name": "Brice Sensabaugh",
-      "position": "F",
-      "expectedMinutes": 27.3,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 19.3,
-       "reb": 3.1,
-       "ast": 3.5,
-       "threePm": 2.9
-      },
-      "comboMedians": {
-       "pra": 26.3,
-       "ptsReb": 22.6,
-       "ptsAst": 23
-      }
-     },
-     {
-      "providerAthleteId": "4684793",
-      "name": "Kyle Filipowski",
-      "position": "F",
-      "expectedMinutes": 26.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 18.4,
-       "reb": 8.7,
-       "ast": 3.8,
-       "threePm": 1.4
-      },
-      "comboMedians": {
-       "pra": 31.2,
-       "ptsReb": 27.2,
-       "ptsAst": 22.3
-      }
-     },
-     {
-      "providerAthleteId": "3102530",
-      "name": "Jusuf Nurkic",
-      "position": "C",
-      "expectedMinutes": 24.9,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 9.8,
-       "reb": 9.4,
-       "ast": 4.3,
-       "threePm": 0.5
-      },
-      "comboMedians": {
-       "pra": 23.9,
-       "ptsReb": 19.4,
-       "ptsAst": 14.3
-      }
-     },
-     {
-      "providerAthleteId": "4683766",
-      "name": "Isaiah Collier",
-      "position": "G",
-      "expectedMinutes": 24.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 10.4,
-       "reb": 2.2,
-       "ast": 6.5,
-       "threePm": 0.4
-      },
-      "comboMedians": {
-       "pra": 19.6,
-       "ptsReb": 12.8,
-       "ptsAst": 17.1
-      }
-     },
-     {
-      "providerAthleteId": "4277919",
-      "name": "Mo Bamba",
-      "position": "C",
-      "expectedMinutes": 17.9,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 9.5,
-       "reb": 3.2,
-       "ast": 2.4,
-       "threePm": 0.9
-      },
-      "comboMedians": {
-       "pra": 15.3,
-       "ptsReb": 12.8,
-       "ptsAst": 12
-      }
-     },
-     {
-      "providerAthleteId": "4065663",
-      "name": "Josh Okogie",
-      "position": "G",
-      "expectedMinutes": 17.5,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 3.7,
-       "reb": 2.7,
-       "ast": 1.1,
-       "threePm": 0.6
-      },
-      "comboMedians": {
-       "pra": 7.9,
-       "ptsReb": 6.7,
-       "ptsAst": 4.9
-      }
-     },
-     {
-      "providerAthleteId": "4432174",
-      "name": "Cam Thomas",
-      "position": "G",
-      "expectedMinutes": 15.6,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 9.3,
-       "reb": 1.3,
-       "ast": 1.6,
-       "threePm": 0.7
-      },
-      "comboMedians": {
-       "pra": 12.6,
-       "ptsReb": 10.8,
-       "ptsAst": 11.2
-      }
-     },
-     {
-      "providerAthleteId": "4397077",
-      "name": "Jaxson Hayes",
-      "position": "C",
-      "expectedMinutes": 15.3,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 4.9,
-       "reb": 2.8,
-       "ast": 0.6,
-       "threePm": 0
-      },
-      "comboMedians": {
-       "pra": 8.6,
-       "ptsReb": 7.8,
-       "ptsAst": 5.6
-      }
-     }
-    ],
-    "home": [
-     {
-      "providerAthleteId": "3995",
-      "name": "Jrue Holiday",
-      "position": "G",
-      "expectedMinutes": 33.8,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 15.4,
-       "reb": 5.2,
-       "ast": 5.9,
-       "threePm": 2.2
-      },
-      "comboMedians": {
-       "pra": 26.6,
-       "ptsReb": 20.6,
-       "ptsAst": 21.3
-      }
-     },
-     {
-      "providerAthleteId": "4683021",
-      "name": "Deni Avdija",
-      "position": "F",
-      "expectedMinutes": 33.1,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 24.5,
-       "reb": 5.3,
-       "ast": 5.7,
-       "threePm": 1.6
-      },
-      "comboMedians": {
-       "pra": 35.7,
-       "ptsReb": 29.8,
-       "ptsAst": 30.4
-      }
-     },
-     {
-      "providerAthleteId": "4431736",
-      "name": "Toumani Camara",
+      "providerAthleteId": "1966",
+      "name": "LeBron James",
       "position": "F",
       "expectedMinutes": 31.6,
       "injuryStatus": null,
       "medians": {
-       "pts": 10.3,
-       "reb": 4.2,
-       "ast": 1.6,
-       "threePm": 2.3
+       "pts": 19,
+       "reb": 5.6,
+       "ast": 6,
+       "threePm": 1.4
       },
       "comboMedians": {
-       "pra": 16.2,
-       "ptsReb": 14.5,
-       "ptsAst": 11.9
+       "pra": 30.6,
+       "ptsReb": 24.6,
+       "ptsAst": 25.1
       }
      },
      {
-      "providerAthleteId": "4683678",
-      "name": "Scoot Henderson",
+      "providerAthleteId": "5124612",
+      "name": "VJ Edgecombe",
       "position": "G",
-      "expectedMinutes": 27.1,
+      "expectedMinutes": 30.8,
       "injuryStatus": null,
       "medians": {
-       "pts": 12.8,
-       "reb": 1.7,
-       "ast": 1.7,
-       "threePm": 2.1
-      },
-      "comboMedians": {
-       "pra": 16.5,
-       "ptsReb": 14.7,
-       "ptsAst": 14.7
-      }
-     },
-     {
-      "providerAthleteId": "4279888",
-      "name": "Ja Morant",
-      "position": "G",
-      "expectedMinutes": 26.2,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 17.2,
-       "reb": 2.8,
-       "ast": 7.2,
-       "threePm": 0.9
-      },
-      "comboMedians": {
-       "pra": 27.5,
-       "ptsReb": 20.2,
-       "ptsAst": 24.6
-      }
-     },
-     {
-      "providerAthleteId": "5105565",
-      "name": "Donovan Clingan",
-      "position": "C",
-      "expectedMinutes": 22.7,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 8.6,
-       "reb": 8.7,
-       "ast": 2,
-       "threePm": 1.3
-      },
-      "comboMedians": {
-       "pra": 19.5,
-       "ptsReb": 17.4,
-       "ptsAst": 10.8
-      }
-     },
-     {
-      "providerAthleteId": "4066399",
-      "name": "Micah Potter",
-      "position": "C",
-      "expectedMinutes": 19.8,
-      "injuryStatus": null,
-      "medians": {
-       "pts": 11.2,
-       "reb": 6.1,
-       "ast": 1.2,
+       "pts": 11.4,
+       "reb": 5.2,
+       "ast": 2.8,
        "threePm": 1.7
       },
       "comboMedians": {
-       "pra": 18.9,
-       "ptsReb": 17.5,
-       "ptsAst": 12.6
+       "pra": 19.4,
+       "ptsReb": 16.6,
+       "ptsAst": 14.2
       }
      },
      {
-      "providerAthleteId": "4066211",
-      "name": "Robert Williams III",
-      "position": "C",
-      "expectedMinutes": 18.6,
-      "injuryStatus": "Day-To-Day",
-      "medians": {
-       "pts": 7,
-       "reb": 6.9,
-       "ast": 1.7,
-       "threePm": 0.4
-      },
-      "comboMedians": {
-       "pra": 15.7,
-       "ptsReb": 14,
-       "ptsAst": 8.8
-      }
-     },
-     {
-      "providerAthleteId": "4592435",
-      "name": "Branden Carlson",
-      "position": "C",
-      "expectedMinutes": 10.8,
+      "providerAthleteId": "5099752",
+      "name": "Rayan Rupert",
+      "position": "G",
+      "expectedMinutes": 29.1,
       "injuryStatus": null,
       "medians": {
-       "pts": 4.1,
-       "reb": 2,
-       "ast": 0.3,
-       "threePm": 0.4
+       "pts": 14,
+       "reb": 6.8,
+       "ast": 3.5,
+       "threePm": 1.1
       },
       "comboMedians": {
-       "pra": 7.7,
-       "ptsReb": 6.8,
-       "ptsAst": 4.9
+       "pra": 24.5,
+       "ptsReb": 20.8,
+       "ptsAst": 17.6
+      }
+     },
+     {
+      "providerAthleteId": "3059318",
+      "name": "Joel Embiid",
+      "position": "C",
+      "expectedMinutes": 27.6,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 19.6,
+       "reb": 5.9,
+       "ast": 4.4,
+       "threePm": 0.6
+      },
+      "comboMedians": {
+       "pra": 30,
+       "ptsReb": 25.6,
+       "ptsAst": 24
+      }
+     },
+     {
+      "providerAthleteId": "4351851",
+      "name": "Anfernee Simons",
+      "position": "G",
+      "expectedMinutes": 23.4,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 12,
+       "reb": 2.2,
+       "ast": 2.3,
+       "threePm": 2.1
+      },
+      "comboMedians": {
+       "pra": 16.9,
+       "ptsReb": 14.3,
+       "ptsAst": 14.6
+      }
+     },
+     {
+      "providerAthleteId": "2581018",
+      "name": "Kentavious Caldwell-Pope",
+      "position": "G",
+      "expectedMinutes": 17.6,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 6.7,
+       "reb": 2,
+       "ast": 2.2,
+       "threePm": 0.9
+      },
+      "comboMedians": {
+       "pra": 11,
+       "ptsReb": 8.7,
+       "ptsAst": 8.9
+      }
+     },
+     {
+      "providerAthleteId": "4433144",
+      "name": "Caleb Love",
+      "position": "G",
+      "expectedMinutes": 17.1,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 7.3,
+       "reb": 1.6,
+       "ast": 1.7,
+       "threePm": 1.3
+      },
+      "comboMedians": {
+       "pra": 11.3,
+       "ptsReb": 9.2,
+       "ptsAst": 9.4
+      }
+     }
+    ],
+    "home": [
+     {
+      "providerAthleteId": "4278039",
+      "name": "Nickeil Alexander-Walker",
+      "position": "G",
+      "expectedMinutes": 35.9,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 17.6,
+       "reb": 2.3,
+       "ast": 2.4,
+       "threePm": 3.5
+      },
+      "comboMedians": {
+       "pra": 22.5,
+       "ptsReb": 20,
+       "ptsAst": 20.1
+      }
+     },
+     {
+      "providerAthleteId": "4701230",
+      "name": "Jalen Johnson",
+      "position": "F",
+      "expectedMinutes": 35,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 18.4,
+       "reb": 8.4,
+       "ast": 4.8,
+       "threePm": 1.5
+      },
+      "comboMedians": {
+       "pra": 31.7,
+       "ptsReb": 26.9,
+       "ptsAst": 23.3
+      }
+     },
+     {
+      "providerAthleteId": "4431680",
+      "name": "Onyeka Okongwu",
+      "position": "F",
+      "expectedMinutes": 32.8,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 11.7,
+       "reb": 6.4,
+       "ast": 1.7,
+       "threePm": 1.4
+      },
+      "comboMedians": {
+       "pra": 20,
+       "ptsReb": 18.1,
+       "ptsAst": 13.6
+      }
+     },
+     {
+      "providerAthleteId": "4869342",
+      "name": "Dyson Daniels",
+      "position": "G",
+      "expectedMinutes": 29.6,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 8.4,
+       "reb": 7,
+       "ast": 5.4,
+       "threePm": 0.7
+      },
+      "comboMedians": {
+       "pra": 20.9,
+       "ptsReb": 15.4,
+       "ptsAst": 13.9
+      }
+     },
+     {
+      "providerAthleteId": "4431714",
+      "name": "Jalen Wilson",
+      "position": "F",
+      "expectedMinutes": 23.7,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 10.2,
+       "reb": 4,
+       "ast": 2.5,
+       "threePm": 0.8
+      },
+      "comboMedians": {
+       "pra": 17.3,
+       "ptsReb": 14.6,
+       "ptsAst": 13
+      }
+     },
+     {
+      "providerAthleteId": "4397020",
+      "name": "Luguentz Dort",
+      "position": "G",
+      "expectedMinutes": 20.9,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 4.7,
+       "reb": 2.6,
+       "ast": 1,
+       "threePm": 1
+      },
+      "comboMedians": {
+       "pra": 8.6,
+       "ptsReb": 7.4,
+       "ptsAst": 6
+      }
+     },
+     {
+      "providerAthleteId": "3146557",
+      "name": "Jock Landale",
+      "position": "C",
+      "expectedMinutes": 19.5,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 8.6,
+       "reb": 3.9,
+       "ast": 1.6,
+       "threePm": 1
+      },
+      "comboMedians": {
+       "pra": 14.4,
+       "ptsReb": 12.6,
+       "ptsAst": 10.4
+      }
+     },
+     {
+      "providerAthleteId": "2578185",
+      "name": "Dorian Finney-Smith",
+      "position": "F",
+      "expectedMinutes": 14,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 2.9,
+       "reb": 1.7,
+       "ast": 0.4,
+       "threePm": 0.5
+      },
+      "comboMedians": {
+       "pra": 5.5,
+       "ptsReb": 5,
+       "ptsAst": 3.3
+      }
+     },
+     {
+      "providerAthleteId": "4280151",
+      "name": "Corey Kispert",
+      "position": "F",
+      "expectedMinutes": 12.4,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 4,
+       "reb": 1.1,
+       "ast": 0.9,
+       "threePm": 0.7
+      },
+      "comboMedians": {
+       "pra": 6.4,
+       "ptsReb": 5.3,
+       "ptsAst": 5
+      }
+     },
+     {
+      "providerAthleteId": "4431941",
+      "name": "RayJ Dennis",
+      "position": "G",
+      "expectedMinutes": 11.7,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 2.3,
+       "reb": 0.7,
+       "ast": 0.4,
+       "threePm": 0.5
+      },
+      "comboMedians": {
+       "pra": 5.9,
+       "ptsReb": 3.4,
+       "ptsAst": 4.7
       }
      }
     ],
     "unavailable": {
      "away": [
       {
-       "providerAthleteId": "3133602",
-       "name": "Svi Mykhailiuk",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "4066336",
-       "name": "Lauri Markkanen",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "4277961",
-       "name": "Jaren Jackson Jr.",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "4432811",
-       "name": "Josh Green",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "RULED_OUT",
-       "status": "Out"
-      },
-      {
-       "providerAthleteId": "4433618",
-       "name": "Harrison Ingram",
-       "position": "F",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4683736",
-       "name": "Kobe Bufkin",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4684682",
-       "name": "Jonas Aidoo",
+       "providerAthleteId": "3904625",
+       "name": "Tacko Fall",
        "position": "C",
        "state": "PROJECTION_UNAVAILABLE",
-       "reason": "ROOKIE"
+       "reason": "INSUFFICIENT_HISTORY"
       },
       {
-       "providerAthleteId": "5041955",
-       "name": "Darryn Peterson",
+       "providerAthleteId": "3912848",
+       "name": "Dean Wade",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "RULED_OUT",
+       "status": "Out"
+      },
+      {
+       "providerAthleteId": "3917376",
+       "name": "Jaylen Brown",
+       "position": "G",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "RULED_OUT",
+       "status": "Out"
+      },
+      {
+       "providerAthleteId": "4432446",
+       "name": "Jabari Walker",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      },
+      {
+       "providerAthleteId": "4711297",
+       "name": "Justin Edwards",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      },
+      {
+       "providerAthleteId": "4870562",
+       "name": "Dominick Barlow",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      },
+      {
+       "providerAthleteId": "4871141",
+       "name": "Ariel Hukporti",
+       "position": "C",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "RULED_OUT",
+       "status": "Out"
+      },
+      {
+       "providerAthleteId": "4873090",
+       "name": "Labaron Philon Jr.",
        "position": "G",
        "state": "PROJECTION_UNAVAILABLE",
        "reason": "ROOKIE"
+      },
+      {
+       "providerAthleteId": "5105637",
+       "name": "Adem Bona",
+       "position": "C",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
       }
      ],
      "home": [
       {
-       "providerAthleteId": "4578893",
-       "name": "Vit Krejci",
+       "providerAthleteId": "2490149",
+       "name": "CJ McCollum",
        "position": "G",
        "state": "PROJECTION_UNAVAILABLE",
        "reason": "RULED_OUT",
        "status": "Out"
       },
       {
-       "providerAthleteId": "4593043",
-       "name": "John Tonje",
+       "providerAthleteId": "4397183",
+       "name": "Aaron Wiggins",
+       "position": "G",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      },
+      {
+       "providerAthleteId": "4684443",
+       "name": "Rafael Castro",
        "position": "F",
        "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
+       "reason": "ROOKIE"
       },
       {
-       "providerAthleteId": "4703889",
-       "name": "Jayson Kent",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "4706557",
-       "name": "Chris Youngblood",
-       "position": "G",
+       "providerAthleteId": "4712863",
+       "name": "Mouhamed Gueye",
+       "position": "F",
        "state": "PROJECTION_UNAVAILABLE",
        "reason": "RULED_OUT",
        "status": "Out"
       },
       {
-       "providerAthleteId": "4914336",
-       "name": "Shaedon Sharpe",
-       "position": "G",
+       "providerAthleteId": "4873201",
+       "name": "Asa Newell",
+       "position": "F",
        "state": "PROJECTION_UNAVAILABLE",
        "reason": "RULED_OUT",
        "status": "Out"
       },
       {
-       "providerAthleteId": "5081727",
-       "name": "Sidy Cissoko",
-       "position": "G",
-       "state": "PROJECTION_UNAVAILABLE",
-       "reason": "BELOW_PUBLISH_CUT"
-      },
-      {
-       "providerAthleteId": "5217746",
-       "name": "Yang Hansen",
+       "providerAthleteId": "5105571",
+       "name": "Henri Veesaar",
        "position": "C",
        "state": "PROJECTION_UNAVAILABLE",
        "reason": "RULED_OUT",
        "status": "Out"
       },
       {
-       "providerAthleteId": "6606",
-       "name": "Damian Lillard",
+       "providerAthleteId": "5106262",
+       "name": "Zuby Ejiofor",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "ROOKIE"
+      },
+      {
+       "providerAthleteId": "5149077",
+       "name": "Kingston Flemings",
        "position": "G",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "ROOKIE"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "providerEventId": "401909451",
+   "etDate": "2026-12-04",
+   "tipUtc": "2026-12-05T02:30Z",
+   "away": {
+    "abbr": "SA",
+    "name": "San Antonio Spurs"
+   },
+   "home": {
+    "abbr": "DAL",
+    "name": "Dallas Mavericks"
+   },
+   "frozenAt": "2026-12-04T10:34:29Z",
+   "receipt": {
+    "schema": "nba-forecast-receipt@1",
+    "family": "v0.1",
+    "modelVersion": "nba-preseason-experimental-v0.1",
+    "payloadSha256": "1ee3447f1b92ef4f260c16cf5d924ebbe8b5aac0fcecaee78297eb92e3814ee8"
+   },
+   "engine": {
+    "simulation": "nba-preseason-experimental-v0",
+    "simulations": 10000
+   },
+   "elo": {
+    "favoured": "SA",
+    "state": "FAVOURED",
+    "rule": "nba-winner-side@1",
+    "source": "Elo team rating — the published winner side (founder N2) and its Elo-derived game-winner estimate",
+    "winProbability": {
+     "home": 0.2573,
+     "away": 0.7427,
+     "provenance": {
+      "source": "nba-winner-side@1 Elo",
+      "rule": "nba-winner-side@1",
+      "field": "forecast.elo.pHome / forecast.elo.pAway",
+      "frozenAt": "2026-12-04T10:34:29Z",
+      "receiptPayloadSha256": "1ee3447f1b92ef4f260c16cf5d924ebbe8b5aac0fcecaee78297eb92e3814ee8"
+     }
+    }
+   },
+   "teamScores": {
+    "state": "WITHHELD",
+    "reason": "Not shown: this model's team score is a sum of player simulations that ignores the opponent, can contradict the Elo side, and has not met its historical checks."
+   },
+   "players": {
+    "source": "v0.1 roster-gated player simulation (nba-preseason-experimental-v0.1) — medians of 10000 simulated games",
+    "comboSource": "PRA, P+R and P+A: sum over the same simulated draws (v0 engine; components independent within a player)",
+    "positionSource": {
+     "file": "nba/rosters/2026-12-04.json",
+     "sha256": "6237eb5dd44b94e9d8510c99137fc8c8d3745daf7314a7390f347cac63ccdd24"
+    },
+    "away": [
+     {
+      "providerAthleteId": "5104157",
+      "name": "Victor Wembanyama",
+      "position": "F",
+      "expectedMinutes": 36.7,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 24.7,
+       "reb": 8.8,
+       "ast": 2.5,
+       "threePm": 2
+      },
+      "comboMedians": {
+       "pra": 36,
+       "ptsReb": 33.4,
+       "ptsAst": 27.2
+      }
+     },
+     {
+      "providerAthleteId": "4395630",
+      "name": "Devin Vassell",
+      "position": "G",
+      "expectedMinutes": 34.5,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 12.2,
+       "reb": 5.5,
+       "ast": 2.7,
+       "threePm": 2.5
+      },
+      "comboMedians": {
+       "pra": 20.5,
+       "ptsReb": 17.8,
+       "ptsAst": 14.9
+      }
+     },
+     {
+      "providerAthleteId": "4066259",
+      "name": "De'Aaron Fox",
+      "position": "G",
+      "expectedMinutes": 33.1,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 11.5,
+       "reb": 3.9,
+       "ast": 5.9,
+       "threePm": 1.2
+      },
+      "comboMedians": {
+       "pra": 21.6,
+       "ptsReb": 15.6,
+       "ptsAst": 17.5
+      }
+     },
+     {
+      "providerAthleteId": "4845367",
+      "name": "Stephon Castle",
+      "position": "G",
+      "expectedMinutes": 31.5,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 15.1,
+       "reb": 4.9,
+       "ast": 5.3,
+       "threePm": 1.1
+      },
+      "comboMedians": {
+       "pra": 25.4,
+       "ptsReb": 20.1,
+       "ptsAst": 20.5
+      }
+     },
+     {
+      "providerAthleteId": "4592479",
+      "name": "Julian Champagnie",
+      "position": "F",
+      "expectedMinutes": 30.6,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 11.5,
+       "reb": 5.4,
+       "ast": 1.6,
+       "threePm": 2.8
+      },
+      "comboMedians": {
+       "pra": 18.4,
+       "ptsReb": 16.8,
+       "ptsAst": 13.1
+      }
+     },
+     {
+      "providerAthleteId": "5037871",
+      "name": "Dylan Harper",
+      "position": "G",
+      "expectedMinutes": 26,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 12.9,
+       "reb": 5.6,
+       "ast": 2.7,
+       "threePm": 1.2
+      },
+      "comboMedians": {
+       "pra": 21.4,
+       "ptsReb": 18.6,
+       "ptsAst": 15.7
+      }
+     },
+     {
+      "providerAthleteId": "4395723",
+      "name": "Keldon Johnson",
+      "position": "F",
+      "expectedMinutes": 15.5,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 6.4,
+       "reb": 2.8,
+       "ast": 0.6,
+       "threePm": 0.7
+      },
+      "comboMedians": {
+       "pra": 9.9,
+       "ptsReb": 9.2,
+       "ptsAst": 7
+      }
+     }
+    ],
+    "home": [
+     {
+      "providerAthleteId": "5041939",
+      "name": "Cooper Flagg",
+      "position": "F",
+      "expectedMinutes": 28.7,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 21.6,
+       "reb": 6,
+       "ast": 3.3,
+       "threePm": 1.1
+      },
+      "comboMedians": {
+       "pra": 31.2,
+       "ptsReb": 27.7,
+       "ptsAst": 25.1
+      }
+     },
+     {
+      "providerAthleteId": "4278078",
+      "name": "P.J. Washington",
+      "position": "F",
+      "expectedMinutes": 26.5,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 11.6,
+       "reb": 7.8,
+       "ast": 0.3,
+       "threePm": 1.5
+      },
+      "comboMedians": {
+       "pra": 19.7,
+       "ptsReb": 19.3,
+       "ptsAst": 12
+      }
+     },
+     {
+      "providerAthleteId": "4593125",
+      "name": "Santi Aldama",
+      "position": "F",
+      "expectedMinutes": 25.2,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 12.3,
+       "reb": 5.9,
+       "ast": 2.6,
+       "threePm": 1.4
+      },
+      "comboMedians": {
+       "pra": 21,
+       "ptsReb": 18.4,
+       "ptsAst": 15
+      }
+     },
+     {
+      "providerAthleteId": "4278594",
+      "name": "Naji Marshall",
+      "position": "F",
+      "expectedMinutes": 25.1,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 12.1,
+       "reb": 3.4,
+       "ast": 2.6,
+       "threePm": 0.3
+      },
+      "comboMedians": {
+       "pra": 18.2,
+       "ptsReb": 15.5,
+       "ptsAst": 14.8
+      }
+     },
+     {
+      "providerAthleteId": "4432582",
+      "name": "Max Christie",
+      "position": "G",
+      "expectedMinutes": 24.5,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 8.7,
+       "reb": 2.3,
+       "ast": 1.4,
+       "threePm": 1.8
+      },
+      "comboMedians": {
+       "pra": 12.3,
+       "ptsReb": 10.9,
+       "ptsAst": 10
+      }
+     },
+     {
+      "providerAthleteId": "4701208",
+      "name": "Moussa Cisse",
+      "position": "C",
+      "expectedMinutes": 23.5,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 9.6,
+       "reb": 11.1,
+       "ast": 0.2,
+       "threePm": 0
+      },
+      "comboMedians": {
+       "pra": 21.2,
+       "ptsReb": 20.9,
+       "ptsAst": 9.9
+      }
+     },
+     {
+      "providerAthleteId": "4896372",
+      "name": "Walter Clayton Jr.",
+      "position": "G",
+      "expectedMinutes": 23,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 10.2,
+       "reb": 1.9,
+       "ast": 4.7,
+       "threePm": 1.5
+      },
+      "comboMedians": {
+       "pra": 16.8,
+       "ptsReb": 12.1,
+       "ptsAst": 15
+      }
+     },
+     {
+      "providerAthleteId": "4278049",
+      "name": "Daniel Gafford",
+      "position": "F",
+      "expectedMinutes": 16.9,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 9,
+       "reb": 4.7,
+       "ast": 0.6,
+       "threePm": 0
+      },
+      "comboMedians": {
+       "pra": 14.5,
+       "ptsReb": 13.8,
+       "ptsAst": 9.7
+      }
+     },
+     {
+      "providerAthleteId": "3138160",
+      "name": "Caleb Martin",
+      "position": "F",
+      "expectedMinutes": 13.4,
+      "injuryStatus": "Day-To-Day",
+      "medians": {
+       "pts": 2.9,
+       "reb": 1.9,
+       "ast": 1,
+       "threePm": 0.2
+      },
+      "comboMedians": {
+       "pra": 6.4,
+       "ptsReb": 5,
+       "ptsAst": 4.3
+      }
+     },
+     {
+      "providerAthleteId": "5105806",
+      "name": "Jett Howard",
+      "position": "G",
+      "expectedMinutes": 11.2,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 4,
+       "reb": 1.1,
+       "ast": 0.5,
+       "threePm": 0.7
+      },
+      "comboMedians": {
+       "pra": 6.4,
+       "ptsReb": 5.5,
+       "ptsAst": 4.9
+      }
+     },
+     {
+      "providerAthleteId": "4432107",
+      "name": "Marcus Sasser",
+      "position": "G",
+      "expectedMinutes": 11,
+      "injuryStatus": "Day-To-Day",
+      "medians": {
+       "pts": 2,
+       "reb": 0.7,
+       "ast": 0,
+       "threePm": 0.5
+      },
+      "comboMedians": {
+       "pra": 5.7,
+       "ptsReb": 3.1,
+       "ptsAst": 4.8
+      }
+     },
+     {
+      "providerAthleteId": "5211175",
+      "name": "Zaccharie Risacher",
+      "position": "F",
+      "expectedMinutes": 10.8,
+      "injuryStatus": null,
+      "medians": {
+       "pts": 3.5,
+       "reb": 2,
+       "ast": 0.4,
+       "threePm": 0.1
+      },
+      "comboMedians": {
+       "pra": 7.8,
+       "ptsReb": 7.1,
+       "ptsAst": 4.1
+      }
+     }
+    ],
+    "unavailable": {
+     "away": [
+      {
+       "providerAthleteId": "3064560",
+       "name": "Luke Kornet",
+       "position": "C",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      },
+      {
+       "providerAthleteId": "3134916",
+       "name": "Jordan McLaughlin",
+       "position": "G",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      },
+      {
+       "providerAthleteId": "4713010",
+       "name": "David Jones Garcia",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      },
+      {
+       "providerAthleteId": "5061568",
+       "name": "Carter Bryant",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      },
+      {
+       "providerAthleteId": "5101845",
+       "name": "Jayden Quaintance",
+       "position": "F",
        "state": "PROJECTION_UNAVAILABLE",
        "reason": "RULED_OUT",
        "status": "Out"
+      },
+      {
+       "providerAthleteId": "5105337",
+       "name": "Maliq Brown",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "ROOKIE"
+      },
+      {
+       "providerAthleteId": "5105809",
+       "name": "Tarris Reed Jr.",
+       "position": "C",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "ROOKIE"
+      },
+      {
+       "providerAthleteId": "5107968",
+       "name": "Ja'Kobi Gillespie",
+       "position": "G",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "ROOKIE"
+      },
+      {
+       "providerAthleteId": "6440",
+       "name": "Tobias Harris",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "RULED_OUT",
+       "status": "Out"
+      },
+      {
+       "providerAthleteId": "6578",
+       "name": "Harrison Barnes",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "BELOW_PUBLISH_CUT"
+      }
+     ],
+     "home": [
+      {
+       "providerAthleteId": "4683688",
+       "name": "Dereck Lively II",
+       "position": "C",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "RULED_OUT",
+       "status": "Out"
+      },
+      {
+       "providerAthleteId": "4873153",
+       "name": "Morez Johnson Jr.",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "ROOKIE"
+      },
+      {
+       "providerAthleteId": "5106040",
+       "name": "Tobi Lawal",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "RULED_OUT",
+       "status": "Out"
+      },
+      {
+       "providerAthleteId": "5148538",
+       "name": "Tarik Biberovic",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "RULED_OUT",
+       "status": "Out"
+      },
+      {
+       "providerAthleteId": "5279129",
+       "name": "Sergio de Larrea",
+       "position": "F",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "RULED_OUT",
+       "status": "Out"
+      },
+      {
+       "providerAthleteId": "6442",
+       "name": "Kyrie Irving",
+       "position": "G",
+       "state": "PROJECTION_UNAVAILABLE",
+       "reason": "INSUFFICIENT_HISTORY"
       }
      ]
     }
