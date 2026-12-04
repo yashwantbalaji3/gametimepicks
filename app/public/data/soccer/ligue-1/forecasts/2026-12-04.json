@@ -1,0 +1,1042 @@
+{
+ "schemaVersion": 1,
+ "artifact": "soccer-league-forecasts",
+ "dataClass": "PUBLIC",
+ "public": true,
+ "league": "ligue-1",
+ "competition": "Ligue 1",
+ "country": "France",
+ "generatedAt": "2026-12-04T18:01:32Z",
+ "model": {
+  "id": "epl-model-v1-split-poisson",
+  "label": "Ligue 1 split-Poisson model (v1)",
+  "fitThrough": "2026-12-04T18:01:32Z",
+  "matchesFitted": 1342,
+  "description": "a split-Poisson model (v1), fit only on Ligue 1's own results"
+ },
+ "validation": {
+  "verdict": "ACCEPTED_FOR_MODEL_ONLY_FORECASTS",
+  "holdout": {
+   "season": "2025-26",
+   "matches": 306,
+   "logLoss": 1.0127,
+   "empiricalLogLoss": 1.0652,
+   "drawEceAllScored": 0.0271
+  },
+  "limitations": {
+   "closingMarketBetterBy": 0.0372,
+   "eloBetterBy": 0.0108,
+   "note": "Over the 2025-26 holdout the sportsbook closing line was more accurate than this model, and so was a plain Elo rating. These are model-only forecasts for research and entertainment — not betting advice."
+  }
+ },
+ "sources": {
+  "fixtures": "ESPN public scoreboard",
+  "history": "openfootball football.json (results, public domain)"
+ },
+ "counts": {
+  "forecast": 15,
+  "refused": 0
+ },
+ "rows": [
+  {
+   "eventId": "soccer:ligue-1:401876378",
+   "providerEventId": "401876378",
+   "kickoffUtc": "2026-12-04T19:45:00.000Z",
+   "homeEspnId": "179",
+   "awayEspnId": "160",
+   "matchup": "Toulouse v Paris Saint-Germain",
+   "homeClub": "Toulouse",
+   "awayClub": "Paris Saint-Germain",
+   "historyNames": {
+    "home": "Toulouse",
+    "away": "Paris SG"
+   },
+   "slug": "toulouse-v-paris-saint-germain-2026-12-04",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.095251,
+    "draw": 0.155399,
+    "away": 0.74935
+   },
+   "expectedGoals": 3.277,
+   "lambdas": {
+    "home": 0.7776,
+    "away": 2.5
+   },
+   "over25": 0.636018,
+   "btts": {
+    "yes": 0.496104,
+    "no": 0.503896
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.25065,
+    "drawOrAway": 0.904749,
+    "homeOrAway": 0.844601
+   },
+   "topScorelines": [
+    {
+     "score": "0-2",
+     "p": 0.117884
+    },
+    {
+     "score": "0-3",
+     "p": 0.098235
+    },
+    {
+     "score": "0-1",
+     "p": 0.094308
+    },
+    {
+     "score": "1-2",
+     "p": 0.091661
+    },
+    {
+     "score": "1-3",
+     "p": 0.076384
+    }
+   ],
+   "topScorelinesMass": 0.734298,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876384",
+   "providerEventId": "401876384",
+   "kickoffUtc": "2026-12-05T16:15:00.000Z",
+   "homeEspnId": "166",
+   "awayEspnId": "172",
+   "matchup": "Lille v AJ Auxerre",
+   "homeClub": "Lille",
+   "awayClub": "AJ Auxerre",
+   "historyNames": {
+    "home": "Lille",
+    "away": "Auxerre"
+   },
+   "slug": "lille-v-aj-auxerre-2026-12-05",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.687387,
+    "draw": 0.181385,
+    "away": 0.131229
+   },
+   "expectedGoals": 3.1689,
+   "lambdas": {
+    "home": 2.281,
+    "away": 0.8881
+   },
+   "over25": 0.61361,
+   "btts": {
+    "yes": 0.528431,
+    "no": 0.471569
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.868771,
+    "drawOrAway": 0.312613,
+    "homeOrAway": 0.818615
+   },
+   "topScorelines": [
+    {
+     "score": "2-0",
+     "p": 0.10937
+    },
+    {
+     "score": "2-1",
+     "p": 0.097134
+    },
+    {
+     "score": "1-0",
+     "p": 0.095895
+    },
+    {
+     "score": "1-1",
+     "p": 0.085167
+    },
+    {
+     "score": "3-0",
+     "p": 0.083159
+    }
+   ],
+   "topScorelinesMass": 0.719293,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876382",
+   "providerEventId": "401876382",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "homeEspnId": "174",
+   "awayEspnId": "7868",
+   "matchup": "AS Monaco v Angers",
+   "homeClub": "AS Monaco",
+   "awayClub": "Angers",
+   "historyNames": {
+    "home": "Monaco",
+    "away": "Angers"
+   },
+   "slug": "as-monaco-v-angers-2026-12-05",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.718813,
+    "draw": 0.178083,
+    "away": 0.103104
+   },
+   "expectedGoals": 2.8958,
+   "lambdas": {
+    "home": 2.2012,
+    "away": 0.6947
+   },
+   "over25": 0.553086,
+   "btts": {
+    "yes": 0.445364,
+    "no": 0.554636
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.896896,
+    "drawOrAway": 0.281187,
+    "homeOrAway": 0.821917
+   },
+   "topScorelines": [
+    {
+     "score": "2-0",
+     "p": 0.133849
+    },
+    {
+     "score": "1-0",
+     "p": 0.121614
+    },
+    {
+     "score": "3-0",
+     "p": 0.09821
+    },
+    {
+     "score": "2-1",
+     "p": 0.092988
+    },
+    {
+     "score": "1-1",
+     "p": 0.084488
+    }
+   ],
+   "topScorelinesMass": 0.784598,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876385",
+   "providerEventId": "401876385",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "homeEspnId": "175",
+   "awayEspnId": "3236",
+   "matchup": "Lens v Le Havre AC",
+   "homeClub": "Lens",
+   "awayClub": "Le Havre AC",
+   "historyNames": {
+    "home": "Lens",
+    "away": "Le Havre"
+   },
+   "slug": "lens-v-le-havre-ac-2026-12-05",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.631564,
+    "draw": 0.218096,
+    "away": 0.15034
+   },
+   "expectedGoals": 2.65,
+   "lambdas": {
+    "home": 1.8691,
+    "away": 0.781
+   },
+   "over25": 0.494065,
+   "btts": {
+    "yes": 0.458421,
+    "no": 0.541579
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.84966,
+    "drawOrAway": 0.368436,
+    "homeOrAway": 0.781904
+   },
+   "topScorelines": [
+    {
+     "score": "1-0",
+     "p": 0.132046
+    },
+    {
+     "score": "2-0",
+     "p": 0.123404
+    },
+    {
+     "score": "1-1",
+     "p": 0.103123
+    },
+    {
+     "score": "2-1",
+     "p": 0.096374
+    },
+    {
+     "score": "3-0",
+     "p": 0.076885
+    }
+   ],
+   "topScorelinesMass": 0.795595,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876381",
+   "providerEventId": "401876381",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "homeEspnId": "6851",
+   "awayEspnId": "2697",
+   "matchup": "Paris FC v Le Mans",
+   "homeClub": "Paris FC",
+   "awayClub": "Le Mans",
+   "historyNames": {
+    "home": "Paris FC",
+    "away": "Le Mans"
+   },
+   "slug": "paris-fc-v-le-mans-2026-12-05",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.501632,
+    "draw": 0.206841,
+    "away": 0.291527
+   },
+   "expectedGoals": 3.7745,
+   "lambdas": {
+    "home": 2.155,
+    "away": 1.6197
+   },
+   "over25": 0.726986,
+   "btts": {
+    "yes": 0.709077,
+    "no": 0.290923
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.708473,
+    "drawOrAway": 0.498368,
+    "homeOrAway": 0.793159
+   },
+   "topScorelines": [
+    {
+     "score": "2-1",
+     "p": 0.086294
+    },
+    {
+     "score": "1-1",
+     "p": 0.080086
+    },
+    {
+     "score": "2-2",
+     "p": 0.069883
+    },
+    {
+     "score": "1-2",
+     "p": 0.064856
+    },
+    {
+     "score": "3-1",
+     "p": 0.061989
+    }
+   ],
+   "topScorelinesMass": 0.592037,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": {
+    "home": false,
+    "away": true,
+    "note": "Small-sample input: Le Mans's away rates come from 2 matches. The model treats these tiny splits as fully informative, so this forecast is unusually sensitive to them."
+   }
+  },
+  {
+   "eventId": "soccer:ligue-1:401876379",
+   "providerEventId": "401876379",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "homeEspnId": "180",
+   "awayEspnId": "273",
+   "matchup": "Strasbourg v Lorient",
+   "homeClub": "Strasbourg",
+   "awayClub": "Lorient",
+   "historyNames": {
+    "home": "Strasbourg",
+    "away": "Lorient"
+   },
+   "slug": "strasbourg-v-lorient-2026-12-05",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.535288,
+    "draw": 0.235071,
+    "away": 0.229641
+   },
+   "expectedGoals": 2.8243,
+   "lambdas": {
+    "home": 1.757,
+    "away": 1.0674
+   },
+   "over25": 0.536333,
+   "btts": {
+    "yes": 0.542873,
+    "no": 0.457127
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.770359,
+    "drawOrAway": 0.464712,
+    "homeOrAway": 0.764929
+   },
+   "topScorelines": [
+    {
+     "score": "1-1",
+     "p": 0.111296
+    },
+    {
+     "score": "1-0",
+     "p": 0.104271
+    },
+    {
+     "score": "2-1",
+     "p": 0.097773
+    },
+    {
+     "score": "2-0",
+     "p": 0.091602
+    },
+    {
+     "score": "0-1",
+     "p": 0.063345
+    }
+   ],
+   "topScorelinesMass": 0.750122,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876377",
+   "providerEventId": "401876377",
+   "kickoffUtc": "2026-12-06T14:00:00.000Z",
+   "homeEspnId": "170",
+   "awayEspnId": "167",
+   "matchup": "Troyes v Lyon",
+   "homeClub": "Troyes",
+   "awayClub": "Lyon",
+   "historyNames": {
+    "home": "Troyes",
+    "away": "Lyon"
+   },
+   "slug": "troyes-v-lyon-2026-12-06",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.16887,
+    "draw": 0.212636,
+    "away": 0.618495
+   },
+   "expectedGoals": 2.8809,
+   "lambdas": {
+    "home": 0.9161,
+    "away": 1.9649
+   },
+   "over25": 0.549615,
+   "btts": {
+    "yes": 0.515821,
+    "no": 0.484179
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.381505,
+    "drawOrAway": 0.83113,
+    "homeOrAway": 0.787364
+   },
+   "topScorelines": [
+    {
+     "score": "0-1",
+     "p": 0.110193
+    },
+    {
+     "score": "0-2",
+     "p": 0.108259
+    },
+    {
+     "score": "1-1",
+     "p": 0.100945
+    },
+    {
+     "score": "1-2",
+     "p": 0.099173
+    },
+    {
+     "score": "0-3",
+     "p": 0.070906
+    }
+   ],
+   "topScorelinesMass": 0.753548,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876380",
+   "providerEventId": "401876380",
+   "kickoffUtc": "2026-12-06T16:15:00.000Z",
+   "homeEspnId": "169",
+   "awayEspnId": "6997",
+   "matchup": "Stade Rennais v Brest",
+   "homeClub": "Stade Rennais",
+   "awayClub": "Brest",
+   "historyNames": {
+    "home": "Rennes",
+    "away": "Brest"
+   },
+   "slug": "stade-rennais-v-brest-2026-12-06",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.621244,
+    "draw": 0.204522,
+    "away": 0.174233
+   },
+   "expectedGoals": 3.0847,
+   "lambdas": {
+    "home": 2.0801,
+    "away": 1.0047
+   },
+   "over25": 0.595531,
+   "btts": {
+    "yes": 0.554668,
+    "no": 0.445332
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.825767,
+    "drawOrAway": 0.378756,
+    "homeOrAway": 0.795478
+   },
+   "topScorelines": [
+    {
+     "score": "2-1",
+     "p": 0.099419
+    },
+    {
+     "score": "2-0",
+     "p": 0.098952
+    },
+    {
+     "score": "1-1",
+     "p": 0.095592
+    },
+    {
+     "score": "1-0",
+     "p": 0.095143
+    },
+    {
+     "score": "3-1",
+     "p": 0.068933
+    }
+   ],
+   "topScorelinesMass": 0.716309,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876383",
+   "providerEventId": "401876383",
+   "kickoffUtc": "2026-12-06T19:45:00.000Z",
+   "homeEspnId": "176",
+   "awayEspnId": "2502",
+   "matchup": "Marseille v Nice",
+   "homeClub": "Marseille",
+   "awayClub": "Nice",
+   "historyNames": {
+    "home": "Marseille",
+    "away": "Nice"
+   },
+   "slug": "marseille-v-nice-2026-12-06",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.563657,
+    "draw": 0.220529,
+    "away": 0.215814
+   },
+   "expectedGoals": 3.0359,
+   "lambdas": {
+    "home": 1.9258,
+    "away": 1.1101
+   },
+   "over25": 0.584805,
+   "btts": {
+    "yes": 0.572744,
+    "no": 0.427256
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.784186,
+    "drawOrAway": 0.436343,
+    "homeOrAway": 0.779471
+   },
+   "topScorelines": [
+    {
+     "score": "1-1",
+     "p": 0.102682
+    },
+    {
+     "score": "2-1",
+     "p": 0.098874
+    },
+    {
+     "score": "1-0",
+     "p": 0.0925
+    },
+    {
+     "score": "2-0",
+     "p": 0.089069
+    },
+    {
+     "score": "3-1",
+     "p": 0.063472
+    }
+   ],
+   "topScorelinesMass": 0.716997,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876375",
+   "providerEventId": "401876375",
+   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "homeEspnId": "172",
+   "awayEspnId": "179",
+   "matchup": "AJ Auxerre v Toulouse",
+   "homeClub": "AJ Auxerre",
+   "awayClub": "Toulouse",
+   "historyNames": {
+    "home": "Auxerre",
+    "away": "Toulouse"
+   },
+   "slug": "aj-auxerre-v-toulouse-2026-12-11",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.310602,
+    "draw": 0.286081,
+    "away": 0.403317
+   },
+   "expectedGoals": 2.2464,
+   "lambdas": {
+    "home": 1.0301,
+    "away": 1.2163
+   },
+   "over25": 0.389701,
+   "btts": {
+    "yes": 0.452487,
+    "no": 0.547513
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.596683,
+    "drawOrAway": 0.689398,
+    "homeOrAway": 0.713919
+   },
+   "topScorelines": [
+    {
+     "score": "1-1",
+     "p": 0.132533
+    },
+    {
+     "score": "0-1",
+     "p": 0.128654
+    },
+    {
+     "score": "1-0",
+     "p": 0.108968
+    },
+    {
+     "score": "0-0",
+     "p": 0.105779
+    },
+    {
+     "score": "1-2",
+     "p": 0.080597
+    }
+   ],
+   "topScorelinesMass": 0.833349,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876370",
+   "providerEventId": "401876370",
+   "kickoffUtc": "2026-12-12T16:15:00.000Z",
+   "homeEspnId": "160",
+   "awayEspnId": "6851",
+   "matchup": "Paris Saint-Germain v Paris FC",
+   "homeClub": "Paris Saint-Germain",
+   "awayClub": "Paris FC",
+   "historyNames": {
+    "home": "Paris SG",
+    "away": "Paris FC"
+   },
+   "slug": "paris-saint-germain-v-paris-fc-2026-12-12",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.635016,
+    "draw": 0.200957,
+    "away": 0.164027
+   },
+   "expectedGoals": 3.0742,
+   "lambdas": {
+    "home": 2.1058,
+    "away": 0.9685
+   },
+   "over25": 0.593246,
+   "btts": {
+    "yes": 0.544825,
+    "no": 0.455175
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.835973,
+    "drawOrAway": 0.364984,
+    "homeOrAway": 0.799043
+   },
+   "topScorelines": [
+    {
+     "score": "2-0",
+     "p": 0.102483
+    },
+    {
+     "score": "2-1",
+     "p": 0.099256
+    },
+    {
+     "score": "1-0",
+     "p": 0.097334
+    },
+    {
+     "score": "1-1",
+     "p": 0.094269
+    },
+    {
+     "score": "3-0",
+     "p": 0.071937
+    }
+   ],
+   "topScorelinesMass": 0.719655,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876376",
+   "providerEventId": "401876376",
+   "kickoffUtc": "2026-12-12T19:45:00.000Z",
+   "homeEspnId": "7868",
+   "awayEspnId": "180",
+   "matchup": "Angers v Strasbourg",
+   "homeClub": "Angers",
+   "awayClub": "Strasbourg",
+   "historyNames": {
+    "home": "Angers",
+    "away": "Strasbourg"
+   },
+   "slug": "angers-v-strasbourg-2026-12-12",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.244961,
+    "draw": 0.235301,
+    "away": 0.519738
+   },
+   "expectedGoals": 2.8856,
+   "lambdas": {
+    "home": 1.131,
+    "away": 1.7546
+   },
+   "over25": 0.550694,
+   "btts": {
+    "yes": 0.560133,
+    "no": 0.439867
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.480262,
+    "drawOrAway": 0.755039,
+    "homeOrAway": 0.764699
+   },
+   "topScorelines": [
+    {
+     "score": "1-1",
+     "p": 0.110775
+    },
+    {
+     "score": "0-1",
+     "p": 0.097945
+    },
+    {
+     "score": "1-2",
+     "p": 0.097183
+    },
+    {
+     "score": "0-2",
+     "p": 0.085926
+    },
+    {
+     "score": "1-0",
+     "p": 0.063135
+    }
+   ],
+   "topScorelinesMass": 0.73548,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876374",
+   "providerEventId": "401876374",
+   "kickoffUtc": "2026-12-12T19:45:00.000Z",
+   "homeEspnId": "6997",
+   "awayEspnId": "170",
+   "matchup": "Brest v Troyes",
+   "homeClub": "Brest",
+   "awayClub": "Troyes",
+   "historyNames": {
+    "home": "Brest",
+    "away": "Troyes"
+   },
+   "slug": "brest-v-troyes-2026-12-12",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.667023,
+    "draw": 0.173541,
+    "away": 0.159437
+   },
+   "expectedGoals": 3.7251,
+   "lambdas": {
+    "home": 2.5396,
+    "away": 1.1861
+   },
+   "over25": 0.718873,
+   "btts": {
+    "yes": 0.639788,
+    "no": 0.360212
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.840563,
+    "drawOrAway": 0.332977,
+    "homeOrAway": 0.826459
+   },
+   "topScorelines": [
+    {
+     "score": "2-1",
+     "p": 0.092172
+    },
+    {
+     "score": "3-1",
+     "p": 0.078027
+    },
+    {
+     "score": "2-0",
+     "p": 0.07771
+    },
+    {
+     "score": "1-1",
+     "p": 0.072588
+    },
+    {
+     "score": "3-0",
+     "p": 0.065784
+    }
+   ],
+   "topScorelinesMass": 0.641005,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  },
+  {
+   "eventId": "soccer:ligue-1:401876373",
+   "providerEventId": "401876373",
+   "kickoffUtc": "2026-12-12T19:45:00.000Z",
+   "homeEspnId": "3236",
+   "awayEspnId": "2697",
+   "matchup": "Le Havre AC v Le Mans",
+   "homeClub": "Le Havre AC",
+   "awayClub": "Le Mans",
+   "historyNames": {
+    "home": "Le Havre",
+    "away": "Le Mans"
+   },
+   "slug": "le-havre-ac-v-le-mans-2026-12-12",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.289231,
+    "draw": 0.235224,
+    "away": 0.475545
+   },
+   "expectedGoals": 3.0414,
+   "lambdas": {
+    "home": 1.3061,
+    "away": 1.7353
+   },
+   "over25": 0.586026,
+   "btts": {
+    "yes": 0.600548,
+    "no": 0.399452
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.524455,
+    "drawOrAway": 0.710769,
+    "homeOrAway": 0.764776
+   },
+   "topScorelines": [
+    {
+     "score": "1-1",
+     "p": 0.108264
+    },
+    {
+     "score": "1-2",
+     "p": 0.093937
+    },
+    {
+     "score": "0-1",
+     "p": 0.082892
+    },
+    {
+     "score": "0-2",
+     "p": 0.071923
+    },
+    {
+     "score": "2-1",
+     "p": 0.070701
+    }
+   ],
+   "topScorelinesMass": 0.695157,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": {
+    "home": false,
+    "away": true,
+    "note": "Small-sample input: Le Mans's away rates come from 2 matches. The model treats these tiny splits as fully informative, so this forecast is unusually sensitive to them."
+   }
+  },
+  {
+   "eventId": "soccer:ligue-1:401876371",
+   "providerEventId": "401876371",
+   "kickoffUtc": "2026-12-12T19:45:00.000Z",
+   "homeEspnId": "2502",
+   "awayEspnId": "175",
+   "matchup": "Nice v Lens",
+   "homeClub": "Nice",
+   "awayClub": "Lens",
+   "historyNames": {
+    "home": "Nice",
+    "away": "Lens"
+   },
+   "slug": "nice-v-lens-2026-12-12",
+   "modelOnly": true,
+   "modelId": "epl-model-v1-split-poisson",
+   "forecastAt": "2026-12-04T18:01:32Z",
+   "probs": {
+    "home": 0.336007,
+    "draw": 0.297889,
+    "away": 0.366104
+   },
+   "expectedGoals": 2.1176,
+   "lambdas": {
+    "home": 1.0294,
+    "away": 1.0882
+   },
+   "over25": 0.355118,
+   "btts": {
+    "yes": 0.426276,
+    "no": 0.573724
+   },
+   "doubleChance": {
+    "homeOrDraw": 0.633896,
+    "drawOrAway": 0.663993,
+    "homeOrAway": 0.702111
+   },
+   "topScorelines": [
+    {
+     "score": "1-1",
+     "p": 0.134782
+    },
+    {
+     "score": "0-1",
+     "p": 0.130935
+    },
+    {
+     "score": "1-0",
+     "p": 0.123855
+    },
+    {
+     "score": "0-0",
+     "p": 0.12032
+    },
+    {
+     "score": "1-2",
+     "p": 0.073336
+    }
+   ],
+   "topScorelinesMass": 0.851935,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "sparseInput": null
+  }
+ ],
+ "refused": [],
+ "carriedFromEarlierRun": 0
+}
