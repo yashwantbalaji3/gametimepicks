@@ -7138,6 +7138,6946 @@
      "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
     }
    }
+  },
+  {
+   "edition": 2,
+   "frozenAt": "2026-12-04T18:47:04Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2026-12-04.json",
+    "sha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+    "artifactGeneratedAt": "2026-12-04T17:20:36Z",
+    "artifactInputAsOf": "2026-12-04T17:20:36Z",
+    "runs": 2,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401909450",
+     "tipoffUtc": "2026-12-05T00:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Atlanta Hawks",
+      "abbr": "ATL",
+      "espnAbbr": "ATL",
+      "providerTeamId": "1"
+     },
+     "away": {
+      "name": "Philadelphia 76ers",
+      "abbr": "PHI",
+      "espnAbbr": "PHI",
+      "providerTeamId": "20"
+     },
+     "forecastGeneratedAt": "2026-12-04T17:20:36Z",
+     "forecastInputAsOf": "2026-12-04T17:20:36Z",
+     "gamePayloadSha256": "ff0948e0c24f41dc99e6c03f04388769f63b626e0bfe027da3e0f10233d1c47f",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401909451",
+     "tipoffUtc": "2026-12-05T02:30Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Dallas Mavericks",
+      "abbr": "DAL",
+      "espnAbbr": "DAL",
+      "providerTeamId": "6"
+     },
+     "away": {
+      "name": "San Antonio Spurs",
+      "abbr": "SAS",
+      "espnAbbr": "SA",
+      "providerTeamId": "24"
+     },
+     "forecastGeneratedAt": "2026-12-04T18:47:04Z",
+     "forecastInputAsOf": "2026-12-04T18:47:04Z",
+     "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-04|v1|e2|points|401909451|5104157",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Victor Wembanyama",
+        "providerAthleteId": "5104157"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 25,
+        "mean": 25.48
+       },
+       "range": {
+        "p10": 15,
+        "p25": 19,
+        "p75": 31,
+        "p90": 37
+       },
+       "playRate": 0.9736,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.99,
+       "minutesSd": 6.88,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.48,
+        "expectedMinutes": 29.99,
+        "p90": 37
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-04|v1|e2|points|401909451|5041939",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.18
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 25,
+        "p90": 31
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.77,
+       "minutesSd": 7.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.18,
+        "expectedMinutes": 31.77,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-04|v1|e2|points|401909451|6442",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kyrie Irving",
+        "providerAthleteId": "6442"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.62
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.48,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.62,
+        "expectedMinutes": 29.48,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-04|v1|e2|points|401909451|4845367",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Stephon Castle",
+        "providerAthleteId": "4845367"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.26
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.975,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.41,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.26,
+        "expectedMinutes": 30.41,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-04|v1|e2|points|401909451|4066259",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "De'Aaron Fox",
+        "providerAthleteId": "4066259"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.5
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 23
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.36,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.5,
+        "expectedMinutes": 28.36,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-04|v1|e2|points|401909451|5037871",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dylan Harper",
+        "providerAthleteId": "5037871"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.47
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 23
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.14,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.47,
+        "expectedMinutes": 27.14,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-04|v1|e2|points|401909451|4395630",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Devin Vassell",
+        "providerAthleteId": "4395630"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.32
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.96,
+       "minutesSd": 7.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.32,
+        "expectedMinutes": 29.96,
+        "p90": 20
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-04|v1|e2|points|401909451|4278078",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "P.J. Washington",
+        "providerAthleteId": "4278078"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.2
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.68,
+       "minutesSd": 8.05,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.2,
+        "expectedMinutes": 27.68,
+        "p90": 20
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-04|v1|e2|points|401909451|4278594",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Naji Marshall",
+        "providerAthleteId": "4278594"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.78
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 14,
+        "p90": 18
+       },
+       "playRate": 0.9537,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.2,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.78,
+        "expectedMinutes": 22.2,
+        "p90": 18
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-04|v1|e2|points|401909451|4592479",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Julian Champagnie",
+        "providerAthleteId": "4592479"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.64
+       },
+       "range": {
+        "p10": 4,
+        "p25": 6,
+        "p75": 14,
+        "p90": 18
+       },
+       "playRate": 0.9753,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.33,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.64,
+        "expectedMinutes": 26.86,
+        "p90": 18
+       }
+      }
+     ],
+     "eligibleCount": 12,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "INJURY_DESIGNATION": 2,
+       "LOW_PLAY_RATE": 9,
+       "AVAILABILITY_OUT": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 17,
+       "INJURY_DESIGNATION": 8,
+       "MINUTES_TOO_UNCERTAIN": 14,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3064560",
+        "name": "Luke Kornet",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3134916",
+        "name": "Jordan McLaughlin",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4713010",
+        "name": "David Jones Garcia",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5061568",
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5101845",
+        "name": "Jayden Quaintance",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105337",
+        "name": "Maliq Brown",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105809",
+        "name": "Tarris Reed Jr.",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5107968",
+        "name": "Ja'Kobi Gillespie",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5211175",
+        "name": "Zaccharie Risacher",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6440",
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6578",
+        "name": "Harrison Barnes",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|5104157",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Victor Wembanyama",
+        "providerAthleteId": "5104157"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.15
+       },
+       "range": {
+        "p10": 6,
+        "p25": 8,
+        "p75": 14,
+        "p90": 17
+       },
+       "playRate": 0.9736,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.99,
+       "minutesSd": 6.88,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.15,
+        "expectedMinutes": 29.99,
+        "p90": 17
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|5041939",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.04
+       },
+       "range": {
+        "p10": 2,
+        "p25": 4,
+        "p75": 8,
+        "p90": 10
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.77,
+       "minutesSd": 7.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.04,
+        "expectedMinutes": 31.77,
+        "p90": 10
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|4278078",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "P.J. Washington",
+        "providerAthleteId": "4278078"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 6,
+        "mean": 5.92
+       },
+       "range": {
+        "p10": 2,
+        "p25": 4,
+        "p75": 8,
+        "p90": 10
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.68,
+       "minutesSd": 8.05,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.92,
+        "expectedMinutes": 27.68,
+        "p90": 10
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|4278049",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniel Gafford",
+        "providerAthleteId": "4278049"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 5,
+        "mean": 5.34
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9745,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.01,
+       "minutesSd": 6.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.34,
+        "expectedMinutes": 20.01,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|4845367",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Stephon Castle",
+        "providerAthleteId": "4845367"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 5,
+        "mean": 5.34
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.975,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.41,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.34,
+        "expectedMinutes": 30.41,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|4592479",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Julian Champagnie",
+        "providerAthleteId": "4592479"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.97
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9753,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.33,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.97,
+        "expectedMinutes": 26.86,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|4395723",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keldon Johnson",
+        "providerAthleteId": "4395723"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.44
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9766,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.32,
+       "minutesSd": 5.53,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.44,
+        "expectedMinutes": 21.32,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|5037871",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dylan Harper",
+        "providerAthleteId": "5037871"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.22
+       },
+       "range": {
+        "p10": 1,
+        "p25": 3,
+        "p75": 6,
+        "p90": 7
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.14,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.22,
+        "expectedMinutes": 27.14,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|4395630",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Devin Vassell",
+        "providerAthleteId": "4395630"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 3.89
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.96,
+       "minutesSd": 7.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.89,
+        "expectedMinutes": 29.96,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-04|v1|e2|rebounds|401909451|6442",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kyrie Irving",
+        "providerAthleteId": "6442"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.69
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.48,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.69,
+        "expectedMinutes": 29.48,
+        "p90": 7
+       }
+      }
+     ],
+     "eligibleCount": 12,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "INJURY_DESIGNATION": 2,
+       "LOW_PLAY_RATE": 9,
+       "AVAILABILITY_OUT": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 17,
+       "INJURY_DESIGNATION": 8,
+       "MINUTES_TOO_UNCERTAIN": 14,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3064560",
+        "name": "Luke Kornet",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3134916",
+        "name": "Jordan McLaughlin",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4713010",
+        "name": "David Jones Garcia",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5061568",
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5101845",
+        "name": "Jayden Quaintance",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105337",
+        "name": "Maliq Brown",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105809",
+        "name": "Tarris Reed Jr.",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5107968",
+        "name": "Ja'Kobi Gillespie",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5211175",
+        "name": "Zaccharie Risacher",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6440",
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6578",
+        "name": "Harrison Barnes",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|4845367",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Stephon Castle",
+        "providerAthleteId": "4845367"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 7,
+        "mean": 6.82
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.975,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.41,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.82,
+        "expectedMinutes": 30.41,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|4066259",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "De'Aaron Fox",
+        "providerAthleteId": "4066259"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 5,
+        "mean": 5.17
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.36,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.17,
+        "expectedMinutes": 28.36,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|5041939",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.89
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.77,
+       "minutesSd": 7.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.89,
+        "expectedMinutes": 31.77,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|6442",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kyrie Irving",
+        "providerAthleteId": "6442"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.11
+       },
+       "range": {
+        "p10": 1,
+        "p25": 3,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.48,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.11,
+        "expectedMinutes": 29.48,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|5037871",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dylan Harper",
+        "providerAthleteId": "5037871"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.03
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.14,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.03,
+        "expectedMinutes": 27.14,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|5104157",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Victor Wembanyama",
+        "providerAthleteId": "5104157"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.05
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9736,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.99,
+       "minutesSd": 6.88,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.05,
+        "expectedMinutes": 29.99,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|4395630",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Devin Vassell",
+        "providerAthleteId": "4395630"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.67
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.96,
+       "minutesSd": 7.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.67,
+        "expectedMinutes": 29.96,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|4278594",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Naji Marshall",
+        "providerAthleteId": "4278594"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.61
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9537,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.2,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.61,
+        "expectedMinutes": 22.2,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|4592479",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Julian Champagnie",
+        "providerAthleteId": "4592479"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.63
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9753,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.33,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.63,
+        "expectedMinutes": 26.86,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-04|v1|e2|assists|401909451|4395723",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keldon Johnson",
+        "providerAthleteId": "4395723"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.58
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9766,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.32,
+       "minutesSd": 5.53,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.58,
+        "expectedMinutes": 21.32,
+        "p90": 3
+       }
+      }
+     ],
+     "eligibleCount": 12,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "INJURY_DESIGNATION": 2,
+       "LOW_PLAY_RATE": 9,
+       "AVAILABILITY_OUT": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 17,
+       "INJURY_DESIGNATION": 8,
+       "MINUTES_TOO_UNCERTAIN": 14,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3064560",
+        "name": "Luke Kornet",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3134916",
+        "name": "Jordan McLaughlin",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4713010",
+        "name": "David Jones Garcia",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5061568",
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5101845",
+        "name": "Jayden Quaintance",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105337",
+        "name": "Maliq Brown",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105809",
+        "name": "Tarris Reed Jr.",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5107968",
+        "name": "Ja'Kobi Gillespie",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5211175",
+        "name": "Zaccharie Risacher",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6440",
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6578",
+        "name": "Harrison Barnes",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|6442",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kyrie Irving",
+        "providerAthleteId": "6442"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.51
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 3,
+        "p90": 5
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.48,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.51,
+        "expectedMinutes": 29.48,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|4592479",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Julian Champagnie",
+        "providerAthleteId": "4592479"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.34
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9753,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.33,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.34,
+        "expectedMinutes": 26.86,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|4395630",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Devin Vassell",
+        "providerAthleteId": "4395630"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.08
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.96,
+       "minutesSd": 7.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.08,
+        "expectedMinutes": 29.96,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|5104157",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Victor Wembanyama",
+        "providerAthleteId": "5104157"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.04
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9736,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.99,
+       "minutesSd": 6.88,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.04,
+        "expectedMinutes": 29.99,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|4845367",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Stephon Castle",
+        "providerAthleteId": "4845367"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.75
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.975,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.41,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.75,
+        "expectedMinutes": 30.41,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|4278078",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "P.J. Washington",
+        "providerAthleteId": "4278078"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.58
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.68,
+       "minutesSd": 8.05,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.58,
+        "expectedMinutes": 27.68,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|4066259",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "De'Aaron Fox",
+        "providerAthleteId": "4066259"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.41
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.36,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.41,
+        "expectedMinutes": 28.36,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|5041939",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.26
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.77,
+       "minutesSd": 7.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.26,
+        "expectedMinutes": 31.77,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|5037871",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dylan Harper",
+        "providerAthleteId": "5037871"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.14
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.14,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.14,
+        "expectedMinutes": 27.14,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-04|v1|e2|threes|401909451|4395723",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keldon Johnson",
+        "providerAthleteId": "4395723"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 0.94
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "playRate": 0.9766,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.32,
+       "minutesSd": 5.53,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.94,
+        "expectedMinutes": 21.32,
+        "p90": 2
+       }
+      }
+     ],
+     "eligibleCount": 12,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "INJURY_DESIGNATION": 2,
+       "LOW_PLAY_RATE": 9,
+       "AVAILABILITY_OUT": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 17,
+       "INJURY_DESIGNATION": 8,
+       "MINUTES_TOO_UNCERTAIN": 14,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3064560",
+        "name": "Luke Kornet",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3134916",
+        "name": "Jordan McLaughlin",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4713010",
+        "name": "David Jones Garcia",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5061568",
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5101845",
+        "name": "Jayden Quaintance",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105337",
+        "name": "Maliq Brown",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105809",
+        "name": "Tarris Reed Jr.",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5107968",
+        "name": "Ja'Kobi Gillespie",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5211175",
+        "name": "Zaccharie Risacher",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6440",
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6578",
+        "name": "Harrison Barnes",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|5104157",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Victor Wembanyama",
+        "providerAthleteId": "5104157"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 39,
+        "mean": 39.68
+       },
+       "range": {
+        "p10": 25,
+        "p25": 31,
+        "p75": 47,
+        "p90": 55
+       },
+       "playRate": 0.9736,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.99,
+       "minutesSd": 6.88,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 39.68,
+        "expectedMinutes": 29.99,
+        "p90": 55
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|5041939",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 30,
+        "mean": 31.11
+       },
+       "range": {
+        "p10": 18,
+        "p25": 24,
+        "p75": 38,
+        "p90": 45
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.77,
+       "minutesSd": 7.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 31.11,
+        "expectedMinutes": 31.77,
+        "p90": 45
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|4845367",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Stephon Castle",
+        "providerAthleteId": "4845367"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 28,
+        "mean": 28.43
+       },
+       "range": {
+        "p10": 17,
+        "p25": 22,
+        "p75": 34,
+        "p90": 41
+       },
+       "playRate": 0.975,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.41,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 28.43,
+        "expectedMinutes": 30.41,
+        "p90": 41
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|6442",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kyrie Irving",
+        "providerAthleteId": "6442"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 25,
+        "mean": 25.42
+       },
+       "range": {
+        "p10": 14,
+        "p25": 19,
+        "p75": 31,
+        "p90": 37
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.48,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.42,
+        "expectedMinutes": 29.48,
+        "p90": 37
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|4066259",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "De'Aaron Fox",
+        "providerAthleteId": "4066259"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 22,
+        "mean": 23.12
+       },
+       "range": {
+        "p10": 13,
+        "p25": 17,
+        "p75": 28,
+        "p90": 34
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.36,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 23.12,
+        "expectedMinutes": 28.36,
+        "p90": 34
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|5037871",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dylan Harper",
+        "providerAthleteId": "5037871"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.73
+       },
+       "range": {
+        "p10": 12,
+        "p25": 17,
+        "p75": 28,
+        "p90": 34
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.14,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.73,
+        "expectedMinutes": 27.14,
+        "p90": 34
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|4278078",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "P.J. Washington",
+        "providerAthleteId": "4278078"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.52
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 25,
+        "p90": 30
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.68,
+       "minutesSd": 8.05,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.52,
+        "expectedMinutes": 27.68,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|4395630",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Devin Vassell",
+        "providerAthleteId": "4395630"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.88
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 24,
+        "p90": 29
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.96,
+       "minutesSd": 7.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.88,
+        "expectedMinutes": 29.96,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|4592479",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Julian Champagnie",
+        "providerAthleteId": "4592479"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 16,
+        "mean": 17.24
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9753,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.33,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.24,
+        "expectedMinutes": 26.86,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-04|v1|e2|pra|401909451|4278594",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Naji Marshall",
+        "providerAthleteId": "4278594"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.51
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9537,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.2,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.51,
+        "expectedMinutes": 22.2,
+        "p90": 26
+       }
+      }
+     ],
+     "eligibleCount": 12,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "INJURY_DESIGNATION": 2,
+       "LOW_PLAY_RATE": 9,
+       "AVAILABILITY_OUT": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 17,
+       "INJURY_DESIGNATION": 8,
+       "MINUTES_TOO_UNCERTAIN": 14,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3064560",
+        "name": "Luke Kornet",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3134916",
+        "name": "Jordan McLaughlin",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4713010",
+        "name": "David Jones Garcia",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5061568",
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5101845",
+        "name": "Jayden Quaintance",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105337",
+        "name": "Maliq Brown",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105809",
+        "name": "Tarris Reed Jr.",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5107968",
+        "name": "Ja'Kobi Gillespie",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5211175",
+        "name": "Zaccharie Risacher",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6440",
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6578",
+        "name": "Harrison Barnes",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|5104157",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Victor Wembanyama",
+        "providerAthleteId": "5104157"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 36,
+        "mean": 36.64
+       },
+       "range": {
+        "p10": 23,
+        "p25": 29,
+        "p75": 44,
+        "p90": 51
+       },
+       "playRate": 0.9736,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.99,
+       "minutesSd": 6.88,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 36.64,
+        "expectedMinutes": 29.99,
+        "p90": 51
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|5041939",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.23
+       },
+       "range": {
+        "p10": 15,
+        "p25": 20,
+        "p75": 32,
+        "p90": 38
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.77,
+       "minutesSd": 7.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.23,
+        "expectedMinutes": 31.77,
+        "p90": 38
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|4845367",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Stephon Castle",
+        "providerAthleteId": "4845367"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.6
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 32
+       },
+       "playRate": 0.975,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.41,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.6,
+        "expectedMinutes": 30.41,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|6442",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kyrie Irving",
+        "providerAthleteId": "6442"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.31
+       },
+       "range": {
+        "p10": 12,
+        "p25": 15,
+        "p75": 26,
+        "p90": 32
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.48,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.31,
+        "expectedMinutes": 29.48,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|5037871",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dylan Harper",
+        "providerAthleteId": "5037871"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.7
+       },
+       "range": {
+        "p10": 10,
+        "p25": 13,
+        "p75": 23,
+        "p90": 29
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.14,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.7,
+        "expectedMinutes": 27.14,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|4278078",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "P.J. Washington",
+        "providerAthleteId": "4278078"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 18.12
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.68,
+       "minutesSd": 8.05,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.12,
+        "expectedMinutes": 27.68,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|4066259",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "De'Aaron Fox",
+        "providerAthleteId": "4066259"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.95
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 22,
+        "p90": 28
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.36,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.95,
+        "expectedMinutes": 28.36,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|4395630",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Devin Vassell",
+        "providerAthleteId": "4395630"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.21
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.96,
+       "minutesSd": 7.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.21,
+        "expectedMinutes": 29.96,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|4592479",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Julian Champagnie",
+        "providerAthleteId": "4592479"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.61
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9753,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.33,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.61,
+        "expectedMinutes": 26.86,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-04|v1|e2|ptsReb|401909451|4395723",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Keldon Johnson",
+        "providerAthleteId": "4395723"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.49
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 18,
+        "p90": 23
+       },
+       "playRate": 0.9766,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.32,
+       "minutesSd": 5.53,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.49,
+        "expectedMinutes": 21.32,
+        "p90": 23
+       }
+      }
+     ],
+     "eligibleCount": 12,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "INJURY_DESIGNATION": 2,
+       "LOW_PLAY_RATE": 9,
+       "AVAILABILITY_OUT": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 17,
+       "INJURY_DESIGNATION": 8,
+       "MINUTES_TOO_UNCERTAIN": 14,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3064560",
+        "name": "Luke Kornet",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3134916",
+        "name": "Jordan McLaughlin",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4713010",
+        "name": "David Jones Garcia",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5061568",
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5101845",
+        "name": "Jayden Quaintance",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105337",
+        "name": "Maliq Brown",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105809",
+        "name": "Tarris Reed Jr.",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5107968",
+        "name": "Ja'Kobi Gillespie",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5211175",
+        "name": "Zaccharie Risacher",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6440",
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6578",
+        "name": "Harrison Barnes",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|5104157",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Victor Wembanyama",
+        "providerAthleteId": "5104157"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 28,
+        "mean": 28.53
+       },
+       "range": {
+        "p10": 17,
+        "p25": 22,
+        "p75": 35,
+        "p90": 41
+       },
+       "playRate": 0.9736,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.99,
+       "minutesSd": 6.88,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 28.53,
+        "expectedMinutes": 29.99,
+        "p90": 41
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|5041939",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 24,
+        "mean": 25.07
+       },
+       "range": {
+        "p10": 14,
+        "p25": 19,
+        "p75": 31,
+        "p90": 37
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.77,
+       "minutesSd": 7.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.07,
+        "expectedMinutes": 31.77,
+        "p90": 37
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|4845367",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Stephon Castle",
+        "providerAthleteId": "4845367"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 23,
+        "mean": 23.09
+       },
+       "range": {
+        "p10": 13,
+        "p25": 17,
+        "p75": 28,
+        "p90": 34
+       },
+       "playRate": 0.975,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.41,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 23.09,
+        "expectedMinutes": 30.41,
+        "p90": 34
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|6442",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kyrie Irving",
+        "providerAthleteId": "6442"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.73
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 33
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.48,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.73,
+        "expectedMinutes": 29.48,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|4066259",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "De'Aaron Fox",
+        "providerAthleteId": "4066259"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.67
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 24,
+        "p90": 30
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.36,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.67,
+        "expectedMinutes": 28.36,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|5037871",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dylan Harper",
+        "providerAthleteId": "5037871"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.51
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.14,
+       "minutesSd": 6.87,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.51,
+        "expectedMinutes": 27.14,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|4395630",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Devin Vassell",
+        "providerAthleteId": "4395630"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.99
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 24
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.96,
+       "minutesSd": 7.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.99,
+        "expectedMinutes": 29.96,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|4278078",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "P.J. Washington",
+        "providerAthleteId": "4278078"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.6
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.977,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 27.68,
+       "minutesSd": 8.05,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.6,
+        "expectedMinutes": 27.68,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|4278594",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Naji Marshall",
+        "providerAthleteId": "4278594"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "homeAway": "home",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.4
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 17,
+        "p90": 22
+       },
+       "playRate": 0.9537,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.2,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.4,
+        "expectedMinutes": 22.2,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-04|v1|e2|ptsAst|401909451|4592479",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Julian Champagnie",
+        "providerAthleteId": "4592479"
+       },
+       "team": {
+        "name": "San Antonio Spurs",
+        "abbr": "SAS",
+        "espnAbbr": "SA",
+        "providerTeamId": "24"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "away",
+       "eventId": "401909451",
+       "tipoffUtc": "2026-12-05T02:30Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.27
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.9753,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.33,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-04T18:47:04Z",
+        "generatedAt": "2026-12-04T18:47:04Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "190446f8374f2c832cd31ab117e41fd22f96326f177c2ebb40720ac02f851e22",
+        "gamePayloadSha256": "969c8d111683b802c01d4109ee04b8de534796b232b00a12b084af130392a9df"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.27,
+        "expectedMinutes": 26.86,
+        "p90": 20
+       }
+      }
+     ],
+     "eligibleCount": 12,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "INJURY_DESIGNATION": 2,
+       "LOW_PLAY_RATE": 9,
+       "AVAILABILITY_OUT": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 17,
+       "INJURY_DESIGNATION": 8,
+       "MINUTES_TOO_UNCERTAIN": 14,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "3064560",
+        "name": "Luke Kornet",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3134916",
+        "name": "Jordan McLaughlin",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4713010",
+        "name": "David Jones Garcia",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5061568",
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5101845",
+        "name": "Jayden Quaintance",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105337",
+        "name": "Maliq Brown",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105809",
+        "name": "Tarris Reed Jr.",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5107968",
+        "name": "Ja'Kobi Gillespie",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5211175",
+        "name": "Zaccharie Risacher",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6440",
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6578",
+        "name": "Harrison Barnes",
+        "team": "SAS",
+        "eventId": "401909451",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
   }
  ]
 }
