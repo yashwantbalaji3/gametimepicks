@@ -1,7 +1,7 @@
 {
   "kind": "publication-slo",
   "date": "2026-12-05",
-  "platformState": "INCIDENT",
+  "platformState": "PUBLISHING",
   "sports": {
     "mlb": {
       "state": "NO_EVENT",
@@ -27,31 +27,52 @@
       "missed": []
     },
     "ufc": {
-      "state": "INCIDENT",
-      "reason": "5 event(s) have no forecast and the earliest one's deadline (2026-12-05T13:30:00.000Z, 90 min before its start) has passed",
-      "deadlineUtc": "2026-12-05T13:30:00.000Z",
+      "state": "PUBLISHING",
+      "reason": "1 event(s) still awaiting a forecast, none of them late yet",
+      "deadlineUtc": "2026-12-05T16:30:00.000Z",
       "counts": {
         "scheduled": 14,
         "published": 9,
-        "missedCoverage": 0,
-        "awaiting": 5
+        "missedCoverage": 4,
+        "awaiting": 1
       },
-      "missed": []
+      "missed": [
+        {
+          "id": "401933606",
+          "label": "Abdul Hussein vs Hecher Sosa",
+          "startUtc": "2026-12-05T15:00Z"
+        },
+        {
+          "id": "401936473",
+          "label": "Mateusz Rębecki vs Elves Brener",
+          "startUtc": "2026-12-05T15:00Z"
+        },
+        {
+          "id": "401933605",
+          "label": "Matthieu Letho Duclos vs Modestino Rodrigues",
+          "startUtc": "2026-12-05T15:00Z"
+        },
+        {
+          "id": "401933603",
+          "label": "JunYong Park vs Marco Tulio",
+          "startUtc": "2026-12-05T15:00Z"
+        }
+      ]
     },
     "epl": {
-      "state": "INCIDENT",
-      "reason": "16 event(s) have no forecast and the earliest one's deadline (2026-12-05T13:30:00.000Z, 90 min before its start) has passed",
-      "deadlineUtc": "2026-12-05T13:30:00.000Z",
+      "state": "PUBLISHING",
+      "reason": "10 event(s) still awaiting a forecast, none of them late yet",
+      "deadlineUtc": "2026-12-12T13:30:00.000Z",
       "counts": {
-        "scheduled": 20,
-        "published": 4,
+        "scheduled": 10,
+        "published": 0,
         "missedCoverage": 0,
-        "awaiting": 16
+        "awaiting": 10
       },
       "missed": []
     }
   },
-  "checkedAt": "2026-12-05T14:48:03.132Z",
+  "checkedAt": "2026-12-05T16:02:22.037Z",
   "scheduleSource": "mlb-statsapi",
   "leadMinutes": 90,
   "state": "NO_EVENT",

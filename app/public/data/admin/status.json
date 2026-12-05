@@ -1,6 +1,6 @@
 {
   "_note": "Machine-readable ops status derived from CANONICAL data. Read-only; never a source of truth for money. Regenerate with build-admin-status.mjs.",
-  "generatedAt": "2026-12-05T14:48:03.018Z",
+  "generatedAt": "2026-12-05T16:02:18.925Z",
   "canonical": {
     "record": "47-52",
     "bankroll": 14065.4,
@@ -105,7 +105,7 @@
     "forwardCoverage": {
       "present": true,
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T09:46:43Z",
+      "generatedAt": "2026-12-05T14:52:27Z",
       "sports": [
         {
           "sport": "epl",
@@ -166,12 +166,17 @@
     "dailyLifecycle": {
       "receiptDate": "2026-12-05",
       "present": true,
-      "generatedAt": "2026-12-05T09:46:42Z",
+      "generatedAt": "2026-12-05T14:52:26Z",
       "watchdog": [
         {
           "product": "homer-nukes",
           "kind": "INCIDENT_OPEN",
           "detail": "NOT_RUN: no Homer Nukes board exists for 2026-12-05"
+        },
+        {
+          "product": "epl-cards",
+          "kind": "STALE_ACTIVE_CARD",
+          "detail": "locked 2026-12-05T02:49:28Z, still ACTIVE"
         }
       ],
       "states": {
@@ -215,16 +220,16 @@
     "pendingApprovals": 4
   },
   "workflowHealth": {
-    "lastRunAt": "2026-12-05T14:48:02.352Z",
+    "lastRunAt": "2026-12-05T16:02:18.390Z",
     "ageHours": 0,
     "ok": true,
     "status": "pass",
-    "phase": "mlb-daily-production"
+    "phase": "nightly-settle"
   },
   "todayReadiness": {
     "_note": "Answers 'is TODAY's slate ready?' — distinct from workflowHealth, which answers 'did the last workflow finish?'.",
     "etDate": "2026-12-05",
-    "etTime": "09:48",
+    "etTime": "11:02",
     "stages": [
       {
         "stage": "schedule",
