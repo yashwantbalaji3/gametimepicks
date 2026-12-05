@@ -2,74 +2,73 @@
   "schemaVersion": 1,
   "artifact": "epl-lane-status",
   "dataClass": "INTERNAL_ADMIN",
-  "generatedAt": "2026-12-05T02:49:27Z",
+  "generatedAt": "2026-12-05T18:56:32Z",
   "nextCluster": {
-    "kickoffUtc": "2026-12-05T15:00:00.000Z",
+    "kickoffUtc": "2026-12-12T15:00:00.000Z",
     "fixtures": 10,
-    "hoursAway": 12.18
+    "hoursAway": 164.06
   },
   "freshness": {
     "fixtures": {
       "state": "READ",
       "stampedAt": "2026-10-24T14:16:20Z",
-      "ageHours": 996.55
+      "ageHours": 1012.67
     },
     "odds": {
       "state": "READ",
       "stampedAt": "2026-12-05T02:48:50Z",
-      "ageHours": 0.01
+      "ageHours": 16.13
     },
     "forecasts": {
       "state": "READ",
-      "stampedAt": "2026-12-05T02:49:24Z",
+      "stampedAt": "2026-12-05T18:56:24Z",
       "ageHours": 0
     },
     "playerProjections": {
       "state": "READ",
-      "stampedAt": "2026-12-05T02:49:25Z",
+      "stampedAt": "2026-12-05T18:56:31Z",
       "ageHours": 0
     },
     "results": {
       "state": "READ",
-      "stampedAt": "2026-12-05T02:48:50Z",
+      "stampedAt": "2026-12-05T18:56:09Z",
       "ageHours": 0.01
     }
   },
   "cadence": {
     "lineupCoverage": {
       "state": "EVERY_CLUSTER_SERVED",
-      "clusters": 3,
-      "covered": 3,
+      "clusters": 5,
+      "covered": 5,
       "uncoveredMatches": 0,
       "uncovered": []
     },
     "budget": {
       "state": "WITHIN_CEILING",
       "spent": 208,
-      "projectedRemaining": 228,
-      "projectedTotal": 436,
+      "projectedRemaining": 224,
+      "projectedTotal": 432,
       "ceiling": 500,
-      "headroom": 64,
+      "headroom": 68,
       "kickoffWindowHours": 30,
-      "spendingFirings": 114,
-      "skippedFirings": 347
+      "spendingFirings": 112,
+      "skippedFirings": 343
     }
   },
   "forecastSet": {
-    "generatedAt": "2026-12-05T02:49:24Z",
+    "generatedAt": "2026-12-05T18:56:24Z",
     "counts": {
-      "READY_EXCEPT_ODDS": 6,
-      "CURRENT_PRE_EVENT": 4
+      "READY_EXCEPT_ODDS": 4
     },
-    "rows": 10
+    "rows": 4
   },
   "playerSet": {
-    "generatedAt": "2026-12-05T02:49:25Z",
+    "generatedAt": "2026-12-05T18:56:31Z",
     "validation": "VALIDATED_OUT_OF_SAMPLE",
     "counts": {
-      "fixtures": 10,
+      "fixtures": 4,
       "withLineup": 0,
-      "awaitingLineup": 10
+      "awaitingLineup": 4
     },
     "markets": [
       "anytime_goalscorer",
@@ -78,11 +77,11 @@
   },
   "record": {
     "sampleState": "ACCUMULATING",
-    "matches": 95,
-    "hits": 43,
-    "meanLogLoss": 1.0313204105263156,
-    "playerRows": 5880,
-    "playerVoided": 7070
+    "matches": 98,
+    "hits": 44,
+    "meanLogLoss": 1.0383124693877548,
+    "playerRows": 6100,
+    "playerVoided": 7472
   },
   "gate": {
     "maturity": "SCAFFOLDED",
@@ -111,7 +110,7 @@
     {
       "id": "calibration-backtest",
       "state": "ENGINEERING",
-      "detail": "84 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
+      "detail": "87 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
     }
   ]
 }
