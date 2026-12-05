@@ -1,7 +1,7 @@
 {
   "kind": "publication-slo",
   "date": "2026-12-05",
-  "platformState": "INCIDENT",
+  "platformState": "MISSED_COVERAGE",
   "sports": {
     "mlb": {
       "state": "NO_EVENT",
@@ -27,16 +27,21 @@
       "missed": []
     },
     "ufc": {
-      "state": "INCIDENT",
-      "reason": "1 event(s) have no forecast and the earliest one's deadline (2026-12-05T16:30:00.000Z, 90 min before its start) has passed",
-      "deadlineUtc": "2026-12-05T16:30:00.000Z",
+      "state": "MISSED_COVERAGE",
+      "reason": "5 of 14 event(s) started with no pre-event forecast; nothing is still pending",
+      "deadlineUtc": null,
       "counts": {
         "scheduled": 14,
         "published": 9,
-        "missedCoverage": 4,
-        "awaiting": 1
+        "missedCoverage": 5,
+        "awaiting": 0
       },
       "missed": [
+        {
+          "id": "401933596",
+          "label": "Yaroslav Amosov vs Ian Machado Garry",
+          "startUtc": "2026-12-05T18:00Z"
+        },
         {
           "id": "401933606",
           "label": "Abdul Hussein vs Hecher Sosa",
@@ -72,7 +77,7 @@
       "missed": []
     }
   },
-  "checkedAt": "2026-12-05T17:32:30.113Z",
+  "checkedAt": "2026-12-05T18:30:50.680Z",
   "scheduleSource": "mlb-statsapi",
   "leadMinutes": 90,
   "state": "NO_EVENT",
