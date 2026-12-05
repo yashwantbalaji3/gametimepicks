@@ -1,0 +1,94 @@
+{
+ "schemaVersion": 1,
+ "artifact": "soccer-dc-v2-shadow-forecasts",
+ "dataClass": "PRIVATE_RESEARCH",
+ "public": false,
+ "league": "laliga",
+ "season": "2026-27",
+ "date": "2026-12-05",
+ "modelId": "soccer-dixon-coles-v2",
+ "preregistration": "data/internal/research/soccer/preregistration-dixon-coles-v2.json",
+ "preregistrationSha256": "e670858640e70fc29deb1b117fcf7c0fb5046876ffe976265287fe06844171f0",
+ "rule": "one forecast per match, the first one written; never overwritten; scored only if the match kicked off after frozenAt",
+ "firstWrittenAt": "2026-12-05T18:27:24.000Z",
+ "runs": [
+  {
+   "at": "2026-12-05T18:27:24.000Z",
+   "added": 1
+  }
+ ],
+ "rows": [
+  {
+   "pairingKey": "2026-27|Sevilla|Malaga",
+   "league": "laliga",
+   "season": "2026-27",
+   "eventId": "soccer:laliga:401882778",
+   "providerEventId": "401882778",
+   "kickoffUtc": "2026-12-07T20:00:00.000Z",
+   "matchup": "Sevilla v Málaga",
+   "homeClub": "Sevilla",
+   "awayClub": "Málaga",
+   "historyNames": {
+    "home": "Sevilla",
+    "away": "Malaga"
+   },
+   "espnTeamIds": {
+    "home": "243",
+    "away": "99"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-12-05T18:27:24.000Z",
+   "probs": {
+    "home": 0.601361,
+    "draw": 0.252726,
+    "away": 0.145913
+   },
+   "over25": 0.369777,
+   "under25": 0.630223,
+   "expectedGoals": {
+    "home": 1.5549,
+    "away": 0.6172
+   },
+   "lambdas": {
+    "home": 1.5549,
+    "away": 0.6172
+   },
+   "rho": -0.001069,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 158,
+    "away": 7
+   },
+   "fit": {
+    "cutoffIso": "2026-12-05T18:27:24.000Z",
+    "matchesFitted": 1579,
+    "lastFoldedUtc": "2026-09-20T19:00:00.000Z",
+    "sweeps": 24,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 24
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.709316,
+     "draw": 0.227483,
+     "away": 0.063202
+    },
+    "empirical": {
+     "home": 0.462705,
+     "draw": 0.253477,
+     "away": 0.283818
+    }
+   }
+  }
+ ],
+ "counts": {
+  "forecasts": 1
+ }
+}
