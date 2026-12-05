@@ -2,46 +2,54 @@
   "schemaVersion": 1,
   "artifact": "epl-lane-status",
   "dataClass": "INTERNAL_ADMIN",
-  "generatedAt": "2026-12-05T19:06:40Z",
+  "generatedAt": "2026-12-05T21:02:16Z",
   "nextCluster": {
     "kickoffUtc": "2026-12-12T15:00:00.000Z",
     "fixtures": 10,
-    "hoursAway": 163.89
+    "hoursAway": 161.96
   },
   "freshness": {
     "fixtures": {
       "state": "READ",
       "stampedAt": "2026-10-24T14:16:20Z",
-      "ageHours": 1012.84
+      "ageHours": 1014.77
     },
     "odds": {
       "state": "READ",
       "stampedAt": "2026-12-05T02:48:50Z",
-      "ageHours": 16.3
+      "ageHours": 18.22
     },
     "forecasts": {
       "state": "READ",
-      "stampedAt": "2026-12-05T19:06:38Z",
+      "stampedAt": "2026-12-05T21:02:14Z",
       "ageHours": 0
     },
     "playerProjections": {
       "state": "READ",
-      "stampedAt": "2026-12-05T19:06:39Z",
+      "stampedAt": "2026-12-05T21:02:15Z",
       "ageHours": 0
     },
     "results": {
       "state": "READ",
-      "stampedAt": "2026-12-05T19:06:25Z",
+      "stampedAt": "2026-12-05T21:02:02Z",
       "ageHours": 0
     }
   },
   "cadence": {
     "lineupCoverage": {
-      "state": "EVERY_CLUSTER_SERVED",
-      "clusters": 5,
+      "state": "GAP",
+      "clusters": 6,
       "covered": 5,
-      "uncoveredMatches": 0,
-      "uncovered": []
+      "uncoveredMatches": 1,
+      "uncovered": [
+        {
+          "kickoffIso": "2026-12-26T20:00:00.000Z",
+          "fixtures": 1,
+          "nearestLeadHours": 4,
+          "nearestSlotIso": "2026-12-26T16:00:00.000Z",
+          "covered": false
+        }
+      ]
     },
     "budget": {
       "state": "WITHIN_CEILING",
@@ -52,22 +60,22 @@
       "headroom": 68,
       "kickoffWindowHours": 30,
       "spendingFirings": 112,
-      "skippedFirings": 343
+      "skippedFirings": 342
     }
   },
   "forecastSet": {
-    "generatedAt": "2026-12-05T19:06:38Z",
+    "generatedAt": "2026-12-05T21:02:14Z",
     "counts": {
-      "READY_EXCEPT_ODDS": 4
+      "READY_EXCEPT_ODDS": 3
     },
-    "rows": 4
+    "rows": 3
   },
   "playerSet": {
-    "generatedAt": "2026-12-05T19:06:39Z",
+    "generatedAt": "2026-12-05T21:02:15Z",
     "validation": "VALIDATED_OUT_OF_SAMPLE",
     "counts": {
-      "fixtures": 4,
-      "withLineup": 1,
+      "fixtures": 3,
+      "withLineup": 0,
       "awaitingLineup": 3
     },
     "markets": [
@@ -80,8 +88,8 @@
     "matches": 98,
     "hits": 44,
     "meanLogLoss": 1.0383124693877548,
-    "playerRows": 6100,
-    "playerVoided": 7472
+    "playerRows": 6144,
+    "playerVoided": 7544
   },
   "gate": {
     "maturity": "SCAFFOLDED",
