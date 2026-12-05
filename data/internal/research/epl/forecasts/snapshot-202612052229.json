@@ -1,0 +1,1105 @@
+{
+ "schemaVersion": 1,
+ "artifact": "epl-forecast-set",
+ "dataClass": "PRIVATE_RESEARCH",
+ "public": false,
+ "competition": "epl",
+ "generatedAt": "2026-12-05T22:29:44Z",
+ "lookaheadHours": 96,
+ "matchModel": {
+  "modelId": "epl-model-v2-elo-poisson",
+  "adopted": true,
+  "reason": "P304 replay ELIGIBLE; forward receipt FORWARD_HOLDING",
+  "forwardState": "FORWARD_HOLDING",
+  "controlModelId": "epl-model-v1-split-poisson"
+ },
+ "oddsCapturedAt": "2026-12-05T02:48:50Z",
+ "fixturesConsidered": 3,
+ "counts": {
+  "READY_EXCEPT_ODDS": 3
+ },
+ "kickoffSource": {
+  "source": "ESPN eng.1 scheduled events",
+  "scheduleState": "FRESH",
+  "scheduleCapturedAt": "2026-12-05T22:29:19Z"
+ },
+ "unverifiedKickoffs": [],
+ "gradedRecord": {
+  "modelId": "epl-model-v2-elo-poisson",
+  "gradedUnderThisModel": 62,
+  "priorModels": [
+   {
+    "modelId": "epl-model-v1-split-poisson",
+    "graded": 36
+   }
+  ],
+  "unattributed": 0,
+  "ledgerTotal": 98,
+  "note": "Counts by the modelId on each graded row. Figures for the live model exist only over its own rows; a previous model's record is not this model's evidence."
+ },
+ "rows": [
+  {
+   "eventId": "soccer:epl:arsenal-v-tottenham-hotspur:20261206t1630",
+   "sparseInput": null,
+   "matchup": "Tottenham Hotspur v Arsenal",
+   "homeClub": "Tottenham Hotspur",
+   "awayClub": "Arsenal",
+   "slug": "tottenham-hotspur-v-arsenal-2026-12-06",
+   "kickoffUtc": "2026-12-06T16:30:00Z",
+   "kickoffSource": "ESPN",
+   "espnEventId": "401879209",
+   "matchweek": 14,
+   "state": "READY_EXCEPT_ODDS",
+   "rule": null,
+   "reason": "odds snapshot stale/post-start or carries no three-way rows for this fixture — no market comparison exists yet",
+   "model": null,
+   "modelOnly": {
+    "modelId": "epl-model-v2-elo-poisson",
+    "probs": {
+     "home": 0.141408,
+     "draw": 0.205235,
+     "away": 0.653357
+    },
+    "totals": {
+     "expected": 2.7947,
+     "over25": 0.529287,
+     "under25": 0.470713,
+     "quantiles": {
+      "p10": 1,
+      "p25": 2,
+      "p50": 3,
+      "p75": 4,
+      "p90": 5
+     },
+     "distribution": [
+      0.061131,
+      0.170846,
+      0.238735,
+      0.222401,
+      0.155388,
+      0.086854,
+      0.040456,
+      0.016152,
+      0.005643,
+      0.001752,
+      0.00049,
+      0.000121,
+      0.000026,
+      0.000005,
+      0.000001,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ladder": [
+      {
+       "line": 0.5,
+       "over": 0.938869,
+       "under": 0.061131
+      },
+      {
+       "line": 1.5,
+       "over": 0.768022,
+       "under": 0.231978
+      },
+      {
+       "line": 2.5,
+       "over": 0.529287,
+       "under": 0.470713
+      },
+      {
+       "line": 3.5,
+       "over": 0.306886,
+       "under": 0.693114
+      },
+      {
+       "line": 4.5,
+       "over": 0.151498,
+       "under": 0.848502
+      }
+     ]
+    },
+    "teamGoals": {
+     "home": {
+      "expected": 0.8,
+      "distribution": [
+       0.449338,
+       0.359461,
+       0.143781,
+       0.038341,
+       0.007668,
+       0.001227,
+       0.000164,
+       0.000019,
+       0.000002,
+       0,
+       0
+      ]
+     },
+     "away": {
+      "expected": 1.9947,
+      "distribution": [
+       0.136048,
+       0.271382,
+       0.270671,
+       0.179974,
+       0.089751,
+       0.035806,
+       0.011904,
+       0.003392,
+       0.000846,
+       0.000187,
+       0.000037
+      ]
+     }
+    },
+    "btts": {
+     "yes": 0.475746,
+     "no": 0.524254
+    },
+    "topScorelines": [
+     {
+      "score": "0-1",
+      "p": 0.121942
+     },
+     {
+      "score": "0-2",
+      "p": 0.121623
+     },
+     {
+      "score": "1-1",
+      "p": 0.097552
+     },
+     {
+      "score": "1-2",
+      "p": 0.097296
+     },
+     {
+      "score": "0-3",
+      "p": 0.080869
+     },
+     {
+      "score": "1-3",
+      "p": 0.064694
+     },
+     {
+      "score": "0-0",
+      "p": 0.061131
+     },
+     {
+      "score": "1-0",
+      "p": 0.048904
+     },
+     {
+      "score": "0-4",
+      "p": 0.040329
+     },
+     {
+      "score": "2-1",
+      "p": 0.03902
+     }
+    ],
+    "lambdas": {
+     "home": 0.8,
+     "away": 1.9948
+    },
+    "coldStart": {
+     "home": false,
+     "away": false
+    },
+    "cleanSheet": {
+     "home": 0.136048,
+     "away": 0.449338
+    },
+    "doubleChance": {
+     "homeOrDraw": 0.346643,
+     "drawOrAway": 0.858592,
+     "homeOrAway": 0.794765
+    },
+    "margin": {
+     "expected": -1.1947,
+     "distribution": [
+      {
+       "margin": -10,
+       "p": 0.000017
+      },
+      {
+       "margin": -9,
+       "p": 0.000098
+      },
+      {
+       "margin": -8,
+       "p": 0.000453
+      },
+      {
+       "margin": -7,
+       "p": 0.001857
+      },
+      {
+       "margin": -6,
+       "p": 0.006697
+      },
+      {
+       "margin": -5,
+       "p": 0.02089
+      },
+      {
+       "margin": -4,
+       "p": 0.055048
+      },
+      {
+       "margin": -3,
+       "p": 0.118763
+      },
+      {
+       "margin": -2,
+       "p": 0.200689
+      },
+      {
+       "margin": -1,
+       "p": 0.248846
+      },
+      {
+       "margin": 0,
+       "p": 0.205235
+      },
+      {
+       "margin": 1,
+       "p": 0.099798
+      },
+      {
+       "margin": 2,
+       "p": 0.032278
+      },
+      {
+       "margin": 3,
+       "p": 0.00766
+      },
+      {
+       "margin": 4,
+       "p": 0.001424
+      },
+      {
+       "margin": 5,
+       "p": 0.000217
+      },
+      {
+       "margin": 6,
+       "p": 0.000028
+      },
+      {
+       "margin": 7,
+       "p": 0.000003
+      },
+      {
+       "margin": 8,
+       "p": 0
+      },
+      {
+       "margin": 9,
+       "p": 0
+      },
+      {
+       "margin": 10,
+       "p": 0
+      }
+     ]
+    },
+    "topScorelinesMass": 0.773359,
+    "note": "model-only pre-odds snapshot — no market comparison exists; refreshed until kickoff; never part of the paired model-vs-market evaluation"
+   },
+   "control": {
+    "modelId": "epl-model-v1-split-poisson",
+    "probs": {
+     "home": 0.154388,
+     "draw": 0.202966,
+     "away": 0.642646
+    },
+    "over25": 0.565356
+   },
+   "shadowTotals": {
+    "modelId": "epl-totals-shadow-v1-goal-ratios",
+    "protocol": "epl-totals-shadow-forward-protocol@2026-09-15T04:20:00Z",
+    "multiplier": 0.95146,
+    "baseTotal": 2.7947,
+    "lambdas": {
+     "home": 0.7321,
+     "away": 1.9269
+    },
+    "probs": {
+     "home": 0.134017,
+     "draw": 0.209597,
+     "away": 0.656386
+    },
+    "totals": {
+     "expected": 2.659,
+     "over25": 0.496295,
+     "distribution": [
+      0.070013,
+      0.186171,
+      0.247521,
+      0.219392,
+      0.145845,
+      0.077563,
+      0.034374,
+      0.013058,
+      0.00434,
+      0.001282,
+      0.000341,
+      0.00008,
+      0.000016,
+      0.000003,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ladder": [
+      {
+       "line": 0.5,
+       "over": 0.929987,
+       "under": 0.070013
+      },
+      {
+       "line": 1.5,
+       "over": 0.743816,
+       "under": 0.256184
+      },
+      {
+       "line": 2.5,
+       "over": 0.496295,
+       "under": 0.503705
+      },
+      {
+       "line": 3.5,
+       "over": 0.276902,
+       "under": 0.723098
+      },
+      {
+       "line": 4.5,
+       "over": 0.131057,
+       "under": 0.868943
+      }
+     ]
+    }
+   },
+   "market": null,
+   "publicActivation": "OFF"
+  },
+  {
+   "eventId": "soccer:epl:newcastle-united-v-sunderland:20261206t1400",
+   "sparseInput": null,
+   "matchup": "Newcastle United v Sunderland",
+   "homeClub": "Newcastle United",
+   "awayClub": "Sunderland",
+   "slug": "newcastle-united-v-sunderland-2026-12-06",
+   "kickoffUtc": "2026-12-06T14:00:00Z",
+   "kickoffSource": "ESPN",
+   "espnEventId": "401878748",
+   "matchweek": 14,
+   "state": "READY_EXCEPT_ODDS",
+   "rule": null,
+   "reason": "odds snapshot stale/post-start or carries no three-way rows for this fixture — no market comparison exists yet",
+   "model": null,
+   "modelOnly": {
+    "modelId": "epl-model-v2-elo-poisson",
+    "probs": {
+     "home": 0.549317,
+     "draw": 0.233491,
+     "away": 0.217193
+    },
+    "totals": {
+     "expected": 2.7947,
+     "over25": 0.529289,
+     "under25": 0.470711,
+     "quantiles": {
+      "p10": 1,
+      "p25": 2,
+      "p50": 3,
+      "p75": 4,
+      "p90": 5
+     },
+     "distribution": [
+      0.061131,
+      0.170845,
+      0.238734,
+      0.2224,
+      0.155387,
+      0.086853,
+      0.040455,
+      0.016152,
+      0.005642,
+      0.001752,
+      0.00049,
+      0.000124,
+      0.000028,
+      0.000006,
+      0.000001,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ladder": [
+      {
+       "line": 0.5,
+       "over": 0.938869,
+       "under": 0.061131
+      },
+      {
+       "line": 1.5,
+       "over": 0.768023,
+       "under": 0.231977
+      },
+      {
+       "line": 2.5,
+       "over": 0.529289,
+       "under": 0.470711
+      },
+      {
+       "line": 3.5,
+       "over": 0.30689,
+       "under": 0.69311
+      },
+      {
+       "line": 4.5,
+       "over": 0.151503,
+       "under": 0.848497
+      }
+     ]
+    },
+    "teamGoals": {
+     "home": {
+      "expected": 1.7716,
+      "distribution": [
+       0.170056,
+       0.301276,
+       0.266875,
+       0.157601,
+       0.069803,
+       0.024733,
+       0.007303,
+       0.001848,
+       0.000409,
+       0.000081,
+       0.000014
+      ]
+     },
+     "away": {
+      "expected": 1.0231,
+      "distribution": [
+       0.359476,
+       0.367783,
+       0.188141,
+       0.064163,
+       0.016411,
+       0.003358,
+       0.000573,
+       0.000084,
+       0.000011,
+       0.000001,
+       0
+      ]
+     }
+    },
+    "btts": {
+     "yes": 0.531599,
+     "no": 0.468401
+    },
+    "topScorelines": [
+     {
+      "score": "1-1",
+      "p": 0.110804
+     },
+     {
+      "score": "1-0",
+      "p": 0.108302
+     },
+     {
+      "score": "2-1",
+      "p": 0.098152
+     },
+     {
+      "score": "2-0",
+      "p": 0.095935
+     },
+     {
+      "score": "0-1",
+      "p": 0.062544
+     },
+     {
+      "score": "0-0",
+      "p": 0.061131
+     },
+     {
+      "score": "3-1",
+      "p": 0.057963
+     },
+     {
+      "score": "1-2",
+      "p": 0.056682
+     },
+     {
+      "score": "3-0",
+      "p": 0.056654
+     },
+     {
+      "score": "2-2",
+      "p": 0.05021
+     }
+    ],
+    "lambdas": {
+     "home": 1.7716,
+     "away": 1.0231
+    },
+    "coldStart": {
+     "home": false,
+     "away": false
+    },
+    "cleanSheet": {
+     "home": 0.359476,
+     "away": 0.170056
+    },
+    "doubleChance": {
+     "homeOrDraw": 0.782807,
+     "drawOrAway": 0.450683,
+     "homeOrAway": 0.766509
+    },
+    "margin": {
+     "expected": 0.7485,
+     "distribution": [
+      {
+       "margin": -10,
+       "p": 0
+      },
+      {
+       "margin": -9,
+       "p": 0
+      },
+      {
+       "margin": -8,
+       "p": 0.000002
+      },
+      {
+       "margin": -7,
+       "p": 0.000018
+      },
+      {
+       "margin": -6,
+       "p": 0.000126
+      },
+      {
+       "margin": -5,
+       "p": 0.000768
+      },
+      {
+       "margin": -4,
+       "p": 0.003969
+      },
+      {
+       "margin": -3,
+       "p": 0.016848
+      },
+      {
+       "margin": -2,
+       "p": 0.056276
+      },
+      {
+       "margin": -1,
+       "p": 0.139185
+      },
+      {
+       "margin": 0,
+       "p": 0.233491
+      },
+      {
+       "margin": 1,
+       "p": 0.241015
+      },
+      {
+       "margin": 2,
+       "p": 0.168744
+      },
+      {
+       "margin": 3,
+       "p": 0.08748
+      },
+      {
+       "margin": 4,
+       "p": 0.035688
+      },
+      {
+       "margin": 5,
+       "p": 0.011952
+      },
+      {
+       "margin": 6,
+       "p": 0.003387
+      },
+      {
+       "margin": 7,
+       "p": 0.000831
+      },
+      {
+       "margin": 8,
+       "p": 0.000179
+      },
+      {
+       "margin": 9,
+       "p": 0.000034
+      },
+      {
+       "margin": 10,
+       "p": 0.000005
+      }
+     ]
+    },
+    "topScorelinesMass": 0.758377,
+    "note": "model-only pre-odds snapshot — no market comparison exists; refreshed until kickoff; never part of the paired model-vs-market evaluation"
+   },
+   "control": {
+    "modelId": "epl-model-v1-split-poisson",
+    "probs": {
+     "home": 0.675024,
+     "draw": 0.19353,
+     "away": 0.131446
+    },
+    "over25": 0.558051
+   },
+   "shadowTotals": {
+    "modelId": "epl-totals-shadow-v1-goal-ratios",
+    "protocol": "epl-totals-shadow-forward-protocol@2026-09-15T04:20:00Z",
+    "multiplier": 1.01724,
+    "baseTotal": 2.7947,
+    "lambdas": {
+     "home": 1.7957,
+     "away": 1.0472
+    },
+    "probs": {
+     "home": 0.549134,
+     "draw": 0.23143,
+     "away": 0.219436
+    },
+    "totals": {
+     "expected": 2.8429,
+     "over25": 0.540712,
+     "distribution": [
+      0.058256,
+      0.165616,
+      0.235416,
+      0.22309,
+      0.158556,
+      0.090153,
+      0.042716,
+      0.017348,
+      0.006165,
+      0.001947,
+      0.000554,
+      0.000142,
+      0.000033,
+      0.000007,
+      0.000001,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ladder": [
+      {
+       "line": 0.5,
+       "over": 0.941744,
+       "under": 0.058256
+      },
+      {
+       "line": 1.5,
+       "over": 0.776128,
+       "under": 0.223872
+      },
+      {
+       "line": 2.5,
+       "over": 0.540712,
+       "under": 0.459288
+      },
+      {
+       "line": 3.5,
+       "over": 0.317623,
+       "under": 0.682377
+      },
+      {
+       "line": 4.5,
+       "over": 0.159066,
+       "under": 0.840934
+      }
+     ]
+    }
+   },
+   "market": null,
+   "publicActivation": "OFF"
+  },
+  {
+   "eventId": "soccer:epl:everton-v-fulham:20261206t1400",
+   "sparseInput": null,
+   "matchup": "Everton v Fulham",
+   "homeClub": "Everton",
+   "awayClub": "Fulham",
+   "slug": "everton-v-fulham-2026-12-06",
+   "kickoffUtc": "2026-12-06T14:00:00Z",
+   "kickoffSource": "ESPN",
+   "espnEventId": "401879212",
+   "matchweek": 14,
+   "state": "READY_EXCEPT_ODDS",
+   "rule": null,
+   "reason": "odds snapshot stale/post-start or carries no three-way rows for this fixture — no market comparison exists yet",
+   "model": null,
+   "modelOnly": {
+    "modelId": "epl-model-v2-elo-poisson",
+    "probs": {
+     "home": 0.504319,
+     "draw": 0.242012,
+     "away": 0.253669
+    },
+    "totals": {
+     "expected": 2.7947,
+     "over25": 0.52929,
+     "under25": 0.47071,
+     "quantiles": {
+      "p10": 1,
+      "p25": 2,
+      "p50": 3,
+      "p75": 4,
+      "p90": 5
+     },
+     "distribution": [
+      0.061131,
+      0.170845,
+      0.238734,
+      0.222399,
+      0.155387,
+      0.086853,
+      0.040455,
+      0.016152,
+      0.005642,
+      0.001752,
+      0.00049,
+      0.000124,
+      0.000028,
+      0.000006,
+      0.000001,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ladder": [
+      {
+       "line": 0.5,
+       "over": 0.938869,
+       "under": 0.061131
+      },
+      {
+       "line": 1.5,
+       "over": 0.768024,
+       "under": 0.231976
+      },
+      {
+       "line": 2.5,
+       "over": 0.52929,
+       "under": 0.47071
+      },
+      {
+       "line": 3.5,
+       "over": 0.306891,
+       "under": 0.693109
+      },
+      {
+       "line": 4.5,
+       "over": 0.151504,
+       "under": 0.848496
+      }
+     ]
+    },
+    "teamGoals": {
+     "home": {
+      "expected": 1.677,
+      "distribution": [
+       0.186934,
+       0.313489,
+       0.26286,
+       0.146939,
+       0.061604,
+       0.020662,
+       0.005775,
+       0.001384,
+       0.00029,
+       0.000054,
+       0.000009
+      ]
+     },
+     "away": {
+      "expected": 1.1177,
+      "distribution": [
+       0.327019,
+       0.365521,
+       0.204278,
+       0.07611,
+       0.021268,
+       0.004754,
+       0.000886,
+       0.000141,
+       0.00002,
+       0.000002,
+       0
+      ]
+     }
+    },
+    "btts": {
+     "yes": 0.547178,
+     "no": 0.452822
+    },
+    "topScorelines": [
+     {
+      "score": "1-1",
+      "p": 0.114587
+     },
+     {
+      "score": "1-0",
+      "p": 0.102517
+     },
+     {
+      "score": "2-1",
+      "p": 0.096081
+     },
+     {
+      "score": "2-0",
+      "p": 0.08596
+     },
+     {
+      "score": "0-1",
+      "p": 0.068328
+     },
+     {
+      "score": "1-2",
+      "p": 0.064039
+     },
+     {
+      "score": "0-0",
+      "p": 0.061131
+     },
+     {
+      "score": "3-1",
+      "p": 0.053709
+     },
+     {
+      "score": "2-2",
+      "p": 0.053697
+     },
+     {
+      "score": "3-0",
+      "p": 0.048052
+     }
+    ],
+    "lambdas": {
+     "home": 1.677,
+     "away": 1.1177
+    },
+    "coldStart": {
+     "home": false,
+     "away": false
+    },
+    "cleanSheet": {
+     "home": 0.327019,
+     "away": 0.186934
+    },
+    "doubleChance": {
+     "homeOrDraw": 0.746331,
+     "drawOrAway": 0.495681,
+     "homeOrAway": 0.757988
+    },
+    "margin": {
+     "expected": 0.5592,
+     "distribution": [
+      {
+       "margin": -10,
+       "p": 0
+      },
+      {
+       "margin": -9,
+       "p": 0.000001
+      },
+      {
+       "margin": -8,
+       "p": 0.000005
+      },
+      {
+       "margin": -7,
+       "p": 0.000033
+      },
+      {
+       "margin": -6,
+       "p": 0.000215
+      },
+      {
+       "margin": -5,
+       "p": 0.001207
+      },
+      {
+       "margin": -4,
+       "p": 0.005721
+      },
+      {
+       "margin": -3,
+       "p": 0.022284
+      },
+      {
+       "margin": -2,
+       "p": 0.068393
+      },
+      {
+       "margin": -1,
+       "p": 0.155811
+      },
+      {
+       "margin": 0,
+       "p": 0.242012
+      },
+      {
+       "margin": 1,
+       "p": 0.233771
+      },
+      {
+       "margin": 2,
+       "p": 0.153956
+      },
+      {
+       "margin": 3,
+       "p": 0.075261
+      },
+      {
+       "margin": 4,
+       "p": 0.02899
+      },
+      {
+       "margin": 5,
+       "p": 0.009174
+      },
+      {
+       "margin": 6,
+       "p": 0.002458
+      },
+      {
+       "margin": 7,
+       "p": 0.00057
+      },
+      {
+       "margin": 8,
+       "p": 0.000116
+      },
+      {
+       "margin": 9,
+       "p": 0.000021
+      },
+      {
+       "margin": 10,
+       "p": 0.000003
+      }
+     ]
+    },
+    "topScorelinesMass": 0.748101,
+    "note": "model-only pre-odds snapshot — no market comparison exists; refreshed until kickoff; never part of the paired model-vs-market evaluation"
+   },
+   "control": {
+    "modelId": "epl-model-v1-split-poisson",
+    "probs": {
+     "home": 0.356975,
+     "draw": 0.29238,
+     "away": 0.350645
+    },
+    "over25": 0.373681
+   },
+   "shadowTotals": {
+    "modelId": "epl-totals-shadow-v1-goal-ratios",
+    "protocol": "epl-totals-shadow-forward-protocol@2026-09-15T04:20:00Z",
+    "multiplier": 0.91384,
+    "baseTotal": 2.7947,
+    "lambdas": {
+     "home": 1.5566,
+     "away": 0.9973
+    },
+    "probs": {
+     "home": 0.50314,
+     "draw": 0.254297,
+     "away": 0.242562
+    },
+    "totals": {
+     "expected": 2.5539,
+     "over25": 0.469945,
+     "distribution": [
+      0.077775,
+      0.198632,
+      0.253647,
+      0.215933,
+      0.13787,
+      0.070422,
+      0.029976,
+      0.010937,
+      0.003491,
+      0.000991,
+      0.000253,
+      0.000058,
+      0.000012,
+      0.000002,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ladder": [
+      {
+       "line": 0.5,
+       "over": 0.922225,
+       "under": 0.077775
+      },
+      {
+       "line": 1.5,
+       "over": 0.723593,
+       "under": 0.276407
+      },
+      {
+       "line": 2.5,
+       "over": 0.469945,
+       "under": 0.530055
+      },
+      {
+       "line": 3.5,
+       "over": 0.254013,
+       "under": 0.745987
+      },
+      {
+       "line": 4.5,
+       "over": 0.116143,
+       "under": 0.883857
+      }
+     ]
+    }
+   },
+   "market": null,
+   "publicActivation": "OFF"
+  }
+ ],
+ "note": "Forecast distributions only. publicActivation is OFF on every row; nothing here is a recommendation."
+}
