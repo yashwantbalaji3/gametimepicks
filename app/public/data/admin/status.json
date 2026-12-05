@@ -1,6 +1,6 @@
 {
   "_note": "Machine-readable ops status derived from CANONICAL data. Read-only; never a source of truth for money. Regenerate with build-admin-status.mjs.",
-  "generatedAt": "2026-12-05T16:23:49.863Z",
+  "generatedAt": "2026-12-05T17:13:56.460Z",
   "canonical": {
     "record": "47-52",
     "bankroll": 14065.4,
@@ -105,33 +105,35 @@
     "forwardCoverage": {
       "present": true,
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T14:52:27Z",
+      "generatedAt": "2026-12-05T16:27:48Z",
       "sports": [
         {
           "sport": "epl",
           "state": "DERIVED",
           "counts": {
-            "scheduled": 20,
-            "priced": 19,
-            "generated": 4,
+            "scheduled": 10,
+            "priced": 9,
+            "generated": 0,
             "frozen": 0,
             "started": 0
           },
           "findings": [
-            "GENERATION_PENDING:15 priced future fixture(s) without live distributions (typed-refusal rows published for 0 of them — the odds-freshness bar re-prices night-before by design)"
+            "GENERATION_PENDING:9 priced future fixture(s) without live distributions (typed-refusal rows published for 0 of them — the odds-freshness bar re-prices night-before by design)"
           ]
         },
         {
           "sport": "ufc",
-          "state": "DERIVED",
+          "state": "STARTED",
           "counts": {
-            "scheduled": 14,
-            "priced": 9,
-            "generated": 9,
+            "scheduled": 0,
+            "priced": 0,
+            "generated": 0,
             "frozen": 0,
             "started": 0
           },
-          "findings": []
+          "findings": [
+            "CARD_STARTED:UFC Fight Night: Adesanya vs Kopylov started 2026-12-05T15:00Z — no longer forward coverage"
+          ]
         },
         {
           "sport": "nfl",
@@ -220,16 +222,16 @@
     "pendingApprovals": 4
   },
   "workflowHealth": {
-    "lastRunAt": "2026-12-05T16:23:49.165Z",
+    "lastRunAt": "2026-12-05T17:13:55.883Z",
     "ageHours": 0,
     "ok": true,
     "status": "pass",
-    "phase": "mlb-daily-production"
+    "phase": "nightly-settle"
   },
   "todayReadiness": {
     "_note": "Answers 'is TODAY's slate ready?' — distinct from workflowHealth, which answers 'did the last workflow finish?'.",
     "etDate": "2026-12-05",
-    "etTime": "11:23",
+    "etTime": "12:13",
     "stages": [
       {
         "stage": "schedule",
