@@ -4,7 +4,7 @@
  "dataClass": "PRIVATE_PAPER_RECORD",
  "ledger": "experimental-forecast",
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T21:13:46Z",
+ "generatedAt": "2026-12-06T22:02:21Z",
  "modelVersion": "nfl-regular-season-public-v1",
  "scope": "Experimental FORECAST accuracy only. This ledger is separate from validated picks, the market benchmark, MLB, Bank Builder, Moonshot, and Mr. Dub, and can never move money.",
  "whatIsGraded": "A forecast is a distribution, not a wager: winner correctness, margin/total error, 80% interval coverage, Brier and log loss. There is no W-L or ROI here because nothing was staked.",
@@ -144,16 +144,223 @@
     }
    },
    "marketBenchmark": null
+  },
+  {
+   "canonicalEventId": "nfl-401873095",
+   "providerEventId": "401873095",
+   "matchup": "SF @ NYG",
+   "kickoffUtc": "2026-12-06T18:00Z",
+   "seasonType": 2,
+   "week": 13,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-06/401873095.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "5e36b8355909d6a9",
+    "forecastGeneratedAt": "2026-12-06T02:05:16Z",
+    "revisionChain": [
+     {
+      "file": "401873095.json",
+      "generatedAt": "2026-12-06T02:05:16Z",
+      "inputHash": "5e36b8355909d6a9"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-06T21:13:46Z",
+    "settledAt": "2026-12-06T22:02:21Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 23,
+     "away": 33,
+     "margin": -10,
+     "total": 56,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "AWAY",
+     "modelFavoured": "AWAY",
+     "correct": true,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": -6,
+     "actual": -10,
+     "absError": 4,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 49,
+     "actual": 56,
+     "absError": 7,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 22,
+      "away": 27,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 7
+    },
+    "probabilistic": {
+     "brier": 0.087084,
+     "logLoss": 0.349699
+    }
+   },
+   "marketBenchmark": null
+  },
+  {
+   "canonicalEventId": "nfl-401873098",
+   "providerEventId": "401873098",
+   "matchup": "DET @ ATL",
+   "kickoffUtc": "2026-12-06T18:00Z",
+   "seasonType": 2,
+   "week": 13,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-06/401873098-rev-1753Z.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "4e4205b311dcdd48",
+    "forecastGeneratedAt": "2026-12-06T17:53:10Z",
+    "revisionChain": [
+     {
+      "file": "401873098.json",
+      "generatedAt": "2026-12-06T02:05:16Z",
+      "inputHash": "29ddee264d660afe"
+     },
+     {
+      "file": "401873098-rev-1753Z.json",
+      "generatedAt": "2026-12-06T17:53:10Z",
+      "inputHash": "4e4205b311dcdd48"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-06T21:13:46Z",
+    "settledAt": "2026-12-06T22:02:21Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 12,
+     "away": 20,
+     "margin": -8,
+     "total": 32,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "AWAY",
+     "modelFavoured": "AWAY",
+     "correct": true,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": -5,
+     "actual": -8,
+     "absError": 3,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 49,
+     "actual": 32,
+     "absError": 17,
+     "insideInterval80": false
+    },
+    "score": {
+     "projected": {
+      "home": 22,
+      "away": 27,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 17
+    },
+    "probabilistic": {
+     "brier": 0.06938,
+     "logLoss": 0.30571
+    }
+   },
+   "marketBenchmark": null
+  },
+  {
+   "canonicalEventId": "nfl-401873100",
+   "providerEventId": "401873100",
+   "matchup": "JAX @ CHI",
+   "kickoffUtc": "2026-12-06T18:00Z",
+   "seasonType": 2,
+   "week": 13,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-06/401873100-rev-1753Z.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "699d9145de1efaed",
+    "forecastGeneratedAt": "2026-12-06T17:53:10Z",
+    "revisionChain": [
+     {
+      "file": "401873100.json",
+      "generatedAt": "2026-12-06T02:05:16Z",
+      "inputHash": "cace764fa2a262e5"
+     },
+     {
+      "file": "401873100-rev-1753Z.json",
+      "generatedAt": "2026-12-06T17:53:10Z",
+      "inputHash": "699d9145de1efaed"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-06T21:13:46Z",
+    "settledAt": "2026-12-06T22:02:21Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 27,
+     "away": 9,
+     "margin": 18,
+     "total": 36,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "HOME",
+     "modelFavoured": "HOME",
+     "correct": true,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": 4,
+     "actual": 18,
+     "absError": 14,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 49,
+     "actual": 36,
+     "absError": 13,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 27,
+      "away": 22,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 13
+    },
+    "probabilistic": {
+     "brier": 0.187922,
+     "logLoss": 0.568278
+    }
+   },
+   "marketBenchmark": null
   }
  ],
  "pending": [
-  {
-   "canonicalEventId": "nfl-401873095",
-   "matchup": "SF @ NYG",
-   "state": "AWAITING_OFFICIAL_RESULT",
-   "kickoffUtc": "2026-12-06T18:00Z",
-   "observed": "STATUS_SCHEDULED"
-  },
   {
    "canonicalEventId": "nfl-401873097",
    "matchup": "CIN @ CLE",
@@ -162,22 +369,8 @@
    "observed": "STATUS_SCHEDULED"
   },
   {
-   "canonicalEventId": "nfl-401873098",
-   "matchup": "DET @ ATL",
-   "state": "AWAITING_OFFICIAL_RESULT",
-   "kickoffUtc": "2026-12-06T18:00Z",
-   "observed": "STATUS_SCHEDULED"
-  },
-  {
    "canonicalEventId": "nfl-401873099",
    "matchup": "GB @ NO",
-   "state": "AWAITING_OFFICIAL_RESULT",
-   "kickoffUtc": "2026-12-06T18:00Z",
-   "observed": "STATUS_SCHEDULED"
-  },
-  {
-   "canonicalEventId": "nfl-401873100",
-   "matchup": "JAX @ CHI",
    "state": "AWAITING_OFFICIAL_RESULT",
    "kickoffUtc": "2026-12-06T18:00Z",
    "observed": "STATUS_SCHEDULED"
@@ -199,14 +392,16 @@
   {
    "canonicalEventId": "nfl-401873105",
    "matchup": "BUF @ NE",
-   "state": "PRE_KICKOFF",
-   "kickoffUtc": "2026-12-06T21:25Z"
+   "state": "AWAITING_OFFICIAL_RESULT",
+   "kickoffUtc": "2026-12-06T21:25Z",
+   "observed": "STATUS_SCHEDULED"
   },
   {
    "canonicalEventId": "nfl-401873106",
    "matchup": "CAR @ MIN",
-   "state": "PRE_KICKOFF",
-   "kickoffUtc": "2026-12-06T21:25Z"
+   "state": "AWAITING_OFFICIAL_RESULT",
+   "kickoffUtc": "2026-12-06T21:25Z",
+   "observed": "STATUS_SCHEDULED"
   },
   {
    "canonicalEventId": "nfl-401873107",
@@ -225,24 +420,24 @@
  "recordElsewhere": [],
  "accounting": {
   "receipts": 13,
-  "settled": 2,
-  "pending": 11,
+  "settled": 5,
+  "pending": 8,
   "quarantined": 0,
   "recordElsewhere": 0,
   "reconciles": true
  },
  "metrics": {
-  "settledForecasts": 2,
-  "decisive": 2,
+  "settledForecasts": 5,
+  "decisive": 5,
   "ties": 0,
-  "winnerCorrect": 1,
-  "winnerAccuracy": 0.5,
-  "marginMAE": 9.5,
-  "totalMAE": 6.5,
+  "winnerCorrect": 4,
+  "winnerAccuracy": 0.8,
+  "marginMAE": 8,
+  "totalMAE": 10,
   "marginInterval80Coverage": 1,
-  "totalInterval80Coverage": 1,
-  "brier": 0.3237,
-  "logLoss": 0.8604
+  "totalInterval80Coverage": 0.8,
+  "brier": 0.1984,
+  "logLoss": 0.5889
  },
  "marketBenchmark": null,
  "comparison": null
