@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-06T20:49:19Z",
+ "generatedAt": "2026-12-06T21:06:16Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -17,23 +17,23 @@
   }
  },
  "counts": {
-  "scheduledUpcoming": 21,
+  "scheduledUpcoming": 19,
   "forecastsTotal": 14,
-  "forecastsUpcoming": 6,
-  "forecastsStarted": 8,
+  "forecastsUpcoming": 4,
+  "forecastsStarted": 10,
   "marketEvents": 14,
   "settled": 1
  },
- "nextKickoffUtc": "2026-12-06T21:05Z",
- "nextMatchup": "MIA @ DEN",
- "nextForecastUtc": "2026-12-06T21:05Z",
- "nextForecastMatchup": "MIA @ DEN",
+ "nextKickoffUtc": "2026-12-06T21:25Z",
+ "nextMatchup": "CAR @ MIN",
+ "nextForecastUtc": "2026-12-06T21:25Z",
+ "nextForecastMatchup": "CAR @ MIN",
  "marketCapturedAt": "2026-10-11T11:41:55Z",
  "experimentalRecord": {
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-12-06T20:33:34Z",
+  "generatedAt": "2026-12-06T20:49:19Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
@@ -70,88 +70,6 @@
   "note": "Experimental forecast accuracy only — not a betting record, and separate from every product ledger. Scope: regular-season cohort; season types never share an aggregate."
  },
  "events": [
-  {
-   "providerEventId": "401873103",
-   "canonicalEventId": "nfl-401873103",
-   "matchup": "MIA @ DEN",
-   "home": {
-    "abbr": "DEN",
-    "name": "Denver Broncos"
-   },
-   "away": {
-    "abbr": "MIA",
-    "name": "Miami Dolphins"
-   },
-   "kickoffUtc": "2026-12-06T21:05Z",
-   "lifecycle": "UPCOMING",
-   "locked": false,
-   "state": "PUBLIC_EXPERIMENTAL",
-   "stateMeaning": "An early model forecast, not validated to out-predict the sportsbook market.",
-   "lean": null,
-   "projectedScore": {
-    "home": 28,
-    "away": 14,
-    "convention": "scores-derived-from-total-and-margin-v1"
-   },
-   "winProbability": {
-    "home": 0.8515,
-    "away": 0.1308
-   },
-   "total": {
-    "median": 42,
-    "p10": 25,
-    "p90": 59,
-    "head": "matchup-totals-v3-play-efficiency"
-   },
-   "hasMarket": false,
-   "receipt": {
-    "model": "nfl-regular-season-public-v1",
-    "version": 2,
-    "inputHash": "cf532842af17a702",
-    "generatedAt": "2026-12-06T20:11:36Z"
-   }
-  },
-  {
-   "providerEventId": "401873104",
-   "canonicalEventId": "nfl-401873104",
-   "matchup": "PHI @ ARI",
-   "home": {
-    "abbr": "ARI",
-    "name": "Arizona Cardinals"
-   },
-   "away": {
-    "abbr": "PHI",
-    "name": "Philadelphia Eagles"
-   },
-   "kickoffUtc": "2026-12-06T21:05Z",
-   "lifecycle": "UPCOMING",
-   "locked": false,
-   "state": "PUBLIC_EXPERIMENTAL",
-   "stateMeaning": "An early model forecast, not validated to out-predict the sportsbook market.",
-   "lean": null,
-   "projectedScore": {
-    "home": 21,
-    "away": 24,
-    "convention": "scores-derived-from-total-and-margin-v1"
-   },
-   "winProbability": {
-    "home": 0.4202,
-    "away": 0.5523
-   },
-   "total": {
-    "median": 45,
-    "p10": 29,
-    "p90": 62,
-    "head": "matchup-totals-v3-play-efficiency"
-   },
-   "hasMarket": false,
-   "receipt": {
-    "model": "nfl-regular-season-public-v1",
-    "version": 2,
-    "inputHash": "81b4f4d2fd402a3e",
-    "generatedAt": "2026-12-06T20:11:36Z"
-   }
-  },
   {
    "providerEventId": "401873106",
    "canonicalEventId": "nfl-401873106",
@@ -190,7 +108,7 @@
     "model": "nfl-regular-season-public-v1",
     "version": 2,
     "inputHash": "a32c3563365edc2b",
-    "generatedAt": "2026-12-06T20:11:36Z"
+    "generatedAt": "2026-12-06T21:06:16Z"
    }
   },
   {
@@ -231,7 +149,7 @@
     "model": "nfl-regular-season-public-v1",
     "version": 2,
     "inputHash": "fc3885f8c756f714",
-    "generatedAt": "2026-12-06T20:11:36Z"
+    "generatedAt": "2026-12-06T21:06:16Z"
    }
   },
   {
@@ -272,7 +190,7 @@
     "model": "nfl-regular-season-public-v1",
     "version": 2,
     "inputHash": "bbeed76848d04cbf",
-    "generatedAt": "2026-12-06T20:11:36Z"
+    "generatedAt": "2026-12-06T21:06:16Z"
    }
   },
   {
@@ -313,7 +231,7 @@
     "model": "nfl-regular-season-public-v1",
     "version": 2,
     "inputHash": "1af0862b60409e68",
-    "generatedAt": "2026-12-06T20:11:36Z"
+    "generatedAt": "2026-12-06T21:06:16Z"
    }
   },
   {
@@ -642,6 +560,88 @@
     "version": 2,
     "inputHash": "29ee9421e4deb59c",
     "generatedAt": "2026-12-06T02:05:16Z"
+   }
+  },
+  {
+   "providerEventId": "401873103",
+   "canonicalEventId": "nfl-401873103",
+   "matchup": "MIA @ DEN",
+   "home": {
+    "abbr": "DEN",
+    "name": "Denver Broncos"
+   },
+   "away": {
+    "abbr": "MIA",
+    "name": "Miami Dolphins"
+   },
+   "kickoffUtc": "2026-12-06T21:05Z",
+   "lifecycle": "STARTED",
+   "locked": true,
+   "state": "STARTED",
+   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "lean": null,
+   "projectedScore": {
+    "home": 28,
+    "away": 14,
+    "convention": "scores-derived-from-total-and-margin-v1"
+   },
+   "winProbability": {
+    "home": 0.8515,
+    "away": 0.1308
+   },
+   "total": {
+    "median": 42,
+    "p10": 25,
+    "p90": 59,
+    "head": "matchup-totals-v3-play-efficiency"
+   },
+   "hasMarket": false,
+   "receipt": {
+    "model": "nfl-regular-season-public-v1",
+    "version": 2,
+    "inputHash": "cf532842af17a702",
+    "generatedAt": "2026-12-06T02:05:16Z"
+   }
+  },
+  {
+   "providerEventId": "401873104",
+   "canonicalEventId": "nfl-401873104",
+   "matchup": "PHI @ ARI",
+   "home": {
+    "abbr": "ARI",
+    "name": "Arizona Cardinals"
+   },
+   "away": {
+    "abbr": "PHI",
+    "name": "Philadelphia Eagles"
+   },
+   "kickoffUtc": "2026-12-06T21:05Z",
+   "lifecycle": "STARTED",
+   "locked": true,
+   "state": "STARTED",
+   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "lean": null,
+   "projectedScore": {
+    "home": 21,
+    "away": 24,
+    "convention": "scores-derived-from-total-and-margin-v1"
+   },
+   "winProbability": {
+    "home": 0.4202,
+    "away": 0.5523
+   },
+   "total": {
+    "median": 45,
+    "p10": 29,
+    "p90": 62,
+    "head": "matchup-totals-v3-play-efficiency"
+   },
+   "hasMarket": false,
+   "receipt": {
+    "model": "nfl-regular-season-public-v1",
+    "version": 2,
+    "inputHash": "81b4f4d2fd402a3e",
+    "generatedAt": "2026-12-06T17:53:10Z"
    }
   }
  ],
