@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-06T22:18:55Z",
+ "generatedAt": "2026-12-06T23:33:40Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -22,7 +22,7 @@
   "forecastsUpcoming": 2,
   "forecastsStarted": 12,
   "marketEvents": 14,
-  "settled": 6
+  "settled": 8
  },
  "nextKickoffUtc": "2026-12-07T01:20Z",
  "nextMatchup": "HOU @ PIT",
@@ -33,17 +33,17 @@
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-12-06T22:02:21Z",
+  "generatedAt": "2026-12-06T22:18:55Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
-  "settledForecasts": 185,
-  "decisive": 184,
-  "winnerAccuracy": 0.6196,
-  "marginMAE": 9.7892,
-  "totalMAE": 11.1081,
-  "marginInterval80Coverage": 0.8,
-  "totalInterval80Coverage": 0.8,
+  "settledForecasts": 187,
+  "decisive": 186,
+  "winnerAccuracy": 0.6183,
+  "marginMAE": 9.8342,
+  "totalMAE": 11.0802,
+  "marginInterval80Coverage": 0.7968,
+  "totalInterval80Coverage": 0.8021,
   "cohorts": {
    "preseason": {
     "label": "preseason",
@@ -57,13 +57,13 @@
    },
    "regular-season": {
     "label": "regular-season",
-    "settledForecasts": 185,
-    "decisive": 184,
-    "winnerAccuracy": 0.6196,
-    "marginMAE": 9.7892,
-    "totalMAE": 11.1081,
-    "marginInterval80Coverage": 0.8,
-    "totalInterval80Coverage": 0.8
+    "settledForecasts": 187,
+    "decisive": 186,
+    "winnerAccuracy": 0.6183,
+    "marginMAE": 9.8342,
+    "totalMAE": 11.0802,
+    "marginInterval80Coverage": 0.7968,
+    "totalInterval80Coverage": 0.8021
    }
   },
   "unknownSeasonTypeRows": 0,
@@ -247,10 +247,10 @@
     "name": "Cincinnati Bengals"
    },
    "kickoffUtc": "2026-12-06T18:00Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 22,
@@ -329,10 +329,10 @@
     "name": "Green Bay Packers"
    },
    "kickoffUtc": "2026-12-06T18:00Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 20,
