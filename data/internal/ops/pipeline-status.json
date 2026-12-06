@@ -10,9 +10,9 @@
  },
  "state": "ATTENTION",
  "counts": {
-  "CRON_SLOT_MISSED": 14,
+  "CRON_SLOT_MISSED": 15,
   "RUN_ZOMBIE": 3,
-  "VERCEL_PROD_FAILED": 1
+  "VERCEL_PROD_FAILED": 2
  },
  "conditions": [
   {
@@ -26,6 +26,12 @@
    "kind": "CRON_SLOT_MISSED",
    "detail": "mlb-daily-production.yml (mlb) missed its 2026-12-02T11:17:00.000Z slot",
    "since": "2026-12-05T18:30:39Z"
+  },
+  {
+   "key": "CRON_SLOT_MISSED:report-stale:2026-12-05T18:24:52Z",
+   "kind": "CRON_SLOT_MISSED",
+   "detail": "cron-watchdog's cron-slot report is older than 26 h (generated 2026-12-05T18:24:52Z) — the watchdog is not publishing",
+   "since": "2026-12-06T21:13:41Z"
   },
   {
    "key": "CRON_SLOT_MISSED:sport-schedules.yml:2026-11-29T09:07:00.000Z",
@@ -122,6 +128,12 @@
    "kind": "VERCEL_PROD_FAILED",
    "detail": "Vercel Production deployment 8330875586 for ebf393ee30 ended failure: Deployment has failed — run this Vercel CLI command: npx vercel inspect dpl_8djE7biAyJFAf2nvv1wfT3fHBA7A --logs",
    "since": "2026-12-06T18:55:12Z"
+  },
+  {
+   "key": "VERCEL_PROD_FAILED:8332525958",
+   "kind": "VERCEL_PROD_FAILED",
+   "detail": "Vercel Production deployment 8332525958 for 4a6b466fd0 ended failure: Deployment has failed — run this Vercel CLI command: npx vercel inspect dpl_8xeAjMMJk7zPmAC9gYZv6xGSX4h9 --logs",
+   "since": "2026-12-06T21:13:41Z"
   }
  ]
 }
