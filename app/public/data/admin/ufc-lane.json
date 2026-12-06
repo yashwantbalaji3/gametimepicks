@@ -2,43 +2,43 @@
   "schemaVersion": 1,
   "artifact": "ufc-lane-status",
   "dataClass": "INTERNAL_ADMIN",
-  "generatedAt": "2026-12-04T21:29:09Z",
+  "generatedAt": "2026-12-06T21:12:04Z",
   "nextCard": {
-    "name": "UFC Fight Night: Adesanya vs Kopylov",
-    "slateDate": "2026-12-05",
-    "bouts": 14,
-    "hoursAway": 17.51
+    "name": "UFC 335: Oliveira vs. Lopes",
+    "slateDate": "2026-12-12",
+    "bouts": 10,
+    "hoursAway": 144.8
   },
   "freshness": {
     "card": {
       "state": "READ",
-      "stampedAt": "2026-12-04T21:28:14Z",
-      "ageHours": 0.02
+      "stampedAt": "2026-12-06T21:11:26Z",
+      "ageHours": 0.01
     },
     "odds": {
       "state": "READ",
       "stampedAt": "2026-12-04T07:20:20Z",
-      "ageHours": 14.15
+      "ageHours": 61.86
     },
     "ladder": {
       "state": "READ",
-      "stampedAt": "2026-12-04T21:29:06Z",
+      "stampedAt": "2026-12-06T21:12:02Z",
       "ageHours": 0
     },
     "results": {
       "state": "READ",
-      "stampedAt": "2026-12-04T16:44:00+00:00",
-      "ageHours": 4.75
+      "stampedAt": "2026-12-06T16:54:51+00:00",
+      "ageHours": 4.29
     },
     "settled": {
       "state": "READ",
       "stampedAt": "2026-06-15T13:55:00Z",
-      "ageHours": 4135.57
+      "ageHours": 4183.28
     }
   },
   "cards": {
     "state": "NO_CARDS_FOR_THIS_CARD",
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "carded": 0,
     "skipped": [],
     "ladderState": "CAPABILITY_GATED",
@@ -58,17 +58,17 @@
   },
   "productLane": {
     "live": false,
-    "blocked": "not cleared to publish model cards — the capability registry lists UFC as SCAFFOLD_ONLY, which may not show forward-looking model output: Formally downgraded 2026-07-23: the moneyline is a de-vigged market price with a capped nudge (no independent signal), and zero bouts are cleanly backtestable because there is no point-in-time pregame odds capture."
+    "blocked": "not cleared to publish model cards — the capability registry lists UFC as SCAFFOLD_ONLY, which may not show forward-looking model output: Formally downgraded 2026-07-23: the moneyline is a de-vigged market price with a capped nudge (no independent signal), and zero bouts are cleanly backtestable because there is no point-in-time pregame odds capture.; only 0 priced games — the ladder needs 4"
   },
   "population": {
     "state": "POPULATION_EXACT",
-    "generatedAt": "2026-12-04T21:28:24Z",
+    "generatedAt": "2026-12-06T21:11:34Z",
     "counts": {
-      "expected": 14,
-      "captured": 14,
-      "read": 9,
-      "unmodelled": 5,
-      "priced": 6,
+      "expected": 10,
+      "captured": 10,
+      "read": 8,
+      "unmodelled": 2,
+      "priced": 0,
       "missing": 0,
       "phantom": 0
     }
@@ -76,18 +76,18 @@
   "modelVsMarket": {
     "state": "RECONCILED",
     "cumulative": {
-      "n": 128,
+      "n": 134,
       "model": {
-        "logLoss": 0.686089,
-        "brier": 0.238039,
-        "accuracy": 0.640625
+        "logLoss": 0.677558,
+        "brier": 0.23443,
+        "accuracy": 0.641791
       },
       "market": {
-        "logLoss": 0.644719,
-        "brier": 0.226846
+        "logLoss": 0.647947,
+        "brier": 0.228299
       }
     },
-    "gradedTotal": 130,
+    "gradedTotal": 136,
     "reconciliation": [
       {
         "slateDate": "2026-08-22",
@@ -218,10 +218,10 @@
       {
         "slateDate": "2026-12-05",
         "frozen": 7,
-        "graded": 0,
+        "graded": 6,
         "void": 0,
-        "pending": 7,
-        "withdrawn": 0,
+        "pending": 0,
+        "withdrawn": 1,
         "reconciles": true
       }
     ],
@@ -255,7 +255,7 @@
     {
       "id": "product-lane-closed",
       "state": "REALITY_GATED",
-      "detail": "the Lab gate has closed this lane: not cleared to publish model cards — the capability registry lists UFC as SCAFFOLD_ONLY, which may not show forward-looking model output: Formally downgraded 2026-07-23: the moneyline is a de-vigged market price with a capped nudge (no independent signal), and zero bouts are cleanly backtestable because there is no point-in-time pregame odds capture.. It reopens by itself when the evidence returns."
+      "detail": "the Lab gate has closed this lane: not cleared to publish model cards — the capability registry lists UFC as SCAFFOLD_ONLY, which may not show forward-looking model output: Formally downgraded 2026-07-23: the moneyline is a de-vigged market price with a capped nudge (no independent signal), and zero bouts are cleanly backtestable because there is no point-in-time pregame odds capture.; only 0 priced games — the ladder needs 4. It reopens by itself when the evidence returns."
     }
   ]
 }
