@@ -2,223 +2,17 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-12-06T21:13:46Z",
+  "generatedAt": "2026-12-06T22:02:21Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
-    "upcomingEvents": 4,
-    "eventsWhereTeamForecastIsBlindToAnExclusion": 4,
-    "eventsWithAMaterialExclusion": 3,
+    "upcomingEvents": 2,
+    "eventsWhereTeamForecastIsBlindToAnExclusion": 2,
+    "eventsWithAMaterialExclusion": 1,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
-    {
-      "sport": "nfl",
-      "eventId": "401873106",
-      "matchup": "CAR @ MIN",
-      "kickoffUtc": "2026-12-06T21:25Z",
-      "forecastSnapshot": {
-        "model": "nfl-regular-season-public-v1",
-        "version": 2,
-        "inputHash": "a32c3563365edc2b",
-        "simulations": 10000,
-        "generatedAt": "2026-12-06T21:06:16Z"
-      },
-      "availability": {
-        "consumedByTeamForecast": false,
-        "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T21:13:46Z",
-        "participationInputHash": "3718dd8a06da636a",
-        "excludedCount": 8,
-        "materialExclusions": [
-          {
-            "name": "Carson Wentz",
-            "team": "MIN",
-            "state": "Out",
-            "statedAt": "2026-12-06T20:07Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Max Brosmer",
-            "team": "MIN",
-            "state": "Out",
-            "statedAt": "2026-12-06T20:04Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          }
-        ],
-        "excluded": [
-          {
-            "name": "Carson Wentz",
-            "team": "MIN",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Max Brosmer",
-            "team": "MIN",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Demond Claiborne",
-            "team": "MIN",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Myles Price",
-            "team": "MIN",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Josh Oliver",
-            "team": "MIN",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Ja'Tavion Sanders",
-            "team": "CAR",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Xavier Legette",
-            "team": "CAR",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "David Moore",
-            "team": "CAR",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          }
-        ]
-      },
-      "coherent": false
-    },
-    {
-      "sport": "nfl",
-      "eventId": "401873105",
-      "matchup": "BUF @ NE",
-      "kickoffUtc": "2026-12-06T21:25Z",
-      "forecastSnapshot": {
-        "model": "nfl-regular-season-public-v1",
-        "version": 2,
-        "inputHash": "fc3885f8c756f714",
-        "simulations": 10000,
-        "generatedAt": "2026-12-06T21:06:16Z"
-      },
-      "availability": {
-        "consumedByTeamForecast": false,
-        "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T21:13:46Z",
-        "participationInputHash": "04b0bf89dd45c8f7",
-        "excludedCount": 7,
-        "materialExclusions": [
-          {
-            "name": "Drake Maye",
-            "team": "NE",
-            "state": "Out",
-            "statedAt": "2026-12-06T20:00Z",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          }
-        ],
-        "excluded": [
-          {
-            "name": "Drake Maye",
-            "team": "NE",
-            "state": "Out",
-            "families": [
-              "passAttempts",
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "TreVeyon Henderson",
-            "team": "NE",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Terrell Jennings",
-            "team": "NE",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "A.J. Brown",
-            "team": "NE",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Frank Gore Jr.",
-            "team": "BUF",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Keon Coleman",
-            "team": "BUF",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Joshua Palmer",
-            "team": "BUF",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          }
-        ]
-      },
-      "coherent": false
-    },
     {
       "sport": "nfl",
       "eventId": "401873107",
@@ -229,13 +23,13 @@
         "version": 2,
         "inputHash": "bbeed76848d04cbf",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T21:06:16Z"
+        "generatedAt": "2026-12-06T22:02:21Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T21:13:46Z",
-        "participationInputHash": "43f3a3eba13f5617",
+        "snapshotAsOf": "2026-12-06T22:02:21Z",
+        "participationInputHash": "3171f02afc889aa1",
         "excludedCount": 8,
         "materialExclusions": [],
         "excluded": [
@@ -318,13 +112,13 @@
         "version": 2,
         "inputHash": "1af0862b60409e68",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T21:06:16Z"
+        "generatedAt": "2026-12-06T22:02:21Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T21:13:46Z",
-        "participationInputHash": "41086fff01b00fae",
+        "snapshotAsOf": "2026-12-06T22:02:21Z",
+        "participationInputHash": "02f367b57088721b",
         "excludedCount": 15,
         "materialExclusions": [
           {
