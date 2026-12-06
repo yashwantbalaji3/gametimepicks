@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "artifact": "nfl-model-differentiation",
   "dataClass": "PRIVATE_RESEARCH",
-  "generatedAt": "2026-12-06T17:53:10Z",
+  "generatedAt": "2026-12-06T19:21:28Z",
   "slateDate": "2026-12-06",
-  "eventCount": 13,
+  "eventCount": 6,
   "engineVersion": "nfl-regular-season-public-v1@v2",
   "config": {
     "lambda": 0.25,
@@ -22,11 +22,11 @@
       "observedVariationIsNoise": false,
       "teamSignalState": "APPLIED",
       "tStatistic": -0.5746,
-      "distinctValues": 13,
-      "spread": 0.588074,
+      "distinctValues": 6,
+      "spread": 0.530429,
       "classification": "EVENT_SPECIFIC",
       "declaredSharedPrior": false,
-      "reading": "win probability spans 26.34%-85.15% across 13 events, so the engine is consuming team-specific evidence"
+      "reading": "win probability spans 32.11%-85.15% across 6 events, so the engine is consuming team-specific evidence"
     },
     {
       "head": "total",
@@ -36,203 +36,14 @@
       "driver": "matchup-totals-v3-play-efficiency — decayed per-team scoring plus play-by-play efficiency and pace, centred on the current league level, adopted on an ELIGIBLE preregistered receipt (historical replay, 5,878 held-out games 2000-2021: centred within a point in every era, lower error than the league-level baseline in every era and than v2 overall)",
       "eventSpecific": true,
       "observedVariationIsNoise": false,
-      "distinctValues": 7,
+      "distinctValues": 5,
       "spread": 10,
       "classification": "EVENT_SPECIFIC",
       "declaredSharedPrior": false,
-      "reading": "published totals span 42-52 across 13 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
+      "reading": "published totals span 42-52 across 6 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
     }
   ],
   "events": [
-    {
-      "canonicalEventId": "nfl-401873098",
-      "matchup": "DET @ ATL",
-      "kickoffUtc": "2026-12-06T18:00Z",
-      "inputHash": "4e4205b311dcdd48",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": -5,
-        "marginMedian": -5,
-        "totalMedian": 49,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.2634481010060706,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 22,
-          "away": 27,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -22,
-        "marginP90": 11,
-        "totalP10": 33,
-        "totalP90": 66
-      },
-      "receiptGeneratedAt": "2026-12-06T17:53:10Z"
-    },
-    {
-      "canonicalEventId": "nfl-401873100",
-      "matchup": "JAX @ CHI",
-      "kickoffUtc": "2026-12-06T18:00Z",
-      "inputHash": "699d9145de1efaed",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": 4,
-        "marginMedian": 4,
-        "totalMedian": 49,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.5665202592344141,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 27,
-          "away": 22,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -13,
-        "marginP90": 20,
-        "totalP10": 32,
-        "totalP90": 66
-      },
-      "receiptGeneratedAt": "2026-12-06T17:53:10Z"
-    },
-    {
-      "canonicalEventId": "nfl-401873097",
-      "matchup": "CIN @ CLE",
-      "kickoffUtc": "2026-12-06T18:00Z",
-      "inputHash": "263374e980d9d35d",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": -2,
-        "marginMedian": -2,
-        "totalMedian": 45,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.31039169898360996,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 22,
-          "away": 23,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -19,
-        "marginP90": 15,
-        "totalP10": 28,
-        "totalP90": 62
-      },
-      "receiptGeneratedAt": "2026-12-06T02:05:16Z"
-    },
-    {
-      "canonicalEventId": "nfl-401873102",
-      "matchup": "WSH @ TEN",
-      "kickoffUtc": "2026-12-06T18:00Z",
-      "inputHash": "29ee9421e4deb59c",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": -6,
-        "marginMedian": -6,
-        "totalMedian": 48,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.27394876310556054,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 21,
-          "away": 27,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -23,
-        "marginP90": 10,
-        "totalP10": 31,
-        "totalP90": 65
-      },
-      "receiptGeneratedAt": "2026-12-06T02:05:16Z"
-    },
-    {
-      "canonicalEventId": "nfl-401873099",
-      "matchup": "GB @ NO",
-      "kickoffUtc": "2026-12-06T18:00Z",
-      "inputHash": "33b676486ef64f22",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": -4,
-        "marginMedian": -4,
-        "totalMedian": 44,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.34346644114111574,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 20,
-          "away": 24,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -20,
-        "marginP90": 13,
-        "totalP10": 27,
-        "totalP90": 61
-      },
-      "receiptGeneratedAt": "2026-12-06T17:53:10Z"
-    },
-    {
-      "canonicalEventId": "nfl-401873095",
-      "matchup": "SF @ NYG",
-      "kickoffUtc": "2026-12-06T18:00Z",
-      "inputHash": "5e36b8355909d6a9",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": -6,
-        "marginMedian": -6,
-        "totalMedian": 49,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.2951212841160231,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 22,
-          "away": 27,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -22,
-        "marginP90": 11,
-        "totalP10": 32,
-        "totalP90": 66
-      },
-      "receiptGeneratedAt": "2026-12-06T02:05:16Z"
-    },
-    {
-      "canonicalEventId": "nfl-401873101",
-      "matchup": "LAC @ TB",
-      "kickoffUtc": "2026-12-06T18:00Z",
-      "inputHash": "d845892f4deda934",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": 2,
-        "marginMedian": 2,
-        "totalMedian": 44,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.6532080781033294,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 23,
-          "away": 21,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -14,
-        "marginP90": 19,
-        "totalP10": 27,
-        "totalP90": 60
-      },
-      "receiptGeneratedAt": "2026-12-06T02:05:16Z"
-    },
     {
       "canonicalEventId": "nfl-401873103",
       "matchup": "MIA @ DEN",
@@ -397,22 +208,7 @@
     }
   ],
   "fingerprintCollisions": [],
-  "roundedTies": [
-    {
-      "roundedScore": "27-22",
-      "events": [
-        "DET @ ATL",
-        "SF @ NYG"
-      ],
-      "underlyingWinProbabilities": [
-        26.34,
-        29.51
-      ],
-      "distributionsDiffer": true,
-      "precision": "FULL",
-      "verdict": "LEGITIMATE — the same rounded scoreline sits on top of distinct distributions; integer football scores are a coarse view of a continuous margin"
-    }
-  ],
+  "roundedTies": [],
   "p0": [],
   "verdict": "FULLY_EVENT_SPECIFIC"
 }
