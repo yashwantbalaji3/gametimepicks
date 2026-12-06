@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-12-06T16:38:07Z",
+  "generatedAt": "2026-12-06T17:07:20Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
     "upcomingEvents": 13,
     "eventsWhereTeamForecastIsBlindToAnExclusion": 13,
-    "eventsWithAMaterialExclusion": 8,
+    "eventsWithAMaterialExclusion": 11,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
@@ -23,16 +23,36 @@
         "version": 2,
         "inputHash": "29ddee264d660afe",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "d3484b55007541d5",
-        "excludedCount": 4,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "e798375e096131f5",
+        "excludedCount": 5,
+        "materialExclusions": [
+          {
+            "name": "Jack Strand",
+            "team": "ATL",
+            "state": "Out",
+            "statedAt": "2026-12-06T16:35Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
+          {
+            "name": "Jack Strand",
+            "team": "ATL",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
           {
             "name": "Brian Robinson Jr.",
             "team": "ATL",
@@ -80,16 +100,36 @@
         "version": 2,
         "inputHash": "cace764fa2a262e5",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "06e73780940a8b87",
-        "excludedCount": 7,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "8b9274f9f2dba06b",
+        "excludedCount": 8,
+        "materialExclusions": [
+          {
+            "name": "Case Keenum",
+            "team": "CHI",
+            "state": "Out",
+            "statedAt": "2026-12-06T16:44Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
+          {
+            "name": "Case Keenum",
+            "team": "CHI",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
           {
             "name": "Brittain Brown",
             "team": "CHI",
@@ -163,14 +203,14 @@
         "version": 2,
         "inputHash": "263374e980d9d35d",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "74d26b47194ebdca",
-        "excludedCount": 6,
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "d59fc0c70905d730",
+        "excludedCount": 7,
         "materialExclusions": [
           {
             "name": "Deshaun Watson",
@@ -219,6 +259,14 @@
             ]
           },
           {
+            "name": "Tee Higgins",
+            "team": "CIN",
+            "state": "Out",
+            "families": [
+              "targets"
+            ]
+          },
+          {
             "name": "Erick All Jr.",
             "team": "CIN",
             "state": "Injured Reserve",
@@ -248,15 +296,26 @@
         "version": 2,
         "inputHash": "29ee9421e4deb59c",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "484b0d1af06ac2fc",
-        "excludedCount": 8,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "f35d9856c139af34",
+        "excludedCount": 10,
+        "materialExclusions": [
+          {
+            "name": "Athan Kaliakmanis",
+            "team": "WSH",
+            "state": "Out",
+            "statedAt": "2026-12-06T16:53Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
           {
             "name": "Tyjae Spears",
@@ -293,12 +352,29 @@
             ]
           },
           {
+            "name": "Athan Kaliakmanis",
+            "team": "WSH",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
+          {
             "name": "Jeremy McNichols",
             "team": "WSH",
             "state": "Injured Reserve",
             "families": [
               "rushAttempts",
               "targets"
+            ]
+          },
+          {
+            "name": "Robert Henry Jr.",
+            "team": "WSH",
+            "state": "Out",
+            "families": [
+              "rushAttempts"
             ]
           },
           {
@@ -339,20 +415,20 @@
         "version": 2,
         "inputHash": "d4a2a292b40d7654",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "e95c735188544e26",
-        "excludedCount": 9,
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "784c5aded4a9c59e",
+        "excludedCount": 10,
         "materialExclusions": [
           {
             "name": "Tyler Shough",
             "team": "NO",
             "state": "Out",
-            "statedAt": "2026-12-02T21:37Z",
+            "statedAt": "2026-12-06T16:41Z",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -391,6 +467,15 @@
             "team": "NO",
             "state": "roster day-to-day",
             "families": [
+              "targets"
+            ]
+          },
+          {
+            "name": "MarShawn Lloyd",
+            "team": "GB",
+            "state": "Out",
+            "families": [
+              "rushAttempts",
               "targets"
             ]
           },
@@ -450,14 +535,14 @@
         "version": 2,
         "inputHash": "5e36b8355909d6a9",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "5ef667de6be946a4",
-        "excludedCount": 11,
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "249b4c55aaa18cb7",
+        "excludedCount": 12,
         "materialExclusions": [
           {
             "name": "Jaxson Dart",
@@ -473,7 +558,7 @@
             "name": "Gunner Olszewski",
             "team": "NYG",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-06T16:38:07Z",
+            "statedAt": "2026-12-06T17:07:20Z",
             "families": [
               "passAttempts",
               "targets"
@@ -514,6 +599,14 @@
             "state": "Injured Reserve",
             "families": [
               "rushAttempts",
+              "targets"
+            ]
+          },
+          {
+            "name": "Theo Johnson",
+            "team": "NYG",
+            "state": "Out",
+            "families": [
               "targets"
             ]
           },
@@ -588,20 +681,20 @@
         "version": 2,
         "inputHash": "d845892f4deda934",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "305f3281c371ac4b",
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "ec8a3f2f4a68cd91",
         "excludedCount": 8,
         "materialExclusions": [
           {
             "name": "Trey Lance",
             "team": "LAC",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-06T16:38:07Z",
+            "statedAt": "2026-12-06T17:07:20Z",
             "families": [
               "passAttempts",
               "rushAttempts"
@@ -691,13 +784,13 @@
         "version": 2,
         "inputHash": "cf532842af17a702",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "58eabb85bde537ad",
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "616da4187e7de671",
         "excludedCount": 8,
         "materialExclusions": [
           {
@@ -802,13 +895,13 @@
         "version": 2,
         "inputHash": "8c61bf4243b7d4b3",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "1b91f4ba35c7e129",
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "c34ebe3b553742e8",
         "excludedCount": 17,
         "materialExclusions": [
           {
@@ -1003,13 +1096,13 @@
         "version": 2,
         "inputHash": "a32c3563365edc2b",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "b19556f77e201ef6",
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "c54176820ac7abac",
         "excludedCount": 4,
         "materialExclusions": [],
         "excluded": [
@@ -1060,13 +1153,13 @@
         "version": 2,
         "inputHash": "fc3885f8c756f714",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "23d64ff907ecd03e",
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "3301eccd03209ec0",
         "excludedCount": 6,
         "materialExclusions": [
           {
@@ -1145,13 +1238,13 @@
         "version": 2,
         "inputHash": "bbeed76848d04cbf",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "caa6a2400db06c07",
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "b6ecfaa178aec602",
         "excludedCount": 8,
         "materialExclusions": [],
         "excluded": [
@@ -1234,13 +1327,13 @@
         "version": 2,
         "inputHash": "771a515d69e5da44",
         "simulations": 10000,
-        "generatedAt": "2026-12-06T16:38:07Z"
+        "generatedAt": "2026-12-06T17:07:20Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T16:38:07Z",
-        "participationInputHash": "a0e4bbc963b69474",
+        "snapshotAsOf": "2026-12-06T17:07:20Z",
+        "participationInputHash": "0ececcd8f2bf9288",
         "excludedCount": 15,
         "materialExclusions": [
           {
