@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-12-06T20:11:36Z",
+  "generatedAt": "2026-12-06T20:33:34Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
     "upcomingEvents": 6,
     "eventsWhereTeamForecastIsBlindToAnExclusion": 6,
-    "eventsWithAMaterialExclusion": 4,
+    "eventsWithAMaterialExclusion": 5,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
@@ -28,8 +28,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T20:11:36Z",
-        "participationInputHash": "ca21cbaca0c05707",
+        "snapshotAsOf": "2026-12-06T20:33:34Z",
+        "participationInputHash": "761648157cb1078e",
         "excludedCount": 9,
         "materialExclusions": [
           {
@@ -147,8 +147,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T20:11:36Z",
-        "participationInputHash": "d920daa15a4dfb5d",
+        "snapshotAsOf": "2026-12-06T20:33:34Z",
+        "participationInputHash": "bd467615328a20b4",
         "excludedCount": 17,
         "materialExclusions": [
           {
@@ -348,11 +348,50 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T20:11:36Z",
-        "participationInputHash": "fd1d85a7b6e34585",
-        "excludedCount": 4,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-12-06T20:33:34Z",
+        "participationInputHash": "34c9d1bf84441cb4",
+        "excludedCount": 8,
+        "materialExclusions": [
+          {
+            "name": "Carson Wentz",
+            "team": "MIN",
+            "state": "Out",
+            "statedAt": "2026-12-06T20:07Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
+          {
+            "name": "Max Brosmer",
+            "team": "MIN",
+            "state": "Out",
+            "statedAt": "2026-12-06T20:04Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
+          {
+            "name": "Carson Wentz",
+            "team": "MIN",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
+          {
+            "name": "Max Brosmer",
+            "team": "MIN",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
           {
             "name": "Demond Claiborne",
             "team": "MIN",
@@ -363,9 +402,26 @@
             ]
           },
           {
+            "name": "Myles Price",
+            "team": "MIN",
+            "state": "Out",
+            "families": [
+              "rushAttempts",
+              "targets"
+            ]
+          },
+          {
             "name": "Josh Oliver",
             "team": "MIN",
             "state": "roster day-to-day",
+            "families": [
+              "targets"
+            ]
+          },
+          {
+            "name": "Ja'Tavion Sanders",
+            "team": "CAR",
+            "state": "Out",
             "families": [
               "targets"
             ]
@@ -405,8 +461,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T20:11:36Z",
-        "participationInputHash": "729a9df9b9c0e9ad",
+        "snapshotAsOf": "2026-12-06T20:33:34Z",
+        "participationInputHash": "6594f9724a9fb0b7",
         "excludedCount": 7,
         "materialExclusions": [
           {
@@ -498,8 +554,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T20:11:36Z",
-        "participationInputHash": "3c9811971f7eae1e",
+        "snapshotAsOf": "2026-12-06T20:33:34Z",
+        "participationInputHash": "076ab9e149861ba5",
         "excludedCount": 8,
         "materialExclusions": [],
         "excluded": [
@@ -587,8 +643,8 @@
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-06T20:11:36Z",
-        "participationInputHash": "fbeecc7a423ba762",
+        "snapshotAsOf": "2026-12-06T20:33:34Z",
+        "participationInputHash": "0bec9b13668698f1",
         "excludedCount": 15,
         "materialExclusions": [
           {
