@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-06T22:02:21Z",
+ "generatedAt": "2026-12-06T22:18:55Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -22,7 +22,7 @@
   "forecastsUpcoming": 2,
   "forecastsStarted": 12,
   "marketEvents": 14,
-  "settled": 3
+  "settled": 6
  },
  "nextKickoffUtc": "2026-12-07T01:20Z",
  "nextMatchup": "HOU @ PIT",
@@ -33,17 +33,17 @@
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-12-06T21:13:46Z",
+  "generatedAt": "2026-12-06T22:02:21Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
-  "settledForecasts": 182,
-  "decisive": 181,
-  "winnerAccuracy": 0.6133,
-  "marginMAE": 9.8352,
-  "totalMAE": 11.0879,
-  "marginInterval80Coverage": 0.7967,
-  "totalInterval80Coverage": 0.8022,
+  "settledForecasts": 185,
+  "decisive": 184,
+  "winnerAccuracy": 0.6196,
+  "marginMAE": 9.7892,
+  "totalMAE": 11.1081,
+  "marginInterval80Coverage": 0.8,
+  "totalInterval80Coverage": 0.8,
   "cohorts": {
    "preseason": {
     "label": "preseason",
@@ -57,13 +57,13 @@
    },
    "regular-season": {
     "label": "regular-season",
-    "settledForecasts": 182,
-    "decisive": 181,
-    "winnerAccuracy": 0.6133,
-    "marginMAE": 9.8352,
-    "totalMAE": 11.0879,
-    "marginInterval80Coverage": 0.7967,
-    "totalInterval80Coverage": 0.8022
+    "settledForecasts": 185,
+    "decisive": 184,
+    "winnerAccuracy": 0.6196,
+    "marginMAE": 9.7892,
+    "totalMAE": 11.1081,
+    "marginInterval80Coverage": 0.8,
+    "totalInterval80Coverage": 0.8
    }
   },
   "unknownSeasonTypeRows": 0,
@@ -206,10 +206,10 @@
     "name": "San Francisco 49ers"
    },
    "kickoffUtc": "2026-12-06T18:00Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 22,
@@ -288,10 +288,10 @@
     "name": "Detroit Lions"
    },
    "kickoffUtc": "2026-12-06T18:00Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 22,
@@ -370,10 +370,10 @@
     "name": "Jacksonville Jaguars"
    },
    "kickoffUtc": "2026-12-06T18:00Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 27,
