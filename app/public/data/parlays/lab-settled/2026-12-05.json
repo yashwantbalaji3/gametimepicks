@@ -1,0 +1,73 @@
+{
+ "schemaVersion": 1,
+ "artifact": "parlay-lab-settlement",
+ "dataClass": "PUBLIC_DERIVED",
+ "date": "2026-12-05",
+ "settledAt": "2026-12-06T09:22:23Z",
+ "source": "MLB Stats API official box score (feed/live), joined by gamePk; UFC official bout results (results-latest.json), joined by folded fighter name; EPL official full-time scores via the results bridge, joined by canonical eventId; NFL official final scores (nfl/results/latest.json), joined by canonical eventId",
+ "policyVersion": 2,
+ "payoutPolicy": "decided-winning-legs@1",
+ "cards": [
+  {
+   "sport": "epl",
+   "sports": [
+    "epl"
+   ],
+   "tier": "low",
+   "slipId": "epl-low-2026-12-05",
+   "result": "loss",
+   "combinedDecimal": 1.993663,
+   "payoutDecimal": 0,
+   "legs": [
+    "loss",
+    "win"
+   ]
+  },
+  {
+   "sport": "epl",
+   "sports": [
+    "epl"
+   ],
+   "tier": "medium",
+   "slipId": "epl-medium-2026-12-05",
+   "result": "pending",
+   "combinedDecimal": 2.430133,
+   "payoutDecimal": null,
+   "legs": [
+    "pending",
+    "win"
+   ]
+  },
+  {
+   "sport": "epl",
+   "sports": [
+    "epl"
+   ],
+   "tier": "high",
+   "slipId": "epl-high-2026-12-05",
+   "result": "pending",
+   "combinedDecimal": 4.021475,
+   "payoutDecimal": null,
+   "legs": [
+    "pending",
+    "pending"
+   ]
+  },
+  {
+   "sport": "epl",
+   "sports": [
+    "epl"
+   ],
+   "tier": "longshot",
+   "slipId": "epl-longshot-2026-12-05",
+   "result": "pending",
+   "combinedDecimal": 7.178451,
+   "payoutDecimal": null,
+   "legs": [
+    "pending",
+    "pending",
+    "pending"
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "parlay-lab-ledger",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-05T19:46:29Z",
+ "generatedAt": "2026-12-06T09:22:23Z",
  "moneyClass": "PAPER_ONLY",
  "note": "Paper stream with its own ledger. Never part of the Bank Builder / Moonshot bankroll or the settled product record.",
  "policy": {
@@ -15,7 +15,7 @@
    "id": "mlb",
    "label": "MLB",
    "live": false,
-   "blocked": "no price capture for 2026-12-05 (newest capture 2026-10-28); only 0 priced games — the ladder needs 4",
+   "blocked": "no price capture for 2026-12-06 (newest capture 2026-10-28); only 0 priced games — the ladder needs 4",
    "evidence": {
     "pricedGames": 0,
     "pricesCapturedAt": null,
@@ -81,7 +81,7 @@
    "evidence": {
     "pricedGames": 0,
     "pricesCapturedAt": "2026-10-11T11:41:55Z",
-    "priceAgeDays": 55.34,
+    "priceAgeDays": 55.9,
     "settlementSource": "official NFL final scores",
     "settlementProven": true,
     "capabilityGated": false
@@ -139,11 +139,11 @@
    "id": "ufc",
    "label": "UFC",
    "live": false,
-   "blocked": "not cleared to publish model cards — the capability registry lists UFC as SCAFFOLD_ONLY, which may not show forward-looking model output: Formally downgraded 2026-07-23: the moneyline is a de-vigged market price with a capped nudge (no independent signal), and zero bouts are cleanly backtestable because there is no point-in-time pregame odds capture.",
+   "blocked": "not cleared to publish model cards — the capability registry lists UFC as SCAFFOLD_ONLY, which may not show forward-looking model output: Formally downgraded 2026-07-23: the moneyline is a de-vigged market price with a capped nudge (no independent signal), and zero bouts are cleanly backtestable because there is no point-in-time pregame odds capture.; only 0 priced games — the ladder needs 4",
    "evidence": {
-    "pricedGames": 9,
+    "pricedGames": 0,
     "pricesCapturedAt": "2026-12-04T07:20:20Z",
-    "priceAgeDays": 1.52,
+    "priceAgeDays": 2.08,
     "settlementSource": "official UFC bout results through the lab's own settled receipts",
     "settlementProven": true,
     "capabilityGated": true
@@ -204,30 +204,30 @@
    "evidence": {
     "pricedGames": 9,
     "pricesCapturedAt": "2026-12-05T02:48:50Z",
-    "priceAgeDays": 0.71,
+    "priceAgeDays": 1.27,
     "settlementSource": "official full-time results, graded through the EPL settlement contract",
     "settlementProven": true,
     "capabilityGated": false
    },
-   "settledDays": 18,
+   "settledDays": 19,
    "record": {
     "wins": 8,
-    "losses": 19,
+    "losses": 20,
     "pushes": 0,
-    "staked": 27,
+    "staked": 28,
     "returned": 23.98,
-    "hitRate": 0.2963,
-    "roi": -0.1119
+    "hitRate": 0.2857,
+    "roi": -0.1436
    },
    "byTier": {
     "low": {
      "wins": 1,
-     "losses": 0,
+     "losses": 1,
      "pushes": 0,
-     "staked": 1,
+     "staked": 2,
      "returned": 1.97,
-     "hitRate": 1,
-     "roi": 0.97
+     "hitRate": 0.5,
+     "roi": -0.015
     },
     "medium": {
      "wins": 5,

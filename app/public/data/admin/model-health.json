@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "artifact": "model-health",
  "dataClass": "INTERNAL_OPS",
- "generatedAt": "2026-12-05T17:13:53Z",
+ "generatedAt": "2026-12-06T09:25:41Z",
  "worst": "BREACHED",
  "counts": {
-  "INSUFFICIENT_SAMPLE": 3,
-  "HOLDING": 13,
+  "INSUFFICIENT_SAMPLE": 1,
+  "HOLDING": 15,
   "WATCH": 2,
   "BREACHED": 4
  },
@@ -219,33 +219,59 @@
    }
   },
   {
+   "id": "epl_forward_match_model",
+   "sport": "epl",
+   "label": "EPL blind forward test · match model vs the one it replaced",
+   "baseline": "the previous model (epl-model-v1-split-poisson), paired per match",
+   "state": "HOLDING",
+   "n": 62,
+   "judgement": {
+    "receiptState": "FORWARD_HOLDING",
+    "watch": false,
+    "needed": 60,
+    "meanDiff": -0.1441,
+    "lo95": -0.3546,
+    "hi95": 0.0056,
+    "modelLogLoss": 1.0266,
+    "controlLogLoss": 1.1707,
+    "modelId": "epl-model-v2-elo-poisson"
+   },
+   "context": null,
+   "source": "data/internal/research/epl/forward/receipt.json",
+   "note": "Preregistered: a FORWARD_BREACHED receipt already makes the previous model publish on the next matchweek build.",
+   "bar": {
+    "verdict": "OWN_RECEIPT",
+    "reason": "judged by its own preregistered forward receipt (state above)"
+   }
+  },
+  {
    "id": "epl_result",
    "sport": "epl",
    "label": "EPL match result (home/draw/away)",
    "baseline": "even odds (log loss 1.0986)",
    "state": "HOLDING",
-   "n": 95,
+   "n": 98,
    "judgement": {
     "state": "HOLDING",
-    "n": 95,
+    "n": 98,
     "needed": 60,
-    "meanDiff": -0.0673,
-    "lo95": -0.1526,
-    "hi95": 0.0202
+    "meanDiff": -0.0603,
+    "lo95": -0.1487,
+    "hi95": 0.0273
    },
    "context": {
-    "modelLogLoss": 1.0313,
+    "modelLogLoss": 1.0383,
     "market": {
      "model": {
-      "logLoss": 1.03308,
-      "brier": 0.627862
+      "logLoss": 1.040895,
+      "brier": 0.632756
      },
      "market": {
-      "logLoss": 1.008865,
-      "brier": 0.605214
+      "logLoss": 1.019679,
+      "brier": 0.612078
      },
-     "logLossDelta": 0.024215,
-     "brierDelta": 0.022648
+     "logLossDelta": 0.021216,
+     "brierDelta": 0.020678
     },
     "marketComparisonState": "MODEL_BEHIND",
     "stoppingRule": "STOP_AND_DEMOTE"
@@ -258,6 +284,33 @@
     "modelsOnGradedBoards": null,
     "source": "data/internal/research/epl/reports/epl-elo-poisson-forward-protocol.json#/frozen/minimumN",
     "measures": null
+   }
+  },
+  {
+   "id": "epl_shadow_totals",
+   "sport": "epl",
+   "label": "EPL totals SHADOW (research, not public) · club-specific total vs live P304",
+   "baseline": "live P304 constant total, paired per match",
+   "state": "HOLDING",
+   "n": 62,
+   "judgement": {
+    "receiptState": "SHADOW_INCONCLUSIVE",
+    "needed": 60,
+    "meanDiff": -0.0057,
+    "lo95": -0.0194,
+    "hi95": 0.0088,
+    "failedBars": [
+     "overLinesCalibrated",
+     "level"
+    ],
+    "modelId": "epl-totals-shadow-v1-goal-ratios"
+   },
+   "context": null,
+   "source": "data/internal/research/epl/forward-totals/receipt.json",
+   "note": "SHADOW: publishes nothing. SHADOW_BETTER is evidence for a founder adoption decision, never an adoption (the P305 blind receipt is REJECTED).",
+   "bar": {
+    "verdict": "OWN_RECEIPT",
+    "reason": "judged by its own preregistered forward receipt (state above)"
    }
   },
   {
@@ -716,56 +769,6 @@
    }
   },
   {
-   "id": "epl_forward_match_model",
-   "sport": "epl",
-   "label": "EPL blind forward test · match model vs the one it replaced",
-   "baseline": "the previous model (epl-model-v1-split-poisson), paired per match",
-   "state": "INSUFFICIENT_SAMPLE",
-   "n": 59,
-   "judgement": {
-    "receiptState": "ACCUMULATING",
-    "watch": false,
-    "needed": 60,
-    "meanDiff": -0.1617,
-    "lo95": null,
-    "hi95": null,
-    "modelLogLoss": 1.0147,
-    "controlLogLoss": 1.1764,
-    "modelId": "epl-model-v2-elo-poisson"
-   },
-   "context": null,
-   "source": "data/internal/research/epl/forward/receipt.json",
-   "note": "Preregistered: a FORWARD_BREACHED receipt already makes the previous model publish on the next matchweek build.",
-   "bar": {
-    "verdict": "OWN_RECEIPT",
-    "reason": "judged by its own preregistered forward receipt (state above)"
-   }
-  },
-  {
-   "id": "epl_shadow_totals",
-   "sport": "epl",
-   "label": "EPL totals SHADOW (research, not public) · club-specific total vs live P304",
-   "baseline": "live P304 constant total, paired per match",
-   "state": "INSUFFICIENT_SAMPLE",
-   "n": 59,
-   "judgement": {
-    "receiptState": "ACCUMULATING",
-    "needed": 60,
-    "meanDiff": -0.0062,
-    "lo95": null,
-    "hi95": null,
-    "failedBars": null,
-    "modelId": "epl-totals-shadow-v1-goal-ratios"
-   },
-   "context": null,
-   "source": "data/internal/research/epl/forward-totals/receipt.json",
-   "note": "SHADOW: publishes nothing. SHADOW_BETTER is evidence for a founder adoption decision, never an adoption (the P305 blind receipt is REJECTED).",
-   "bar": {
-    "verdict": "OWN_RECEIPT",
-    "reason": "judged by its own preregistered forward receipt (state above)"
-   }
-  },
-  {
    "id": "mlb_run_line_posted",
    "sport": "mlb",
    "label": "MLB run line posted picks",
@@ -798,6 +801,22 @@
   }
  ],
  "changes": [
+  {
+   "id": "epl_forward_match_model",
+   "sport": "epl",
+   "label": "EPL blind forward test · match model vs the one it replaced",
+   "from": "INSUFFICIENT_SAMPLE",
+   "to": "HOLDING",
+   "at": "2026-12-06T09:25:41Z"
+  },
+  {
+   "id": "epl_shadow_totals",
+   "sport": "epl",
+   "label": "EPL totals SHADOW (research, not public) · club-specific total vs live P304",
+   "from": "INSUFFICIENT_SAMPLE",
+   "to": "HOLDING",
+   "at": "2026-12-06T09:25:41Z"
+  },
   {
    "id": "nfl_player_pass_yds",
    "sport": "nfl",
