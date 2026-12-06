@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "model-health",
  "dataClass": "INTERNAL_OPS",
- "generatedAt": "2026-12-06T09:25:41Z",
+ "generatedAt": "2026-12-06T17:09:43Z",
  "worst": "BREACHED",
  "counts": {
   "INSUFFICIENT_SAMPLE": 1,
@@ -729,20 +729,20 @@
    "label": "UFC fight winner",
    "baseline": "coin flip (log loss 0.6931)",
    "state": "HOLDING",
-   "n": 130,
+   "n": 134,
    "judgement": {
     "state": "HOLDING",
-    "n": 130,
+    "n": 134,
     "needed": 60,
-    "meanDiff": -0.0082,
-    "lo95": -0.0791,
-    "hi95": 0.0725
+    "meanDiff": -0.0156,
+    "lo95": -0.084,
+    "hi95": 0.0606
    },
    "context": {
-    "modelLogLoss": 0.685,
-    "marketLogLoss": 0.642,
-    "modelMinusMarket": 0.0429,
-    "pairedWithMarket": 130
+    "modelLogLoss": 0.6776,
+    "marketLogLoss": 0.6479,
+    "modelMinusMarket": 0.0296,
+    "pairedWithMarket": 134
    },
    "source": "data/internal/research/ufc/model-vs-market/graded.jsonl",
    "bar": {
@@ -750,7 +750,7 @@
     "checks": [
      {
       "measure": "logLossVsBaseline",
-      "value": -0.0082,
+      "value": -0.0156,
       "bar": "≤ −0.005 vs a coin flip (0.6931)",
       "pass": true
      }
@@ -758,13 +758,13 @@
     "notComputable": [
      "calibrationZ"
     ],
-    "n": 130,
+    "n": 134,
     "needed": 60,
     "model": null,
     "modelsOnGradedBoards": null,
     "source": "app/public/data/ufc/fight-model-evaluation.json#/bars/winnerGain",
     "measures": {
-     "logLossVsBaseline": -0.0082
+     "logLossVsBaseline": -0.0156
     }
    }
   },
@@ -848,14 +848,6 @@
    "from": "WATCH",
    "to": "BREACHED",
    "at": "2026-11-23T09:28:13Z"
-  },
-  {
-   "id": "ufc_winner",
-   "sport": "ufc",
-   "label": "UFC fight winner",
-   "from": "WATCH",
-   "to": "HOLDING",
-   "at": "2026-11-22T16:21:20Z"
   }
  ]
 }
