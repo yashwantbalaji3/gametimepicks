@@ -4,7 +4,7 @@
  "dataClass": "PRIVATE_PAPER_RECORD",
  "ledger": "experimental-forecast",
  "date": "2026-12-06",
- "generatedAt": "2026-12-07T00:54:56Z",
+ "generatedAt": "2026-12-07T02:17:24Z",
  "modelVersion": "nfl-regular-season-public-v1",
  "scope": "Experimental FORECAST accuracy only. This ledger is separate from validated picks, the market benchmark, MLB, Bank Builder, Moonshot, and Mr. Dub, and can never move money.",
  "whatIsGraded": "A forecast is a distribution, not a wager: winner correctness, margin/total error, 80% interval coverage, Brier and log loss. There is no W-L or ROI here because nothing was staked.",
@@ -640,24 +640,145 @@
     }
    },
    "marketBenchmark": null
-  }
- ],
- "pending": [
+  },
   {
    "canonicalEventId": "nfl-401873105",
+   "providerEventId": "401873105",
    "matchup": "BUF @ NE",
-   "state": "AWAITING_OFFICIAL_RESULT",
    "kickoffUtc": "2026-12-06T21:25Z",
-   "observed": "STATUS_SCHEDULED"
+   "seasonType": 2,
+   "week": 13,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-06/401873105.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "fc3885f8c756f714",
+    "forecastGeneratedAt": "2026-12-06T02:05:16Z",
+    "revisionChain": [
+     {
+      "file": "401873105.json",
+      "generatedAt": "2026-12-06T02:05:16Z",
+      "inputHash": "fc3885f8c756f714"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-07T00:54:56Z",
+    "settledAt": "2026-12-07T02:17:24Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 26,
+     "away": 24,
+     "margin": 2,
+     "total": 50,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "HOME",
+     "modelFavoured": "AWAY",
+     "correct": false,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": -3,
+     "actual": 2,
+     "absError": 5,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 47,
+     "actual": 50,
+     "absError": 3,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 22,
+      "away": 25,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 5
+    },
+    "probabilistic": {
+     "brier": 0.460905,
+     "logLoss": 1.136003
+    }
+   },
+   "marketBenchmark": null
   },
   {
    "canonicalEventId": "nfl-401873106",
+   "providerEventId": "401873106",
    "matchup": "CAR @ MIN",
-   "state": "AWAITING_OFFICIAL_RESULT",
    "kickoffUtc": "2026-12-06T21:25Z",
-   "observed": "STATUS_SCHEDULED"
+   "seasonType": 2,
+   "week": 13,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-06/401873106.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "a32c3563365edc2b",
+    "forecastGeneratedAt": "2026-12-06T02:05:16Z",
+    "revisionChain": [
+     {
+      "file": "401873106.json",
+      "generatedAt": "2026-12-06T02:05:16Z",
+      "inputHash": "a32c3563365edc2b"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-07T00:54:56Z",
+    "settledAt": "2026-12-07T02:17:24Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 30,
+     "away": 17,
+     "margin": 13,
+     "total": 47,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "HOME",
+     "modelFavoured": "HOME",
+     "correct": true,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": 8,
+     "actual": 13,
+     "absError": 5,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 42,
+     "actual": 47,
+     "absError": 5,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 25,
+      "away": 17,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 5
+    },
+    "probabilistic": {
+     "brier": 0.097157,
+     "logLoss": 0.37353
+    }
+   },
+   "marketBenchmark": null
   }
  ],
+ "pending": [],
  "quarantined": [],
  "recordElsewhere": [
   {
@@ -673,24 +794,24 @@
  ],
  "accounting": {
   "receipts": 13,
-  "settled": 9,
-  "pending": 2,
+  "settled": 11,
+  "pending": 0,
   "quarantined": 0,
   "recordElsewhere": 2,
   "reconciles": true
  },
  "metrics": {
-  "settledForecasts": 9,
-  "decisive": 9,
+  "settledForecasts": 11,
+  "decisive": 11,
   "ties": 0,
-  "winnerCorrect": 6,
-  "winnerAccuracy": 0.6667,
-  "marginMAE": 10.1111,
-  "totalMAE": 12,
-  "marginInterval80Coverage": 0.7778,
-  "totalInterval80Coverage": 0.7778,
-  "brier": 0.216,
-  "logLoss": 0.6181
+  "winnerCorrect": 7,
+  "winnerAccuracy": 0.6364,
+  "marginMAE": 9.1818,
+  "totalMAE": 10.5455,
+  "marginInterval80Coverage": 0.8182,
+  "totalInterval80Coverage": 0.8182,
+  "brier": 0.2274,
+  "logLoss": 0.643
  },
  "marketBenchmark": null,
  "comparison": null
