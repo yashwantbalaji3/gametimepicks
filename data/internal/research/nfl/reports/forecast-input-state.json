@@ -2,106 +2,17 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-12-07T00:54:56Z",
+  "generatedAt": "2026-12-07T02:17:24Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
-    "upcomingEvents": 2,
-    "eventsWhereTeamForecastIsBlindToAnExclusion": 2,
+    "upcomingEvents": 1,
+    "eventsWhereTeamForecastIsBlindToAnExclusion": 1,
     "eventsWithAMaterialExclusion": 1,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
-    {
-      "sport": "nfl",
-      "eventId": "401873107",
-      "matchup": "HOU @ PIT",
-      "kickoffUtc": "2026-12-07T01:20Z",
-      "forecastSnapshot": {
-        "model": "nfl-regular-season-public-v1",
-        "version": 2,
-        "inputHash": "bbeed76848d04cbf",
-        "simulations": 10000,
-        "generatedAt": "2026-12-07T00:26:57Z"
-      },
-      "availability": {
-        "consumedByTeamForecast": false,
-        "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-07T00:54:56Z",
-        "participationInputHash": "a3758d6befcfdebc",
-        "excludedCount": 8,
-        "materialExclusions": [],
-        "excluded": [
-          {
-            "name": "Brandon Smith",
-            "team": "PIT",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Brandon Johnson",
-            "team": "PIT",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Ben Skowronek",
-            "team": "PIT",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "British Brooks",
-            "team": "HOU",
-            "state": "roster day-to-day",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Dare Ogunbowale",
-            "team": "HOU",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Jayden Higgins",
-            "team": "HOU",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Kayshon Boutte",
-            "team": "HOU",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Nikko Remigio",
-            "team": "HOU",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          }
-        ]
-      },
-      "coherent": false
-    },
     {
       "sport": "nfl",
       "eventId": "401873108",
@@ -112,13 +23,13 @@
         "version": 2,
         "inputHash": "1af0862b60409e68",
         "simulations": 10000,
-        "generatedAt": "2026-12-07T00:26:57Z"
+        "generatedAt": "2026-12-07T02:17:24Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-07T00:54:56Z",
-        "participationInputHash": "118d466a8e9750c1",
+        "snapshotAsOf": "2026-12-07T02:17:24Z",
+        "participationInputHash": "e8c41d766ff793c1",
         "excludedCount": 15,
         "materialExclusions": [
           {

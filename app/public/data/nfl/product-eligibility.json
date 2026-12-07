@@ -2,23 +2,14 @@
   "schemaVersion": 1,
   "artifact": "nfl-product-eligibility",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-12-07T00:54:56Z",
-  "indexGeneratedAt": "2026-12-07T00:54:56Z",
+  "generatedAt": "2026-12-07T02:17:24Z",
+  "indexGeneratedAt": "2026-12-07T02:17:24Z",
   "note": "Whether any NFL output may enter a paper product today, evaluated against the same gate the money path enforces. A refusal here is a finding, not an absence.",
-  "evaluatedAt": "2026-12-07T00:54:56Z",
+  "evaluatedAt": "2026-12-07T02:17:24Z",
   "gate": "output-state.permitsProductLeg — true only for VALIDATED_PICK",
-  "consideredEvents": 2,
+  "consideredEvents": 1,
   "qualifyingEvents": 0,
   "events": [
-    {
-      "canonicalEventId": "nfl-401873107",
-      "matchup": "HOU @ PIT",
-      "kickoffUtc": "2026-12-07T01:20Z",
-      "state": "PUBLIC_EXPERIMENTAL",
-      "considered": true,
-      "qualifies": false,
-      "reason": "classified PUBLIC_EXPERIMENTAL; only VALIDATED_PICK may become a product leg"
-    },
     {
       "canonicalEventId": "nfl-401873108",
       "matchup": "DAL @ SEA",
@@ -104,7 +95,7 @@
       "canonicalEventId": "nfl-401873103",
       "matchup": "MIA @ DEN",
       "kickoffUtc": "2026-12-06T21:05Z",
-      "state": "STARTED",
+      "state": "SETTLED",
       "considered": false,
       "qualifies": false,
       "reason": "already kicked off — never a candidate for a paper card"
@@ -113,7 +104,7 @@
       "canonicalEventId": "nfl-401873104",
       "matchup": "PHI @ ARI",
       "kickoffUtc": "2026-12-06T21:05Z",
-      "state": "STARTED",
+      "state": "SETTLED",
       "considered": false,
       "qualifies": false,
       "reason": "already kicked off — never a candidate for a paper card"
@@ -135,6 +126,15 @@
       "considered": false,
       "qualifies": false,
       "reason": "already kicked off — never a candidate for a paper card"
+    },
+    {
+      "canonicalEventId": "nfl-401873107",
+      "matchup": "HOU @ PIT",
+      "kickoffUtc": "2026-12-07T01:20Z",
+      "state": "STARTED",
+      "considered": false,
+      "qualifies": false,
+      "reason": "already kicked off — never a candidate for a paper card"
     }
   ],
   "products": [
@@ -143,9 +143,9 @@
       "label": "Bank Builder",
       "state": "EVALUATED_NONE_QUALIFY",
       "eligible": false,
-      "consideredEvents": 2,
+      "consideredEvents": 1,
       "qualifyingEvents": 0,
-      "reason": "2 pre-kickoff NFL games were evaluated and none qualified: the NFL model is explicitly experimental, and only a validated model version may contribute a leg to a paper card",
+      "reason": "1 pre-kickoff NFL game was evaluated and none qualified: the NFL model is explicitly experimental, and only a validated model version may contribute a leg to a paper card",
       "whatWouldQualify": [
         "an NFL model version that meets its own preregistered promotion bar on held-out data",
         "enough settled experimental forecasts to measure whether it is calibrated",
@@ -157,9 +157,9 @@
       "label": "Moonshot",
       "state": "EVALUATED_NONE_QUALIFY",
       "eligible": false,
-      "consideredEvents": 2,
+      "consideredEvents": 1,
       "qualifyingEvents": 0,
-      "reason": "2 pre-kickoff NFL games were evaluated and none qualified: the NFL model is explicitly experimental, and only a validated model version may contribute a leg to a paper card",
+      "reason": "1 pre-kickoff NFL game was evaluated and none qualified: the NFL model is explicitly experimental, and only a validated model version may contribute a leg to a paper card",
       "whatWouldQualify": [
         "an NFL model version that meets its own preregistered promotion bar on held-out data",
         "enough settled experimental forecasts to measure whether it is calibrated",
@@ -171,9 +171,9 @@
       "label": "Card builder",
       "state": "EVALUATED_NONE_QUALIFY",
       "eligible": false,
-      "consideredEvents": 2,
+      "consideredEvents": 1,
       "qualifyingEvents": 0,
-      "reason": "2 pre-kickoff NFL games were evaluated and none qualified: the NFL model is explicitly experimental, and only a validated model version may contribute a leg to a paper card",
+      "reason": "1 pre-kickoff NFL game was evaluated and none qualified: the NFL model is explicitly experimental, and only a validated model version may contribute a leg to a paper card",
       "whatWouldQualify": [
         "an NFL model version that meets its own preregistered promotion bar on held-out data",
         "enough settled experimental forecasts to measure whether it is calibrated",
@@ -185,9 +185,9 @@
       "label": "Endzone Vault",
       "state": "PRODUCT_GATED",
       "eligible": false,
-      "consideredEvents": 2,
+      "consideredEvents": 1,
       "qualifyingEvents": 0,
-      "reason": "the Vault reports WATCHLIST_ONLY on its own evaluation: 30 model candidates · no current comparable touchdown price is available",
+      "reason": "the Vault reports WATCHLIST_ONLY on its own evaluation: 12 model candidates · no current comparable touchdown price is available",
       "whatWouldQualify": []
     }
   ],
