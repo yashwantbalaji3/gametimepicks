@@ -1,9 +1,9 @@
 {
   "kind": "daily-owner-slo",
   "date": "2026-12-07",
-  "checkedAt": "2026-12-07T09:48:49.582Z",
-  "treeHead": "48735724a",
-  "state": "STALE",
+  "checkedAt": "2026-12-07T14:55:49.903Z",
+  "treeHead": "aac1dbdea",
+  "state": "INCIDENT",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
   "owners": [
@@ -51,12 +51,12 @@
       "dependsOn": [
         "mlb-markets"
       ],
-      "receiptPath": null
+      "receiptPath": "parlays/risk-ladder/2026-12-07.json"
     },
     {
       "id": "settlement",
-      "state": "NOT_DUE",
-      "reason": "not due until 2026-12-07T12:00:00.000Z",
+      "state": "INCIDENT",
+      "reason": "no receipt for 2026-12-07; due 2026-12-07T12:00:00.000Z plus 120m grace has passed",
       "dueAtIso": "2026-12-07T12:00:00.000Z",
       "label": "Nightly settlement (previous day)",
       "workflow": "nightly-settle",
@@ -135,7 +135,7 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1366.1h old against a 48h bound",
+      "reason": "receipt is 1371.2h old against a 48h bound",
       "dueAtIso": "2026-12-07T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
