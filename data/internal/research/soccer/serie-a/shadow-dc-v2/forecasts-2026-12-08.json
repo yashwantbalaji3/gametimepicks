@@ -1,0 +1,94 @@
+{
+ "schemaVersion": 1,
+ "artifact": "soccer-dc-v2-shadow-forecasts",
+ "dataClass": "PRIVATE_RESEARCH",
+ "public": false,
+ "league": "serie-a",
+ "season": "2026-27",
+ "date": "2026-12-08",
+ "modelId": "soccer-dixon-coles-v2",
+ "preregistration": "data/internal/research/soccer/preregistration-dixon-coles-v2.json",
+ "preregistrationSha256": "e670858640e70fc29deb1b117fcf7c0fb5046876ffe976265287fe06844171f0",
+ "rule": "one forecast per match, the first one written; never overwritten; scored only if the match kicked off after frozenAt",
+ "firstWrittenAt": "2026-12-08T21:37:05.000Z",
+ "runs": [
+  {
+   "at": "2026-12-08T21:37:05.000Z",
+   "added": 1
+  }
+ ],
+ "rows": [
+  {
+   "pairingKey": "2026-27|Udinese|Frosinone",
+   "league": "serie-a",
+   "season": "2026-27",
+   "eventId": "soccer:serie-a:401874775",
+   "providerEventId": "401874775",
+   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "matchup": "Udinese v Frosinone",
+   "homeClub": "Udinese",
+   "awayClub": "Frosinone",
+   "historyNames": {
+    "home": "Udinese",
+    "away": "Frosinone"
+   },
+   "espnTeamIds": {
+    "home": "118",
+    "away": "4057"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-12-08T21:37:05.000Z",
+   "probs": {
+    "home": 0.356325,
+    "draw": 0.259853,
+    "away": 0.383822
+   },
+   "over25": 0.513112,
+   "under25": 0.486888,
+   "expectedGoals": {
+    "home": 1.3338,
+    "away": 1.3938
+   },
+   "lambdas": {
+    "home": 1.3338,
+    "away": 1.3938
+   },
+   "rho": -0.013673,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 156,
+    "away": 43
+   },
+   "fit": {
+    "cutoffIso": "2026-12-08T21:37:05.000Z",
+    "matchesFitted": 1560,
+    "lastFoldedUtc": "2026-09-20T18:45:00.000Z",
+    "sweeps": 21,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 20
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.494456,
+     "draw": 0.255635,
+     "away": 0.249909
+    },
+    "empirical": {
+     "home": 0.409469,
+     "draw": 0.274472,
+     "away": 0.316059
+    }
+   }
+  }
+ ],
+ "counts": {
+  "forecasts": 1
+ }
+}

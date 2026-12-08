@@ -1,0 +1,94 @@
+{
+ "schemaVersion": 1,
+ "artifact": "soccer-dc-v2-shadow-forecasts",
+ "dataClass": "PRIVATE_RESEARCH",
+ "public": false,
+ "league": "bundesliga",
+ "season": "2026-27",
+ "date": "2026-12-08",
+ "modelId": "soccer-dixon-coles-v2",
+ "preregistration": "data/internal/research/soccer/preregistration-dixon-coles-v2.json",
+ "preregistrationSha256": "e670858640e70fc29deb1b117fcf7c0fb5046876ffe976265287fe06844171f0",
+ "rule": "one forecast per match, the first one written; never overwritten; scored only if the match kicked off after frozenAt",
+ "firstWrittenAt": "2026-12-08T21:37:05.000Z",
+ "runs": [
+  {
+   "at": "2026-12-08T21:37:05.000Z",
+   "added": 1
+  }
+ ],
+ "rows": [
+  {
+   "pairingKey": "2026-27|Hamburg|Schalke 04",
+   "league": "bundesliga",
+   "season": "2026-27",
+   "eventId": "soccer:bundesliga:401884704",
+   "providerEventId": "401884704",
+   "kickoffUtc": "2026-12-11T19:30:00.000Z",
+   "matchup": "Hamburg SV v Schalke 04",
+   "homeClub": "Hamburg SV",
+   "awayClub": "Schalke 04",
+   "historyNames": {
+    "home": "Hamburg",
+    "away": "Schalke 04"
+   },
+   "espnTeamIds": {
+    "home": "127",
+    "away": "133"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-12-08T21:37:05.000Z",
+   "probs": {
+    "home": 0.348023,
+    "draw": 0.315905,
+    "away": 0.336073
+   },
+   "over25": 0.370339,
+   "under25": 0.629661,
+   "expectedGoals": {
+    "home": 1.0989,
+    "away": 1.0752
+   },
+   "lambdas": {
+    "home": 1.0989,
+    "away": 1.0752
+   },
+   "rho": -0.083895,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 38,
+    "away": 38
+   },
+   "fit": {
+    "cutoffIso": "2026-12-08T21:37:05.000Z",
+    "matchesFitted": 1260,
+    "lastFoldedUtc": "2026-09-20T17:30:00.000Z",
+    "sweeps": 20,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 18
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.567359,
+     "draw": 0.245976,
+     "away": 0.186665
+    },
+    "empirical": {
+     "home": 0.436263,
+     "draw": 0.250198,
+     "away": 0.313539
+    }
+   }
+  }
+ ],
+ "counts": {
+  "forecasts": 1
+ }
+}
