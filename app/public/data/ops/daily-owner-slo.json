@@ -1,9 +1,9 @@
 {
   "kind": "daily-owner-slo",
   "date": "2026-12-08",
-  "checkedAt": "2026-12-08T11:07:01.393Z",
-  "treeHead": "c62e6c602",
-  "state": "STALE",
+  "checkedAt": "2026-12-08T16:48:17.384Z",
+  "treeHead": "2fa19a4a5",
+  "state": "INCIDENT",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
   "owners": [
@@ -55,8 +55,8 @@
     },
     {
       "id": "settlement",
-      "state": "NOT_DUE",
-      "reason": "not due until 2026-12-08T12:00:00.000Z",
+      "state": "INCIDENT",
+      "reason": "no receipt for 2026-12-08; due 2026-12-08T12:00:00.000Z plus 120m grace has passed",
       "dueAtIso": "2026-12-08T12:00:00.000Z",
       "label": "Nightly settlement (previous day)",
       "workflow": "nightly-settle",
@@ -135,7 +135,7 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1391.4h old against a 48h bound",
+      "reason": "receipt is 1397.1h old against a 48h bound",
       "dueAtIso": "2026-12-08T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
@@ -148,7 +148,7 @@
       "state": "HEALTHY",
       "reason": "receipt present",
       "dueAtIso": "2026-12-08T12:00:00.000Z",
-      "receiptAt": "2026-12-08T09:26:50Z",
+      "receiptAt": "2026-12-08T16:48:07Z",
       "label": "Offered-window matrix (all sports)",
       "workflow": "nightly-settle",
       "dependsOn": [],
