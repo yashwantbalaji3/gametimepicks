@@ -2,36 +2,36 @@
   "schemaVersion": 1,
   "artifact": "epl-lane-status",
   "dataClass": "INTERNAL_ADMIN",
-  "generatedAt": "2026-12-07T02:26:47Z",
+  "generatedAt": "2026-12-08T06:06:58Z",
   "nextCluster": {
     "kickoffUtc": "2026-12-12T15:00:00.000Z",
     "fixtures": 10,
-    "hoursAway": 132.55
+    "hoursAway": 104.88
   },
   "freshness": {
     "fixtures": {
       "state": "READ",
       "stampedAt": "2026-10-24T14:16:20Z",
-      "ageHours": 1044.17
+      "ageHours": 1071.84
     },
     "odds": {
       "state": "READ",
       "stampedAt": "2026-12-05T02:48:50Z",
-      "ageHours": 47.63
+      "ageHours": 75.3
     },
     "forecasts": {
       "state": "READ",
-      "stampedAt": "2026-12-07T02:26:43Z",
+      "stampedAt": "2026-12-08T06:06:49Z",
       "ageHours": 0
     },
     "playerProjections": {
       "state": "READ",
-      "stampedAt": "2026-12-07T02:26:44Z",
+      "stampedAt": "2026-12-08T06:06:56Z",
       "ageHours": 0
     },
     "results": {
       "state": "READ",
-      "stampedAt": "2026-12-07T02:26:15Z",
+      "stampedAt": "2026-12-08T06:06:28Z",
       "ageHours": 0.01
     }
   },
@@ -67,18 +67,18 @@
       "headroom": 68,
       "kickoffWindowHours": 30,
       "spendingFirings": 112,
-      "skippedFirings": 337
+      "skippedFirings": 335
     }
   },
   "forecastSet": {
-    "generatedAt": "2026-12-07T02:26:43Z",
+    "generatedAt": "2026-12-08T06:06:49Z",
     "counts": {
       "READY_EXCEPT_ODDS": 10
     },
     "rows": 10
   },
   "playerSet": {
-    "generatedAt": "2026-12-07T02:26:44Z",
+    "generatedAt": "2026-12-08T06:06:56Z",
     "validation": "VALIDATED_OUT_OF_SAMPLE",
     "counts": {
       "fixtures": 10,
@@ -118,14 +118,19 @@
     "all": true
   },
   "productLane": {
-    "live": true,
-    "blocked": null
+    "live": false,
+    "blocked": "the last price capture (Dec 4) is more than 3 days old"
   },
   "blockers": [
     {
       "id": "calibration-backtest",
       "state": "ENGINEERING",
       "detail": "87 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
+    },
+    {
+      "id": "product-lane-closed",
+      "state": "REALITY_GATED",
+      "detail": "the Lab gate has closed this lane: the last price capture (Dec 4) is more than 3 days old. It reopens by itself when the evidence returns."
     }
   ]
 }
