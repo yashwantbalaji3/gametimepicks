@@ -10,7 +10,7 @@
   "project": "https://github.com/nflverse/nflverse-data",
   "upstream": "snap counts are sourced by nflverse from Pro-Football-Reference"
  },
- "capturedAt": "2026-12-02T09:17:59Z",
+ "capturedAt": "2026-12-08T22:32:54Z",
  "script": "app/scripts/nfl/capture-nfl-snap-counts.mjs",
  "consumers": "research only — no model, board, promotion or public page reads these files",
  "seasons": {
@@ -65,14 +65,14 @@
   "2026": {
    "file": "snap-counts-2026.json",
    "published": true,
-   "rowCount": 16709,
-   "offenseRows": 6623,
-   "teamGames": 358,
+   "rowCount": 18018,
+   "offenseRows": 7148,
+   "teamGames": 386,
    "weekRange": [
     1,
-    12
+    13
    ],
-   "contentSha256": "ea23643d873676906d31c77a7ba9ee9134f6edfbd40c0bac543f3569b66ebf39"
+   "contentSha256": "3fc41329ccb2dbb7dc3d92015952113cbe91b8c234ee0c04dbfbcf9619a0bef6"
   }
  },
  "tablesOnDisk": [
@@ -84,10 +84,10 @@
  ],
  "bridge": {
   "file": "id-bridge-v1.json",
-  "pfrIdsInTables": 3846,
-  "inPlayersFile": 3837,
-  "withGsisId": 3837,
-  "withEspnId": 3826,
+  "pfrIdsInTables": 3851,
+  "inPlayersFile": 3842,
+  "withGsisId": 3842,
+  "withEspnId": 3831,
   "espnCollisions": 0
  },
  "joinAudit": {
@@ -378,22 +378,22 @@
    "season": 2026,
    "method": "id join pfr_player_id → nflverse players.csv (pfr_id → espn_id); names are audited, never used to join",
    "forward": {
-    "offenseRows": 6623,
-    "withEspnId": 6609,
-    "rate": 0.9979,
-    "skillOffenseRows": 4361,
-    "skillWithEspnId": 4347,
-    "skillRate": 0.9968,
+    "offenseRows": 7148,
+    "withEspnId": 7132,
+    "rate": 0.9978,
+    "skillOffenseRows": 4709,
+    "skillWithEspnId": 4693,
+    "skillRate": 0.9966,
     "rowsWithoutPfrId": 0
    },
    "reverse": {
-    "playerGames": 3501,
-    "matched": 3490,
-    "unbridged": 11,
+    "playerGames": 3777,
+    "matched": 3765,
+    "unbridged": 12,
     "ambiguous": 0,
     "noSnapRow": 0,
-    "teamAgree": 3490,
-    "nameAgree": 3452,
+    "teamAgree": 3765,
+    "nameAgree": 3727,
     "examplesUnmatched": [
      {
       "playerId": "nfl-athlete-4241983",
@@ -460,6 +460,12 @@
       "name": "Nate Carter",
       "week": 11,
       "why": "UNBRIDGED"
+     },
+     {
+      "playerId": "nfl-athlete-4691889",
+      "name": "Greg Desrosiers Jr.",
+      "week": 13,
+      "why": "UNBRIDGED"
      }
     ],
     "examplesNameDisagree": [
@@ -512,9 +518,9 @@
       "nflverse": "Kenneth Gainwell"
      }
     ],
-    "rate": 0.9969,
+    "rate": 0.9968,
     "teamAgreeRate": 1,
-    "nameAgreeRate": 0.9891
+    "nameAgreeRate": 0.9899
    }
   }
  }
