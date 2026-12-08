@@ -40,11 +40,10 @@
  "pendingWeeks": [
   {
    "week": 13,
-   "state": "IN_PROGRESS",
+   "state": "HELD",
    "pending": {
-    "PENDING_NO_SNAP_SHEET": 3,
-    "PENDING_NOT_FINAL": 7,
-    "PENDING_KICKOFF": 4
+    "PENDING_NO_SNAP_SHEET": 13,
+    "PENDING_NOT_FINAL": 1
    },
    "pendingEvents": [
     {
@@ -58,36 +57,36 @@
      "eventId": "401873095",
      "matchup": "SF @ NYG",
      "kickoffUtc": "2026-12-06T18:00Z",
-     "code": "PENDING_NOT_FINAL",
-     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (SF, NYG)"
     },
     {
      "eventId": "401873097",
      "matchup": "CIN @ CLE",
      "kickoffUtc": "2026-12-06T18:00Z",
-     "code": "PENDING_NOT_FINAL",
-     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (CIN, CLE)"
     },
     {
      "eventId": "401873098",
      "matchup": "DET @ ATL",
      "kickoffUtc": "2026-12-06T18:00Z",
-     "code": "PENDING_NOT_FINAL",
-     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (DET, ATL)"
     },
     {
      "eventId": "401873099",
      "matchup": "GB @ NO",
      "kickoffUtc": "2026-12-06T18:00Z",
-     "code": "PENDING_NOT_FINAL",
-     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (GB, NO)"
     },
     {
      "eventId": "401873100",
      "matchup": "JAX @ CHI",
      "kickoffUtc": "2026-12-06T18:00Z",
-     "code": "PENDING_NOT_FINAL",
-     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (CHI, JAX)"
     },
     {
      "eventId": "401873101",
@@ -107,48 +106,154 @@
      "eventId": "401873103",
      "matchup": "MIA @ DEN",
      "kickoffUtc": "2026-12-06T21:05Z",
-     "code": "PENDING_NOT_FINAL",
-     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (DEN, MIA)"
     },
     {
      "eventId": "401873104",
      "matchup": "PHI @ ARI",
      "kickoffUtc": "2026-12-06T21:05Z",
-     "code": "PENDING_NOT_FINAL",
-     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (PHI, ARI)"
     },
     {
      "eventId": "401873105",
      "matchup": "BUF @ NE",
      "kickoffUtc": "2026-12-06T21:25Z",
-     "code": "PENDING_KICKOFF",
-     "reason": "kickoff not yet passed at the grading commit"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (BUF, NE)"
     },
     {
      "eventId": "401873106",
      "matchup": "CAR @ MIN",
      "kickoffUtc": "2026-12-06T21:25Z",
-     "code": "PENDING_KICKOFF",
-     "reason": "kickoff not yet passed at the grading commit"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (CAR, MIN)"
     },
     {
      "eventId": "401873107",
      "matchup": "HOU @ PIT",
      "kickoffUtc": "2026-12-07T01:20Z",
-     "code": "PENDING_KICKOFF",
-     "reason": "kickoff not yet passed at the grading commit"
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (HOU, PIT)"
     },
     {
      "eventId": "401873108",
      "matchup": "DAL @ SEA",
      "kickoffUtc": "2026-12-08T01:15Z",
-     "code": "PENDING_KICKOFF",
-     "reason": "kickoff not yet passed at the grading commit"
+     "code": "PENDING_NOT_FINAL",
+     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
     }
    ]
   }
  ],
- "heldWeeks": [],
+ "heldWeeks": [
+  {
+   "week": 13,
+   "state": "HELD",
+   "why": "every game has kicked off, but these events are not terminal; the week is not written and nothing in it counts until they clear. Any timeout or partial-week rule is a founder decision.",
+   "events": [
+    {
+     "eventId": "401873096",
+     "matchup": "KC @ LAR",
+     "kickoffUtc": "2026-12-04T01:15Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (KC, LAR, LA)"
+    },
+    {
+     "eventId": "401873095",
+     "matchup": "SF @ NYG",
+     "kickoffUtc": "2026-12-06T18:00Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (SF, NYG)"
+    },
+    {
+     "eventId": "401873097",
+     "matchup": "CIN @ CLE",
+     "kickoffUtc": "2026-12-06T18:00Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (CIN, CLE)"
+    },
+    {
+     "eventId": "401873098",
+     "matchup": "DET @ ATL",
+     "kickoffUtc": "2026-12-06T18:00Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (DET, ATL)"
+    },
+    {
+     "eventId": "401873099",
+     "matchup": "GB @ NO",
+     "kickoffUtc": "2026-12-06T18:00Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (GB, NO)"
+    },
+    {
+     "eventId": "401873100",
+     "matchup": "JAX @ CHI",
+     "kickoffUtc": "2026-12-06T18:00Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (CHI, JAX)"
+    },
+    {
+     "eventId": "401873101",
+     "matchup": "LAC @ TB",
+     "kickoffUtc": "2026-12-06T18:00Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (TB, LAC)"
+    },
+    {
+     "eventId": "401873102",
+     "matchup": "WSH @ TEN",
+     "kickoffUtc": "2026-12-06T18:00Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (TEN, WSH, WAS)"
+    },
+    {
+     "eventId": "401873103",
+     "matchup": "MIA @ DEN",
+     "kickoffUtc": "2026-12-06T21:05Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (DEN, MIA)"
+    },
+    {
+     "eventId": "401873104",
+     "matchup": "PHI @ ARI",
+     "kickoffUtc": "2026-12-06T21:05Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (PHI, ARI)"
+    },
+    {
+     "eventId": "401873105",
+     "matchup": "BUF @ NE",
+     "kickoffUtc": "2026-12-06T21:25Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (BUF, NE)"
+    },
+    {
+     "eventId": "401873106",
+     "matchup": "CAR @ MIN",
+     "kickoffUtc": "2026-12-06T21:25Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (CAR, MIN)"
+    },
+    {
+     "eventId": "401873107",
+     "matchup": "HOU @ PIT",
+     "kickoffUtc": "2026-12-07T01:20Z",
+     "code": "PENDING_NO_SNAP_SHEET",
+     "reason": "final, but a team's nflverse snap sheet is not committed (HOU, PIT)"
+    },
+    {
+     "eventId": "401873108",
+     "matchup": "DAL @ SEA",
+     "kickoffUtc": "2026-12-08T01:15Z",
+     "code": "PENDING_NOT_FINAL",
+     "reason": "kicked off but not final in the committed ESPN corpus (postponed / cancelled / not yet captured)"
+    }
+   ]
+  }
+ ],
  "erroredWeeks": [],
  "families": {
   "player_reception_yds": {
