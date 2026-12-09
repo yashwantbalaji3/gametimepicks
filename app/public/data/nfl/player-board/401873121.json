@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "artifact": "nfl-player-board",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-08T21:23:33Z",
- "sourceGeneratedAt": "2026-12-08T21:23:33Z",
+ "generatedAt": "2026-12-09T00:56:26Z",
+ "sourceGeneratedAt": "2026-12-09T00:56:26Z",
  "forecastInputHash": "655f7a1927f15351",
  "providerEventId": "401873121",
  "matchup": "NYG @ SEA",
@@ -12,8 +12,8 @@
  "week": 14,
  "participationBasis": "Availability refreshes until kickoff.",
  "availability": {
-  "injuriesCapturedAt": "2026-12-08T21:23:33Z",
-  "roleEvidenceAt": "2026-12-08T21:23:33Z",
+  "injuriesCapturedAt": "2026-12-09T00:56:26Z",
+  "roleEvidenceAt": "2026-12-09T00:56:26Z",
   "injuries": "FRESH",
   "rosters": "FRESH"
  },
@@ -26,19 +26,50 @@
   },
   "player_rush_yds": {
    "label": "Rushing yards",
-   "state": "ESTIMATE",
-   "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-   "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable."
+   "state": "PUBLISHED",
+   "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1178 graded player-games).",
+   "model": "nfl-player-share-level-v1",
+   "conservation": {
+    "version": "nfl-share-conservation-v1",
+    "method": "proportional share normalisation per team pool over cleared players (mean exact; quantiles rescaled by the same factor)",
+    "pools": [
+     {
+      "team": "SEA",
+      "pool": "carries",
+      "originalSum": 1.1351,
+      "normalizedSum": 1,
+      "factor": 0.881,
+      "playerIds": [
+       "nfl-athlete-4887558",
+       "nfl-athlete-4426385",
+       "nfl-athlete-4035693",
+       "nfl-athlete-3912547"
+      ]
+     }
+    ]
+   }
   },
   "player_reception_yds": {
    "label": "Receiving yards",
    "state": "PUBLISHED",
-   "basis": "props-v1 evaluation: n=3575, all promotion bars pass"
+   "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2238 graded player-games).",
+   "model": "nfl-player-share-level-v1",
+   "conservation": {
+    "version": "nfl-share-conservation-v1",
+    "method": "proportional share normalisation per team pool over cleared players (mean exact; quantiles rescaled by the same factor)",
+    "pools": []
+   }
   },
   "player_receptions": {
    "label": "Receptions",
    "state": "PUBLISHED",
-   "basis": "props-v1 evaluation: n=3575, all promotion bars pass"
+   "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2238 graded player-games).",
+   "model": "nfl-player-share-level-v1",
+   "conservation": {
+    "version": "nfl-share-conservation-v1",
+    "method": "proportional share normalisation per team pool over cleared players (mean exact; quantiles rescaled by the same factor)",
+    "pools": []
+   }
   },
   "player_pass_int": {
    "label": "player_pass_int",
@@ -48,7 +79,8 @@
   "anytime_td": {
    "label": "Anytime touchdown",
    "state": "PUBLISHED",
-   "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing"
+   "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2906 graded player-games).",
+   "model": "nfl-anytime-td-opportunity-v1"
   },
   "ordered_td": {
    "label": "First/last/2+ touchdown",
@@ -81,21 +113,37 @@
  },
  "arrivalsShadowed": 0,
  "departedFiltered": 0,
- "practiceSquadFiltered": 0,
- "practiceSquadFilteredPlayers": [],
- "shareLevel": null,
+ "practiceSquadFiltered": 1,
+ "practiceSquadFilteredPlayers": [
+  {
+   "playerId": "nfl-athlete-4428943",
+   "name": "Jacardia Wright",
+   "team": "SEA"
+  }
+ ],
+ "shareLevel": {
+  "markets": [
+   "anytime_td",
+   "player_reception_yds",
+   "player_receptions",
+   "player_rush_yds"
+  ],
+  "rows": 97,
+  "rosterDropped": 73,
+  "withoutEspnId": 0
+ },
  "marketCoverage": {
   "probed": false,
   "priced": 0,
-  "absent": 44,
+  "absent": 51,
   "referenceBook": "draftkings"
  },
  "coverage": {
   "NYG": {
    "counts": {
-    "PROJECTED": 10,
-    "EXCLUDED_UNAVAILABLE": 2,
-    "EXCLUDED_NO_CURRENT_ROLE": 0,
+    "PROJECTED": 9,
+    "EXCLUDED_UNAVAILABLE": 3,
+    "EXCLUDED_NO_CURRENT_ROLE": 2,
     "WITHHELD_ROLE_UNCERTAIN": 1,
     "NOT_MODELED_BY_FAMILY": 0,
     "WITHHELD_POOL_OVER_ALLOCATED": 0
@@ -106,7 +154,72 @@
      "name": "J.J. McCarthy",
      "state": "PROJECTED",
      "families": [
+      "anytime_td",
       "player_pass_yds",
+      "player_rush_yds"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-2969939",
+     "name": "Jameis Winston",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_rush_yds"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4040655",
+     "name": "Darnell Mooney",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_reception_yds",
+      "player_receptions"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4361050",
+     "name": "Isaiah Likely",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_reception_yds",
+      "player_receptions"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4595348",
+     "name": "Malik Nabers",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_reception_yds",
+      "player_receptions"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4429148",
+     "name": "Theo Johnson",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_reception_yds",
+      "player_receptions"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4431562",
+     "name": "Phil Mafah",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
       "player_rush_yds"
      ],
      "participation": "AVAILABLE_ROLE_UNCERTAIN"
@@ -124,37 +237,6 @@
      "participation": "QUESTIONABLE"
     },
     {
-     "playerId": "nfl-athlete-4595348",
-     "name": "Malik Nabers",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td",
-      "player_reception_yds",
-      "player_receptions"
-     ],
-     "participation": "ACTIVE_PROJECTED"
-    },
-    {
-     "playerId": "nfl-athlete-4361050",
-     "name": "Isaiah Likely",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td",
-      "player_reception_yds",
-      "player_receptions"
-     ],
-     "participation": "ACTIVE_PROJECTED"
-    },
-    {
-     "playerId": "nfl-athlete-4431562",
-     "name": "Phil Mafah",
-     "state": "PROJECTED",
-     "families": [
-      "player_rush_yds"
-     ],
-     "participation": "AVAILABLE_ROLE_UNCERTAIN"
-    },
-    {
      "playerId": "nfl-athlete-4682648",
      "name": "Malachi Fields",
      "state": "PROJECTED",
@@ -163,46 +245,7 @@
       "player_reception_yds",
       "player_receptions"
      ],
-     "participation": "ACTIVE_PROJECTED"
-    },
-    {
-     "playerId": "nfl-athlete-2969939",
-     "name": "Jameis Winston",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td",
-      "player_rush_yds"
-     ],
-     "participation": "ACTIVE_PROJECTED"
-    },
-    {
-     "playerId": "nfl-athlete-4040655",
-     "name": "Darnell Mooney",
-     "state": "PROJECTED",
-     "families": [
-      "player_reception_yds",
-      "player_receptions"
-     ],
      "participation": "AVAILABLE_ROLE_UNCERTAIN"
-    },
-    {
-     "playerId": "nfl-athlete-4429148",
-     "name": "Theo Johnson",
-     "state": "PROJECTED",
-     "families": [
-      "player_reception_yds",
-      "player_receptions"
-     ],
-     "participation": "AVAILABLE_ROLE_UNCERTAIN"
-    },
-    {
-     "playerId": "nfl-athlete-4427278",
-     "name": "Xavier Gipson",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td"
-     ],
-     "participation": "ACTIVE_PROJECTED"
     },
     {
      "playerId": "nfl-athlete-4689114",
@@ -215,6 +258,24 @@
      "name": "Tyrone Tracy Jr.",
      "state": "EXCLUDED_UNAVAILABLE",
      "reason": "designation: Injured Reserve"
+    },
+    {
+     "playerId": "nfl-athlete-4424106",
+     "name": "Gunner Olszewski",
+     "state": "EXCLUDED_UNAVAILABLE",
+     "reason": "availability not confirmed: not on the active roster (practice squad or injury list)"
+    },
+    {
+     "playerId": "nfl-athlete-4040761",
+     "name": "Devin Singletary",
+     "state": "EXCLUDED_NO_CURRENT_ROLE",
+     "reason": "not on NYG's current roster"
+    },
+    {
+     "playerId": "nfl-athlete-4241457",
+     "name": "Najee Harris",
+     "state": "EXCLUDED_NO_CURRENT_ROLE",
+     "reason": "not on NYG's current roster"
     },
     {
      "playerId": "nfl-athlete-4243389",
@@ -239,61 +300,9 @@
      "name": "Sam Darnold",
      "state": "PROJECTED",
      "families": [
-      "player_pass_yds"
-     ],
-     "participation": "AVAILABLE_ROLE_UNCERTAIN"
-    },
-    {
-     "playerId": "nfl-athlete-4887558",
-     "name": "Emanuel Wilson",
-     "state": "PROJECTED",
-     "families": [
       "anytime_td",
+      "player_pass_yds",
       "player_rush_yds"
-     ],
-     "participation": "ACTIVE_PROJECTED"
-    },
-    {
-     "playerId": "nfl-athlete-4430878",
-     "name": "Jaxon Smith-Njigba",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td",
-      "player_reception_yds",
-      "player_receptions"
-     ],
-     "participation": "ACTIVE_PROJECTED"
-    },
-    {
-     "playerId": "nfl-athlete-4426385",
-     "name": "Zach Charbonnet",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td",
-      "player_reception_yds",
-      "player_receptions",
-      "player_rush_yds"
-     ],
-     "participation": "ACTIVE_PROJECTED"
-    },
-    {
-     "playerId": "nfl-athlete-4576297",
-     "name": "AJ Barner",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td",
-      "player_reception_yds",
-      "player_receptions"
-     ],
-     "participation": "ACTIVE_PROJECTED"
-    },
-    {
-     "playerId": "nfl-athlete-4032473",
-     "name": "Rashid Shaheed",
-     "state": "PROJECTED",
-     "families": [
-      "player_reception_yds",
-      "player_receptions"
      ],
      "participation": "AVAILABLE_ROLE_UNCERTAIN"
     },
@@ -306,18 +315,74 @@
       "player_reception_yds",
       "player_receptions"
      ],
-     "participation": "ACTIVE_PROJECTED"
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
     },
     {
-     "playerId": "nfl-athlete-4597703",
-     "name": "Tory Horton",
+     "playerId": "nfl-athlete-4032473",
+     "name": "Rashid Shaheed",
      "state": "PROJECTED",
      "families": [
       "anytime_td",
       "player_reception_yds",
       "player_receptions"
      ],
-     "participation": "ACTIVE_PROJECTED"
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4035693",
+     "name": "Velus Jones Jr.",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_rush_yds"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4430878",
+     "name": "Jaxon Smith-Njigba",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_reception_yds",
+      "player_receptions"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4887558",
+     "name": "Emanuel Wilson",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_reception_yds",
+      "player_receptions",
+      "player_rush_yds"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4426385",
+     "name": "Zach Charbonnet",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_reception_yds",
+      "player_receptions",
+      "player_rush_yds"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+    },
+    {
+     "playerId": "nfl-athlete-4576297",
+     "name": "AJ Barner",
+     "state": "PROJECTED",
+     "families": [
+      "anytime_td",
+      "player_reception_yds",
+      "player_receptions"
+     ],
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
     },
     {
      "playerId": "nfl-athlete-3924327",
@@ -353,7 +418,7 @@
      "name": "J.J. McCarthy"
     },
     "source": "depth chart QB1",
-    "basis": "club share not carried by the forecast",
+    "basis": "club share 0.86 ≥ 0.75",
     "passers": [
      "nfl-athlete-4433970"
     ],
@@ -370,14 +435,69 @@
      "name": "Sam Darnold"
     },
     "source": "depth chart QB1",
-    "basis": "club share not carried by the forecast",
+    "basis": "club share 0.95 ≥ 0.75",
     "passers": [
      "nfl-athlete-3912547"
     ],
     "removed": []
    }
   ],
-  "pools": [],
+  "pools": [
+   {
+    "team": "SEA",
+    "pool": "carries",
+    "markets": [
+     "player_rush_yds"
+    ],
+    "sum": 1,
+    "originalSum": 1.1351,
+    "residualOther": 0,
+    "joined": 4,
+    "missed": 0,
+    "state": "NORMALIZED"
+   },
+   {
+    "team": "SEA",
+    "pool": "targets",
+    "markets": [
+     "player_reception_yds",
+     "player_receptions"
+    ],
+    "sum": 0.9339,
+    "originalSum": 0.9339,
+    "residualOther": 0.0661,
+    "joined": 6,
+    "missed": 0,
+    "state": "CONSERVED"
+   },
+   {
+    "team": "NYG",
+    "pool": "targets",
+    "markets": [
+     "player_reception_yds",
+     "player_receptions"
+    ],
+    "sum": 0.8432,
+    "originalSum": 0.8432,
+    "residualOther": 0.1568,
+    "joined": 5,
+    "missed": 0,
+    "state": "CONSERVED"
+   },
+   {
+    "team": "NYG",
+    "pool": "carries",
+    "markets": [
+     "player_rush_yds"
+    ],
+    "sum": 0.5165,
+    "originalSum": 0.5165,
+    "residualOther": 0.4835,
+    "joined": 3,
+    "missed": 0,
+    "state": "UNDER_ALLOCATED"
+   }
+  ],
   "violations": 0
  },
  "players": [
@@ -385,29 +505,28 @@
    "playerId": "nfl-athlete-4430878",
    "name": "Jaxon Smith-Njigba",
    "team": "SEA",
-   "participation": "ACTIVE_PROJECTED",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
-    "player_reception_yds": {
-     "mean": 88.391,
-     "p10": 27.13,
-     "p25": 49.98,
-     "median": 82.41,
-     "p75": 118.11,
-     "p90": 157.36,
+    "player_receptions": {
+     "mean": 7.3361,
+     "p10": 2,
+     "p25": 4,
+     "median": 7,
+     "p75": 10,
+     "p90": 14,
      "pricingState": "NOT_PROBED"
     },
-    "player_receptions": {
-     "mean": 6.189,
-     "p10": 3,
-     "p25": 4,
-     "median": 6,
-     "p75": 8,
-     "p90": 10,
+    "player_reception_yds": {
+     "mean": 104.8984,
+     "p10": 40.8088,
+     "p25": 62.537,
+     "median": 94.6424,
+     "p75": 136.2151,
+     "p90": 182.4673,
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
-     "probability": 0.472379,
-     "participation": "ACTIVE_PROJECTED",
+     "probability": 0.523,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -419,96 +538,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-08T04:39Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-4576297",
-   "name": "AJ Barner",
-   "team": "SEA",
-   "participation": "ACTIVE_PROJECTED",
-   "markets": {
-    "player_reception_yds": {
-     "mean": 26.085,
-     "p10": 0,
-     "p25": 8.07,
-     "median": 20.56,
-     "p75": 38.08,
-     "p90": 57.82,
-     "pricingState": "NOT_PROBED"
-    },
-    "player_receptions": {
-     "mean": 2.576,
-     "p10": 0,
-     "p25": 1,
-     "median": 2,
-     "p75": 4,
-     "p90": 5,
-     "pricingState": "NOT_PROBED"
-    },
-    "anytime_td": {
-     "probability": 0.37562,
-     "participation": "ACTIVE_PROJECTED",
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-08T05:34Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-4887558",
-   "name": "Emanuel Wilson",
-   "team": "SEA",
-   "participation": "ACTIVE_PROJECTED",
-   "markets": {
-    "player_rush_yds": {
-     "mean": 35.523,
-     "p10": 8.34,
-     "p25": 17.1,
-     "median": 30.8,
-     "p75": 48.6,
-     "p90": 70.11,
-     "pricingState": "NOT_PROBED"
-    },
-    "anytime_td": {
-     "probability": 0.368578,
-     "participation": "ACTIVE_PROJECTED",
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-08T05:28Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
@@ -517,38 +551,41 @@
    "playerId": "nfl-athlete-4426385",
    "name": "Zach Charbonnet",
    "team": "SEA",
-   "participation": "ACTIVE_PROJECTED",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
-    "player_rush_yds": {
-     "mean": 37.505,
-     "p10": 8.01,
-     "p25": 17.34,
-     "median": 32.19,
-     "p75": 51.98,
-     "p90": 73.9,
-     "pricingState": "NOT_PROBED"
-    },
-    "player_reception_yds": {
-     "mean": 15.218,
-     "p10": 0,
-     "p25": 0,
-     "median": 10.25,
-     "p75": 23.33,
-     "p90": 37.99,
-     "pricingState": "NOT_PROBED"
-    },
     "player_receptions": {
-     "mean": 1.631,
+     "mean": 1.9339,
      "p10": 0,
-     "p25": 0,
-     "median": 1,
-     "p75": 2,
+     "p25": 1,
+     "median": 2,
+     "p75": 3,
      "p90": 4,
      "pricingState": "NOT_PROBED"
     },
+    "player_reception_yds": {
+     "mean": 18.0445,
+     "p10": 0,
+     "p25": 4.5174,
+     "median": 13.7109,
+     "p75": 26.4167,
+     "p90": 41.6645,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_rush_yds": {
+     "mean": 58.0391,
+     "p10": 13.1099,
+     "p25": 25.4721,
+     "median": 47.1639,
+     "p75": 78.9324,
+     "p90": 117.2656,
+     "conservation": {
+      "version": "nfl-share-conservation-v1",
+      "factor": 0.881
+     },
+     "pricingState": "NOT_PROBED"
+    },
     "anytime_td": {
-     "probability": 0.330349,
-     "participation": "ACTIVE_PROJECTED",
+     "probability": 0.5014,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -560,143 +597,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-08T04:54Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-2977187",
-   "name": "Cooper Kupp",
-   "team": "SEA",
-   "participation": "ACTIVE_PROJECTED",
-   "markets": {
-    "player_reception_yds": {
-     "mean": 21.909,
-     "p10": 0,
-     "p25": 3.48,
-     "median": 15.66,
-     "p75": 32.14,
-     "p90": 53.71,
-     "pricingState": "NOT_PROBED"
-    },
-    "player_receptions": {
-     "mean": 1.967,
-     "p10": 0,
-     "p25": 1,
-     "median": 2,
-     "p75": 3,
-     "p90": 4,
-     "pricingState": "NOT_PROBED"
-    },
-    "anytime_td": {
-     "probability": 0.329963,
-     "participation": "ACTIVE_PROJECTED",
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-05T22:04Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-4361050",
-   "name": "Isaiah Likely",
-   "team": "NYG",
-   "participation": "ACTIVE_PROJECTED",
-   "markets": {
-    "player_reception_yds": {
-     "mean": 49.033,
-     "p10": 9.69,
-     "p25": 23.47,
-     "median": 42.87,
-     "p75": 67.68,
-     "p90": 95.73,
-     "pricingState": "NOT_PROBED"
-    },
-    "player_receptions": {
-     "mean": 4.35,
-     "p10": 1,
-     "p25": 3,
-     "median": 4,
-     "p75": 6,
-     "p90": 8,
-     "pricingState": "NOT_PROBED"
-    },
-    "anytime_td": {
-     "probability": 0.251787,
-     "participation": "ACTIVE_PROJECTED",
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-06T22:26Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-2969939",
-   "name": "Jameis Winston",
-   "team": "NYG",
-   "participation": "ACTIVE_PROJECTED",
-   "markets": {
-    "player_rush_yds": {
-     "mean": 5.632,
-     "p10": 0,
-     "p25": 0,
-     "median": 1.41,
-     "p75": 7.83,
-     "p90": 17,
-     "pricingState": "NOT_PROBED"
-    },
-    "anytime_td": {
-     "probability": 0.207004,
-     "participation": "ACTIVE_PROJECTED",
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-07T16:32Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
@@ -707,36 +612,35 @@
    "team": "NYG",
    "participation": "QUESTIONABLE",
    "markets": {
-    "player_rush_yds": {
-     "mean": 37.372,
-     "p10": 8.94,
-     "p25": 18.49,
-     "median": 32.94,
-     "p75": 51.37,
-     "p90": 71.39,
-     "pricingState": "NOT_PROBED"
-    },
-    "player_reception_yds": {
-     "mean": 17.691,
-     "p10": 0,
-     "p25": 1.71,
-     "median": 12.39,
-     "p75": 26.69,
-     "p90": 43.84,
-     "pricingState": "NOT_PROBED"
-    },
     "player_receptions": {
-     "mean": 1.79,
+     "mean": 1.883,
      "p10": 0,
      "p25": 1,
-     "median": 1,
+     "median": 2,
      "p75": 3,
      "p90": 4,
      "pricingState": "NOT_PROBED"
     },
+    "player_reception_yds": {
+     "mean": 18.6756,
+     "p10": 0,
+     "p25": 4.5713,
+     "median": 14.1621,
+     "p75": 27.3789,
+     "p90": 43.2326,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_rush_yds": {
+     "mean": 55.7288,
+     "p10": 11.0886,
+     "p25": 22.7933,
+     "median": 44.1436,
+     "p75": 76.2513,
+     "p90": 115.6348,
+     "pricingState": "NOT_PROBED"
+    },
     "anytime_td": {
-     "probability": 0.176563,
-     "participation": "QUESTIONABLE",
+     "probability": 0.4689,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -751,32 +655,23 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-07T20:54Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
   },
   {
-   "playerId": "nfl-athlete-4597703",
-   "name": "Tory Horton",
+   "playerId": "nfl-athlete-4887558",
+   "name": "Emanuel Wilson",
    "team": "SEA",
-   "participation": "ACTIVE_PROJECTED",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
-    "player_reception_yds": {
-     "mean": 15.778,
-     "p10": 0,
-     "p25": 0,
-     "median": 9.76,
-     "p75": 24.56,
-     "p90": 41.49,
-     "pricingState": "NOT_PROBED"
-    },
     "player_receptions": {
-     "mean": 1.447,
+     "mean": 1.1777,
      "p10": 0,
      "p25": 0,
      "median": 1,
@@ -784,9 +679,30 @@
      "p90": 3,
      "pricingState": "NOT_PROBED"
     },
+    "player_reception_yds": {
+     "mean": 12.8647,
+     "p10": 0,
+     "p25": 0,
+     "median": 7.5962,
+     "p75": 19.7982,
+     "p90": 34.3371,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_rush_yds": {
+     "mean": 54.263,
+     "p10": 12.5117,
+     "p25": 24.0891,
+     "median": 44.2765,
+     "p75": 73.714,
+     "p90": 109.1379,
+     "conservation": {
+      "version": "nfl-share-conservation-v1",
+      "factor": 0.881
+     },
+     "pricingState": "NOT_PROBED"
+    },
     "anytime_td": {
-     "probability": 0.144009,
-     "participation": "ACTIVE_PROJECTED",
+     "probability": 0.4413,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -797,12 +713,58 @@
     "sources": {
      "injuries": {
       "status": "Active",
-      "statedAt": "2026-12-05T15:39Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "statedAt": "2026-12-08T05:28Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     }
+    }
+   }
+  },
+  {
+   "playerId": "nfl-athlete-4361050",
+   "name": "Isaiah Likely",
+   "team": "NYG",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "markets": {
+    "player_receptions": {
+     "mean": 4.8699,
+     "p10": 1,
+     "p25": 3,
+     "median": 4,
+     "p75": 7,
+     "p90": 9,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_reception_yds": {
+     "mean": 54.5245,
+     "p10": 17.0382,
+     "p25": 29.1701,
+     "median": 47.7359,
+     "p75": 72.6354,
+     "p90": 101.0715,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.3418,
+     "pricingState": "NOT_PROBED"
+    }
+   },
+   "eligibility": {
+    "state": "ELIGIBLE",
+    "reasons": [],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-06T22:26Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
@@ -811,29 +773,28 @@
    "playerId": "nfl-athlete-4595348",
    "name": "Malik Nabers",
    "team": "NYG",
-   "participation": "ACTIVE_PROJECTED",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
-    "player_reception_yds": {
-     "mean": 58.017,
-     "p10": 14.21,
-     "p25": 28.8,
-     "median": 52.39,
-     "p75": 79.46,
-     "p90": 108.89,
-     "pricingState": "NOT_PROBED"
-    },
     "player_receptions": {
-     "mean": 4.944,
+     "mean": 5.579,
      "p10": 2,
      "p25": 3,
      "median": 5,
-     "p75": 7,
-     "p90": 8,
+     "p75": 8,
+     "p90": 10,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_reception_yds": {
+     "mean": 65.4125,
+     "p10": 22.534,
+     "p25": 36.6547,
+     "median": 57.997,
+     "p75": 86.2295,
+     "p90": 118.1402,
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
-     "probability": 0.126105,
-     "participation": "ACTIVE_PROJECTED",
+     "probability": 0.2751,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -845,89 +806,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T22:29Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-4427278",
-   "name": "Xavier Gipson",
-   "team": "NYG",
-   "participation": "ACTIVE_PROJECTED",
-   "markets": {
-    "anytime_td": {
-     "probability": 0.122003,
-     "participation": "ACTIVE_PROJECTED",
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [
-     "ROSTER_ACTIVE"
-    ],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": null,
-      "statedAt": null,
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-4682648",
-   "name": "Malachi Fields",
-   "team": "NYG",
-   "participation": "ACTIVE_PROJECTED",
-   "markets": {
-    "player_reception_yds": {
-     "mean": 43.406,
-     "p10": 2.99,
-     "p25": 15.91,
-     "median": 36.63,
-     "p75": 62.22,
-     "p90": 91.69,
-     "pricingState": "NOT_PROBED"
-    },
-    "player_receptions": {
-     "mean": 2.972,
-     "p10": 1,
-     "p25": 1.75,
-     "median": 3,
-     "p75": 4,
-     "p90": 6,
-     "pricingState": "NOT_PROBED"
-    },
-    "anytime_td": {
-     "probability": 0.097815,
-     "participation": "ACTIVE_PROJECTED",
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-07T16:19Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
@@ -939,12 +822,16 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_rush_yds": {
-     "mean": 14.563,
-     "p10": 0,
-     "p25": 2.51,
-     "median": 10.09,
-     "p75": 21.85,
-     "p90": 35.51,
+     "mean": 32.4176,
+     "p10": 3.2346,
+     "p25": 9.0811,
+     "median": 22.2556,
+     "p75": 44.9623,
+     "p90": 75.1156,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.2628,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -958,72 +845,41 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
   },
   {
-   "playerId": "nfl-athlete-4433970",
-   "name": "J.J. McCarthy",
-   "team": "NYG",
-   "participation": "AVAILABLE_ROLE_UNCERTAIN",
-   "markets": {
-    "player_pass_yds": {
-     "mean": 132.223,
-     "p10": 13.27,
-     "p25": 53.92,
-     "median": 118.68,
-     "p75": 194.05,
-     "p90": 270.95,
-     "tier": "A_CLUB_HISTORY",
-     "pricingState": "NOT_PROBED"
-    },
-    "player_rush_yds": {
-     "mean": 9.658,
-     "p10": 0,
-     "p25": 0.03,
-     "median": 4.33,
-     "p75": 14.11,
-     "p90": 27.83,
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-06T22:36Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-3912547",
-   "name": "Sam Darnold",
+   "playerId": "nfl-athlete-4576297",
+   "name": "AJ Barner",
    "team": "SEA",
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
-    "player_pass_yds": {
-     "mean": 117.256,
-     "p10": 13.73,
-     "p25": 46.97,
-     "median": 106.39,
-     "p75": 173.62,
-     "p90": 232.91,
-     "tier": "A_CLUB_HISTORY",
+    "player_receptions": {
+     "mean": 3.0685,
+     "p10": 0,
+     "p25": 1,
+     "median": 3,
+     "p75": 4,
+     "p90": 6,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_reception_yds": {
+     "mean": 30.8229,
+     "p10": 4.7755,
+     "p25": 13.0443,
+     "median": 25.5229,
+     "p75": 42.9165,
+     "p90": 63.4479,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.2475,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -1034,12 +890,141 @@
     "sources": {
      "injuries": {
       "status": "Active",
-      "statedAt": "2026-12-08T05:23Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "statedAt": "2026-12-08T05:34Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     }
+    }
+   }
+  },
+  {
+   "playerId": "nfl-athlete-4682648",
+   "name": "Malachi Fields",
+   "team": "NYG",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "markets": {
+    "player_receptions": {
+     "mean": 3.3981,
+     "p10": 1,
+     "p25": 2,
+     "median": 3,
+     "p75": 5,
+     "p90": 7,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_reception_yds": {
+     "mean": 49.3114,
+     "p10": 10.1911,
+     "p25": 22.5463,
+     "median": 41.5385,
+     "p75": 67.7961,
+     "p90": 98.5435,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.2202,
+     "pricingState": "NOT_PROBED"
+    }
+   },
+   "eligibility": {
+    "state": "ELIGIBLE",
+    "reasons": [],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-07T16:19Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     }
+    }
+   }
+  },
+  {
+   "playerId": "nfl-athlete-2977187",
+   "name": "Cooper Kupp",
+   "team": "SEA",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "markets": {
+    "player_receptions": {
+     "mean": 2.3227,
+     "p10": 0,
+     "p25": 1,
+     "median": 2,
+     "p75": 3,
+     "p90": 5,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_reception_yds": {
+     "mean": 26.0309,
+     "p10": 0,
+     "p25": 8.6794,
+     "median": 20.6224,
+     "p75": 37.3292,
+     "p90": 57.2882,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.2081,
+     "pricingState": "NOT_PROBED"
+    }
+   },
+   "eligibility": {
+    "state": "ELIGIBLE",
+    "reasons": [],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-09T00:04Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     }
+    }
+   }
+  },
+  {
+   "playerId": "nfl-athlete-2969939",
+   "name": "Jameis Winston",
+   "team": "NYG",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "markets": {
+    "player_rush_yds": {
+     "mean": 8.9743,
+     "p10": 0.0001,
+     "p25": 0.2292,
+     "median": 2.6604,
+     "p75": 11.0285,
+     "p90": 26.1831,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.1663,
+     "pricingState": "NOT_PROBED"
+    }
+   },
+   "eligibility": {
+    "state": "ELIGIBLE",
+    "reasons": [],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-07T16:32Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
@@ -1050,40 +1035,42 @@
    "team": "SEA",
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
-    "player_reception_yds": {
-     "mean": 21.557,
-     "p10": 0,
-     "p25": 4.21,
-     "median": 15.73,
-     "p75": 31.92,
-     "p90": 51.12,
-     "pricingState": "NOT_PROBED"
-    },
     "player_receptions": {
-     "mean": 1.984,
+     "mean": 2.366,
      "p10": 0,
      "p25": 1,
      "median": 2,
      "p75": 3,
-     "p90": 4,
+     "p90": 5,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_reception_yds": {
+     "mean": 25.6355,
+     "p10": 0,
+     "p25": 8.7285,
+     "median": 20.3805,
+     "p75": 36.6871,
+     "p90": 56.1558,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.1619,
      "pricingState": "NOT_PROBED"
     }
    },
    "eligibility": {
     "state": "ELIGIBLE",
-    "reasons": [
-     "ROSTER_ACTIVE"
-    ],
+    "reasons": [],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": null,
-      "statedAt": null,
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "status": "Active",
+      "statedAt": "2026-12-09T00:10Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
@@ -1094,22 +1081,26 @@
    "team": "NYG",
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
-    "player_reception_yds": {
-     "mean": 22.406,
-     "p10": 0,
-     "p25": 2.28,
-     "median": 15.59,
-     "p75": 34.8,
-     "p90": 55.84,
-     "pricingState": "NOT_PROBED"
-    },
     "player_receptions": {
-     "mean": 1.755,
+     "mean": 1.9505,
      "p10": 0,
      "p25": 1,
-     "median": 1,
+     "median": 2,
      "p75": 3,
      "p90": 4,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_reception_yds": {
+     "mean": 25.0518,
+     "p10": 0,
+     "p25": 6.6056,
+     "median": 19.1789,
+     "p75": 36.5771,
+     "p90": 57.4339,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.1308,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -1121,11 +1112,99 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-06T23:12Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     }
+    }
+   }
+  },
+  {
+   "playerId": "nfl-athlete-4433970",
+   "name": "J.J. McCarthy",
+   "team": "NYG",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "markets": {
+    "player_pass_yds": {
+     "mean": 134.668,
+     "p10": 13.81,
+     "p25": 53.83,
+     "median": 119.81,
+     "p75": 199.89,
+     "p90": 271.92,
+     "tier": "A_CLUB_HISTORY",
+     "pricingState": "NOT_PROBED"
+    },
+    "player_rush_yds": {
+     "mean": 16.4038,
+     "p10": 0.1691,
+     "p25": 1.5813,
+     "median": 7.5224,
+     "p75": 21.8834,
+     "p90": 44.4467,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.1246,
+     "pricingState": "NOT_PROBED"
+    }
+   },
+   "eligibility": {
+    "state": "ELIGIBLE",
+    "reasons": [],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-06T22:36Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     }
+    }
+   }
+  },
+  {
+   "playerId": "nfl-athlete-4035693",
+   "name": "Velus Jones Jr.",
+   "team": "SEA",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "markets": {
+    "player_rush_yds": {
+     "mean": 6.468,
+     "p10": 0,
+     "p25": 0.0117,
+     "median": 1.0194,
+     "p75": 6.9424,
+     "p90": 19.7465,
+     "conservation": {
+      "version": "nfl-share-conservation-v1",
+      "factor": 0.881
+     },
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.0918,
+     "pricingState": "NOT_PROBED"
+    }
+   },
+   "eligibility": {
+    "state": "ELIGIBLE",
+    "reasons": [],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-03T00:15Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
@@ -1136,22 +1215,26 @@
    "team": "NYG",
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
-    "player_reception_yds": {
-     "mean": 14.488,
-     "p10": 0,
-     "p25": 0,
-     "median": 7.87,
-     "p75": 22.47,
-     "p90": 39.61,
-     "pricingState": "NOT_PROBED"
-    },
     "player_receptions": {
-     "mean": 1.27,
+     "mean": 1.0789,
      "p10": 0,
      "p25": 0,
      "median": 1,
      "p75": 2,
      "p90": 3,
+     "pricingState": "NOT_PROBED"
+    },
+    "player_reception_yds": {
+     "mean": 12.3488,
+     "p10": 0,
+     "p25": 0,
+     "median": 6.7225,
+     "p75": 19.1052,
+     "p90": 33.774,
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.0801,
      "pricingState": "NOT_PROBED"
     }
    },
@@ -1163,11 +1246,62 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T16:43Z",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-08T21:23:33Z"
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     }
+    }
+   }
+  },
+  {
+   "playerId": "nfl-athlete-3912547",
+   "name": "Sam Darnold",
+   "team": "SEA",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "markets": {
+    "player_pass_yds": {
+     "mean": 121.499,
+     "p10": 15.92,
+     "p25": 51.8,
+     "median": 110.76,
+     "p75": 176.65,
+     "p90": 242.13,
+     "tier": "A_CLUB_HISTORY",
+     "pricingState": "NOT_PROBED"
+    },
+    "player_rush_yds": {
+     "mean": 8.3585,
+     "p10": 0,
+     "p25": 0.0137,
+     "median": 1.2949,
+     "p75": 8.9383,
+     "p90": 25.536,
+     "conservation": {
+      "version": "nfl-share-conservation-v1",
+      "factor": 0.881
+     },
+     "pricingState": "NOT_PROBED"
+    },
+    "anytime_td": {
+     "probability": 0.0579,
+     "pricingState": "NOT_PROBED"
+    }
+   },
+   "eligibility": {
+    "state": "ELIGIBLE",
+    "reasons": [],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-08T05:23Z",
+      "fetchedAt": "2026-12-09T00:56:26Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-09T00:56:26Z"
      }
     }
    }
