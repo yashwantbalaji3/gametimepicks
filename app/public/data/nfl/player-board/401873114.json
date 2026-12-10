@@ -2,9 +2,9 @@
  "schemaVersion": 1,
  "artifact": "nfl-player-board",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-09T05:21:17Z",
- "sourceGeneratedAt": "2026-12-09T05:21:17Z",
- "forecastInputHash": "181d09bc68f38c49",
+ "generatedAt": "2026-12-10T00:09:25Z",
+ "sourceGeneratedAt": "2026-12-10T00:09:25Z",
+ "forecastInputHash": "9824e9cba766960a",
  "providerEventId": "401873114",
  "matchup": "IND @ PHI",
  "kickoffUtc": "2026-12-13T18:00Z",
@@ -12,8 +12,8 @@
  "week": 14,
  "participationBasis": "Availability refreshes until kickoff.",
  "availability": {
-  "injuriesCapturedAt": "2026-12-09T05:21:17Z",
-  "roleEvidenceAt": "2026-12-09T05:21:17Z",
+  "injuriesCapturedAt": "2026-12-10T00:09:25Z",
+  "roleEvidenceAt": "2026-12-10T00:09:25Z",
   "injuries": "FRESH",
   "rosters": "FRESH"
  },
@@ -345,7 +345,7 @@
       "player_reception_yds",
       "player_receptions"
      ],
-     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+     "participation": "QUESTIONABLE"
     },
     {
      "playerId": "nfl-athlete-4431545",
@@ -433,7 +433,7 @@
   "qbStarter": [
    {
     "team": "IND",
-    "snapshotAt": "2026-12-08T07:00:58Z",
+    "snapshotAt": "2026-12-09T07:01:05Z",
     "skipped": [],
     "state": "WITHHELD_STARTER_NOT_CONFIRMED",
     "tier": "B_ALL_CLUB_HISTORY",
@@ -456,7 +456,7 @@
    },
    {
     "team": "PHI",
-    "snapshotAt": "2026-12-08T07:00:58Z",
+    "snapshotAt": "2026-12-09T07:01:05Z",
     "skipped": [],
     "state": "APPLIED",
     "tier": "A_CLUB_HISTORY",
@@ -493,20 +493,6 @@
     "state": "CONSERVED"
    },
    {
-    "team": "PHI",
-    "pool": "targets",
-    "markets": [
-     "player_reception_yds",
-     "player_receptions"
-    ],
-    "sum": 0.8561,
-    "originalSum": 0.8561,
-    "residualOther": 0.1439,
-    "joined": 5,
-    "missed": 0,
-    "state": "CONSERVED"
-   },
-   {
     "team": "IND",
     "pool": "carries",
     "markets": [
@@ -532,6 +518,20 @@
     "joined": 7,
     "missed": 0,
     "state": "CONSERVED"
+   },
+   {
+    "team": "PHI",
+    "pool": "targets",
+    "markets": [
+     "player_reception_yds",
+     "player_receptions"
+    ],
+    "sum": 0.4825,
+    "originalSum": 0.4825,
+    "residualOther": 0.5175,
+    "joined": 4,
+    "missed": 0,
+    "state": "UNDER_ALLOCATED"
    }
   ],
   "violations": 0
@@ -583,11 +583,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-29T23:43Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -614,17 +614,19 @@
    },
    "eligibility": {
     "state": "ELIGIBLE",
-    "reasons": [],
+    "reasons": [
+     "ROSTER_ACTIVE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-07T01:37Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -633,7 +635,7 @@
    "playerId": "nfl-athlete-4241478",
    "name": "DeVonta Smith",
    "team": "PHI",
-   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "participation": "QUESTIONABLE",
    "markets": {
     "player_receptions": {
      "mean": 7.2938,
@@ -661,16 +663,19 @@
    "eligibility": {
     "state": "ELIGIBLE",
     "reasons": [],
+    "flags": [
+     "QUESTIONABLE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-07T01:49Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "status": "Questionable",
+      "statedAt": "2026-12-09T21:35Z",
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -705,12 +710,12 @@
     "sources": {
      "injuries": {
       "status": "Questionable",
-      "statedAt": "2026-12-08T12:17Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "statedAt": "2026-12-09T21:24Z",
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -743,11 +748,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T17:53Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -780,11 +785,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T19:46Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -796,12 +801,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_pass_yds": {
-     "mean": 77.353,
+     "mean": 76.595,
      "p10": 0,
-     "p25": 13.54,
-     "median": 57.87,
-     "p75": 121.67,
-     "p90": 187,
+     "p25": 12.23,
+     "median": 55.26,
+     "p75": 119.48,
+     "p90": 184.73,
      "tier": "A_CLUB_HISTORY",
      "pricingState": "NOT_PROBED"
     },
@@ -821,17 +826,19 @@
    },
    "eligibility": {
     "state": "ELIGIBLE",
-    "reasons": [],
+    "reasons": [
+     "ROSTER_ACTIVE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-07T02:48Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -873,11 +880,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T03:50Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -919,11 +926,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T03:11Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -967,12 +974,12 @@
     "sources": {
      "injuries": {
       "status": "Questionable",
-      "statedAt": "2026-12-08T12:17Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "statedAt": "2026-12-09T21:27Z",
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1014,11 +1021,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-11-30T00:20Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1062,11 +1069,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1108,11 +1115,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T18:12Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1145,11 +1152,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-01T03:56Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1184,11 +1191,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1230,11 +1237,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-01T02:18Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1276,11 +1283,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-01T04:28Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1325,11 +1332,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-08T12:17Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1373,11 +1380,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1419,11 +1426,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-01T02:23Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
@@ -1465,11 +1472,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-01T04:15Z",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-09T05:21:17Z"
+      "fetchedAt": "2026-12-10T00:09:25Z"
      }
     }
    }
