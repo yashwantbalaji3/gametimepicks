@@ -1,0 +1,2983 @@
+{
+ "artifact": "nba-champion-challenger-report",
+ "evaluatorVersion": "nba-champion-challenger-2",
+ "computedAt": "2026-12-10T00:06:14Z",
+ "preregistration": "docs/V18_NBA_REGULAR_SEASON_PREREGISTRATION.md",
+ "dataClass": "PRIVATE_RESEARCH",
+ "productEligible": false,
+ "promotes": false,
+ "rule": "report only — a verdict is an input to a founder decision (promotion-record.json), never a promotion; markets are judged separately (§7)",
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261020,
+  "alpha": 0.05,
+  "fewClustersBelow": 10,
+  "method": "game-clustered percentile bootstrap of the pooled mean paired difference"
+ },
+ "champion": "v0.1",
+ "comparisons": {
+  "v0.2": {
+   "pairedGames": 330,
+   "excluded": {
+    "onlyChampion": 22,
+    "onlyChallenger": 0,
+    "notRegularSeason": 53,
+    "notPreTip": 0,
+    "receiptNotVerified": 0,
+    "disputedFinal": 0,
+    "finalMismatch": 0,
+    "boxscoreMismatch": 2
+   },
+   "paired": {
+    "winnerSimLogLoss": {
+     "n": 330,
+     "clusters": 330,
+     "champion": 0.7803,
+     "challenger": 1.0828,
+     "diff": 0.3025,
+     "ci95": [
+      -0.0155,
+      0.6778
+     ],
+     "direction": "CI_INCLUDES_0",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "winnerSimBrier": {
+     "n": 330,
+     "clusters": 330,
+     "champion": 0.2835,
+     "challenger": 0.2518,
+     "diff": -0.0317,
+     "ci95": [
+      -0.0565,
+      -0.0091
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "winnerEloLogLoss": {
+     "n": 330,
+     "clusters": 330,
+     "champion": 0.664,
+     "challenger": 0.6362,
+     "diff": -0.0278,
+     "ci95": [
+      -0.0426,
+      -0.0125
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "marginAbsErr": {
+     "n": 330,
+     "clusters": 330,
+     "champion": 16.3855,
+     "challenger": 15.095,
+     "diff": -1.2904,
+     "ci95": [
+      -3.3108,
+      0.7514
+     ],
+     "direction": "CI_INCLUDES_0",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "totalAbsErr": {
+     "n": 330,
+     "clusters": 330,
+     "champion": 16.9887,
+     "challenger": 35.8919,
+     "diff": 18.9032,
+     "ci95": [
+      12.5171,
+      25.9842
+     ],
+     "direction": "CHAMPION_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "players": {
+     "minutesAbsErr": {
+      "n": 2595,
+      "clusters": 330,
+      "champion": 6.0405,
+      "challenger": 5.0297,
+      "diff": -1.0108,
+      "ci95": [
+       -1.2065,
+       -0.8231
+      ],
+      "direction": "CHALLENGER_LOWER",
+      "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+     },
+     "pts": {
+      "absErr": {
+       "n": 2360,
+       "clusters": 303,
+       "champion": 5.8808,
+       "challenger": 5.6156,
+       "diff": -0.2652,
+       "ci95": [
+        -0.3983,
+        -0.1184
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2360,
+       "champion": 0.6945,
+       "challenger": 0.6873,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "reb": {
+      "absErr": {
+       "n": 2360,
+       "clusters": 303,
+       "champion": 2.1876,
+       "challenger": 2.1115,
+       "diff": -0.0761,
+       "ci95": [
+        -0.1224,
+        -0.0299
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2360,
+       "champion": 0.7174,
+       "challenger": 0.7148,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "ast": {
+      "absErr": {
+       "n": 2360,
+       "clusters": 303,
+       "champion": 1.8065,
+       "challenger": 1.7129,
+       "diff": -0.0936,
+       "ci95": [
+        -0.1384,
+        -0.0475
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2360,
+       "champion": 0.6953,
+       "challenger": 0.7097,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "threePm": {
+      "absErr": {
+       "n": 1141,
+       "clusters": 301,
+       "champion": 1.3429,
+       "challenger": 1.3439,
+       "diff": 0.0009,
+       "ci95": [
+        -0.0322,
+        0.0331
+       ],
+       "direction": "CI_INCLUDES_0",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 1141,
+       "champion": 0.7169,
+       "challenger": 0.716,
+       "nominal": 0.8,
+       "band": [
+        0.74,
+        0.86
+       ]
+      }
+     }
+    },
+    "distribution": {
+     "label": "diagnostic, promotes nothing",
+     "players": {
+      "pts": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 3.8444,
+        "challenger": 4.7799,
+        "diff": 0.9355,
+        "ci95": [
+         0.5486,
+         1.3508
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 28.2145,
+        "challenger": 38.8791,
+        "diff": 10.6646,
+        "ci95": [
+         6.4633,
+         15.0414
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge10": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.507,
+         "challenger": 2.3612,
+         "diff": 1.8543,
+         "ci95": [
+          1.2391,
+          2.5188
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge15": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.6654,
+         "challenger": 1.9125,
+         "diff": 1.2471,
+         "ci95": [
+          0.8065,
+          1.7322
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge20": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.641,
+         "challenger": 1.3029,
+         "diff": 0.6619,
+         "ci95": [
+          0.3874,
+          0.9756
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge25": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.4761,
+         "challenger": 0.717,
+         "diff": 0.2409,
+         "ci95": [
+          0.1031,
+          0.3973
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge30": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.2919,
+         "challenger": 0.3625,
+         "diff": 0.0705,
+         "ci95": [
+          0.0021,
+          0.1454
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "reb": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 1.4259,
+        "challenger": 1.7581,
+        "diff": 0.3322,
+        "ci95": [
+         0.2045,
+         0.4728
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 10.3164,
+        "challenger": 14.2323,
+        "diff": 3.9159,
+        "ci95": [
+         2.5389,
+         5.4157
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge5": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.5974,
+         "challenger": 1.9177,
+         "diff": 1.3204,
+         "ci95": [
+          0.8608,
+          1.822
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge10": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.3629,
+         "challenger": 0.6173,
+         "diff": 0.2544,
+         "ci95": [
+          0.1181,
+          0.4078
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "ast": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 1.1911,
+        "challenger": 1.3728,
+        "diff": 0.1817,
+        "ci95": [
+         0.0948,
+         0.2778
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 8.8093,
+        "challenger": 11.0564,
+        "diff": 2.2471,
+        "ci95": [
+         1.2802,
+         3.2872
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge5": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.5814,
+         "challenger": 1.3898,
+         "diff": 0.8083,
+         "ci95": [
+          0.5255,
+          1.1239
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge10": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.2158,
+         "challenger": 0.3304,
+         "diff": 0.1146,
+         "ci95": [
+          0.0385,
+          0.2
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "threePm": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 0.7115,
+        "challenger": 0.8112,
+        "diff": 0.0998,
+        "ci95": [
+         0.0632,
+         0.1389
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 5.1189,
+        "challenger": 6.3007,
+        "diff": 1.1818,
+        "ci95": [
+         0.7805,
+         1.6212
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge1": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.6596,
+         "challenger": 2.4424,
+         "diff": 1.7828,
+         "ci95": [
+          1.1716,
+          2.4527
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge2": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.7055,
+         "challenger": 1.9126,
+         "diff": 1.2071,
+         "ci95": [
+          0.7988,
+          1.6671
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge3": {
+         "n": 2595,
+         "clusters": 330,
+         "champion": 0.6804,
+         "challenger": 1.2803,
+         "diff": 0.5999,
+         "ci95": [
+          0.3672,
+          0.8597
+         ],
+         "direction": "CHAMPION_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "pra": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 4.9344,
+        "challenger": 6.474,
+        "diff": 1.5396,
+        "ci95": [
+         0.9195,
+         2.2144
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 36.0304,
+        "challenger": 53.4983,
+        "diff": 17.4679,
+        "ci95": [
+         10.9096,
+         24.5871
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "ptsReb": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 4.4621,
+        "challenger": 5.7851,
+        "diff": 1.323,
+        "ci95": [
+         0.7916,
+         1.8852
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 32.5086,
+        "challenger": 47.5512,
+        "diff": 15.0426,
+        "ci95": [
+         9.4162,
+         20.996
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "ptsAst": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 4.2816,
+        "challenger": 5.4264,
+        "diff": 1.1447,
+        "ci95": [
+         0.6647,
+         1.6658
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 31.408,
+        "challenger": 44.4431,
+        "diff": 13.0351,
+        "ci95": [
+         7.8942,
+         18.5462
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "minutes": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 4.0519,
+        "challenger": 3.3963,
+        "diff": -0.6556,
+        "ci95": [
+         -0.8014,
+         -0.5147
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2595,
+        "clusters": 330,
+        "champion": 30.5782,
+        "challenger": 25.792,
+        "diff": -4.7862,
+        "ci95": [
+         -6.1747,
+         -3.5288
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      }
+     },
+     "team": {
+      "margin": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 330,
+        "clusters": 330,
+        "champion": 10.6432,
+        "challenger": 11.0568,
+        "diff": 0.4135,
+        "ci95": [
+         -1.0962,
+         2.083
+        ],
+        "direction": "CI_INCLUDES_0",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 330,
+        "clusters": 330,
+        "champion": 77.8606,
+        "challenger": 90.6242,
+        "diff": 12.7636,
+        "ci95": [
+         -1.7727,
+         29.0182
+        ],
+        "direction": "CI_INCLUDES_0",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "total": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 330,
+        "clusters": 330,
+        "champion": 10.9206,
+        "challenger": 30.3962,
+        "diff": 19.4756,
+        "ci95": [
+         12.9865,
+         26.6711
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 330,
+        "clusters": 330,
+        "champion": 79.7636,
+        "challenger": 276.6697,
+        "diff": 196.9061,
+        "ci95": [
+         131.4424,
+         269.6909
+        ],
+        "direction": "CHAMPION_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      }
+     }
+    }
+   },
+   "verdicts": [
+    {
+     "market": "winner (sim log loss)",
+     "verdict": "NOT_READY",
+     "n": 330,
+     "minN": 300,
+     "reasons": [
+      "paired difference 0.3025 (95% CI -0.0155 to 0.6778, n 330) — interval includes 0: no difference claimed",
+      "challenger §7 state on the paired rows is REJECT_EARLY_ECE"
+     ]
+    },
+    {
+     "market": "margin (|error|)",
+     "verdict": "NOT_READY",
+     "n": 330,
+     "minN": 300,
+     "reasons": [
+      "paired difference -1.2904 (95% CI -3.3108 to 0.7514, n 330) — interval includes 0: no difference claimed",
+      "challenger §7 state on the paired rows is BARS_FAIL"
+     ]
+    },
+    {
+     "market": "total (|error|)",
+     "verdict": "NOT_READY",
+     "n": 330,
+     "minN": 300,
+     "reasons": [
+      "paired difference 18.9032 (95% CI 12.5171 to 25.9842, n 330) — favours the champion",
+      "challenger §7 state on the paired rows is BARS_FAIL"
+     ]
+    },
+    {
+     "market": "pts (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2360,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "reb (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2360,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "ast (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2360,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "threePm (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 1141,
+     "minN": 800,
+     "reasons": [
+      "paired difference 0.0009 (95% CI -0.0322 to 0.0331, n 1141) — interval includes 0: no difference claimed",
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    }
+   ],
+   "overall": "NOT_READY",
+   "eloHeadNote": "the Elo head is reported (winnerEloLogLoss) but carries no verdict: §7's winner bar names the sim; scoring the Elo side for promotion is founder reading N6"
+  },
+  "v1": {
+   "pairedGames": 331,
+   "excluded": {
+    "onlyChampion": 75,
+    "onlyChallenger": 0,
+    "notRegularSeason": 0,
+    "notPreTip": 0,
+    "receiptNotVerified": 0,
+    "disputedFinal": 0,
+    "finalMismatch": 0,
+    "boxscoreMismatch": 1
+   },
+   "paired": {
+    "winnerSimLogLoss": {
+     "n": 331,
+     "clusters": 331,
+     "champion": 0.7792,
+     "challenger": 0.6284,
+     "diff": -0.1507,
+     "ci95": [
+      -0.2265,
+      -0.0727
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "winnerSimBrier": {
+     "n": 331,
+     "clusters": 331,
+     "champion": 0.283,
+     "challenger": 0.2196,
+     "diff": -0.0634,
+     "ci95": [
+      -0.0957,
+      -0.0297
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "winnerEloLogLoss": {
+     "n": 331,
+     "clusters": 331,
+     "champion": 0.6649,
+     "challenger": 0.6366,
+     "diff": -0.0283,
+     "ci95": [
+      -0.0427,
+      -0.0128
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "marginAbsErr": {
+     "n": 331,
+     "clusters": 331,
+     "champion": 16.3515,
+     "challenger": 11.4424,
+     "diff": -4.9091,
+     "ci95": [
+      -6.3389,
+      -3.4082
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "totalAbsErr": {
+     "n": 331,
+     "clusters": 331,
+     "champion": 17.0873,
+     "challenger": 15.8517,
+     "diff": -1.2356,
+     "ci95": [
+      -2.2054,
+      -0.2623
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "players": {
+     "minutesAbsErr": {
+      "n": 2871,
+      "clusters": 331,
+      "champion": 6.5367,
+      "challenger": 5.0259,
+      "diff": -1.5109,
+      "ci95": [
+       -1.6734,
+       -1.3585
+      ],
+      "direction": "CHALLENGER_LOWER",
+      "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+     },
+     "pts": {
+      "absErr": {
+       "n": 2871,
+       "clusters": 331,
+       "champion": 5.971,
+       "challenger": 5.4298,
+       "diff": -0.5413,
+       "ci95": [
+        -0.6452,
+        -0.4384
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2871,
+       "champion": 0.6771,
+       "challenger": 0.814,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "reb": {
+      "absErr": {
+       "n": 2871,
+       "clusters": 331,
+       "champion": 2.2112,
+       "challenger": 2.0659,
+       "diff": -0.1454,
+       "ci95": [
+        -0.1779,
+        -0.1141
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2871,
+       "champion": 0.7085,
+       "challenger": 0.8722,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "ast": {
+      "absErr": {
+       "n": 2871,
+       "clusters": 331,
+       "champion": 1.8327,
+       "challenger": 1.6665,
+       "diff": -0.1662,
+       "ci95": [
+        -0.2,
+        -0.1316
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2871,
+       "champion": 0.6841,
+       "challenger": 0.8763,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "threePm": {
+      "absErr": {
+       "n": 1495,
+       "clusters": 331,
+       "champion": 1.3309,
+       "challenger": 1.2874,
+       "diff": -0.0435,
+       "ci95": [
+        -0.067,
+        -0.0202
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 1495,
+       "champion": 0.7144,
+       "challenger": 0.909,
+       "nominal": 0.8,
+       "band": [
+        0.74,
+        0.86
+       ]
+      }
+     }
+    },
+    "distribution": {
+     "label": "diagnostic, promotes nothing",
+     "players": {
+      "pts": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 3.8845,
+        "challenger": 3.4005,
+        "diff": -0.484,
+        "ci95": [
+         -0.556,
+         -0.4131
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 28.47,
+        "challenger": 23.9105,
+        "diff": -4.5595,
+        "ci95": [
+         -5.2734,
+         -3.8767
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge10": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.5387,
+         "challenger": 0.4867,
+         "diff": -0.052,
+         "ci95": [
+          -0.0663,
+          -0.038
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge15": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.6516,
+         "challenger": 0.5335,
+         "diff": -0.1181,
+         "ci95": [
+          -0.1579,
+          -0.0856
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge20": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.6034,
+         "challenger": 0.456,
+         "diff": -0.1474,
+         "ci95": [
+          -0.198,
+          -0.1022
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge25": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.4384,
+         "challenger": 0.2993,
+         "diff": -0.1391,
+         "ci95": [
+          -0.1857,
+          -0.0992
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge30": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.2667,
+         "challenger": 0.1798,
+         "diff": -0.0869,
+         "ci95": [
+          -0.1168,
+          -0.0606
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "reb": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 1.4235,
+        "challenger": 1.2871,
+        "diff": -0.1364,
+        "ci95": [
+         -0.1583,
+         -0.1159
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 10.2819,
+        "challenger": 9.0122,
+        "diff": -1.2697,
+        "ci95": [
+         -1.4799,
+         -1.0547
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge5": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.5943,
+         "challenger": 0.5467,
+         "diff": -0.0475,
+         "ci95": [
+          -0.0627,
+          -0.0339
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge10": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.3391,
+         "challenger": 0.26,
+         "diff": -0.0791,
+         "ci95": [
+          -0.1107,
+          -0.052
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "ast": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 1.197,
+        "challenger": 1.038,
+        "diff": -0.159,
+        "ci95": [
+         -0.182,
+         -0.1382
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 8.8057,
+        "challenger": 7.3406,
+        "diff": -1.4651,
+        "ci95": [
+         -1.686,
+         -1.2691
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge5": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.5648,
+         "challenger": 0.4544,
+         "diff": -0.1104,
+         "ci95": [
+          -0.134,
+          -0.089
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge10": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.1984,
+         "challenger": 0.1465,
+         "diff": -0.0519,
+         "ci95": [
+          -0.077,
+          -0.031
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "threePm": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 0.6996,
+        "challenger": 0.632,
+        "diff": -0.0676,
+        "ci95": [
+         -0.0798,
+         -0.0552
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 5.0118,
+        "challenger": 4.3723,
+        "diff": -0.6395,
+        "ci95": [
+         -0.7626,
+         -0.5174
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge1": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.6647,
+         "challenger": 0.4994,
+         "diff": -0.1654,
+         "ci95": [
+          -0.2315,
+          -0.1035
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge2": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.6843,
+         "challenger": 0.5942,
+         "diff": -0.0901,
+         "ci95": [
+          -0.1367,
+          -0.0497
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge3": {
+         "n": 2871,
+         "clusters": 331,
+         "champion": 0.6545,
+         "challenger": 0.5021,
+         "diff": -0.1524,
+         "ci95": [
+          -0.2077,
+          -0.1018
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "pra": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 5.1017,
+        "challenger": 4.3821,
+        "diff": -0.7196,
+        "ci95": [
+         -0.821,
+         -0.6179
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 37.5012,
+        "challenger": 30.8398,
+        "diff": -6.6614,
+        "ci95": [
+         -7.6595,
+         -5.6517
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "ptsReb": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 4.5703,
+        "challenger": 3.9909,
+        "diff": -0.5793,
+        "ci95": [
+         -0.6641,
+         -0.496
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 33.4123,
+        "challenger": 28.0982,
+        "diff": -5.3141,
+        "ci95": [
+         -6.1982,
+         -4.4953
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "ptsAst": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 4.384,
+        "challenger": 3.7679,
+        "diff": -0.6161,
+        "ci95": [
+         -0.7061,
+         -0.5292
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 32.2494,
+        "challenger": 26.4023,
+        "diff": -5.8471,
+        "ci95": [
+         -6.68,
+         -5.0132
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "minutes": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 4.4523,
+        "challenger": 3.2698,
+        "diff": -1.1825,
+        "ci95": [
+         -1.3067,
+         -1.0696
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2871,
+        "clusters": 331,
+        "champion": 34.1044,
+        "challenger": 23.5149,
+        "diff": -10.5895,
+        "ci95": [
+         -11.887,
+         -9.4397
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      }
+     },
+     "team": {
+      "margin": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 331,
+        "clusters": 331,
+        "champion": 10.63,
+        "challenger": 7.311,
+        "diff": -3.319,
+        "ci95": [
+         -4.0504,
+         -2.5664
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 331,
+        "clusters": 331,
+        "champion": 77.8187,
+        "challenger": 52.5347,
+        "diff": -25.284,
+        "ci95": [
+         -30.2054,
+         -20.0695
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "total": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 331,
+        "clusters": 331,
+        "champion": 10.9853,
+        "challenger": 10.0336,
+        "diff": -0.9517,
+        "ci95": [
+         -1.4965,
+         -0.3734
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 331,
+        "clusters": 331,
+        "champion": 80.2628,
+        "challenger": 71.3807,
+        "diff": -8.8822,
+        "ci95": [
+         -13.6193,
+         -3.5347
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      }
+     }
+    }
+   },
+   "verdicts": [
+    {
+     "market": "winner (sim log loss)",
+     "verdict": "NOT_READY",
+     "n": 331,
+     "minN": 300,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL"
+     ]
+    },
+    {
+     "market": "margin (|error|)",
+     "verdict": "READY_FOR_FOUNDER_REVIEW",
+     "n": 331,
+     "minN": 300,
+     "reasons": []
+    },
+    {
+     "market": "total (|error|)",
+     "verdict": "NOT_READY",
+     "n": 331,
+     "minN": 300,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL"
+     ]
+    },
+    {
+     "market": "pts (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2871,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "reb (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2871,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "ast (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2871,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "threePm (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 1495,
+     "minN": 800,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    }
+   ],
+   "overall": "SOME_MARKET_READY_FOR_FOUNDER_REVIEW",
+   "eloHeadNote": "the Elo head is reported (winnerEloLogLoss) but carries no verdict: §7's winner bar names the sim; scoring the Elo side for promotion is founder reading N6"
+  },
+  "v0.3": {
+   "pairedGames": 327,
+   "excluded": {
+    "onlyChampion": 79,
+    "onlyChallenger": 0,
+    "notRegularSeason": 0,
+    "notPreTip": 0,
+    "receiptNotVerified": 0,
+    "disputedFinal": 0,
+    "finalMismatch": 0,
+    "boxscoreMismatch": 1
+   },
+   "paired": {
+    "winnerSimLogLoss": {
+     "n": 327,
+     "clusters": 327,
+     "champion": 0.7777,
+     "challenger": 0.665,
+     "diff": -0.1127,
+     "ci95": [
+      -0.1572,
+      -0.0671
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "winnerSimBrier": {
+     "n": 327,
+     "clusters": 327,
+     "champion": 0.2824,
+     "challenger": 0.236,
+     "diff": -0.0463,
+     "ci95": [
+      -0.065,
+      -0.0271
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "winnerEloLogLoss": {
+     "n": 327,
+     "clusters": 327,
+     "champion": 0.676,
+     "challenger": 0.676,
+     "diff": 0,
+     "ci95": [
+      0,
+      0
+     ],
+     "direction": "CI_INCLUDES_0",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "marginAbsErr": {
+     "n": 327,
+     "clusters": 327,
+     "champion": 16.1242,
+     "challenger": 12.7283,
+     "diff": -3.3959,
+     "ci95": [
+      -4.5452,
+      -2.2152
+     ],
+     "direction": "CHALLENGER_LOWER",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "totalAbsErr": {
+     "n": 327,
+     "clusters": 327,
+     "champion": 17.0855,
+     "challenger": 17.1291,
+     "diff": 0.0436,
+     "ci95": [
+      -1.0959,
+      1.2332
+     ],
+     "direction": "CI_INCLUDES_0",
+     "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+    },
+    "players": {
+     "minutesAbsErr": {
+      "n": 2735,
+      "clusters": 327,
+      "champion": 6.3184,
+      "challenger": 4.879,
+      "diff": -1.4394,
+      "ci95": [
+       -1.6064,
+       -1.2733
+      ],
+      "direction": "CHALLENGER_LOWER",
+      "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+     },
+     "pts": {
+      "absErr": {
+       "n": 2735,
+       "clusters": 327,
+       "champion": 5.8698,
+       "challenger": 5.3583,
+       "diff": -0.5115,
+       "ci95": [
+        -0.6192,
+        -0.4013
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2735,
+       "champion": 0.691,
+       "challenger": 0.7799,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "reb": {
+      "absErr": {
+       "n": 2735,
+       "clusters": 327,
+       "champion": 2.2073,
+       "challenger": 2.0621,
+       "diff": -0.1451,
+       "ci95": [
+        -0.1809,
+        -0.1094
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2735,
+       "champion": 0.7075,
+       "challenger": 0.7865,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "ast": {
+      "absErr": {
+       "n": 2735,
+       "clusters": 327,
+       "champion": 1.8036,
+       "challenger": 1.6453,
+       "diff": -0.1584,
+       "ci95": [
+        -0.1948,
+        -0.12
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 2735,
+       "champion": 0.6932,
+       "challenger": 0.7967,
+       "nominal": 0.8,
+       "band": [
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "threePm": {
+      "absErr": {
+       "n": 1417,
+       "clusters": 327,
+       "champion": 1.339,
+       "challenger": 1.304,
+       "diff": -0.035,
+       "ci95": [
+        -0.0592,
+        -0.0104
+       ],
+       "direction": "CHALLENGER_LOWER",
+       "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+      },
+      "coverage80": {
+       "n": 1417,
+       "champion": 0.7107,
+       "challenger": 0.777,
+       "nominal": 0.8,
+       "band": [
+        0.74,
+        0.86
+       ]
+      }
+     }
+    },
+    "distribution": {
+     "label": "diagnostic, promotes nothing",
+     "players": {
+      "pts": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 3.8219,
+        "challenger": 3.3705,
+        "diff": -0.4514,
+        "ci95": [
+         -0.5282,
+         -0.374
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 27.9789,
+        "challenger": 23.8673,
+        "diff": -4.1116,
+        "ci95": [
+         -4.877,
+         -3.3693
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge10": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.5257,
+         "challenger": 0.4792,
+         "diff": -0.0465,
+         "ci95": [
+          -0.0612,
+          -0.0323
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge15": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.6479,
+         "challenger": 0.5411,
+         "diff": -0.1068,
+         "ci95": [
+          -0.1462,
+          -0.0744
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge20": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.6092,
+         "challenger": 0.4723,
+         "diff": -0.1369,
+         "ci95": [
+          -0.1911,
+          -0.0902
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge25": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.4518,
+         "challenger": 0.3192,
+         "diff": -0.1326,
+         "ci95": [
+          -0.1777,
+          -0.0916
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge30": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.2658,
+         "challenger": 0.189,
+         "diff": -0.0768,
+         "ci95": [
+          -0.1075,
+          -0.0506
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "reb": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 1.4265,
+        "challenger": 1.3016,
+        "diff": -0.1249,
+        "ci95": [
+         -0.148,
+         -0.1025
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 10.3328,
+        "challenger": 9.248,
+        "diff": -1.0848,
+        "ci95": [
+         -1.3081,
+         -0.8648
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge5": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.6012,
+         "challenger": 0.5513,
+         "diff": -0.0498,
+         "ci95": [
+          -0.067,
+          -0.0337
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge10": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.3511,
+         "challenger": 0.2694,
+         "diff": -0.0817,
+         "ci95": [
+          -0.1127,
+          -0.0544
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "ast": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 1.1846,
+        "challenger": 1.0382,
+        "diff": -0.1464,
+        "ci95": [
+         -0.1708,
+         -0.1223
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 8.745,
+        "challenger": 7.3809,
+        "diff": -1.3641,
+        "ci95": [
+         -1.6066,
+         -1.1408
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge5": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.5672,
+         "challenger": 0.463,
+         "diff": -0.1042,
+         "ci95": [
+          -0.1312,
+          -0.0794
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge10": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.2044,
+         "challenger": 0.1482,
+         "diff": -0.0562,
+         "ci95": [
+          -0.0835,
+          -0.0333
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "threePm": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 0.7087,
+        "challenger": 0.6534,
+        "diff": -0.0553,
+        "ci95": [
+         -0.066,
+         -0.0449
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 5.1054,
+        "challenger": 4.5146,
+        "diff": -0.5908,
+        "ci95": [
+         -0.7021,
+         -0.4835
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {
+        "ge1": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.6375,
+         "challenger": 0.4764,
+         "diff": -0.1611,
+         "ci95": [
+          -0.2241,
+          -0.1041
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge2": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.6919,
+         "challenger": 0.5918,
+         "diff": -0.1001,
+         "ci95": [
+          -0.1446,
+          -0.061
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        },
+        "ge3": {
+         "n": 2735,
+         "clusters": 327,
+         "champion": 0.6782,
+         "challenger": 0.5246,
+         "diff": -0.1536,
+         "ci95": [
+          -0.2108,
+          -0.1
+         ],
+         "direction": "CHALLENGER_LOWER",
+         "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+        }
+       }
+      },
+      "pra": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 4.9677,
+        "challenger": 4.3046,
+        "diff": -0.6631,
+        "ci95": [
+         -0.7689,
+         -0.5513
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 36.2486,
+        "challenger": 30.6976,
+        "diff": -5.551,
+        "ci95": [
+         -6.5674,
+         -4.4928
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "ptsReb": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 4.4745,
+        "challenger": 3.9372,
+        "diff": -0.5373,
+        "ci95": [
+         -0.6275,
+         -0.4477
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 32.5795,
+        "challenger": 28.0046,
+        "diff": -4.5749,
+        "ci95": [
+         -5.4386,
+         -3.6966
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "ptsAst": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 4.2821,
+        "challenger": 3.7105,
+        "diff": -0.5715,
+        "ci95": [
+         -0.6641,
+         -0.4714
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 31.3073,
+        "challenger": 26.2893,
+        "diff": -5.018,
+        "ci95": [
+         -5.9449,
+         -4.0868
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "minutes": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 4.2592,
+        "challenger": 3.094,
+        "diff": -1.1653,
+        "ci95": [
+         -1.2858,
+         -1.0419
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 2735,
+        "clusters": 327,
+        "champion": 32.2987,
+        "challenger": 22.0207,
+        "diff": -10.278,
+        "ci95": [
+         -11.374,
+         -9.1687
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      }
+     },
+     "team": {
+      "margin": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 327,
+        "clusters": 327,
+        "champion": 10.5329,
+        "challenger": 9.2326,
+        "diff": -1.3003,
+        "ci95": [
+         -1.779,
+         -0.8332
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 327,
+        "clusters": 327,
+        "champion": 77.5046,
+        "challenger": 74.6055,
+        "diff": -2.8991,
+        "ci95": [
+         -5.844,
+         -0.3394
+        ],
+        "direction": "CHALLENGER_LOWER",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      },
+      "total": {
+       "levels": [
+        "p10",
+        "p50",
+        "p90"
+       ],
+       "crps": {
+        "n": 327,
+        "clusters": 327,
+        "champion": 10.9562,
+        "challenger": 11.1246,
+        "diff": 0.1684,
+        "ci95": [
+         -0.3963,
+         0.756
+        ],
+        "direction": "CI_INCLUDES_0",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games",
+        "levels": [
+         "p10",
+         "p50",
+         "p90"
+        ]
+       },
+       "is80": {
+        "n": 327,
+        "clusters": 327,
+        "champion": 79.8624,
+        "challenger": 82.4954,
+        "diff": 2.633,
+        "ci95": [
+         -1.4434,
+         6.9664
+        ],
+        "direction": "CI_INCLUDES_0",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "is50": {
+        "n": 0,
+        "clusters": 0,
+        "champion": null,
+        "challenger": null,
+        "diff": null,
+        "ci95": [
+         null,
+         null
+        ],
+        "direction": "NO_INTERVAL",
+        "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+       },
+       "thresholdLogScore": {}
+      }
+     }
+    }
+   },
+   "verdicts": [
+    {
+     "market": "winner (sim log loss)",
+     "verdict": "READY_FOR_FOUNDER_REVIEW",
+     "n": 327,
+     "minN": 300,
+     "reasons": []
+    },
+    {
+     "market": "margin (|error|)",
+     "verdict": "NOT_READY",
+     "n": 327,
+     "minN": 300,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL"
+     ]
+    },
+    {
+     "market": "total (|error|)",
+     "verdict": "NOT_READY",
+     "n": 327,
+     "minN": 300,
+     "reasons": [
+      "paired difference 0.0436 (95% CI -1.0959 to 1.2332, n 327) — interval includes 0: no difference claimed",
+      "challenger §7 state on the paired rows is BARS_FAIL"
+     ]
+    },
+    {
+     "market": "pts (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2735,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "reb (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2735,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "ast (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 2735,
+     "minN": 1500,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    },
+    {
+     "market": "threePm (|error|, expectedMinutes ≥ 20 in both)",
+     "verdict": "NOT_READY",
+     "n": 1417,
+     "minN": 800,
+     "reasons": [
+      "challenger §7 state on the paired rows is BARS_FAIL (season-mean-rate baseline and median ECE are not recorded — this family cannot reach BARS_HOLD from this ledger)"
+     ]
+    }
+   ],
+   "overall": "SOME_MARKET_READY_FOR_FOUNDER_REVIEW",
+   "eloHeadNote": "the Elo head is reported (winnerEloLogLoss) but carries no verdict: §7's winner bar names the sim; scoring the Elo side for promotion is founder reading N6"
+  }
+ },
+ "underReview": [
+  "401901822"
+ ],
+ "winnerHeads": {
+  "n": 331,
+  "excluded": {
+   "onlyChampion": 75,
+   "onlyChallenger": 0,
+   "notRegularSeason": 0,
+   "notPreTip": 0,
+   "receiptNotVerified": 0,
+   "disputedFinal": 0,
+   "finalMismatch": 0,
+   "boxscoreMismatch": 1
+  },
+  "eloSource": "v0.1 receipt forecast.elo.pHome (the frozen N2 winner side)",
+  "meanPHome": {
+   "elo": 0.5838,
+   "v01Sim": 0.5094,
+   "v1Sim": 0.5476,
+   "realisedHomeWinRate": 0.5166,
+   "n": 331
+  },
+  "logLoss": {
+   "v1SimMinusElo": {
+    "n": 331,
+    "clusters": 331,
+    "champion": 0.6649,
+    "challenger": 0.6284,
+    "diff": -0.0364,
+    "ci95": [
+     -0.0551,
+     -0.0181
+    ],
+    "direction": "CHALLENGER_LOWER",
+    "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+   },
+   "v01SimMinusElo": {
+    "n": 331,
+    "clusters": 331,
+    "champion": 0.6649,
+    "challenger": 0.7792,
+    "diff": 0.1143,
+    "ci95": [
+     0.034,
+     0.1909
+    ],
+    "direction": "CHAMPION_LOWER",
+    "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+   },
+   "v1SimMinusV01Sim": {
+    "n": 331,
+    "clusters": 331,
+    "champion": 0.7792,
+    "challenger": 0.6284,
+    "diff": -0.1507,
+    "ci95": [
+     -0.2265,
+     -0.0727
+    ],
+    "direction": "CHALLENGER_LOWER",
+    "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+   }
+  },
+  "brier": {
+   "v1SimMinusElo": {
+    "n": 331,
+    "clusters": 331,
+    "champion": 0.235,
+    "challenger": 0.2196,
+    "diff": -0.0154,
+    "ci95": [
+     -0.0233,
+     -0.0078
+    ],
+    "direction": "CHALLENGER_LOWER",
+    "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+   },
+   "v01SimMinusElo": {
+    "n": 331,
+    "clusters": 331,
+    "champion": 0.235,
+    "challenger": 0.283,
+    "diff": 0.048,
+    "ci95": [
+     0.0136,
+     0.0809
+    ],
+    "direction": "CHAMPION_LOWER",
+    "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+   },
+   "v1SimMinusV01Sim": {
+    "n": 331,
+    "clusters": 331,
+    "champion": 0.283,
+    "challenger": 0.2196,
+    "diff": -0.0634,
+    "ci95": [
+     -0.0957,
+     -0.0297
+    ],
+    "direction": "CHALLENGER_LOWER",
+    "rule": "challenger − champion; lower is better, so a negative difference favours the challenger; a direction is claimed only when the 95% interval excludes 0 over at least 10 games"
+   }
+  },
+  "rule": "second head − first head; lower is better; a direction only when the 95% interval excludes 0; no verdict (N6)"
+ },
+ "proposedChallengers": [
+  {
+   "id": "elo-home-advantage-refit",
+   "text": "Elo home-advantage refit (fit on 2023-24 only): refit NBA_ELO_PARAMS.HOME_ADVANTAGE (today 70) on the 2023-24 regular season alone, freeze it, look once at 2024-25 development, then shadow forward as a new version string beside the frozen N2 Elo side. Never replaces the published side automatically.",
+   "motivation": "Coordinator-relayed historical evidence (research PR 1152, 2024-25 development season, n 1005, NOT re-derived here): mean pHome Elo 0.584 vs v1 0.547 vs realised home-win rate 0.530 — Elo overstates home; paired v1 − Elo log loss −0.0059 (95% CI −0.0110 to −0.0009), Brier −0.0026 (−0.0049 to −0.0004). Historical development evidence only; it promotes nothing and is not forward-shadow evidence (§8)."
+  }
+ ],
+ "asOfSlate": "2026-12-08"
+}
