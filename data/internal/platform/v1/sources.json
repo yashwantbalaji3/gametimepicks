@@ -6,16 +6,16 @@
    "epl.fixtures": "2026-10-24T14:16:20Z"
   },
   "MLB": {
-   "mlb.boards": "2026-12-09",
+   "mlb.boards": "2026-12-10",
    "mlb.finals-history": "2025-09-28",
-   "mlb.linescores": "2026-12-08",
+   "mlb.linescores": "2026-12-09",
    "mlb.settled-leans": "2026-10-28",
-   "mlb.statsapi-schedule": "2026-12-09T09:28:05.315Z"
+   "mlb.statsapi-schedule": "2026-12-10T09:28:08.246Z"
   },
   "NFL": {
    "nfl.espn-player-events": "2026-12-08T01:15Z",
    "nfl.espn-results": "2026-12-10T00:04:55Z",
-   "nfl.espn-rosters": "2026-12-10T00:09:25Z",
+   "nfl.espn-rosters": "2026-12-10T09:14:39Z",
    "nfl.espn-schedule": "2026-12-10T00:04:46Z",
    "nfl.nflverse-current-season": "2026-12-08T07:00:50Z",
    "nfl.nflverse-games-history": "2026-02-08",
@@ -24,7 +24,7 @@
   "UFC": {
    "ufc.espn-history": "2026-08-09T00:00Z",
    "ufc.espn-results": "2026-12-09T23:14:41Z",
-   "ufc.espn-schedule": "2026-12-10T00:04:47Z"
+   "ufc.espn-schedule": "2026-12-10T04:02:50Z"
   }
  },
  "note": "Every committed artifact the builder read, fingerprinted. Internal only — repository-relative paths never reach a public projection.",
@@ -831,7 +831,7 @@
    "timeMeaning": "kickoffIso = scheduled kickoff (UTC); capturedAt = observation"
   },
   {
-   "artifactCount": 189,
+   "artifactCount": 190,
    "artifacts": [
     {
      "bytes": 550572,
@@ -1777,6 +1777,11 @@
      "bytes": 1142,
      "path": "app/public/data/mlb/boards/2026-12-09.json",
      "sha256": "4fc883a428c06b81e6f40e1a764dffc8e51f9cd53f2fbdb5145de73f2bb7c4aa"
+    },
+    {
+     "bytes": 1142,
+     "path": "app/public/data/mlb/boards/2026-12-10.json",
+     "sha256": "187f12ec450b4956fc53e5c875c1296629e84d0e110f1b71cf03c18719fb05f8"
     }
    ],
    "dataClass": "PUBLIC_PRODUCT",
@@ -4681,7 +4686,7 @@
    "timeMeaning": "officialDate = StatsAPI official game date; no instant"
   },
   {
-   "artifactCount": 158,
+   "artifactCount": 159,
    "artifacts": [
     {
      "bytes": 4585,
@@ -5472,6 +5477,11 @@
      "bytes": 103,
      "path": "data/internal/mlb/linescores/2026-12-08.json",
      "sha256": "b05160dc3538f983f6facaafd6df02bb3828dd58ab0bc603cabb6f8eb200347b"
+    },
+    {
+     "bytes": 103,
+     "path": "data/internal/mlb/linescores/2026-12-09.json",
+     "sha256": "29ec70e9bbc64afc9acc66f99814dfa866530bbd1a1e8cf7854974978e5f6e99"
     }
    ],
    "dataClass": "INTERNAL",
@@ -5486,7 +5496,7 @@
     {
      "bytes": 22628186,
      "path": "app/public/data/mlb/results/settled_leans.jsonl",
-     "sha256": "2b85e145aec1521f26083e2301c6d9dcbd6162d39a10cf13a3908e1f382da4bc"
+     "sha256": "d5a6439be5fa202bf3168217e5e71974b397e7042e65c17ac88d83c2071cd55e"
     }
    ],
    "dataClass": "PUBLIC_PRODUCT",
@@ -5496,7 +5506,7 @@
    "timeMeaning": "date = slate date; actual = box-score value read at settlement"
   },
   {
-   "artifactCount": 106,
+   "artifactCount": 107,
    "artifacts": [
     {
      "bytes": 6076,
@@ -6027,6 +6037,11 @@
      "bytes": 462,
      "path": "app/public/data/mlb/statsapi-schedule/2026-12-15.json",
      "sha256": "75b438447e8c6dcacfbe0af5282b32b4b74468d0a1c1ce48f18d8b0f6beb68c4"
+    },
+    {
+     "bytes": 462,
+     "path": "app/public/data/mlb/statsapi-schedule/2026-12-16.json",
+     "sha256": "fe8ba930b71b8d95b66e136e70abb290ed316b934af736d7827c0fcbeb749c9c"
     }
    ],
    "dataClass": "PUBLIC_PRODUCT",
@@ -6056,7 +6071,7 @@
     {
      "bytes": 1227720,
      "path": "data/internal/research/nfl/player-events-v1/2026.json",
-     "sha256": "086c91720f6428a7451e3f7653e9bc5d5eae83e5c7327ba278017e742e343590"
+     "sha256": "c25230f9f8f5117e30e8705f7b21583742aa455215a01a1a3eb618eb36328d13"
     }
    ],
    "dataClass": "PRIVATE_RESEARCH",
@@ -6081,7 +6096,7 @@
    "timeMeaning": "dateUtc = kickoff; capturedAt = fetch time; STATUS_FINAL rows only"
   },
   {
-   "artifactCount": 709,
+   "artifactCount": 712,
    "artifacts": [
     {
      "bytes": 355693,
@@ -9624,9 +9639,24 @@
      "sha256": "ceec975132b0bfa49e593db89f51302ce84a9375e35acc65f52edce51bce0373"
     },
     {
-     "bytes": 313196,
+     "bytes": 313200,
+     "path": "app/public/data/nfl/rosters/capture-2026-12-10T0514.json",
+     "sha256": "770303daa76ece40a19baeac23cfabc38387a62293862d3ddf67b82cf83ab61f"
+    },
+    {
+     "bytes": 313200,
+     "path": "app/public/data/nfl/rosters/capture-2026-12-10T0537.json",
+     "sha256": "4560ccbc8ce1f87d163a5a9285d40579730adb1ad19309c92e49c248225332e2"
+    },
+    {
+     "bytes": 313200,
+     "path": "app/public/data/nfl/rosters/capture-2026-12-10T0914.json",
+     "sha256": "f6087b19f98db35ade2b5493aca7ee183dc7d12d3b555a8576caef8d5a14730d"
+    },
+    {
+     "bytes": 313200,
      "path": "app/public/data/nfl/rosters/latest.json",
-     "sha256": "ceec975132b0bfa49e593db89f51302ce84a9375e35acc65f52edce51bce0373"
+     "sha256": "f6087b19f98db35ade2b5493aca7ee183dc7d12d3b555a8576caef8d5a14730d"
     }
    ],
    "dataClass": "PUBLIC_PRODUCT",
@@ -10226,7 +10256,7 @@
    "timeMeaning": "dateUtc = bout instant; capturedAt = fetch time; STATUS_FINAL only"
   },
   {
-   "artifactCount": 245,
+   "artifactCount": 246,
    "artifacts": [
     {
      "bytes": 31810,
@@ -11452,6 +11482,11 @@
      "bytes": 21922,
      "path": "app/public/data/ufc/schedule/capture-2026-12-10T0004.json",
      "sha256": "2ccdbab266af8197a5f0fd625e595ffb2ae271552ab989e7ceacaae8c11e91c9"
+    },
+    {
+     "bytes": 21922,
+     "path": "app/public/data/ufc/schedule/capture-2026-12-10T0402.json",
+     "sha256": "d446890b49415afa83166572376f9d76c1bcc815fd4a8a34c6baab235e227734"
     }
    ],
    "dataClass": "PUBLIC_PRODUCT",
