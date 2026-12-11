@@ -2,12 +2,12 @@
  "schemaVersion": 2,
  "artifact": "risk-coverage-matrix",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-11T09:57:36Z",
+ "generatedAt": "2026-12-11T22:32:08Z",
  "note": "Five lanes x four risk tiers, every cell typed. PUBLISHED carries its card; NO_PLAY carries the ladder's own skip reason; LANE_CLOSED carries the eligibility gate's reason; MISSING is a defect, never a quiet gap.",
  "counts": {
-  "PUBLISHED": 0,
-  "NO_PLAY": 0,
-  "LANE_CLOSED": 20,
+  "PUBLISHED": 3,
+  "NO_PLAY": 1,
+  "LANE_CLOSED": 16,
   "MISSING": 0
  },
  "rows": [
@@ -38,24 +38,24 @@
   {
    "lane": "epl",
    "date": "2026-12-12",
-   "laneState": "CLOSED",
-   "laneReason": "the last price capture (Dec 4) is more than 3 days old",
+   "laneState": "LIVE",
+   "laneReason": null,
    "tiers": {
     "low": {
-     "state": "LANE_CLOSED",
-     "reason": "the last price capture (Dec 4) is more than 3 days old"
+     "state": "NO_PLAY",
+     "reason": "no combination of today's prices lands in this band — 2 legs → +143 (medium) … +447 (high)"
     },
     "medium": {
-     "state": "LANE_CLOSED",
-     "reason": "the last price capture (Dec 4) is more than 3 days old"
+     "state": "PUBLISHED",
+     "slipId": "epl-medium-2026-12-12"
     },
     "high": {
-     "state": "LANE_CLOSED",
-     "reason": "the last price capture (Dec 4) is more than 3 days old"
+     "state": "PUBLISHED",
+     "slipId": "epl-high-2026-12-12"
     },
     "longshot": {
-     "state": "LANE_CLOSED",
-     "reason": "the last price capture (Dec 4) is more than 3 days old"
+     "state": "PUBLISHED",
+     "slipId": "epl-longshot-2026-12-12"
     }
    }
   },
@@ -109,25 +109,25 @@
   },
   {
    "lane": "multi",
-   "date": "2026-12-08",
+   "date": "2026-12-11",
    "laneState": "CLOSED",
-   "laneReason": "a cross-sport card needs two sports with an open suggested-card lane; no lane is open (Bank Builder and Moonshot use a separate, stricter gate)",
+   "laneReason": "a cross-sport card needs two sports with an open suggested-card lane; only Premier League's lane is open (Bank Builder and Moonshot use a separate, stricter gate)",
    "tiers": {
     "low": {
      "state": "LANE_CLOSED",
-     "reason": "a cross-sport card needs two sports with an open suggested-card lane; no lane is open (Bank Builder and Moonshot use a separate, stricter gate)"
+     "reason": "a cross-sport card needs two sports with an open suggested-card lane; only Premier League's lane is open (Bank Builder and Moonshot use a separate, stricter gate)"
     },
     "medium": {
      "state": "LANE_CLOSED",
-     "reason": "a cross-sport card needs two sports with an open suggested-card lane; no lane is open (Bank Builder and Moonshot use a separate, stricter gate)"
+     "reason": "a cross-sport card needs two sports with an open suggested-card lane; only Premier League's lane is open (Bank Builder and Moonshot use a separate, stricter gate)"
     },
     "high": {
      "state": "LANE_CLOSED",
-     "reason": "a cross-sport card needs two sports with an open suggested-card lane; no lane is open (Bank Builder and Moonshot use a separate, stricter gate)"
+     "reason": "a cross-sport card needs two sports with an open suggested-card lane; only Premier League's lane is open (Bank Builder and Moonshot use a separate, stricter gate)"
     },
     "longshot": {
      "state": "LANE_CLOSED",
-     "reason": "a cross-sport card needs two sports with an open suggested-card lane; no lane is open (Bank Builder and Moonshot use a separate, stricter gate)"
+     "reason": "a cross-sport card needs two sports with an open suggested-card lane; only Premier League's lane is open (Bank Builder and Moonshot use a separate, stricter gate)"
     }
    }
   }
