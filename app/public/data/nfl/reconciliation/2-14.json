@@ -1,0 +1,744 @@
+{
+ "schemaVersion": 1,
+ "artifact": "nfl-week-reconciliation",
+ "dataClass": "PUBLIC_DERIVED",
+ "period": {
+  "key": "2-14",
+  "seasonType": 2,
+  "week": 14,
+  "label": "Week 14"
+ },
+ "source": "Official final box scores (ESPN). Predictions exactly as published before each kickoff.",
+ "howGraded": {
+  "source": "Every prediction is graded exactly as it was published before its kickoff, against the official final box score.",
+  "winner": "A hit when the team we gave the higher win chance won. A tie is void.",
+  "ranges": "Every total, margin and player number we publish comes with a range that 8 in 10 of our simulations landed inside. A hit is a final number inside that range, as it was shown on the page. About 8 in 10 should land inside: far more means our ranges were too wide, far fewer means too narrow.",
+  "likeliestScorer": "In each game, the player we gave the best chance to score a touchdown. A hit if the official record credits him with a rushing, receiving or return touchdown — throwing one does not count.",
+  "voids": "A player with no line at all in the official box score did not play, so his predictions are void, not misses. A game that is not final yet is pending.",
+  "estimates": "Rushing and passing yards were shown as unvalidated estimates. They are graded the same way and labelled.",
+  "sportsbook": "For context only, not part of any success rate: whether our projected total or the sportsbooks' total was closer to the final.",
+  "sharpness": "A range can always be made to land 8 in 10 times by making it wider. So beside each success rate we show the typical miss (how far the middle of our range was from the final number) and the average width of the range. Getting better means both shrink while about 8 in 10 still land inside."
+ },
+ "summary": {
+  "gamesFinal": 0,
+  "gamesPending": 15,
+  "overall": {
+   "checks": 0,
+   "hits": 0,
+   "rate": null
+  },
+  "props": [
+   {
+    "id": "winner",
+    "label": "Model-favored team won",
+    "group": "team",
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null,
+    "expectedHits": 0
+   },
+   {
+    "id": "total_range",
+    "label": "Total points landed in our range",
+    "group": "team",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "margin_range",
+    "label": "Winning margin landed in our range",
+    "group": "team",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "player_receptions",
+    "label": "Receptions landed in our range",
+    "group": "player",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "player_reception_yds",
+    "label": "Receiving yards landed in our range",
+    "group": "player",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "player_rush_yds",
+    "label": "Rushing yards landed in our range",
+    "group": "player",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "player_pass_yds",
+    "label": "Passing yards landed in our range",
+    "group": "player",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "likeliest_scorer",
+    "label": "Our likeliest touchdown scorer scored",
+    "group": "player",
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   }
+  ],
+  "context": {
+   "closerThanSportsbook": {
+    "oursCloser": 0,
+    "booksCloser": 0,
+    "even": 0,
+    "noLine": 0
+   },
+   "touchdowns": {
+    "playersGraded": 0,
+    "expectedScorers": 0,
+    "actualScorers": 0
+   }
+  }
+ },
+ "games": [
+  {
+   "providerEventId": "401873109",
+   "matchup": "MIN @ NE",
+   "kickoffUtc": "2026-12-11T01:15Z",
+   "away": {
+    "abbr": "MIN",
+    "name": "Minnesota Vikings"
+   },
+   "home": {
+    "abbr": "NE",
+    "name": "New England Patriots"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 18,
+     "home": 23
+    },
+    "pick": {
+     "abbr": "NE",
+     "probability": 0.5686
+    },
+    "total": {
+     "median": 41,
+     "low": 24,
+     "high": 58
+    },
+    "margin": {
+     "median": 4,
+     "low": -14,
+     "high": 22
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873110",
+   "matchup": "ATL @ CLE",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "ATL",
+    "name": "Atlanta Falcons"
+   },
+   "home": {
+    "abbr": "CLE",
+    "name": "Cleveland Browns"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 18,
+     "home": 23
+    },
+    "pick": {
+     "abbr": "CLE",
+     "probability": 0.6425
+    },
+    "total": {
+     "median": 41,
+     "low": 24,
+     "high": 58
+    },
+    "margin": {
+     "median": 4,
+     "low": -12,
+     "high": 21
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873111",
+   "matchup": "CHI @ MIA",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "CHI",
+    "name": "Chicago Bears"
+   },
+   "home": {
+    "abbr": "MIA",
+    "name": "Miami Dolphins"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 26,
+     "home": 19
+    },
+    "pick": {
+     "abbr": "CHI",
+     "probability": 0.8418
+    },
+    "total": {
+     "median": 45,
+     "low": 28,
+     "high": 62
+    },
+    "margin": {
+     "median": -8,
+     "low": -25,
+     "high": 8
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873112",
+   "matchup": "DEN @ NYJ",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "DEN",
+    "name": "Denver Broncos"
+   },
+   "home": {
+    "abbr": "NYJ",
+    "name": "New York Jets"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 27,
+     "home": 18
+    },
+    "pick": {
+     "abbr": "DEN",
+     "probability": 0.7513
+    },
+    "total": {
+     "median": 45,
+     "low": 28,
+     "high": 62
+    },
+    "margin": {
+     "median": -9,
+     "low": -26,
+     "high": 8
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873113",
+   "matchup": "HOU @ WSH",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "HOU",
+    "name": "Houston Texans"
+   },
+   "home": {
+    "abbr": "WSH",
+    "name": "Washington Commanders"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 23,
+     "home": 23
+    },
+    "pick": {
+     "abbr": "HOU",
+     "probability": 0.5562
+    },
+    "total": {
+     "median": 46,
+     "low": 29,
+     "high": 63
+    },
+    "margin": {
+     "median": 0,
+     "low": -17,
+     "high": 16
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873114",
+   "matchup": "IND @ PHI",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "IND",
+    "name": "Indianapolis Colts"
+   },
+   "home": {
+    "abbr": "PHI",
+    "name": "Philadelphia Eagles"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 19,
+     "home": 27
+    },
+    "pick": {
+     "abbr": "PHI",
+     "probability": 0.605
+    },
+    "total": {
+     "median": 46,
+     "low": 28,
+     "high": 63
+    },
+    "margin": {
+     "median": 7,
+     "low": -10,
+     "high": 23
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873115",
+   "matchup": "NO @ CAR",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "NO",
+    "name": "New Orleans Saints"
+   },
+   "home": {
+    "abbr": "CAR",
+    "name": "Carolina Panthers"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 20,
+     "home": 27
+    },
+    "pick": {
+     "abbr": "CAR",
+     "probability": 0.6694
+    },
+    "total": {
+     "median": 47,
+     "low": 30,
+     "high": 63
+    },
+    "margin": {
+     "median": 6,
+     "low": -11,
+     "high": 22
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873116",
+   "matchup": "TB @ BAL",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "TB",
+    "name": "Tampa Bay Buccaneers"
+   },
+   "home": {
+    "abbr": "BAL",
+    "name": "Baltimore Ravens"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 21,
+     "home": 25
+    },
+    "pick": {
+     "abbr": "BAL",
+     "probability": 0.5079
+    },
+    "total": {
+     "median": 46,
+     "low": 29,
+     "high": 63
+    },
+    "margin": {
+     "median": 3,
+     "low": -14,
+     "high": 19
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873117",
+   "matchup": "TEN @ DET",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "TEN",
+    "name": "Tennessee Titans"
+   },
+   "home": {
+    "abbr": "DET",
+    "name": "Detroit Lions"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 18,
+     "home": 33
+    },
+    "pick": {
+     "abbr": "DET",
+     "probability": 0.8676
+    },
+    "total": {
+     "median": 51,
+     "low": 34,
+     "high": 68
+    },
+    "margin": {
+     "median": 15,
+     "low": -2,
+     "high": 32
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873119",
+   "matchup": "KC @ CIN",
+   "kickoffUtc": "2026-12-13T18:00Z",
+   "away": {
+    "abbr": "KC",
+    "name": "Kansas City Chiefs"
+   },
+   "home": {
+    "abbr": "CIN",
+    "name": "Cincinnati Bengals"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 23,
+     "home": 22
+    },
+    "pick": {
+     "abbr": "KC",
+     "probability": 0.5069
+    },
+    "total": {
+     "median": 45,
+     "low": 28,
+     "high": 62
+    },
+    "margin": {
+     "median": 0,
+     "low": -17,
+     "high": 16
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873118",
+   "matchup": "LAC @ LV",
+   "kickoffUtc": "2026-12-13T21:05Z",
+   "away": {
+    "abbr": "LAC",
+    "name": "Los Angeles Chargers"
+   },
+   "home": {
+    "abbr": "LV",
+    "name": "Las Vegas Raiders"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 20,
+     "home": 23
+    },
+    "pick": {
+     "abbr": "LV",
+     "probability": 0.6227
+    },
+    "total": {
+     "median": 43,
+     "low": 26,
+     "high": 60
+    },
+    "margin": {
+     "median": 2,
+     "low": -15,
+     "high": 18
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873120",
+   "matchup": "LAR @ SF",
+   "kickoffUtc": "2026-12-13T21:25Z",
+   "away": {
+    "abbr": "LAR",
+    "name": "Los Angeles Rams"
+   },
+   "home": {
+    "abbr": "SF",
+    "name": "San Francisco 49ers"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 21,
+     "home": 28
+    },
+    "pick": {
+     "abbr": "SF",
+     "probability": 0.6558
+    },
+    "total": {
+     "median": 49,
+     "low": 32,
+     "high": 66
+    },
+    "margin": {
+     "median": 6,
+     "low": -11,
+     "high": 22
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873121",
+   "matchup": "NYG @ SEA",
+   "kickoffUtc": "2026-12-13T21:25Z",
+   "away": {
+    "abbr": "NYG",
+    "name": "New York Giants"
+   },
+   "home": {
+    "abbr": "SEA",
+    "name": "Seattle Seahawks"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 18,
+     "home": 27
+    },
+    "pick": {
+     "abbr": "SEA",
+     "probability": 0.734
+    },
+    "total": {
+     "median": 45,
+     "low": 28,
+     "high": 62
+    },
+    "margin": {
+     "median": 9,
+     "low": -8,
+     "high": 26
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873122",
+   "matchup": "BUF @ GB",
+   "kickoffUtc": "2026-12-14T01:20Z",
+   "away": {
+    "abbr": "BUF",
+    "name": "Buffalo Bills"
+   },
+   "home": {
+    "abbr": "GB",
+    "name": "Green Bay Packers"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 25,
+     "home": 22
+    },
+    "pick": {
+     "abbr": "BUF",
+     "probability": 0.6411
+    },
+    "total": {
+     "median": 47,
+     "low": 30,
+     "high": 64
+    },
+    "margin": {
+     "median": -3,
+     "low": -20,
+     "high": 13
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873123",
+   "matchup": "PIT @ JAX",
+   "kickoffUtc": "2026-12-15T01:15Z",
+   "away": {
+    "abbr": "PIT",
+    "name": "Pittsburgh Steelers"
+   },
+   "home": {
+    "abbr": "JAX",
+    "name": "Jacksonville Jaguars"
+   },
+   "published": {
+    "generatedAt": "2026-12-11T00:10:42Z",
+    "projectedScore": {
+     "away": 20,
+     "home": 23
+    },
+    "pick": {
+     "abbr": "JAX",
+     "probability": 0.5663
+    },
+    "total": {
+     "median": 43,
+     "low": 26,
+     "high": 60
+    },
+    "margin": {
+     "median": 2,
+     "low": -15,
+     "high": 18
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  }
+ ],
+ "disclaimer": "Educational and paper-only — not betting advice. A range is not a bet: these are checks of how often what we published matched what happened.",
+ "generatedAt": "2026-12-11T02:37:27Z"
+}
