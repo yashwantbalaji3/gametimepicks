@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "artifact": "nfl-model-differentiation",
   "dataClass": "PRIVATE_RESEARCH",
-  "generatedAt": "2026-12-11T00:10:42Z",
+  "generatedAt": "2026-12-11T02:37:27Z",
   "slateDate": "2026-12-11",
-  "eventCount": 15,
+  "eventCount": 14,
   "engineVersion": "nfl-regular-season-public-v1@v2",
   "config": {
     "lambda": 0.25,
@@ -22,11 +22,11 @@
       "observedVariationIsNoise": false,
       "teamSignalState": "APPLIED",
       "tStatistic": -0.5746,
-      "distinctValues": 15,
+      "distinctValues": 14,
       "spread": 0.7383,
       "classification": "EVENT_SPECIFIC",
       "declaredSharedPrior": false,
-      "reading": "win probability spans 12.93%-86.76% across 15 events, so the engine is consuming team-specific evidence"
+      "reading": "win probability spans 12.93%-86.76% across 14 events, so the engine is consuming team-specific evidence"
     },
     {
       "head": "total",
@@ -40,37 +40,10 @@
       "spread": 10,
       "classification": "EVENT_SPECIFIC",
       "declaredSharedPrior": false,
-      "reading": "published totals span 41-51 across 15 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
+      "reading": "published totals span 41-51 across 14 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
     }
   ],
   "events": [
-    {
-      "canonicalEventId": "nfl-401873109",
-      "matchup": "MIN @ NE",
-      "kickoffUtc": "2026-12-11T01:15Z",
-      "inputHash": "cde36075b263804e",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": 4,
-        "marginMedian": 4,
-        "totalMedian": 41,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.5686021816516883,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 23,
-          "away": 18,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -14,
-        "marginP90": 22,
-        "totalP10": 24,
-        "totalP90": 58
-      },
-      "receiptGeneratedAt": "2026-12-11T00:10:42Z"
-    },
     {
       "canonicalEventId": "nfl-401873119",
       "matchup": "KC @ CIN",
@@ -452,20 +425,6 @@
   ],
   "fingerprintCollisions": [],
   "roundedTies": [
-    {
-      "roundedScore": "18-23",
-      "events": [
-        "MIN @ NE",
-        "ATL @ CLE"
-      ],
-      "underlyingWinProbabilities": [
-        56.86,
-        64.25
-      ],
-      "distributionsDiffer": true,
-      "precision": "FULL",
-      "verdict": "LEGITIMATE — the same rounded scoreline sits on top of distinct distributions; integer football scores are a coarse view of a continuous margin"
-    },
     {
       "roundedScore": "20-23",
       "events": [
