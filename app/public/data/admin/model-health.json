@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "model-health",
  "dataClass": "INTERNAL_OPS",
- "generatedAt": "2026-12-13T01:39:52Z",
+ "generatedAt": "2026-12-13T09:28:25Z",
  "worst": "BREACHED",
  "counts": {
   "INSUFFICIENT_SAMPLE": 1,
@@ -198,16 +198,16 @@
    "label": "EPL blind forward test · match model vs the one it replaced",
    "baseline": "the previous model (epl-model-v1-split-poisson), paired per match",
    "state": "HOLDING",
-   "n": 62,
+   "n": 65,
    "judgement": {
     "receiptState": "FORWARD_HOLDING",
     "watch": false,
     "needed": 60,
-    "meanDiff": -0.1441,
-    "lo95": -0.3546,
-    "hi95": 0.0056,
-    "modelLogLoss": 1.0266,
-    "controlLogLoss": 1.1707,
+    "meanDiff": -0.1375,
+    "lo95": -0.341,
+    "hi95": 0.0103,
+    "modelLogLoss": 1.0286,
+    "controlLogLoss": 1.1661,
     "modelId": "epl-model-v2-elo-poisson"
    },
    "context": null,
@@ -224,28 +224,28 @@
    "label": "EPL match result (home/draw/away)",
    "baseline": "even odds (log loss 1.0986)",
    "state": "HOLDING",
-   "n": 98,
+   "n": 101,
    "judgement": {
     "state": "HOLDING",
-    "n": 98,
+    "n": 101,
     "needed": 60,
-    "meanDiff": -0.0603,
-    "lo95": -0.1487,
-    "hi95": 0.0273
+    "meanDiff": -0.0593,
+    "lo95": -0.1479,
+    "hi95": 0.0287
    },
    "context": {
-    "modelLogLoss": 1.0383,
+    "modelLogLoss": 1.0393,
     "market": {
      "model": {
-      "logLoss": 1.040895,
-      "brier": 0.632756
+      "logLoss": 1.041887,
+      "brier": 0.633716
      },
      "market": {
-      "logLoss": 1.019679,
-      "brier": 0.612078
+      "logLoss": 1.018684,
+      "brier": 0.611332
      },
-     "logLossDelta": 0.021216,
-     "brierDelta": 0.020678
+     "logLossDelta": 0.023203,
+     "brierDelta": 0.022384
     },
     "marketComparisonState": "MODEL_BEHIND",
     "stoppingRule": "STOP_AND_DEMOTE"
@@ -266,13 +266,13 @@
    "label": "EPL totals SHADOW (research, not public) · club-specific total vs live P304",
    "baseline": "live P304 constant total, paired per match",
    "state": "HOLDING",
-   "n": 62,
+   "n": 65,
    "judgement": {
     "receiptState": "SHADOW_INCONCLUSIVE",
     "needed": 60,
-    "meanDiff": -0.0057,
-    "lo95": -0.0194,
-    "hi95": 0.0088,
+    "meanDiff": -0.0064,
+    "lo95": -0.0197,
+    "hi95": 0.0063,
     "failedBars": [
      "overLinesCalibrated",
      "level"
