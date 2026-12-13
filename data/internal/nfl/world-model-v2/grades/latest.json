@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-world-model-v2-grades",
  "dataClass": "PRIVATE_RESEARCH",
- "officialStatsGeneratedAt": "2026-12-13T20:31:35Z",
+ "officialStatsGeneratedAt": "2026-12-13T23:37:24Z",
  "games": [
   {
    "providerEventId": "401872980",
@@ -1442,7 +1442,7 @@
    "simulationId": "56467354dec98a55",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-12T02:28:39Z",
-   "final": false,
+   "final": true,
    "rows": 44
   },
   {
@@ -1453,7 +1453,7 @@
    "simulationId": "5c0b3ca2eefbf282",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-12T02:28:39Z",
-   "final": false,
+   "final": true,
    "rows": 49
   },
   {
@@ -1464,7 +1464,7 @@
    "simulationId": "4158ae6cf60134d9",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-11T07:16:21Z",
-   "final": false,
+   "final": true,
    "rows": 54
   },
   {
@@ -1475,7 +1475,7 @@
    "simulationId": "7b20dea810e7603c",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-13T01:11:16Z",
-   "final": false,
+   "final": true,
    "rows": 57
   },
   {
@@ -1486,7 +1486,7 @@
    "simulationId": "ad2b63618457ea12",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-13T01:11:16Z",
-   "final": false,
+   "final": true,
    "rows": 49
   },
   {
@@ -1497,7 +1497,7 @@
    "simulationId": "a307de14b7f508f5",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-12T02:28:39Z",
-   "final": false,
+   "final": true,
    "rows": 42
   },
   {
@@ -1508,7 +1508,7 @@
    "simulationId": "6b8418ad03f39b83",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-12T02:28:39Z",
-   "final": false,
+   "final": true,
    "rows": 44
   },
   {
@@ -1519,7 +1519,7 @@
    "simulationId": "dbadb7567cf05d1d",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-13T01:11:16Z",
-   "final": false,
+   "final": true,
    "rows": 44
   },
   {
@@ -1541,7 +1541,7 @@
    "simulationId": "cc9cc74e7cc776d0",
    "modelVersion": "2.2.0",
    "generatedAt": "2026-12-11T07:16:21Z",
-   "final": false,
+   "final": true,
    "rows": 44
   },
   {
@@ -1591,56 +1591,56 @@
  ],
  "summary": {
   "passingYards": {
-   "graded": 254,
-   "pending": 28,
+   "graded": 272,
+   "pending": 10,
    "noLine": 3,
-   "mae": 60.9075,
-   "bias": 4.278,
-   "coverage80": 0.815,
-   "coverage50": 0.4843,
-   "ladderBrier": 0.206,
+   "mae": 60.8706,
+   "bias": 2.6739,
+   "coverage80": 0.8088,
+   "coverage50": 0.489,
+   "ladderBrier": 0.2081,
    "versions": [
     "2.1.0",
     "2.2.0"
    ]
   },
   "rushingYards": {
-   "graded": 828,
-   "pending": 115,
-   "noLine": 155,
-   "mae": 19.5033,
-   "bias": -2.1551,
-   "coverage80": 0.7911,
-   "coverage50": 0.5097,
-   "ladderBrier": 0.1196,
+   "graded": 886,
+   "pending": 40,
+   "noLine": 172,
+   "mae": 19.6131,
+   "bias": -2.4097,
+   "coverage80": 0.7912,
+   "coverage50": 0.5056,
+   "ladderBrier": 0.1208,
    "versions": [
     "2.1.0",
     "2.2.0"
    ]
   },
   "receivingYards": {
-   "graded": 1923,
-   "pending": 253,
-   "noLine": 242,
-   "mae": 18.8103,
-   "bias": -2.2399,
-   "coverage80": 0.8684,
+   "graded": 2059,
+   "pending": 86,
+   "noLine": 273,
+   "mae": 18.8295,
+   "bias": -2.466,
+   "coverage80": 0.8674,
    "coverage50": 0.6183,
-   "ladderBrier": 0.1122,
+   "ladderBrier": 0.1125,
    "versions": [
     "2.1.0",
     "2.2.0"
    ]
   },
   "receptions": {
-   "graded": 1923,
-   "pending": 253,
-   "noLine": 242,
-   "mae": 1.3801,
-   "bias": -0.1217,
-   "coverage80": 0.9288,
-   "coverage50": 0.7337,
-   "ladderBrier": 0.1144,
+   "graded": 2059,
+   "pending": 86,
+   "noLine": 273,
+   "mae": 1.3905,
+   "bias": -0.1529,
+   "coverage80": 0.9267,
+   "coverage50": 0.7314,
+   "ladderBrier": 0.1154,
    "versions": [
     "2.1.0",
     "2.2.0"
@@ -185037,7 +185037,13 @@
      "100": 0.0304
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 28,
+   "absError": 3.3000000000000007,
+   "error": 4.07,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.07326431666666668
   },
   {
    "providerEventId": "401873110",
@@ -185064,7 +185070,13 @@
      "7": 0.0927
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 1,
+   "error": -0.9100000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.144998962
   },
   {
    "providerEventId": "401873110",
@@ -185092,7 +185104,13 @@
      "100": 0.2447
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 126,
+   "absError": 63.1,
+   "error": -54.67,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.23793335333333332
   },
   {
    "providerEventId": "401873110",
@@ -185119,7 +185137,13 @@
      "7": 0.3037
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 8,
+   "absError": 3,
+   "error": -2.75,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.23301564
   },
   {
    "providerEventId": "401873110",
@@ -185147,7 +185171,13 @@
      "100": 0.3108
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 31,
+   "absError": 47.400000000000006,
+   "error": 51.95,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.364428205
   },
   {
    "providerEventId": "401873110",
@@ -185175,7 +185205,13 @@
      "100": 0.0245
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 23,
+   "absError": 0.8999999999999986,
+   "error": 7.510000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.06516944333333335
   },
   {
    "providerEventId": "401873110",
@@ -185202,7 +185238,13 @@
      "7": 0.1013
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0,
+   "error": 0.1499999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09171455800000002
   },
   {
    "providerEventId": "401873110",
@@ -185230,7 +185272,13 @@
      "100": 0.0014
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 15,
+   "error": -8.530000000000001,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.0015907366666666671
   },
   {
    "providerEventId": "401873110",
@@ -185257,7 +185305,13 @@
      "7": 0.0033
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": -0.37,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.001157928
   },
   {
    "providerEventId": "401873110",
@@ -185285,7 +185339,7 @@
      "100": 0.001
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873110",
@@ -185312,7 +185366,7 @@
      "7": 0.0021
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873110",
@@ -185340,7 +185394,13 @@
      "100": 0.0007
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 5.68,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0012041983333333334
   },
   {
    "providerEventId": "401873110",
@@ -185367,7 +185427,13 @@
      "7": 0.0024
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 0.56,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.000924226
   },
   {
    "providerEventId": "401873110",
@@ -185395,7 +185461,7 @@
      "100": 0.0012
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873110",
@@ -185422,7 +185488,7 @@
      "7": 0.0038
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873110",
@@ -185450,7 +185516,13 @@
      "100": 0.0539
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 7,
+   "absError": 14.8,
+   "error": 25.009999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.06916328666666667
   },
   {
    "providerEventId": "401873110",
@@ -185477,7 +185549,13 @@
      "7": 0.0333
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": 1.13,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.03578671
   },
   {
    "providerEventId": "401873110",
@@ -185505,7 +185583,13 @@
      "100": 0.0033
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 22,
+   "absError": 18.3,
+   "error": -10.33,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.00610332
   },
   {
    "providerEventId": "401873110",
@@ -185532,7 +185616,13 @@
      "7": 0.0099
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 2,
+   "error": -1.81,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.14366517599999998
   },
   {
    "providerEventId": "401873110",
@@ -185560,7 +185650,7 @@
      "100": 0.0009
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873110",
@@ -185588,7 +185678,13 @@
      "100": 0.0014
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 29,
+   "absError": 29,
+   "error": -22.27,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.13834314666666667
   },
   {
    "providerEventId": "401873110",
@@ -185615,7 +185711,13 @@
      "7": 0.0035
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 3,
+   "error": -2.32,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.17181309600000003
   },
   {
    "providerEventId": "401873110",
@@ -185643,7 +185745,13 @@
      "300": 0.1414
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 250,
+   "absError": 37.80000000000001,
+   "error": -33.24000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.19246265833333331
   },
   {
    "providerEventId": "401873110",
@@ -185671,7 +185779,13 @@
      "100": 0.0012
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 8.4,
+   "error": 13.8,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.007335176666666668
   },
   {
    "providerEventId": "401873110",
@@ -185699,7 +185813,13 @@
      "100": 0.0339
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 5.899999999999999,
+   "error": 14.489999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.05920394666666667
   },
   {
    "providerEventId": "401873110",
@@ -185726,7 +185846,13 @@
      "7": 0.0509
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 2,
+   "error": -1.5699999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.190075606
   },
   {
    "providerEventId": "401873110",
@@ -185754,7 +185880,13 @@
      "100": 0.0226
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 45,
+   "absError": 15.7,
+   "error": -10.5,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11753583166666669
   },
   {
    "providerEventId": "401873110",
@@ -185782,7 +185914,13 @@
      "100": 0.0207
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 56,
+   "absError": 35.4,
+   "error": -28.51,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.26092109999999996
   },
   {
    "providerEventId": "401873110",
@@ -185809,7 +185947,13 @@
      "7": 0.0715
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 6,
+   "absError": 4,
+   "error": -3.24,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.437211852
   },
   {
    "providerEventId": "401873110",
@@ -185837,7 +185981,13 @@
      "100": 0.0066
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 107,
+   "absError": 91.1,
+   "error": -85.28999999999999,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.7894017516666666
   },
   {
    "providerEventId": "401873110",
@@ -185865,7 +186015,13 @@
      "100": 0.003
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 4.3,
+   "error": 12.73,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.007962865000000001
   },
   {
    "providerEventId": "401873110",
@@ -185892,7 +186048,13 @@
      "7": 0.015
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.31,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.009541898
   },
   {
    "providerEventId": "401873110",
@@ -185920,7 +186082,13 @@
      "100": 0.1461
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 45,
+   "absError": 4.299999999999997,
+   "error": 11.75,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.12205666833333334
   },
   {
    "providerEventId": "401873110",
@@ -185947,7 +186115,13 @@
      "7": 0.2575
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 6,
+   "absError": 2,
+   "error": -1.1500000000000004,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.18715835000000003
   },
   {
    "providerEventId": "401873110",
@@ -185975,7 +186149,7 @@
      "100": 0.0017
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873110",
@@ -186003,7 +186177,13 @@
      "300": 0.1911
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 235,
+   "absError": 7.599999999999994,
+   "error": -2.4099999999999966,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11603717166666666
   },
   {
    "providerEventId": "401873110",
@@ -186031,7 +186211,13 @@
      "100": 0.0404
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 23,
+   "absError": 7.699999999999999,
+   "error": 14.310000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10283171333333331
   },
   {
    "providerEventId": "401873110",
@@ -186059,7 +186245,13 @@
      "100": 0.0025
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 5,
+   "error": 4.26,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0037744183333333326
   },
   {
    "providerEventId": "401873110",
@@ -186086,7 +186278,13 @@
      "7": 0.0063
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": -0.13,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0028250679999999996
   },
   {
    "providerEventId": "401873110",
@@ -186114,7 +186312,13 @@
      "100": 0.0639
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 12,
+   "absError": 17.7,
+   "error": 25.869999999999997,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10255078
   },
   {
    "providerEventId": "401873110",
@@ -186141,7 +186345,13 @@
      "7": 0.0805
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 0,
+   "error": 0.94,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.08676129199999999
   },
   {
    "providerEventId": "401873110",
@@ -186169,7 +186379,13 @@
      "100": 0.0004
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0.8,
+   "error": 7.17,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.001447861666666667
   },
   {
    "providerEventId": "401873110",
@@ -186197,7 +186413,13 @@
      "100": 0.0966
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 79,
+   "absError": 41.1,
+   "error": -32.54,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.31972201666666666
   },
   {
    "providerEventId": "401873110",
@@ -186224,7 +186446,13 @@
      "7": 0.1481
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 9,
+   "absError": 6,
+   "error": -5.25,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.44006188599999996
   },
   {
    "providerEventId": "401873111",
@@ -186252,7 +186480,7 @@
      "100": 0.0015
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186280,7 +186508,7 @@
      "100": 0.003
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186307,7 +186535,7 @@
      "7": 0.0059
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186335,7 +186563,7 @@
      "100": 0.0375
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186363,7 +186591,7 @@
      "100": 0.0117
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186390,7 +186618,7 @@
      "7": 0.0453
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186418,7 +186646,13 @@
      "300": 0.1967
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 222,
+   "absError": 7.400000000000006,
+   "error": 12.909999999999997,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.12032252
   },
   {
    "providerEventId": "401873111",
@@ -186446,7 +186680,13 @@
      "100": 0.0024
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 20,
+   "absError": 14.1,
+   "error": -7.76,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.005893379999999999
   },
   {
    "providerEventId": "401873111",
@@ -186474,7 +186714,13 @@
      "100": 0.1517
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 63,
+   "absError": 16.9,
+   "error": -7.530000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.17434175666666665
   },
   {
    "providerEventId": "401873111",
@@ -186501,7 +186747,13 @@
      "7": 0.1553
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 1,
+   "error": -0.1299999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11693153
   },
   {
    "providerEventId": "401873111",
@@ -186529,7 +186781,13 @@
      "100": 0.0265
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 82,
+   "absError": 54.1,
+   "error": -47.81,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4543609483333333
   },
   {
    "providerEventId": "401873111",
@@ -186557,7 +186815,13 @@
      "100": 0.0022
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 10,
+   "absError": 10,
+   "error": -0.6600000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0038867916666666656
   },
   {
    "providerEventId": "401873111",
@@ -186584,7 +186848,13 @@
      "7": 0.007
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": -0.10999999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0029879420000000004
   },
   {
    "providerEventId": "401873111",
@@ -186612,7 +186882,13 @@
      "100": 0.1213
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 61,
+   "absError": 18,
+   "error": -9.64,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.18873849833333334
   },
   {
    "providerEventId": "401873111",
@@ -186639,7 +186915,13 @@
      "7": 0.2064
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 2,
+   "error": 2.33,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.22207863399999997
   },
   {
    "providerEventId": "401873111",
@@ -186667,7 +186949,13 @@
      "100": 0.0042
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 2.4,
+   "error": 11.77,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.006508895
   },
   {
    "providerEventId": "401873111",
@@ -186694,7 +186982,13 @@
      "7": 0.0083
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.11,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.005488707999999999
   },
   {
    "providerEventId": "401873111",
@@ -186722,7 +187016,13 @@
      "100": 0.0171
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 55,
+   "absError": 34.6,
+   "error": -28.1,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.2669699866666667
   },
   {
    "providerEventId": "401873111",
@@ -186749,7 +187049,13 @@
      "7": 0.0695
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 2,
+   "error": -1.2599999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.16626497
   },
   {
    "providerEventId": "401873111",
@@ -186777,7 +187083,13 @@
      "100": 0.0029
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 28,
+   "absError": 27.2,
+   "error": -17.189999999999998,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.12045359666666665
   },
   {
    "providerEventId": "401873111",
@@ -186804,7 +187116,13 @@
      "7": 0.0077
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.040000000000000036,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.004922486
   },
   {
    "providerEventId": "401873111",
@@ -186832,7 +187150,7 @@
      "100": 0.0084
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186859,7 +187177,7 @@
      "7": 0.0106
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186887,7 +187205,13 @@
      "100": 0.0062
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 9.9,
+   "error": -1.2100000000000009,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.009573981666666667
   },
   {
    "providerEventId": "401873111",
@@ -186915,7 +187239,7 @@
      "100": 0.0017
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186942,7 +187266,7 @@
      "7": 0.0025
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -186970,7 +187294,13 @@
      "100": 0.0001
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 21,
+   "absError": 13.8,
+   "error": -9.87,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.003083098333333333
   },
   {
    "providerEventId": "401873111",
@@ -186998,7 +187328,13 @@
      "100": 0.0011
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 36,
+   "absError": 36,
+   "error": -27.939999999999998,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.13348652333333336
   },
   {
    "providerEventId": "401873111",
@@ -187025,7 +187361,13 @@
      "7": 0.0036
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 3,
+   "error": -2.18,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.16457807799999996
   },
   {
    "providerEventId": "401873111",
@@ -187053,7 +187395,7 @@
      "100": 0.1113
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -187081,7 +187423,7 @@
      "100": 0.0043
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -187108,7 +187450,7 @@
      "7": 0.0325
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873111",
@@ -187136,7 +187478,13 @@
      "100": 0.0274
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 34,
+   "absError": 10.8,
+   "error": -3.84,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.07190396166666667
   },
   {
    "providerEventId": "401873111",
@@ -187163,7 +187511,13 @@
      "7": 0.0808
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 2,
+   "error": -1.1,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.15737367600000005
   },
   {
    "providerEventId": "401873111",
@@ -187191,7 +187545,13 @@
      "100": 0.1363
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 34,
+   "absError": 10.5,
+   "error": 19.409999999999997,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.13380444666666666
   },
   {
    "providerEventId": "401873111",
@@ -187218,7 +187578,13 @@
      "7": 0.154
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0,
+   "error": 0.8999999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11248329399999998
   },
   {
    "providerEventId": "401873111",
@@ -187246,7 +187612,13 @@
      "100": 0.0011
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 16,
+   "absError": 16,
+   "error": -8.71,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.0022229200000000006
   },
   {
    "providerEventId": "401873111",
@@ -187273,7 +187645,13 @@
      "7": 0.0031
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 2,
+   "error": -1.3199999999999998,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.0013637159999999996
   },
   {
    "providerEventId": "401873111",
@@ -187301,7 +187679,13 @@
      "100": 0.0141
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 36,
+   "absError": 21.2,
+   "error": -13.829999999999998,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.08227411666666669
   },
   {
    "providerEventId": "401873111",
@@ -187328,7 +187712,13 @@
      "7": 0.026
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 1,
+   "error": -1.05,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.105289012
   },
   {
    "providerEventId": "401873111",
@@ -187356,7 +187746,13 @@
      "100": 0.0049
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 70,
+   "absError": 60.4,
+   "error": -53.66,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.5191519033333334
   },
   {
    "providerEventId": "401873111",
@@ -187383,7 +187779,13 @@
      "7": 0.0136
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 2,
+   "error": -1.43,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.12279021999999999
   },
   {
    "providerEventId": "401873111",
@@ -187411,7 +187813,13 @@
      "100": 0.0043
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 66,
+   "absError": 66,
+   "error": -55.21,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.5686648733333334
   },
   {
    "providerEventId": "401873111",
@@ -187438,7 +187846,13 @@
      "7": 0.0059
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 3,
+   "error": -2.09,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.160924328
   },
   {
    "providerEventId": "401873111",
@@ -187466,7 +187880,13 @@
      "100": 0.0008
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 55,
+   "absError": 50.1,
+   "error": -44.56,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4347332183333333
   },
   {
    "providerEventId": "401873111",
@@ -187494,7 +187914,13 @@
      "100": 0.0031
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 10,
+   "absError": 10,
+   "error": -1.0299999999999994,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0035045533333333337
   },
   {
    "providerEventId": "401873111",
@@ -187521,7 +187947,13 @@
      "7": 0.0049
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": -0.18000000000000005,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0023636459999999996
   },
   {
    "providerEventId": "401873111",
@@ -187549,7 +187981,13 @@
      "300": 0.0751
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 315,
+   "absError": 128.8,
+   "error": -123.96000000000001,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.5458303483333333
   },
   {
    "providerEventId": "401873111",
@@ -187577,7 +188015,13 @@
      "100": 0.0006
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 14.3,
+   "error": -8.05,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.0012914699999999999
   },
   {
    "providerEventId": "401873112",
@@ -187605,7 +188049,13 @@
      "100": 0.0117
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 1.0999999999999996,
+   "error": 6.280000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.02782803
   },
   {
    "providerEventId": "401873112",
@@ -187632,7 +188082,13 @@
      "7": 0.0258
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 0,
+   "error": -0.050000000000000044,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.027758096
   },
   {
    "providerEventId": "401873112",
@@ -187660,7 +188116,13 @@
      "100": 0.001
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 2.1,
+   "error": 8.81,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.00257711
   },
   {
    "providerEventId": "401873112",
@@ -187688,7 +188150,13 @@
      "100": 0.0016
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 29,
+   "absError": 29,
+   "error": -21.44,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.1341721633333333
   },
   {
    "providerEventId": "401873112",
@@ -187715,7 +188183,13 @@
      "7": 0.0039
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 3,
+   "error": -2.2800000000000002,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.16880554399999997
   },
   {
    "providerEventId": "401873112",
@@ -187743,7 +188217,13 @@
      "100": 0.0087
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 6.4,
+   "error": 15.4,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.012846605000000002
   },
   {
    "providerEventId": "401873112",
@@ -187770,7 +188250,13 @@
      "7": 0.0151
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.36,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.00980398
   },
   {
    "providerEventId": "401873112",
@@ -187798,7 +188284,13 @@
      "100": 0.0007
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 4,
+   "error": 2.1399999999999997,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0013641750000000002
   },
   {
    "providerEventId": "401873112",
@@ -187825,7 +188317,13 @@
      "7": 0.0036
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": -0.38,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.001139676
   },
   {
    "providerEventId": "401873112",
@@ -187853,7 +188351,7 @@
      "100": 0.0002
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873112",
@@ -187881,7 +188379,13 @@
      "300": 0.1164
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 314,
+   "absError": 107.69999999999999,
+   "error": -102.94,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4405578083333333
   },
   {
    "providerEventId": "401873112",
@@ -187909,7 +188413,13 @@
      "100": 0.001
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 6,
+   "absError": 2.1999999999999993,
+   "error": 7.6899999999999995,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.007451184999999999
   },
   {
    "providerEventId": "401873112",
@@ -187937,7 +188447,13 @@
      "100": 0.0035
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 37,
+   "absError": 34,
+   "error": -25.16,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.11570598000000003
   },
   {
    "providerEventId": "401873112",
@@ -187964,7 +188480,13 @@
      "7": 0.0086
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.1100000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.005274242
   },
   {
    "providerEventId": "401873112",
@@ -187992,7 +188514,13 @@
      "100": 0.0093
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 27,
+   "absError": 16.9,
+   "error": -9.260000000000002,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.09451414166666666
   },
   {
    "providerEventId": "401873112",
@@ -188019,7 +188547,13 @@
      "7": 0.0182
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.6699999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.017450978
   },
   {
    "providerEventId": "401873112",
@@ -188047,7 +188581,13 @@
      "100": 0.0561
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 79,
+   "absError": 51.3,
+   "error": -42.85,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.42321371999999996
   },
   {
    "providerEventId": "401873112",
@@ -188074,7 +188614,13 @@
      "7": 0.0932
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 2,
+   "error": -1,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.151815686
   },
   {
    "providerEventId": "401873112",
@@ -188102,7 +188648,13 @@
      "100": 0.0047
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 0.8000000000000007,
+   "error": 4.899999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.02114922333333333
   },
   {
    "providerEventId": "401873112",
@@ -188130,7 +188682,13 @@
      "100": 0.0306
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 66,
+   "absError": 42.3,
+   "error": -35.17,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.3522872716666667
   },
   {
    "providerEventId": "401873112",
@@ -188157,7 +188715,13 @@
      "7": 0.0979
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 7,
+   "absError": 4,
+   "error": -3.91,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.549260722
   },
   {
    "providerEventId": "401873112",
@@ -188185,7 +188749,13 @@
      "100": 0.0479
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 57,
+   "absError": 28.4,
+   "error": -21.009999999999998,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.2002039966666667
   },
   {
    "providerEventId": "401873112",
@@ -188212,7 +188782,13 @@
      "7": 0.0985
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 1,
+   "error": -0.8300000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.14018929200000002
   },
   {
    "providerEventId": "401873112",
@@ -188240,7 +188816,13 @@
      "100": 0.1093
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 39,
+   "absError": 14.200000000000003,
+   "error": 18.89,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.1713658433333333
   },
   {
    "providerEventId": "401873112",
@@ -188268,7 +188850,13 @@
      "100": 0.012
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 15.8,
+   "error": 22.6,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.031364529999999995
   },
   {
    "providerEventId": "401873112",
@@ -188295,7 +188883,13 @@
      "7": 0.0633
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": 1.4700000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.05417717400000001
   },
   {
    "providerEventId": "401873112",
@@ -188323,7 +188917,13 @@
      "100": 0.1087
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 46,
+   "absError": 6.299999999999997,
+   "error": 2.1300000000000026,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11279316166666668
   },
   {
    "providerEventId": "401873112",
@@ -188350,7 +188950,13 @@
      "7": 0.1481
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 2,
+   "error": -1.19,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.18003237200000002
   },
   {
    "providerEventId": "401873112",
@@ -188378,7 +188984,13 @@
      "100": 0.0154
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 41,
+   "absError": 10.899999999999999,
+   "error": -6.5,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11300468666666667
   },
   {
    "providerEventId": "401873112",
@@ -188406,7 +189018,13 @@
      "100": 0.0123
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 4.4,
+   "error": 4,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.02083516666666667
   },
   {
    "providerEventId": "401873112",
@@ -188433,7 +189051,13 @@
      "7": 0.0263
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 2,
+   "error": -1.24,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.114486176
   },
   {
    "providerEventId": "401873112",
@@ -188461,7 +189085,13 @@
      "100": 0.0458
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 62,
+   "absError": 27,
+   "error": -21.11,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.25332975833333327
   },
   {
    "providerEventId": "401873112",
@@ -188489,7 +189119,13 @@
      "100": 0.0028
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 11,
+   "absError": 6.9,
+   "error": 0.8499999999999996,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.006448255000000001
   },
   {
    "providerEventId": "401873112",
@@ -188516,7 +189152,13 @@
      "7": 0.012
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.26,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.008380402
   },
   {
    "providerEventId": "401873112",
@@ -188544,7 +189186,13 @@
      "100": 0.0005
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0.5,
+   "error": 6.66,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.00120495
   },
   {
    "providerEventId": "401873112",
@@ -188572,7 +189220,13 @@
      "100": 0.0017
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 6.15,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0015593583333333334
   },
   {
    "providerEventId": "401873112",
@@ -188599,7 +189253,13 @@
      "7": 0.0025
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 0.54,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0007837200000000001
   },
   {
    "providerEventId": "401873112",
@@ -188627,7 +189287,13 @@
      "100": 0.0008
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0.5,
+   "error": 6.9,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0013314016666666668
   },
   {
    "providerEventId": "401873112",
@@ -188655,7 +189321,13 @@
      "100": 0.0105
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 54,
+   "absError": 41.5,
+   "error": -34.16,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.3325701733333334
   },
   {
    "providerEventId": "401873112",
@@ -188682,7 +189354,13 @@
      "7": 0.0304
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 3,
+   "error": -2.04,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.233048324
   },
   {
    "providerEventId": "401873112",
@@ -188710,7 +189388,13 @@
      "100": 0.0038
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 3.2,
+   "error": 12.12,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0071455849999999994
   },
   {
    "providerEventId": "401873112",
@@ -188737,7 +189421,13 @@
      "7": 0.01
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.14,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.005894595999999999
   },
   {
    "providerEventId": "401873112",
@@ -188765,7 +189455,13 @@
      "100": 0.0451
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 23.3,
+   "error": 31.939999999999998,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.07621370000000001
   },
   {
    "providerEventId": "401873112",
@@ -188792,7 +189488,13 @@
      "7": 0.0427
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": 1.4100000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.051545878
   },
   {
    "providerEventId": "401873112",
@@ -188820,7 +189522,13 @@
      "300": 0.1415
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 171,
+   "absError": 41.099999999999994,
+   "error": 45.66,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.19178063666666664
   },
   {
    "providerEventId": "401873112",
@@ -188848,7 +189556,13 @@
      "100": 0.0077
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 24,
+   "absError": 14.8,
+   "error": -6.850000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.016285583333333336
   },
   {
    "providerEventId": "401873112",
@@ -188875,7 +189589,13 @@
      "7": 0.0232
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 1,
+   "error": -0.3600000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.017354042
   },
   {
    "providerEventId": "401873112",
@@ -188903,7 +189623,13 @@
      "100": 0.031
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 19,
+   "absError": 1.3999999999999986,
+   "error": 7.579999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.047102943333333334
   },
   {
    "providerEventId": "401873112",
@@ -188930,7 +189656,13 @@
      "7": 0.0406
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 1,
+   "error": -0.8599999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09966019000000001
   },
   {
    "providerEventId": "401873112",
@@ -188958,7 +189690,7 @@
      "100": 0.0026
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873112",
@@ -188985,7 +189717,7 @@
      "7": 0.007
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873112",
@@ -189013,7 +189745,7 @@
      "100": 0.0015
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873112",
@@ -189040,7 +189772,7 @@
      "7": 0.0017
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873112",
@@ -189068,7 +189800,7 @@
      "100": 0.0021
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189096,7 +189828,13 @@
      "100": 0.1473
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 83,
+   "absError": 36,
+   "error": -27.57,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.24453406166666666
   },
   {
    "providerEventId": "401873113",
@@ -189123,7 +189861,13 @@
      "7": 0.2166
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 7,
+   "absError": 3,
+   "error": -2.5300000000000002,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.33119737400000004
   },
   {
    "providerEventId": "401873113",
@@ -189151,7 +189895,7 @@
      "100": 0.0003
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189179,7 +189923,13 @@
      "100": 0.0209
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 31,
+   "absError": 13.899999999999999,
+   "error": -5.73,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.07807499166666666
   },
   {
    "providerEventId": "401873113",
@@ -189206,7 +189956,13 @@
      "7": 0.0559
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 1,
+   "error": -0.6000000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09353242199999999
   },
   {
    "providerEventId": "401873113",
@@ -189234,7 +189990,13 @@
      "100": 0.0489
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 47,
+   "absError": 20.8,
+   "error": -12.43,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.13009074499999998
   },
   {
    "providerEventId": "401873113",
@@ -189261,7 +190023,13 @@
      "7": 0.0712
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 6,
+   "absError": 4,
+   "error": -3.15,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.4260548920000001
   },
   {
    "providerEventId": "401873113",
@@ -189289,7 +190057,13 @@
      "300": 0.2371
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 254,
+   "absError": 11.5,
+   "error": -7.710000000000008,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.12592831999999998
   },
   {
    "providerEventId": "401873113",
@@ -189317,7 +190091,13 @@
      "100": 0.0025
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 11,
+   "absError": 5.1,
+   "error": 1.6500000000000004,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.00678948
   },
   {
    "providerEventId": "401873113",
@@ -189345,7 +190125,7 @@
      "100": 0.0431
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189372,7 +190152,7 @@
      "7": 0.0479
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189400,7 +190180,13 @@
      "100": 0.0352
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 40,
+   "absError": 3.1000000000000014,
+   "error": 1.5799999999999983,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09278369666666664
   },
   {
    "providerEventId": "401873113",
@@ -189428,7 +190214,13 @@
      "100": 0.0058
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 5.5,
+   "error": 1.9699999999999989,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.01571181
   },
   {
    "providerEventId": "401873113",
@@ -189455,7 +190247,13 @@
      "7": 0.0256
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 2,
+   "error": -1.24,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11403255599999998
   },
   {
    "providerEventId": "401873113",
@@ -189483,7 +190281,13 @@
      "100": 0.0208
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 29,
+   "absError": 6.5,
+   "error": -0.23999999999999844,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.06856218333333332
   },
   {
    "providerEventId": "401873113",
@@ -189511,7 +190315,13 @@
      "100": 0.0022
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 7,
+   "absError": 7,
+   "error": 1.7799999999999994,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0034075333333333326
   },
   {
    "providerEventId": "401873113",
@@ -189538,7 +190348,13 @@
      "7": 0.006
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 3,
+   "error": -2.16,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.16189618600000003
   },
   {
    "providerEventId": "401873113",
@@ -189566,7 +190382,7 @@
      "100": 0.0007
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189593,7 +190409,7 @@
      "7": 0.0034
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189621,7 +190437,13 @@
      "100": 0.0043
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 3,
+   "error": 7.16,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0048380816666666665
   },
   {
    "providerEventId": "401873113",
@@ -189648,7 +190470,13 @@
      "7": 0.0096
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 2,
+   "error": -1.04,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.004066424
   },
   {
    "providerEventId": "401873113",
@@ -189676,7 +190504,13 @@
      "100": 0.0356
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 38,
+   "absError": 17.4,
+   "error": -8.760000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.07647570833333335
   },
   {
    "providerEventId": "401873113",
@@ -189703,7 +190537,13 @@
      "7": 0.0537
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 3,
+   "error": -2.57,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.328785348
   },
   {
    "providerEventId": "401873113",
@@ -189731,7 +190571,7 @@
      "100": 0.0031
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189759,7 +190599,7 @@
      "100": 0.002
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189786,7 +190626,7 @@
      "7": 0.0081
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189814,7 +190654,13 @@
      "100": 0.0017
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 6.19,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0015613416666666665
   },
   {
    "providerEventId": "401873113",
@@ -189841,7 +190687,13 @@
      "7": 0.0035
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 0.58,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0011095319999999999
   },
   {
    "providerEventId": "401873113",
@@ -189869,7 +190721,7 @@
      "100": 0.0016
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189896,7 +190748,7 @@
      "7": 0.0036
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -189924,7 +190776,13 @@
      "100": 0.003
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 26,
+   "absError": 16,
+   "error": -10.21,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.10134475
   },
   {
    "providerEventId": "401873113",
@@ -189952,7 +190810,13 @@
      "100": 0.006
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 9.2,
+   "error": 16.09,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.018276396666666663
   },
   {
    "providerEventId": "401873113",
@@ -189979,7 +190843,13 @@
      "7": 0.0259
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.8700000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.025829306000000003
   },
   {
    "providerEventId": "401873113",
@@ -190007,7 +190877,13 @@
      "300": 0.1106
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 79,
+   "absError": 129.3,
+   "error": 133.56,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.17777668833333338
   },
   {
    "providerEventId": "401873113",
@@ -190035,7 +190911,13 @@
      "100": 0.0108
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 75,
+   "absError": 64.1,
+   "error": -55.97,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.6402798399999999
   },
   {
    "providerEventId": "401873113",
@@ -190063,7 +190945,7 @@
      "100": 0.0019
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -190090,7 +190972,7 @@
      "7": 0.0029
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -190118,7 +191000,7 @@
      "100": 0.0042
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -190146,7 +191028,13 @@
      "100": 0.0117
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 130,
+   "absError": 102.8,
+   "error": -98.41,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.6664378833333333
   },
   {
    "providerEventId": "401873113",
@@ -190174,7 +191062,13 @@
      "100": 0.0038
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 0.09999999999999964,
+   "error": 8.12,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.006724353333333332
   },
   {
    "providerEventId": "401873113",
@@ -190201,7 +191095,13 @@
      "7": 0.0113
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.19999999999999996,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0064479540000000005
   },
   {
    "providerEventId": "401873113",
@@ -190229,7 +191129,13 @@
      "100": 0.0503
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 20.6,
+   "error": 31.07,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.06420994499999999
   },
   {
    "providerEventId": "401873113",
@@ -190256,7 +191162,13 @@
      "7": 0.0369
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 2,
+   "error": 2.14,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.036433044000000005
   },
   {
    "providerEventId": "401873113",
@@ -190284,7 +191196,13 @@
      "100": 0.0852
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 48,
+   "absError": 8.799999999999997,
+   "error": -1.6899999999999977,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10739007666666665
   },
   {
    "providerEventId": "401873113",
@@ -190311,7 +191229,13 @@
      "7": 0.2052
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 0,
+   "error": 0.2999999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.117254314
   },
   {
    "providerEventId": "401873113",
@@ -190339,7 +191263,7 @@
      "100": 0.0058
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -190366,7 +191290,7 @@
      "7": 0.0081
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -190394,7 +191318,13 @@
      "100": 0.0029
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 21,
+   "absError": 12.1,
+   "error": -5.949999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.010013513333333333
   },
   {
    "providerEventId": "401873113",
@@ -190422,7 +191352,13 @@
      "100": 0.0027
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 0.7000000000000002,
+   "error": 7.550000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.006052963333333331
   },
   {
    "providerEventId": "401873113",
@@ -190449,7 +191385,13 @@
      "7": 0.0107
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.20999999999999996,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.007360582
   },
   {
    "providerEventId": "401873113",
@@ -190477,7 +191419,13 @@
      "100": 0.0576
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 12,
+   "absError": 21.4,
+   "error": 28.25,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.12085185
   },
   {
    "providerEventId": "401873113",
@@ -190504,7 +191452,13 @@
      "7": 0.1593
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0,
+   "error": 0.8900000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11255806800000001
   },
   {
    "providerEventId": "401873113",
@@ -190532,7 +191486,7 @@
      "100": 0.0017
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -190560,7 +191514,13 @@
      "100": 0.005
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 0.5,
+   "error": 9.59,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.00974038833333333
   },
   {
    "providerEventId": "401873113",
@@ -190587,7 +191547,13 @@
      "7": 0.0081
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.17999999999999994,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.006219214000000001
   },
   {
    "providerEventId": "401873113",
@@ -190615,7 +191581,7 @@
      "100": 0.0015
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873113",
@@ -190642,7 +191608,7 @@
      "7": 0.0028
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873114",
@@ -190670,7 +191636,13 @@
      "100": 0.0115
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 9,
+   "absError": 3.0999999999999996,
+   "error": 6.949999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.014401675000000001
   },
   {
    "providerEventId": "401873114",
@@ -190697,7 +191669,13 @@
      "7": 0.01
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.22999999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.007264442000000001
   },
   {
    "providerEventId": "401873114",
@@ -190725,7 +191703,13 @@
      "100": 0.2672
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 107,
+   "absError": 32.099999999999994,
+   "error": -28.129999999999995,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.16652288166666665
   },
   {
    "providerEventId": "401873114",
@@ -190753,7 +191737,13 @@
      "100": 0.0237
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 28,
+   "absError": 4.5,
+   "error": 2.129999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.07122484
   },
   {
    "providerEventId": "401873114",
@@ -190780,7 +191770,13 @@
      "7": 0.1009
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 1,
+   "error": -0.8300000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.14051935200000001
   },
   {
    "providerEventId": "401873114",
@@ -190808,7 +191804,13 @@
      "100": 0.0012
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 6.12,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.00143433
   },
   {
    "providerEventId": "401873114",
@@ -190835,7 +191837,13 @@
      "7": 0.0022
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 0.59,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.000927794
   },
   {
    "providerEventId": "401873114",
@@ -190863,7 +191871,13 @@
      "300": 0.0842
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 210,
+   "absError": 15.099999999999994,
+   "error": -10.069999999999993,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.103758
   },
   {
    "providerEventId": "401873114",
@@ -190891,7 +191905,13 @@
      "100": 0.0069
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 61,
+   "absError": 44.3,
+   "error": -38.55,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4604528616666667
   },
   {
    "providerEventId": "401873114",
@@ -190919,7 +191939,13 @@
      "100": 0.0203
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 24,
+   "absError": 13.5,
+   "error": -3.1900000000000013,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.02732410666666667
   },
   {
    "providerEventId": "401873114",
@@ -190946,7 +191972,13 @@
      "7": 0.0186
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 2,
+   "error": -1.46,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.12481429
   },
   {
    "providerEventId": "401873114",
@@ -190974,7 +192006,13 @@
      "100": 0.012
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 56,
+   "absError": 44.8,
+   "error": -37.2,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.33989241333333337
   },
   {
    "providerEventId": "401873114",
@@ -191001,7 +192039,13 @@
      "7": 0.0185
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 4,
+   "error": -3.34,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4376642480000001
   },
   {
    "providerEventId": "401873114",
@@ -191029,7 +192073,13 @@
      "100": 0.0591
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 34,
+   "absError": 3.299999999999997,
+   "error": 9.36,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09240307166666667
   },
   {
    "providerEventId": "401873114",
@@ -191056,7 +192106,13 @@
      "7": 0.2339
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 1,
+   "error": 1.6100000000000003,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.15788050999999997
   },
   {
    "providerEventId": "401873114",
@@ -191084,7 +192140,13 @@
      "100": 0.0012
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0.20000000000000018,
+   "error": 6.880000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.00367049
   },
   {
    "providerEventId": "401873114",
@@ -191112,7 +192174,7 @@
      "100": 0.0007
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873114",
@@ -191140,7 +192202,13 @@
      "100": 0.0032
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 13,
+   "absError": 12.1,
+   "error": -2.26,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.005281206666666667
   },
   {
    "providerEventId": "401873114",
@@ -191167,7 +192235,13 @@
      "7": 0.0053
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": -0.010000000000000009,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0036675420000000006
   },
   {
    "providerEventId": "401873114",
@@ -191195,7 +192269,13 @@
      "100": 0.0072
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 41,
+   "absError": 34.1,
+   "error": -25.45,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.227124785
   },
   {
    "providerEventId": "401873114",
@@ -191222,7 +192302,13 @@
      "7": 0.0118
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.3500000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.009392942
   },
   {
    "providerEventId": "401873114",
@@ -191250,7 +192336,7 @@
      "100": 0.0024
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873114",
@@ -191277,7 +192363,7 @@
      "7": 0.0041
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873114",
@@ -191305,7 +192391,13 @@
      "100": 0.2778
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 68.8,
+   "error": 76.94,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.39800487999999995
   },
   {
    "providerEventId": "401873114",
@@ -191332,7 +192424,13 @@
      "7": 0.4165
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 6,
+   "error": 6.2,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4614253280000001
   },
   {
    "providerEventId": "401873114",
@@ -191360,7 +192458,13 @@
      "100": 0.044
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 43,
+   "absError": 6.700000000000003,
+   "error": -1.3800000000000026,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10075428000000003
   },
   {
    "providerEventId": "401873114",
@@ -191388,7 +192492,13 @@
      "100": 0.0009
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 8,
+   "absError": 8,
+   "error": -1.6100000000000003,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.001494781666666667
   },
   {
    "providerEventId": "401873114",
@@ -191415,7 +192525,13 @@
      "7": 0.0023
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": -0.37,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0011170759999999998
   },
   {
    "providerEventId": "401873114",
@@ -191443,7 +192559,13 @@
      "100": 0.0052
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 13.4,
+   "error": 19.39,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.019426145000000006
   },
   {
    "providerEventId": "401873114",
@@ -191471,7 +192593,13 @@
      "100": 0.0008
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 6.51,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0016610899999999996
   },
   {
    "providerEventId": "401873114",
@@ -191498,7 +192626,13 @@
      "7": 0.0026
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 0.63,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0010596059999999998
   },
   {
    "providerEventId": "401873114",
@@ -191526,7 +192660,13 @@
      "100": 0.0003
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 7.34,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0015588733333333335
   },
   {
    "providerEventId": "401873114",
@@ -191554,7 +192694,13 @@
      "100": 0.0234
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 15.600000000000001,
+   "error": 23.78,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.043629245000000004
   },
   {
    "providerEventId": "401873114",
@@ -191581,7 +192727,13 @@
      "7": 0.031
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 0,
+   "error": 0.10000000000000009,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.034648996
   },
   {
    "providerEventId": "401873114",
@@ -191609,7 +192761,13 @@
      "100": 0.0061
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 9.9,
+   "error": 15.8,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.02356182666666667
   },
   {
    "providerEventId": "401873114",
@@ -191637,7 +192795,13 @@
      "100": 0.0005
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 5.8,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.00121733
   },
   {
    "providerEventId": "401873114",
@@ -191664,7 +192828,13 @@
      "7": 0.0018
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 0.57,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0008638099999999999
   },
   {
    "providerEventId": "401873114",
@@ -191692,7 +192862,13 @@
      "100": 0.0336
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 47,
+   "absError": 20,
+   "error": -13.549999999999997,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.126251785
   },
   {
    "providerEventId": "401873114",
@@ -191719,7 +192895,13 @@
      "7": 0.1179
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 1,
+   "error": -0.5699999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.129289248
   },
   {
    "providerEventId": "401873114",
@@ -191747,7 +192929,13 @@
      "100": 0.0005
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 30,
+   "absError": 30,
+   "error": -24,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.141500235
   },
   {
    "providerEventId": "401873114",
@@ -191774,7 +192962,13 @@
      "7": 0.0013
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 5,
+   "error": -4.42,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.564126764
   },
   {
    "providerEventId": "401873114",
@@ -191802,7 +192996,13 @@
      "100": 0.0018
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 8.17,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0029706116666666674
   },
   {
    "providerEventId": "401873114",
@@ -191829,7 +193029,13 @@
      "7": 0.0042
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 0.72,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.001681668
   },
   {
    "providerEventId": "401873114",
@@ -191857,7 +193063,13 @@
      "100": 0.0056
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 4.5,
+   "error": 13.45,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.009204090000000002
   },
   {
    "providerEventId": "401873114",
@@ -191884,7 +193096,13 @@
      "7": 0.0109
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.21,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.007062169999999998
   },
   {
    "providerEventId": "401873114",
@@ -191912,7 +193130,13 @@
      "300": 0.102
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 69,
+   "absError": 129.8,
+   "error": 134.78,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.1453167
   },
   {
    "providerEventId": "401873114",
@@ -191940,7 +193164,13 @@
      "100": 0.0045
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 12,
+   "absError": 0.5999999999999996,
+   "error": 6.48,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.017239153333333337
   },
   {
    "providerEventId": "401873114",
@@ -191968,7 +193198,7 @@
      "100": 0.006
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873114",
@@ -191995,7 +193225,7 @@
      "7": 0.0135
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873115",
@@ -192023,7 +193253,13 @@
      "100": 0.001
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 6.9,
+   "error": 12.29,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.0054369100000000005
   },
   {
    "providerEventId": "401873115",
@@ -192051,7 +193287,13 @@
      "100": 0.0062
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 7,
+   "error": 13.71,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.019475498333333337
   },
   {
    "providerEventId": "401873115",
@@ -192078,7 +193320,13 @@
      "7": 0.0467
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": 1.15,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.037747263999999996
   },
   {
    "providerEventId": "401873115",
@@ -192106,7 +193354,13 @@
      "100": 0.0183
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 70,
+   "absError": 55.4,
+   "error": -47.21,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.439494195
   },
   {
    "providerEventId": "401873115",
@@ -192133,7 +193387,13 @@
      "7": 0.0429
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 6,
+   "absError": 4,
+   "error": -3.9,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.54233475
   },
   {
    "providerEventId": "401873115",
@@ -192161,7 +193421,13 @@
      "100": 0.244
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 146,
+   "absError": 82.8,
+   "error": -74.6,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.23527293666666668
   },
   {
    "providerEventId": "401873115",
@@ -192188,7 +193454,13 @@
      "7": 0.3692
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 7,
+   "absError": 2,
+   "error": -1.2300000000000004,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.184126434
   },
   {
    "providerEventId": "401873115",
@@ -192216,7 +193488,13 @@
      "300": 0.2119
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 327,
+   "absError": 90.6,
+   "error": -85.57,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.29111109333333335
   },
   {
    "providerEventId": "401873115",
@@ -192244,7 +193522,13 @@
      "100": 0.0624
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 31,
+   "absError": 1.2999999999999972,
+   "error": 8.990000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.08466863833333334
   },
   {
    "providerEventId": "401873115",
@@ -192271,7 +193555,13 @@
      "7": 0.1532
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0,
+   "error": 0.7799999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10954197399999999
   },
   {
    "providerEventId": "401873115",
@@ -192299,7 +193589,7 @@
      "100": 0.0106
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873115",
@@ -192326,7 +193616,7 @@
      "7": 0.0312
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873115",
@@ -192354,7 +193644,13 @@
      "100": 0.0773
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 22,
+   "absError": 22.4,
+   "error": 27.729999999999997,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.2045823933333334
   },
   {
    "providerEventId": "401873115",
@@ -192382,7 +193678,13 @@
      "100": 0.0075
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 37,
+   "absError": 26.1,
+   "error": -19.24,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.09440269333333333
   },
   {
    "providerEventId": "401873115",
@@ -192409,7 +193711,13 @@
      "7": 0.0412
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 2,
+   "error": -0.98,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10639144599999999
   },
   {
    "providerEventId": "401873115",
@@ -192437,7 +193745,7 @@
      "100": 0.0012
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873115",
@@ -192464,7 +193772,7 @@
      "7": 0.0031
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873115",
@@ -192492,7 +193800,13 @@
      "100": 0.03
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 8,
+   "absError": 23.2,
+   "error": 28.97,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.10318378166666668
   },
   {
    "providerEventId": "401873115",
@@ -192520,7 +193834,13 @@
      "100": 0.0488
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 26,
+   "absError": 3.5,
+   "error": 10.990000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.07843536999999999
   },
   {
    "providerEventId": "401873115",
@@ -192547,7 +193867,13 @@
      "7": 0.1361
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0,
+   "error": 0.56,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10200066399999999
   },
   {
    "providerEventId": "401873115",
@@ -192575,7 +193901,13 @@
      "100": 0.2767
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 174,
+   "absError": 99.4,
+   "error": -94.5,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.16646210000000003
   },
   {
    "providerEventId": "401873115",
@@ -192603,7 +193935,13 @@
      "100": 0.0147
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 21,
+   "absError": 3,
+   "error": 3.8099999999999987,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.039942371666666664
   },
   {
    "providerEventId": "401873115",
@@ -192630,7 +193968,13 @@
      "7": 0.0659
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 0,
+   "error": 0.6499999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.06584092
   },
   {
    "providerEventId": "401873115",
@@ -192658,7 +194002,13 @@
      "100": 0.0126
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 87,
+   "absError": 74.1,
+   "error": -66.45,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.6204393783333334
   },
   {
    "providerEventId": "401873115",
@@ -192685,7 +194035,13 @@
      "7": 0.0336
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 4,
+   "error": -3.01,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.38620410199999994
   },
   {
    "providerEventId": "401873115",
@@ -192713,7 +194069,13 @@
      "300": 0.1934
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 312,
+   "absError": 83.80000000000001,
+   "error": -78.71000000000001,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.32628677833333336
   },
   {
    "providerEventId": "401873115",
@@ -192741,7 +194103,13 @@
      "100": 0.005
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 4.5,
+   "error": 13,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.008265983333333332
   },
   {
    "providerEventId": "401873115",
@@ -192768,7 +194136,13 @@
      "7": 0.0115
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.26,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.008151920000000002
   },
   {
    "providerEventId": "401873115",
@@ -192796,7 +194170,13 @@
      "100": 0.0797
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 90,
+   "absError": 58.4,
+   "error": -49.14,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.37402098666666667
   },
   {
    "providerEventId": "401873115",
@@ -192823,7 +194203,13 @@
      "7": 0.0943
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 8,
+   "absError": 5,
+   "error": -4.91,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.54954873
   },
   {
    "providerEventId": "401873115",
@@ -192851,7 +194237,13 @@
      "100": 0.0017
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 35,
+   "absError": 25.3,
+   "error": -19.61,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.10210697166666664
   },
   {
    "providerEventId": "401873115",
@@ -192879,7 +194271,13 @@
      "100": 0.0027
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 34,
+   "absError": 34,
+   "error": -24.41,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.12457908166666666
   },
   {
    "providerEventId": "401873115",
@@ -192906,7 +194304,13 @@
      "7": 0.0062
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 2,
+   "error": -1.1099999999999999,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.0031459519999999996
   },
   {
    "providerEventId": "401873115",
@@ -192934,7 +194338,13 @@
      "100": 0.1437
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 71,
+   "absError": 24,
+   "error": -15.649999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.16866138333333333
   },
   {
    "providerEventId": "401873115",
@@ -192961,7 +194371,13 @@
      "7": 0.2036
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 1,
+   "error": -0.6299999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.149099002
   },
   {
    "providerEventId": "401873115",
@@ -192989,7 +194405,13 @@
      "100": 0.0089
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 9,
+   "absError": 0.8000000000000007,
+   "error": 7.800000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.015698638333333334
   },
   {
    "providerEventId": "401873115",
@@ -193016,7 +194438,13 @@
      "7": 0.0218
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.56,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.014458069999999998
   },
   {
    "providerEventId": "401873115",
@@ -193044,7 +194472,13 @@
      "100": 0.0004
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 2.6,
+   "error": 8.08,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0016121033333333333
   },
   {
    "providerEventId": "401873115",
@@ -193072,7 +194506,7 @@
      "100": 0.0242
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873115",
@@ -193099,7 +194533,7 @@
      "7": 0.038
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873115",
@@ -193127,7 +194561,7 @@
      "100": 0.0036
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873115",
@@ -193154,7 +194588,7 @@
      "7": 0.0125
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -193182,7 +194616,7 @@
      "100": 0.0406
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -193209,7 +194643,7 @@
      "7": 0.1528
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -193237,7 +194671,13 @@
      "100": 0.0247
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 65,
+   "absError": 44.3,
+   "error": -36.980000000000004,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.38011123999999996
   },
   {
    "providerEventId": "401873116",
@@ -193264,7 +194704,13 @@
      "7": 0.0631
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 9,
+   "absError": 7,
+   "error": -6.37,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.634087508
   },
   {
    "providerEventId": "401873116",
@@ -193292,7 +194738,13 @@
      "300": 0.0657
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 306,
+   "absError": 120.19999999999999,
+   "error": -115.83000000000001,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.5574523066666667
   },
   {
    "providerEventId": "401873116",
@@ -193320,7 +194772,13 @@
      "100": 0.007
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 9.5,
+   "error": 16.73,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.013965356666666666
   },
   {
    "providerEventId": "401873116",
@@ -193348,7 +194806,13 @@
      "100": 0.0024
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 24,
+   "absError": 20.1,
+   "error": -12.81,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.00507719
   },
   {
    "providerEventId": "401873116",
@@ -193376,7 +194840,13 @@
      "100": 0.3329
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 48,
+   "absError": 33.599999999999994,
+   "error": 38.28,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.26433907500000003
   },
   {
    "providerEventId": "401873116",
@@ -193404,7 +194874,13 @@
      "100": 0.0072
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 10,
+   "absError": 2.1999999999999993,
+   "error": 8.98,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.02039195
   },
   {
    "providerEventId": "401873116",
@@ -193431,7 +194907,13 @@
      "7": 0.0388
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 2,
+   "error": -1.92,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.2205871
   },
   {
    "providerEventId": "401873116",
@@ -193459,7 +194941,13 @@
      "100": 0.0035
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 22,
+   "absError": 22,
+   "error": -11.37,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.005242213333333333
   },
   {
    "providerEventId": "401873116",
@@ -193486,7 +194974,13 @@
      "7": 0.0055
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 3,
+   "error": -2.05,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.15852998199999999
   },
   {
    "providerEventId": "401873116",
@@ -193514,7 +195008,13 @@
      "100": 0.0608
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 39,
+   "absError": 3.799999999999997,
+   "error": 2.479999999999997,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.08799138166666666
   },
   {
    "providerEventId": "401873116",
@@ -193541,7 +195041,13 @@
      "7": 0.1664
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 1,
+   "error": -1.0099999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.168117268
   },
   {
    "providerEventId": "401873116",
@@ -193569,7 +195075,13 @@
      "100": 0.0126
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 14,
+   "absError": 7.9,
+   "error": 2.4400000000000013,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.01548041833333333
   },
   {
    "providerEventId": "401873116",
@@ -193596,7 +195108,13 @@
      "7": 0.0081
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 1,
+   "error": -0.77,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0070607299999999994
   },
   {
    "providerEventId": "401873116",
@@ -193624,7 +195142,13 @@
      "100": 0.0276
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 75,
+   "absError": 54.9,
+   "error": -46.9,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.5197020950000001
   },
   {
    "providerEventId": "401873116",
@@ -193651,7 +195175,13 @@
      "7": 0.0411
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 6,
+   "absError": 4,
+   "error": -3.7,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.517423486
   },
   {
    "providerEventId": "401873116",
@@ -193679,7 +195209,7 @@
      "100": 0.0065
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -193707,7 +195237,13 @@
      "100": 0.0186
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 19,
+   "absError": 0.10000000000000142,
+   "error": 6.879999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.043142320000000005
   },
   {
    "providerEventId": "401873116",
@@ -193734,7 +195270,13 @@
      "7": 0.0703
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 0,
+   "error": 0.7000000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.06878510800000001
   },
   {
    "providerEventId": "401873116",
@@ -193762,7 +195304,13 @@
      "100": 0.0212
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 84,
+   "absError": 68.6,
+   "error": -60.120000000000005,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.5763142416666668
   },
   {
    "providerEventId": "401873116",
@@ -193790,7 +195338,13 @@
      "100": 0.0093
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 15,
+   "absError": 1,
+   "error": 6.98,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.028640358333333334
   },
   {
    "providerEventId": "401873116",
@@ -193817,7 +195371,13 @@
      "7": 0.0568
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 1,
+   "error": -0.5,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.08955865199999999
   },
   {
    "providerEventId": "401873116",
@@ -193845,7 +195405,7 @@
      "100": 0.0215
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -193872,7 +195432,7 @@
      "7": 0.0192
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -193900,7 +195460,13 @@
      "100": 0.1988
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 104,
+   "absError": 48,
+   "error": -39.650000000000006,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.28809585500000007
   },
   {
    "providerEventId": "401873116",
@@ -193927,7 +195493,13 @@
      "7": 0.2711
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 1,
+   "error": 0.9500000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.12835292
   },
   {
    "providerEventId": "401873116",
@@ -193955,7 +195527,13 @@
      "100": 0.1116
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 26,
+   "absError": 27.799999999999997,
+   "error": 32.67,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.17671739166666667
   },
   {
    "providerEventId": "401873116",
@@ -193983,7 +195561,13 @@
      "100": 0.0013
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 6.6,
+   "error": 13.2,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.007813943333333335
   },
   {
    "providerEventId": "401873116",
@@ -194010,7 +195594,13 @@
      "7": 0.0187
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.57,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.015219128000000002
   },
   {
    "providerEventId": "401873116",
@@ -194038,7 +195628,7 @@
      "100": 0.0024
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -194065,7 +195655,7 @@
      "7": 0.0036
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -194093,7 +195683,13 @@
      "100": 0.0039
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 80,
+   "absError": 77.7,
+   "error": -68.05,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.7212463716666666
   },
   {
    "providerEventId": "401873116",
@@ -194120,7 +195716,13 @@
      "7": 0.0063
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 2,
+   "error": -1.96,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.152137824
   },
   {
    "providerEventId": "401873116",
@@ -194148,7 +195750,13 @@
      "100": 0.0052
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 47,
+   "absError": 44.8,
+   "error": -34.8,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.25112883
   },
   {
    "providerEventId": "401873116",
@@ -194175,7 +195783,13 @@
      "7": 0.0082
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 1,
+   "error": -0.9199999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.005175117999999999
   },
   {
    "providerEventId": "401873116",
@@ -194203,7 +195817,13 @@
      "100": 0.0034
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 25,
+   "absError": 25,
+   "error": -15.12,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.12323802500000001
   },
   {
    "providerEventId": "401873116",
@@ -194230,7 +195850,13 @@
      "7": 0.0049
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 4,
+   "error": -3.13,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.3411330719999999
   },
   {
    "providerEventId": "401873116",
@@ -194258,7 +195884,13 @@
      "100": 0.0041
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 3.7,
+   "error": 12.69,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.008185239999999998
   },
   {
    "providerEventId": "401873116",
@@ -194285,7 +195917,13 @@
      "7": 0.009
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.16,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.006344899999999999
   },
   {
    "providerEventId": "401873116",
@@ -194313,7 +195951,7 @@
      "100": 0.0005
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873116",
@@ -194341,7 +195979,13 @@
      "300": 0.1245
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 303,
+   "absError": 95.4,
+   "error": -90.87,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.432482055
   },
   {
    "providerEventId": "401873116",
@@ -194369,7 +196013,13 @@
      "100": 0.0003
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": -6,
+   "absError": 9.5,
+   "error": 14.95,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.002139166666666667
   },
   {
    "providerEventId": "401873117",
@@ -194397,7 +196047,13 @@
      "100": 0.0098
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 6.8,
+   "error": 16.17,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.015014206666666667
   },
   {
    "providerEventId": "401873117",
@@ -194424,7 +196080,13 @@
      "7": 0.0127
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.35,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.009693285999999999
   },
   {
    "providerEventId": "401873117",
@@ -194452,7 +196114,13 @@
      "100": 0.1568
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 62,
+   "absError": 0.3999999999999986,
+   "error": 3.989999999999995,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09661153166666668
   },
   {
    "providerEventId": "401873117",
@@ -194480,7 +196148,13 @@
      "100": 0.0063
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 16,
+   "absError": 1.9000000000000004,
+   "error": 4.34,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.024276456666666668
   },
   {
    "providerEventId": "401873117",
@@ -194507,7 +196181,13 @@
      "7": 0.0549
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 5,
+   "absError": 3,
+   "error": -2.63,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.336526172
   },
   {
    "providerEventId": "401873117",
@@ -194535,7 +196215,13 @@
      "100": 0.0347
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 38,
+   "absError": 15.8,
+   "error": -7.899999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.07572582500000001
   },
   {
    "providerEventId": "401873117",
@@ -194562,7 +196248,13 @@
      "7": 0.0523
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 2,
+   "error": -1.5499999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.188298534
   },
   {
    "providerEventId": "401873117",
@@ -194590,7 +196282,13 @@
      "100": 0.0106
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 63,
+   "absError": 49.6,
+   "error": -42.36,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4660550016666667
   },
   {
    "providerEventId": "401873117",
@@ -194617,7 +196315,13 @@
      "7": 0.0407
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 8,
+   "absError": 6,
+   "error": -5.92,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.7299203759999999
   },
   {
    "providerEventId": "401873117",
@@ -194645,7 +196349,13 @@
      "300": 0.2182
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 256,
+   "absError": 21.5,
+   "error": -15.879999999999995,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.13992713833333334
   },
   {
    "providerEventId": "401873117",
@@ -194673,7 +196383,13 @@
      "100": 0.0036
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 33,
+   "absError": 24.5,
+   "error": -17.9,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.10423073666666666
   },
   {
    "providerEventId": "401873117",
@@ -194701,7 +196417,13 @@
      "100": 0.0252
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 19,
+   "absError": 3,
+   "error": 9.93,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.05790426333333334
   },
   {
    "providerEventId": "401873117",
@@ -194728,7 +196450,13 @@
      "7": 0.087
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 2,
+   "error": -1.08,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.154129092
   },
   {
    "providerEventId": "401873117",
@@ -194756,7 +196484,13 @@
      "100": 0.0063
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 6.300000000000001,
+   "error": 13.3,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.01354323333333333
   },
   {
    "providerEventId": "401873117",
@@ -194783,7 +196517,13 @@
      "7": 0.0243
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.69,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.018387368
   },
   {
    "providerEventId": "401873117",
@@ -194811,7 +196551,13 @@
      "100": 0.3334
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 112,
+   "absError": 37.3,
+   "error": -27.790000000000006,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.17051847333333336
   },
   {
    "providerEventId": "401873117",
@@ -194838,7 +196584,13 @@
      "7": 0.3642
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 6,
+   "absError": 1,
+   "error": -0.2400000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.132809778
   },
   {
    "providerEventId": "401873117",
@@ -194866,7 +196618,13 @@
      "100": 0
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0.3,
+   "error": 5.76,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0007431083333333334
   },
   {
    "providerEventId": "401873117",
@@ -194894,7 +196652,13 @@
      "100": 0.0017
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 6.37,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0016317983333333332
   },
   {
    "providerEventId": "401873117",
@@ -194921,7 +196685,13 @@
      "7": 0.0026
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 0,
+   "error": 0.58,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0008656160000000002
   },
   {
    "providerEventId": "401873117",
@@ -194949,7 +196719,7 @@
      "100": 0.0004
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -194977,7 +196747,13 @@
      "300": 0.2787
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 286,
+   "absError": 35.400000000000006,
+   "error": -30.939999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.15649065
   },
   {
    "providerEventId": "401873117",
@@ -195005,7 +196781,13 @@
      "100": 0.0004
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 0.20000000000000018,
+   "error": 4.6,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0017018033333333334
   },
   {
    "providerEventId": "401873117",
@@ -195033,7 +196815,13 @@
      "100": 0.2622
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 92,
+   "absError": 26,
+   "error": -17.700000000000003,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.13749561166666668
   },
   {
    "providerEventId": "401873117",
@@ -195060,7 +196848,13 @@
      "7": 0.4116
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 10,
+   "absError": 4,
+   "error": -3.84,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.154882676
   },
   {
    "providerEventId": "401873117",
@@ -195088,7 +196882,7 @@
      "100": 0.0016
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195115,7 +196909,7 @@
      "7": 0.0048
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195143,7 +196937,7 @@
      "100": 0.0015
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195171,7 +196965,7 @@
      "100": 0.0023
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195198,7 +196992,7 @@
      "7": 0.0058
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195226,7 +197020,13 @@
      "100": 0.1116
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 132,
+   "absError": 95,
+   "error": -85.34,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4500632983333333
   },
   {
    "providerEventId": "401873117",
@@ -195253,7 +197053,13 @@
      "7": 0.1105
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 6,
+   "absError": 3,
+   "error": -2.69,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.356139872
   },
   {
    "providerEventId": "401873117",
@@ -195281,7 +197087,13 @@
      "100": 0.0763
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 28,
+   "absError": 4.700000000000003,
+   "error": 13.399999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09091335166666668
   },
   {
    "providerEventId": "401873117",
@@ -195308,7 +197120,13 @@
      "7": 0.1408
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0,
+   "error": 0.6099999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10480504599999999
   },
   {
    "providerEventId": "401873117",
@@ -195336,7 +197154,7 @@
      "100": 0.3903
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195364,7 +197182,7 @@
      "100": 0.0677
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195391,7 +197209,7 @@
      "7": 0.1689
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195419,7 +197237,13 @@
      "100": 0.0054
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 36,
+   "absError": 25.3,
+   "error": -18.76,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.09551661166666665
   },
   {
    "providerEventId": "401873117",
@@ -195447,7 +197271,13 @@
      "100": 0.002
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 8,
+   "absError": 8,
+   "error": 0.7699999999999996,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.003164866666666667
   },
   {
    "providerEventId": "401873117",
@@ -195474,7 +197304,13 @@
      "7": 0.0068
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 2,
+   "error": -1.1099999999999999,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.0031833319999999997
   },
   {
    "providerEventId": "401873117",
@@ -195502,7 +197338,13 @@
      "100": 0.0108
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 3.4000000000000004,
+   "error": 13.62,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.013915206666666667
   },
   {
    "providerEventId": "401873117",
@@ -195529,7 +197371,13 @@
      "7": 0.0106
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.20999999999999996,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.006841055999999998
   },
   {
    "providerEventId": "401873117",
@@ -195557,7 +197405,7 @@
      "100": 0.0008
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873117",
@@ -195584,7 +197432,7 @@
      "7": 0.0023
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873118",
@@ -196717,7 +198565,13 @@
      "100": 0.0836
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 100,
+   "absError": 65.7,
+   "error": -57.14,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.4906133316666667
   },
   {
    "providerEventId": "401873119",
@@ -196744,7 +198598,13 @@
      "7": 0.1239
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 7,
+   "absError": 4,
+   "error": -3.51,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.48064604200000005
   },
   {
    "providerEventId": "401873119",
@@ -196772,7 +198632,13 @@
      "300": 0.1961
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 243,
+   "absError": 9.800000000000011,
+   "error": -5.960000000000008,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10939461833333335
   },
   {
    "providerEventId": "401873119",
@@ -196800,7 +198666,13 @@
      "100": 0.0009
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 22,
+   "absError": 19.6,
+   "error": -13.04,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.002570476666666667
   },
   {
    "providerEventId": "401873119",
@@ -196828,7 +198700,13 @@
      "100": 0.01
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 34,
+   "absError": 23.4,
+   "error": -15.59,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.09214314833333333
   },
   {
    "providerEventId": "401873119",
@@ -196855,7 +198733,13 @@
      "7": 0.0264
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 1,
+   "error": -0.25,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.020453651999999996
   },
   {
    "providerEventId": "401873119",
@@ -196883,7 +198767,13 @@
      "100": 0.071
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 25,
+   "absError": 8.600000000000001,
+   "error": 16.5,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09105415833333334
   },
   {
    "providerEventId": "401873119",
@@ -196910,7 +198800,13 @@
      "7": 0.1449
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0,
+   "error": 0.6699999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.10585784599999999
   },
   {
    "providerEventId": "401873119",
@@ -196938,7 +198834,13 @@
      "100": 0.0216
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 19.9,
+   "error": 27.13,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.050064601666666673
   },
   {
    "providerEventId": "401873119",
@@ -196965,7 +198867,13 @@
      "7": 0.0524
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 2,
+   "error": 2.49,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.056222322000000005
   },
   {
    "providerEventId": "401873119",
@@ -196993,7 +198901,13 @@
      "100": 0.1996
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 59,
+   "absError": 5.599999999999994,
+   "error": 10.269999999999996,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11461552166666666
   },
   {
    "providerEventId": "401873119",
@@ -197021,7 +198935,13 @@
      "100": 0.0159
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 16,
+   "absError": 0.8000000000000007,
+   "error": 7.760000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.036017879999999995
   },
   {
    "providerEventId": "401873119",
@@ -197048,7 +198968,13 @@
      "7": 0.0646
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 1,
+   "error": -0.4700000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09313773200000003
   },
   {
    "providerEventId": "401873119",
@@ -197076,7 +199002,13 @@
      "100": 0.007
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 38,
+   "absError": 32.8,
+   "error": -23.34,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.10445052000000005
   },
   {
    "providerEventId": "401873119",
@@ -197103,7 +199035,13 @@
      "7": 0.0096
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 0,
+   "error": 0.20999999999999996,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.007210164000000001
   },
   {
    "providerEventId": "401873119",
@@ -197131,7 +199069,13 @@
      "100": 0.0157
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 20.2,
+   "error": 25.8,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.06149459166666666
   },
   {
    "providerEventId": "401873119",
@@ -197159,7 +199103,13 @@
      "100": 0.0274
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 16.7,
+   "error": 25.47,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.04231676333333334
   },
   {
    "providerEventId": "401873119",
@@ -197186,7 +199136,13 @@
      "7": 0.05
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 2,
+   "error": 2.22,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.04137778400000001
   },
   {
    "providerEventId": "401873119",
@@ -197214,7 +199170,13 @@
      "100": 0.049
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 17,
+   "absError": 11,
+   "error": 18.759999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.09191596333333334
   },
   {
    "providerEventId": "401873119",
@@ -197241,7 +199203,13 @@
      "7": 0.1041
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 1,
+   "error": 1.2200000000000002,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11061002400000002
   },
   {
    "providerEventId": "401873119",
@@ -197269,7 +199237,7 @@
      "100": 0.0016
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873119",
@@ -197296,7 +199264,7 @@
      "7": 0.0044
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873119",
@@ -197324,7 +199292,13 @@
      "100": 0.1168
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 46,
+   "absError": 5.600000000000001,
+   "error": 3.4299999999999997,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.11785256833333335
   },
   {
    "providerEventId": "401873119",
@@ -197351,7 +199325,13 @@
      "7": 0.134
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 3,
+   "absError": 0,
+   "error": 0.6000000000000001,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.102488634
   },
   {
    "providerEventId": "401873119",
@@ -197379,7 +199359,13 @@
      "300": 0.1914
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 217,
+   "absError": 13.5,
+   "error": 17.860000000000014,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.12193235499999999
   },
   {
    "providerEventId": "401873119",
@@ -197407,7 +199393,13 @@
      "100": 0.0059
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 20,
+   "absError": 0.5,
+   "error": 5.079999999999998,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.040543135
   },
   {
    "providerEventId": "401873119",
@@ -197435,7 +199427,13 @@
      "100": 0.2361
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 80,
+   "absError": 16.5,
+   "error": -8.5,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.14669382
   },
   {
    "providerEventId": "401873119",
@@ -197462,7 +199460,13 @@
      "7": 0.3362
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 7,
+   "absError": 2,
+   "error": -1.4400000000000004,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.20147353999999998
   },
   {
    "providerEventId": "401873119",
@@ -197490,7 +199494,7 @@
      "100": 0.0152
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873119",
@@ -197517,7 +199521,7 @@
      "7": 0.0227
     }
    },
-   "state": "PENDING"
+   "state": "NO_LINE"
   },
   {
    "providerEventId": "401873119",
@@ -197545,7 +199549,13 @@
      "100": 0.0042
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 80,
+   "absError": 67.9,
+   "error": -61.91,
+   "in80": false,
+   "in50": false,
+   "ladderBrier": 0.6688279183333333
   },
   {
    "providerEventId": "401873119",
@@ -197573,7 +199583,13 @@
      "100": 0.0105
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 30,
+   "absError": 14.8,
+   "error": -8.219999999999999,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.08230871833333335
   },
   {
    "providerEventId": "401873119",
@@ -197600,7 +199616,13 @@
      "7": 0.04
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 4,
+   "absError": 2,
+   "error": -1.7799999999999998,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.206389482
   },
   {
    "providerEventId": "401873119",
@@ -197628,7 +199650,13 @@
      "100": 0.0123
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 39,
+   "absError": 29.9,
+   "error": -20.95,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.09354145166666665
   },
   {
    "providerEventId": "401873119",
@@ -197655,7 +199683,13 @@
      "7": 0.017
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 1,
+   "error": -0.48,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.013730115999999997
   },
   {
    "providerEventId": "401873119",
@@ -197683,7 +199717,13 @@
      "100": 0.0008
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 14,
+   "absError": 11.6,
+   "error": -5.84,
+   "in80": true,
+   "in50": false,
+   "ladderBrier": 0.001798263333333333
   },
   {
    "providerEventId": "401873119",
@@ -197711,7 +199751,13 @@
      "100": 0.001
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 7,
+   "absError": 7,
+   "error": 0.7300000000000004,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0023864183333333327
   },
   {
    "providerEventId": "401873119",
@@ -197738,7 +199784,13 @@
      "7": 0.0039
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": -0.24,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0019273260000000005
   },
   {
    "providerEventId": "401873119",
@@ -197766,7 +199818,13 @@
      "100": 0.0063
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 3.8,
+   "error": 13.25,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.008947370000000001
   },
   {
    "providerEventId": "401873119",
@@ -197793,7 +199851,13 @@
      "7": 0.01
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 0,
+   "absError": 1,
+   "error": 1.19,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.007026816
   },
   {
    "providerEventId": "401873119",
@@ -197821,7 +199885,13 @@
      "100": 0.0009
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": 4.75,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.0012662583333333335
   },
   {
    "providerEventId": "401873119",
@@ -197848,7 +199918,13 @@
      "7": 0.0018
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 1,
+   "absError": 1,
+   "error": -0.45999999999999996,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.000746046
   },
   {
    "providerEventId": "401873119",
@@ -197876,7 +199952,13 @@
      "100": 0.0049
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 14,
+   "absError": 9.2,
+   "error": -0.6099999999999994,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.009018918333333334
   },
   {
    "providerEventId": "401873119",
@@ -197903,7 +199985,13 @@
      "7": 0.0144
     }
    },
-   "state": "PENDING"
+   "state": "GRADED",
+   "actual": 2,
+   "absError": 1,
+   "error": -0.71,
+   "in80": true,
+   "in50": true,
+   "ladderBrier": 0.008807868
   },
   {
    "providerEventId": "401873120",
@@ -202931,6 +205019,6 @@
    "state": "PENDING"
   }
  ],
- "gradedAt": "2026-12-13T20:31:35Z",
- "contentSha256": "c044b01f7662b0a4cbffcc0e3c1008598a6e702747fee18b6b019b764a4e17aa"
+ "gradedAt": "2026-12-13T23:37:24Z",
+ "contentSha256": "3997947778ffb3969736d97935d274725cc734e77cbd26d833003bf6c8ae8dd4"
 }
