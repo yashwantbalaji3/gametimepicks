@@ -1,7 +1,7 @@
 {
   "kind": "publication-slo",
   "date": "2026-12-12",
-  "platformState": "INCIDENT",
+  "platformState": "MISSED_COVERAGE",
   "sports": {
     "mlb": {
       "state": "NO_EVENT",
@@ -27,16 +27,22 @@
       "missed": []
     },
     "ufc": {
-      "state": "INCIDENT",
-      "reason": "1 event(s) have no forecast and the earliest one's deadline (2026-12-13T00:30:00.000Z, 90 min before its start) has passed",
-      "deadlineUtc": "2026-12-13T00:30:00.000Z",
+      "state": "MISSED_COVERAGE",
+      "reason": "1 of 13 event(s) started with no pre-event forecast; nothing is still pending",
+      "deadlineUtc": null,
       "counts": {
         "scheduled": 13,
         "published": 12,
-        "missedCoverage": 0,
-        "awaiting": 1
+        "missedCoverage": 1,
+        "awaiting": 0
       },
-      "missed": []
+      "missed": [
+        {
+          "id": "401928327",
+          "label": "Sergei Pavlovich vs Alex Pereira",
+          "startUtc": "2026-12-13T02:00Z"
+        }
+      ]
     },
     "epl": {
       "state": "PUBLISHING",
@@ -51,7 +57,7 @@
       "missed": []
     }
   },
-  "checkedAt": "2026-12-13T01:57:07.530Z",
+  "checkedAt": "2026-12-13T02:41:47.351Z",
   "scheduleSource": "mlb-statsapi",
   "leadMinutes": 90,
   "state": "NO_EVENT",
