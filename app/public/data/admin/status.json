@@ -1,6 +1,6 @@
 {
   "_note": "Machine-readable ops status derived from CANONICAL data. Read-only; never a source of truth for money. Regenerate with build-admin-status.mjs.",
-  "generatedAt": "2026-12-12T23:12:15.893Z",
+  "generatedAt": "2026-12-13T00:06:42.036Z",
   "canonical": {
     "record": "47-52",
     "bankroll": 14065.4,
@@ -105,7 +105,7 @@
     "forwardCoverage": {
       "present": true,
       "date": "2026-12-12",
-      "generatedAt": "2026-12-12T21:12:45Z",
+      "generatedAt": "2026-12-12T23:16:40Z",
       "sports": [
         {
           "sport": "epl",
@@ -123,15 +123,17 @@
         },
         {
           "sport": "ufc",
-          "state": "DERIVED",
+          "state": "STARTED",
           "counts": {
-            "scheduled": 13,
-            "priced": 12,
-            "generated": 11,
+            "scheduled": 0,
+            "priced": 0,
+            "generated": 0,
             "frozen": 0,
             "started": 0
           },
-          "findings": []
+          "findings": [
+            "CARD_STARTED:UFC 335: Oliveira vs. Lopes started 2026-12-12T22:00Z — no longer forward coverage"
+          ]
         },
         {
           "sport": "nfl",
@@ -166,12 +168,17 @@
     "dailyLifecycle": {
       "receiptDate": "2026-12-12",
       "present": true,
-      "generatedAt": "2026-12-12T21:12:44Z",
+      "generatedAt": "2026-12-12T23:16:39Z",
       "watchdog": [
         {
           "product": "homer-nukes",
           "kind": "INCIDENT_OPEN",
           "detail": "NOT_RUN: no Homer Nukes board exists for 2026-12-12"
+        },
+        {
+          "product": "epl-cards",
+          "kind": "STALE_ACTIVE_CARD",
+          "detail": "locked 2026-12-12T10:57:05Z, still ACTIVE"
         }
       ],
       "states": {
@@ -215,16 +222,16 @@
     "pendingApprovals": 4
   },
   "workflowHealth": {
-    "lastRunAt": "2026-12-12T23:12:15.379Z",
+    "lastRunAt": "2026-12-13T00:06:41.446Z",
     "ageHours": 0,
     "ok": true,
     "status": "pass",
-    "phase": "mlb-daily-production"
+    "phase": "nightly-settle"
   },
   "todayReadiness": {
     "_note": "Answers 'is TODAY's slate ready?' — distinct from workflowHealth, which answers 'did the last workflow finish?'.",
     "etDate": "2026-12-12",
-    "etTime": "18:12",
+    "etTime": "19:06",
     "stages": [
       {
         "stage": "schedule",
