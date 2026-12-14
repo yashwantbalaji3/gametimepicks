@@ -4,7 +4,7 @@
  "dataClass": "PRIVATE_PAPER_RECORD",
  "ledger": "experimental-forecast",
  "date": "2026-12-13",
- "generatedAt": "2026-12-14T00:22:52Z",
+ "generatedAt": "2026-12-14T00:31:21Z",
  "modelVersion": "nfl-regular-season-public-v1",
  "scope": "Experimental FORECAST accuracy only. This ledger is separate from validated picks, the market benchmark, MLB, Bank Builder, Moonshot, and Mr. Dub, and can never move money.",
  "whatIsGraded": "A forecast is a distribution, not a wager: winner correctness, margin/total error, 80% interval coverage, Brier and log loss. There is no W-L or ROI here because nothing was staked.",
@@ -620,23 +620,145 @@
     }
    },
    "marketBenchmark": null
-  }
- ],
- "pending": [
+  },
   {
    "canonicalEventId": "nfl-401873118",
+   "providerEventId": "401873118",
    "matchup": "LAC @ LV",
-   "state": "AWAITING_OFFICIAL_RESULT",
    "kickoffUtc": "2026-12-13T21:05Z",
-   "observed": "STATUS_SCHEDULED"
+   "seasonType": 2,
+   "week": 14,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-13/401873118.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "c9d3af78fa58747b",
+    "forecastGeneratedAt": "2026-12-13T01:11:16Z",
+    "revisionChain": [
+     {
+      "file": "401873118.json",
+      "generatedAt": "2026-12-13T01:11:16Z",
+      "inputHash": "c9d3af78fa58747b"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-14T00:22:52Z",
+    "settledAt": "2026-12-14T00:31:21Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 18,
+     "away": 41,
+     "margin": -23,
+     "total": 59,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "AWAY",
+     "modelFavoured": "HOME",
+     "correct": false,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": 2,
+     "actual": -23,
+     "absError": 25,
+     "insideInterval80": false
+    },
+    "total": {
+     "projected": 43,
+     "actual": 59,
+     "absError": 16,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 23,
+      "away": 20,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 26
+    },
+    "probabilistic": {
+     "brier": 0.388752,
+     "logLoss": 0.976837
+    }
+   },
+   "marketBenchmark": null
   },
   {
    "canonicalEventId": "nfl-401873120",
+   "providerEventId": "401873120",
    "matchup": "LAR @ SF",
-   "state": "AWAITING_OFFICIAL_RESULT",
    "kickoffUtc": "2026-12-13T21:25Z",
-   "observed": "STATUS_SCHEDULED"
-  },
+   "seasonType": 2,
+   "week": 14,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-13/401873120.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "99cc924bdac33837",
+    "forecastGeneratedAt": "2026-12-13T01:11:16Z",
+    "revisionChain": [
+     {
+      "file": "401873120.json",
+      "generatedAt": "2026-12-13T01:11:16Z",
+      "inputHash": "99cc924bdac33837"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-14T00:22:52Z",
+    "settledAt": "2026-12-14T00:31:21Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 27,
+     "away": 12,
+     "margin": 15,
+     "total": 39,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "HOME",
+     "modelFavoured": "HOME",
+     "correct": true,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": 6,
+     "actual": 15,
+     "absError": 9,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 49,
+     "actual": 39,
+     "absError": 10,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 28,
+      "away": 21,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 10
+    },
+    "probabilistic": {
+     "brier": 0.118474,
+     "logLoss": 0.421899
+    }
+   },
+   "marketBenchmark": null
+  }
+ ],
+ "pending": [
   {
    "canonicalEventId": "nfl-401873121",
    "matchup": "NYG @ SEA",
@@ -660,24 +782,24 @@
  ],
  "accounting": {
   "receipts": 14,
-  "settled": 9,
-  "pending": 3,
+  "settled": 11,
+  "pending": 1,
   "quarantined": 0,
   "recordElsewhere": 2,
   "reconciles": true
  },
  "metrics": {
-  "settledForecasts": 9,
-  "decisive": 9,
+  "settledForecasts": 11,
+  "decisive": 11,
   "ties": 0,
-  "winnerCorrect": 5,
-  "winnerAccuracy": 0.5556,
-  "marginMAE": 10,
-  "totalMAE": 11.2222,
-  "marginInterval80Coverage": 0.8889,
-  "totalInterval80Coverage": 0.6667,
-  "brier": 0.1749,
-  "logLoss": 0.5177
+  "winnerCorrect": 6,
+  "winnerAccuracy": 0.5455,
+  "marginMAE": 11.2727,
+  "totalMAE": 11.5455,
+  "marginInterval80Coverage": 0.8182,
+  "totalInterval80Coverage": 0.7273,
+  "brier": 0.1892,
+  "logLoss": 0.5508
  },
  "marketBenchmark": null,
  "comparison": null
