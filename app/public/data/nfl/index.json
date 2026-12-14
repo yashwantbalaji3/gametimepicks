@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-14T00:51:46Z",
+ "generatedAt": "2026-12-14T04:10:10Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -17,33 +17,33 @@
   }
  },
  "counts": {
-  "scheduledUpcoming": 18,
+  "scheduledUpcoming": 17,
   "forecastsTotal": 15,
-  "forecastsUpcoming": 2,
-  "forecastsStarted": 13,
+  "forecastsUpcoming": 1,
+  "forecastsStarted": 14,
   "marketEvents": 14,
-  "settled": 12
+  "settled": 13
  },
- "nextKickoffUtc": "2026-12-14T01:20Z",
- "nextMatchup": "BUF @ GB",
- "nextForecastUtc": "2026-12-14T01:20Z",
- "nextForecastMatchup": "BUF @ GB",
+ "nextKickoffUtc": "2026-12-15T01:15Z",
+ "nextMatchup": "PIT @ JAX",
+ "nextForecastUtc": "2026-12-15T01:15Z",
+ "nextForecastMatchup": "PIT @ JAX",
  "marketCapturedAt": "2026-10-11T11:41:55Z",
  "experimentalRecord": {
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-12-14T00:31:21Z",
+  "generatedAt": "2026-12-14T00:51:46Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
-  "settledForecasts": 205,
-  "decisive": 204,
-  "winnerAccuracy": 0.6127,
-  "marginMAE": 9.8439,
-  "totalMAE": 11.2049,
-  "marginInterval80Coverage": 0.7951,
-  "totalInterval80Coverage": 0.7902,
+  "settledForecasts": 206,
+  "decisive": 205,
+  "winnerAccuracy": 0.6146,
+  "marginMAE": 9.8883,
+  "totalMAE": 11.165,
+  "marginInterval80Coverage": 0.7913,
+  "totalInterval80Coverage": 0.7913,
   "cohorts": {
    "preseason": {
     "label": "preseason",
@@ -57,60 +57,19 @@
    },
    "regular-season": {
     "label": "regular-season",
-    "settledForecasts": 205,
-    "decisive": 204,
-    "winnerAccuracy": 0.6127,
-    "marginMAE": 9.8439,
-    "totalMAE": 11.2049,
-    "marginInterval80Coverage": 0.7951,
-    "totalInterval80Coverage": 0.7902
+    "settledForecasts": 206,
+    "decisive": 205,
+    "winnerAccuracy": 0.6146,
+    "marginMAE": 9.8883,
+    "totalMAE": 11.165,
+    "marginInterval80Coverage": 0.7913,
+    "totalInterval80Coverage": 0.7913
    }
   },
   "unknownSeasonTypeRows": 0,
   "note": "Experimental forecast accuracy only — not a betting record, and separate from every product ledger. Scope: regular-season cohort; season types never share an aggregate."
  },
  "events": [
-  {
-   "providerEventId": "401873122",
-   "canonicalEventId": "nfl-401873122",
-   "matchup": "BUF @ GB",
-   "home": {
-    "abbr": "GB",
-    "name": "Green Bay Packers"
-   },
-   "away": {
-    "abbr": "BUF",
-    "name": "Buffalo Bills"
-   },
-   "kickoffUtc": "2026-12-14T01:20Z",
-   "lifecycle": "UPCOMING",
-   "locked": false,
-   "state": "PUBLIC_EXPERIMENTAL",
-   "stateMeaning": "An early model forecast, not validated to out-predict the sportsbook market.",
-   "lean": null,
-   "projectedScore": {
-    "home": 22,
-    "away": 25,
-    "convention": "scores-derived-from-total-and-margin-v1"
-   },
-   "winProbability": {
-    "home": 0.3294,
-    "away": 0.6426
-   },
-   "total": {
-    "median": 47,
-    "p10": 30,
-    "p90": 64,
-    "head": "matchup-totals-v3-play-efficiency"
-   },
-   "hasMarket": false,
-   "receipt": {
-    "model": "nfl-regular-season-public-v1",
-    "version": 2,
-    "inputHash": "37136086cb1ddfc5",
-    "generatedAt": "2026-12-14T00:51:46Z"
-   }
-  },
   {
    "providerEventId": "401873123",
    "canonicalEventId": "nfl-401873123",
@@ -149,7 +108,7 @@
     "model": "nfl-regular-season-public-v1",
     "version": 2,
     "inputHash": "c913d2cdfd94d93e",
-    "generatedAt": "2026-12-14T00:51:46Z"
+    "generatedAt": "2026-12-14T04:10:10Z"
    }
   },
   {
@@ -657,10 +616,10 @@
     "name": "New York Giants"
    },
    "kickoffUtc": "2026-12-13T21:25Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 27,
@@ -683,6 +642,47 @@
     "version": 2,
     "inputHash": "3febc861d28aef4a",
     "generatedAt": "2026-12-13T01:11:16Z"
+   }
+  },
+  {
+   "providerEventId": "401873122",
+   "canonicalEventId": "nfl-401873122",
+   "matchup": "BUF @ GB",
+   "home": {
+    "abbr": "GB",
+    "name": "Green Bay Packers"
+   },
+   "away": {
+    "abbr": "BUF",
+    "name": "Buffalo Bills"
+   },
+   "kickoffUtc": "2026-12-14T01:20Z",
+   "lifecycle": "STARTED",
+   "locked": true,
+   "state": "STARTED",
+   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "lean": null,
+   "projectedScore": {
+    "home": 22,
+    "away": 25,
+    "convention": "scores-derived-from-total-and-margin-v1"
+   },
+   "winProbability": {
+    "home": 0.3294,
+    "away": 0.6426
+   },
+   "total": {
+    "median": 47,
+    "p10": 30,
+    "p90": 64,
+    "head": "matchup-totals-v3-play-efficiency"
+   },
+   "hasMarket": false,
+   "receipt": {
+    "model": "nfl-regular-season-public-v1",
+    "version": 2,
+    "inputHash": "37136086cb1ddfc5",
+    "generatedAt": "2026-12-14T00:22:52Z"
    }
   }
  ],
