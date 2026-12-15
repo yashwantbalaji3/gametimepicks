@@ -2,37 +2,37 @@
   "schemaVersion": 1,
   "artifact": "epl-lane-status",
   "dataClass": "INTERNAL_ADMIN",
-  "generatedAt": "2026-12-14T09:29:33Z",
+  "generatedAt": "2026-12-15T13:52:19Z",
   "nextCluster": {
     "kickoffUtc": "2026-12-19T15:00:00.000Z",
     "fixtures": 10,
-    "hoursAway": 125.51
+    "hoursAway": 97.13
   },
   "freshness": {
     "fixtures": {
       "state": "READ",
       "stampedAt": "2026-10-24T14:16:20Z",
-      "ageHours": 1219.22
+      "ageHours": 1247.6
     },
     "odds": {
       "state": "READ",
       "stampedAt": "2026-12-12T10:01:43Z",
-      "ageHours": 47.46
+      "ageHours": 75.84
     },
     "forecasts": {
       "state": "READ",
-      "stampedAt": "2026-12-14T09:29:30Z",
+      "stampedAt": "2026-12-15T13:52:11Z",
       "ageHours": 0
     },
     "playerProjections": {
       "state": "READ",
-      "stampedAt": "2026-12-14T09:29:32Z",
+      "stampedAt": "2026-12-15T13:52:17Z",
       "ageHours": 0
     },
     "results": {
       "state": "READ",
-      "stampedAt": "2026-12-14T09:29:18Z",
-      "ageHours": 0
+      "stampedAt": "2026-12-15T13:51:58Z",
+      "ageHours": 0.01
     }
   },
   "cadence": {
@@ -95,23 +95,23 @@
       "headroom": 70,
       "kickoffWindowHours": 30,
       "spendingFirings": 107,
-      "skippedFirings": 324
+      "skippedFirings": 322
     }
   },
   "forecastSet": {
-    "generatedAt": "2026-12-14T09:29:30Z",
+    "generatedAt": "2026-12-15T13:52:11Z",
     "counts": {
-      "READY_EXCEPT_ODDS": 1
+      "READY_EXCEPT_ODDS": 10
     },
-    "rows": 1
+    "rows": 10
   },
   "playerSet": {
-    "generatedAt": "2026-12-14T09:29:32Z",
+    "generatedAt": "2026-12-15T13:52:17Z",
     "validation": "VALIDATED_OUT_OF_SAMPLE",
     "counts": {
-      "fixtures": 1,
+      "fixtures": 10,
       "withLineup": 0,
-      "awaitingLineup": 1
+      "awaitingLineup": 10
     },
     "markets": [
       "anytime_goalscorer",
@@ -123,8 +123,8 @@
     "matches": 101,
     "hits": 46,
     "meanLogLoss": 1.0392731089108909,
-    "playerRows": 6736,
-    "playerVoided": 8494
+    "playerRows": 6780,
+    "playerVoided": 8580
   },
   "gate": {
     "maturity": "SCAFFOLDED",
@@ -146,14 +146,19 @@
     "all": true
   },
   "productLane": {
-    "live": true,
-    "blocked": null
+    "live": false,
+    "blocked": "the last price capture (Dec 12) is more than 3 days old"
   },
   "blockers": [
     {
       "id": "calibration-backtest",
       "state": "ENGINEERING",
       "detail": "90 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
+    },
+    {
+      "id": "product-lane-closed",
+      "state": "REALITY_GATED",
+      "detail": "the Lab gate has closed this lane: the last price capture (Dec 12) is more than 3 days old. It reopens by itself when the evidence returns."
     }
   ]
 }
