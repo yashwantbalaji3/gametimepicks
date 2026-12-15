@@ -1,0 +1,3957 @@
+{
+ "schema": "nba-minutes-shadow-forecast@1",
+ "dataClass": "PRIVATE_RESEARCH",
+ "productEligible": false,
+ "publicSurface": false,
+ "note": "SHADOW — never published, never a build input; the official v0.1 forecasts are unchanged. Minutes from nba-minutes-current-season@1; rates, engine and seed are the official ones; team scores are not carried.",
+ "date": "2026-12-15",
+ "games": [
+  {
+   "providerEventId": "401910115",
+   "tipUtc": "2026-12-16T01:00Z",
+   "frozenAt": "2026-12-15T05:40:55Z",
+   "officialInputAsOf": "2026-12-15T05:40:55Z",
+   "engine": {
+    "model": "nba-preseason-experimental-v0",
+    "simulations": 10000,
+    "seed": "29894177",
+    "seedPolicy": "fixed-per-game: hash(providerEventId)"
+   },
+   "home": {
+    "challenger": "nba-minutes-current-season@1",
+    "boxscoresUsed": 364,
+    "teamGamesUsed": 10,
+    "rawPool": 301.9135,
+    "factor": 0.7949,
+    "sum": 240,
+    "leftOut": [
+     {
+      "providerAthleteId": "4997530",
+      "name": "Khalifa Diop",
+      "basis": "none"
+     },
+     {
+      "providerAthleteId": "5106261",
+      "name": "Ernest Udeh Jr.",
+      "basis": "none"
+     }
+    ],
+    "engineRescaleFactor": 1,
+    "players": [
+     {
+      "providerAthleteId": "3992",
+      "name": "James Harden",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 27.6459,
+      "challengerMinutes": 27.6459,
+      "minutesSd": 3.1492,
+      "ceiling": 40,
+      "officialExpectedMinutes": 41.9094,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 27.63,
+       "sd": 3.17,
+       "p10": 23.52,
+       "p50": 27.61,
+       "p90": 31.73
+      },
+      "pts": {
+       "mean": 13.1,
+       "sd": 4.64,
+       "p10": 7.25,
+       "p50": 12.96,
+       "p90": 19.08
+      },
+      "reb": {
+       "mean": 3.4,
+       "sd": 1.76,
+       "p10": 1.13,
+       "p50": 3.34,
+       "p90": 5.72
+      },
+      "ast": {
+       "mean": 3.62,
+       "sd": 1.98,
+       "p10": 1.05,
+       "p50": 3.53,
+       "p90": 6.19
+      },
+      "threePm": {
+       "mean": 1.49,
+       "sd": 1.17,
+       "p10": 0,
+       "p50": 1.37,
+       "p90": 3.08
+      },
+      "pra": {
+       "mean": 20.12,
+       "sd": 5.61,
+       "p10": 13.13,
+       "p50": 19.94,
+       "p90": 27.39
+      },
+      "ptsReb": {
+       "mean": 16.5,
+       "sd": 5.08,
+       "p10": 10.18,
+       "p50": 16.36,
+       "p90": 23.05
+      },
+      "ptsAst": {
+       "mean": 16.72,
+       "sd": 5.18,
+       "p10": 10.2,
+       "p50": 16.56,
+       "p90": 23.35
+      }
+     },
+     {
+      "providerAthleteId": "3908809",
+      "name": "Donovan Mitchell",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 27.4251,
+      "challengerMinutes": 27.4251,
+      "minutesSd": 2.4358,
+      "ceiling": 38,
+      "officialExpectedMinutes": 41.2442,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 27.43,
+       "sd": 2.44,
+       "p10": 24.26,
+       "p50": 27.45,
+       "p90": 30.51
+      },
+      "pts": {
+       "mean": 20.9,
+       "sd": 6.21,
+       "p10": 13.14,
+       "p50": 20.81,
+       "p90": 28.97
+      },
+      "reb": {
+       "mean": 3.65,
+       "sd": 1.72,
+       "p10": 1.43,
+       "p50": 3.6,
+       "p90": 5.92
+      },
+      "ast": {
+       "mean": 2.44,
+       "sd": 1.67,
+       "p10": 0.1,
+       "p50": 2.34,
+       "p90": 4.7
+      },
+      "threePm": {
+       "mean": 2.02,
+       "sd": 1.04,
+       "p10": 0.65,
+       "p50": 2,
+       "p90": 3.38
+      },
+      "pra": {
+       "mean": 26.99,
+       "sd": 6.79,
+       "p10": 18.4,
+       "p50": 26.81,
+       "p90": 35.75
+      },
+      "ptsReb": {
+       "mean": 24.55,
+       "sd": 6.54,
+       "p10": 16.4,
+       "p50": 24.41,
+       "p90": 33.05
+      },
+      "ptsAst": {
+       "mean": 23.34,
+       "sd": 6.47,
+       "p10": 15.22,
+       "p50": 23.17,
+       "p90": 31.67
+      }
+     },
+     {
+      "providerAthleteId": "4432158",
+      "name": "Evan Mobley",
+      "inOfficialPool": true,
+      "minutesBasis": "season",
+      "expectedMinutes": 25.3242,
+      "challengerMinutes": 25.3242,
+      "minutesSd": 3.3561,
+      "ceiling": 38,
+      "officialExpectedMinutes": 41.2442,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 25.33,
+       "sd": 3.37,
+       "p10": 21.06,
+       "p50": 25.32,
+       "p90": 29.59
+      },
+      "pts": {
+       "mean": 11.21,
+       "sd": 3.37,
+       "p10": 6.98,
+       "p50": 11.05,
+       "p90": 15.57
+      },
+      "reb": {
+       "mean": 5.15,
+       "sd": 2.41,
+       "p10": 2.1,
+       "p50": 5.08,
+       "p90": 8.29
+      },
+      "ast": {
+       "mean": 2.8,
+       "sd": 1.2,
+       "p10": 1.28,
+       "p50": 2.77,
+       "p90": 4.35
+      },
+      "threePm": {
+       "mean": 0.89,
+       "sd": 0.44,
+       "p10": 0.33,
+       "p50": 0.86,
+       "p90": 1.47
+      },
+      "pra": {
+       "mean": 19.17,
+       "sd": 4.72,
+       "p10": 13.36,
+       "p50": 18.92,
+       "p90": 25.23
+      },
+      "ptsReb": {
+       "mean": 16.37,
+       "sd": 4.37,
+       "p10": 10.98,
+       "p50": 16.13,
+       "p90": 22
+      },
+      "ptsAst": {
+       "mean": 14.02,
+       "sd": 3.75,
+       "p10": 9.33,
+       "p50": 13.85,
+       "p90": 18.89
+      }
+     },
+     {
+      "providerAthleteId": "4066328",
+      "name": "Jarrett Allen",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 23.7684,
+      "challengerMinutes": 23.7684,
+      "minutesSd": 2.6352,
+      "ceiling": 33,
+      "officialExpectedMinutes": 34.5919,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 23.79,
+       "sd": 2.65,
+       "p10": 20.41,
+       "p50": 23.74,
+       "p90": 27.19
+      },
+      "pts": {
+       "mean": 11.3,
+       "sd": 5.1,
+       "p10": 4.8,
+       "p50": 11.17,
+       "p90": 17.91
+      },
+      "reb": {
+       "mean": 5.19,
+       "sd": 1.89,
+       "p10": 2.85,
+       "p50": 5.11,
+       "p90": 7.66
+      },
+      "ast": {
+       "mean": 0.94,
+       "sd": 0.68,
+       "p10": 0,
+       "p50": 0.88,
+       "p90": 1.87
+      },
+      "threePm": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      },
+      "pra": {
+       "mean": 17.42,
+       "sd": 5.67,
+       "p10": 10.2,
+       "p50": 17.22,
+       "p90": 24.74
+      },
+      "ptsReb": {
+       "mean": 16.49,
+       "sd": 5.59,
+       "p10": 9.41,
+       "p50": 16.25,
+       "p90": 23.71
+      },
+      "ptsAst": {
+       "mean": 12.24,
+       "sd": 5.17,
+       "p10": 5.65,
+       "p50": 12.04,
+       "p90": 18.96
+      }
+     },
+     {
+      "providerAthleteId": "4576087",
+      "name": "Peyton Watson",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 22.258,
+      "challengerMinutes": 22.258,
+      "minutesSd": 2.1404,
+      "ceiling": 37,
+      "officialExpectedMinutes": 32.7692,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 22.26,
+       "sd": 2.15,
+       "p10": 19.52,
+       "p50": 22.26,
+       "p90": 25
+      },
+      "pts": {
+       "mean": 11.19,
+       "sd": 5.49,
+       "p10": 4.05,
+       "p50": 11.08,
+       "p90": 18.3
+      },
+      "reb": {
+       "mean": 3.71,
+       "sd": 2.05,
+       "p10": 1.04,
+       "p50": 3.6,
+       "p90": 6.4
+      },
+      "ast": {
+       "mean": 1.62,
+       "sd": 1.11,
+       "p10": 0.03,
+       "p50": 1.56,
+       "p90": 3.14
+      },
+      "threePm": {
+       "mean": 1.21,
+       "sd": 0.95,
+       "p10": 0,
+       "p50": 1.14,
+       "p90": 2.52
+      },
+      "pra": {
+       "mean": 16.52,
+       "sd": 6.12,
+       "p10": 8.76,
+       "p50": 16.32,
+       "p90": 24.6
+      },
+      "ptsReb": {
+       "mean": 14.91,
+       "sd": 5.96,
+       "p10": 7.24,
+       "p50": 14.76,
+       "p90": 22.71
+      },
+      "ptsAst": {
+       "mean": 12.81,
+       "sd": 5.64,
+       "p10": 5.54,
+       "p50": 12.66,
+       "p90": 20.12
+      }
+     },
+     {
+      "providerAthleteId": "4066757",
+      "name": "Sam Merrill",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 19.1578,
+      "challengerMinutes": 19.1578,
+      "minutesSd": 2.6617,
+      "ceiling": 31,
+      "officialExpectedMinutes": 23.283,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 19.11,
+       "sd": 2.66,
+       "p10": 15.74,
+       "p50": 19.11,
+       "p90": 22.52
+      },
+      "pts": {
+       "mean": 8.03,
+       "sd": 4.26,
+       "p10": 2.55,
+       "p50": 7.89,
+       "p90": 13.65
+      },
+      "reb": {
+       "mean": 0.86,
+       "sd": 0.69,
+       "p10": 0,
+       "p50": 0.79,
+       "p90": 1.81
+      },
+      "ast": {
+       "mean": 1.03,
+       "sd": 0.71,
+       "p10": 0.05,
+       "p50": 0.97,
+       "p90": 2.01
+      },
+      "threePm": {
+       "mean": 1.83,
+       "sd": 1.04,
+       "p10": 0.46,
+       "p50": 1.79,
+       "p90": 3.18
+      },
+      "pra": {
+       "mean": 9.93,
+       "sd": 4.44,
+       "p10": 4.23,
+       "p50": 9.73,
+       "p90": 15.72
+      },
+      "ptsReb": {
+       "mean": 8.89,
+       "sd": 4.34,
+       "p10": 3.29,
+       "p50": 8.7,
+       "p90": 14.61
+      },
+      "ptsAst": {
+       "mean": 9.07,
+       "sd": 4.35,
+       "p10": 3.48,
+       "p50": 8.9,
+       "p90": 14.73
+      }
+     },
+     {
+      "providerAthleteId": "4683747",
+      "name": "Jaylon Tyson",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 20.2139,
+      "challengerMinutes": 20.2139,
+      "minutesSd": 5.0871,
+      "ceiling": 34,
+      "officialExpectedMinutes": 10.841,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 20.33,
+       "sd": 5.14,
+       "p10": 13.75,
+       "p50": 20.3,
+       "p90": 26.95
+      },
+      "pts": {
+       "mean": 5.8,
+       "sd": 5.47,
+       "p10": 0,
+       "p50": 4.78,
+       "p90": 13.33
+      },
+      "reb": {
+       "mean": 4.5,
+       "sd": 3.17,
+       "p10": 0.47,
+       "p50": 4.1,
+       "p90": 8.77
+      },
+      "ast": {
+       "mean": 1.47,
+       "sd": 1.2,
+       "p10": 0,
+       "p50": 1.31,
+       "p90": 3.1
+      },
+      "threePm": {
+       "mean": 0.33,
+       "sd": 0.38,
+       "p10": 0,
+       "p50": 0.21,
+       "p90": 0.87
+      },
+      "pra": {
+       "mean": 11.78,
+       "sd": 6.83,
+       "p10": 3.96,
+       "p50": 10.72,
+       "p90": 21.08
+      },
+      "ptsReb": {
+       "mean": 10.3,
+       "sd": 6.57,
+       "p10": 2.83,
+       "p50": 9.26,
+       "p90": 19.27
+      },
+      "ptsAst": {
+       "mean": 7.28,
+       "sd": 5.7,
+       "p10": 1,
+       "p50": 6.18,
+       "p90": 15.04
+      }
+     },
+     {
+      "providerAthleteId": "5023693",
+      "name": "Tyrese Proctor",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 15.6601,
+      "challengerMinutes": 15.6601,
+      "minutesSd": 4.7703,
+      "ceiling": 34,
+      "officialExpectedMinutes": 3.6953,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "fallback-0.5x-rate",
+      "minutes": {
+       "mean": 15.7,
+       "sd": 4.75,
+       "p10": 9.62,
+       "p50": 15.63,
+       "p90": 21.92
+      },
+      "pts": {
+       "mean": 8.08,
+       "sd": 4.81,
+       "p10": 2.35,
+       "p50": 7.49,
+       "p90": 14.48
+      },
+      "reb": {
+       "mean": 2.61,
+       "sd": 1.53,
+       "p10": 0.78,
+       "p50": 2.41,
+       "p90": 4.64
+      },
+      "ast": {
+       "mean": 1.37,
+       "sd": 0.82,
+       "p10": 0.4,
+       "p50": 1.27,
+       "p90": 2.47
+      },
+      "threePm": {
+       "mean": 0.73,
+       "sd": 0.43,
+       "p10": 0.21,
+       "p50": 0.68,
+       "p90": 1.31
+      },
+      "pra": {
+       "mean": 12.05,
+       "sd": 5.72,
+       "p10": 5.16,
+       "p50": 11.39,
+       "p90": 19.71
+      },
+      "ptsReb": {
+       "mean": 10.68,
+       "sd": 5.41,
+       "p10": 4.18,
+       "p50": 10.05,
+       "p90": 17.86
+      },
+      "ptsAst": {
+       "mean": 9.45,
+       "sd": 5.1,
+       "p10": 3.4,
+       "p50": 8.83,
+       "p90": 16.2
+      }
+     },
+     {
+      "providerAthleteId": "3934723",
+      "name": "Thomas Bryant",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 11.129,
+      "challengerMinutes": 11.129,
+      "minutesSd": 2.4036,
+      "ceiling": 27,
+      "officialExpectedMinutes": 3.5479,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 11.17,
+       "sd": 2.38,
+       "p10": 8.12,
+       "p50": 11.18,
+       "p90": 14.22
+      },
+      "pts": {
+       "mean": 7.37,
+       "sd": 5.8,
+       "p10": 0,
+       "p50": 6.65,
+       "p90": 15.29
+      },
+      "reb": {
+       "mean": 6.08,
+       "sd": 5.11,
+       "p10": 0,
+       "p50": 5.34,
+       "p90": 13.14
+      },
+      "ast": {
+       "mean": 0.99,
+       "sd": 1.08,
+       "p10": 0,
+       "p50": 0.69,
+       "p90": 2.53
+      },
+      "threePm": {
+       "mean": 1.49,
+       "sd": 1.19,
+       "p10": 0,
+       "p50": 1.33,
+       "p90": 3.09
+      },
+      "pra": {
+       "mean": 14.43,
+       "sd": 8.17,
+       "p10": 4.7,
+       "p50": 13.44,
+       "p90": 25.4
+      },
+      "ptsReb": {
+       "mean": 13.44,
+       "sd": 8.02,
+       "p10": 3.95,
+       "p50": 12.54,
+       "p90": 24.27
+      },
+      "ptsAst": {
+       "mean": 8.36,
+       "sd": 5.96,
+       "p10": 1.08,
+       "p50": 7.61,
+       "p90": 16.53
+      }
+     },
+     {
+      "providerAthleteId": "4701233",
+      "name": "Craig Porter Jr.",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 4.7696,
+      "challengerMinutes": 4.7696,
+      "minutesSd": 3.9481,
+      "ceiling": 28,
+      "officialExpectedMinutes": 3.5479,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 5.01,
+       "sd": 3.56,
+       "p10": 0,
+       "p50": 4.78,
+       "p90": 9.74
+      },
+      "pts": {
+       "mean": 0.86,
+       "sd": 1.3,
+       "p10": 0,
+       "p50": 0.26,
+       "p90": 2.6
+      },
+      "reb": {
+       "mean": 1.08,
+       "sd": 1.43,
+       "p10": 0,
+       "p50": 0.53,
+       "p90": 3.02
+      },
+      "ast": {
+       "mean": 1.28,
+       "sd": 1.33,
+       "p10": 0,
+       "p50": 0.92,
+       "p90": 3.07
+      },
+      "threePm": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      },
+      "pra": {
+       "mean": 3.22,
+       "sd": 2.98,
+       "p10": 0,
+       "p50": 2.55,
+       "p90": 7.23
+      },
+      "ptsReb": {
+       "mean": 1.95,
+       "sd": 2.15,
+       "p10": 0,
+       "p50": 1.3,
+       "p90": 4.79
+      },
+      "ptsAst": {
+       "mean": 2.14,
+       "sd": 2.14,
+       "p10": 0,
+       "p50": 1.6,
+       "p90": 5
+      }
+     },
+     {
+      "providerAthleteId": "4702134",
+      "name": "Norchad Omier",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 9.8571,
+      "challengerMinutes": 9.8571,
+      "minutesSd": 3.9984,
+      "ceiling": 27,
+      "officialExpectedMinutes": 3.3261,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 9.87,
+       "sd": 3.97,
+       "p10": 4.79,
+       "p50": 9.82,
+       "p90": 14.99
+      },
+      "pts": {
+       "mean": 9.87,
+       "sd": 3.97,
+       "p10": 4.79,
+       "p50": 9.82,
+       "p90": 14.99
+      },
+      "reb": {
+       "mean": 3.33,
+       "sd": 2.22,
+       "p10": 0.73,
+       "p50": 2.99,
+       "p90": 6.36
+      },
+      "ast": {
+       "mean": 1.2,
+       "sd": 1.17,
+       "p10": 0,
+       "p50": 0.94,
+       "p90": 2.8
+      },
+      "threePm": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      },
+      "pra": {
+       "mean": 14.4,
+       "sd": 6.15,
+       "p10": 6.79,
+       "p50": 14.08,
+       "p90": 22.39
+      },
+      "ptsReb": {
+       "mean": 13.2,
+       "sd": 5.6,
+       "p10": 6.22,
+       "p50": 12.96,
+       "p90": 20.53
+      },
+      "ptsAst": {
+       "mean": 11.07,
+       "sd": 4.58,
+       "p10": 5.29,
+       "p50": 10.95,
+       "p90": 17.05
+      }
+     },
+     {
+      "providerAthleteId": "2995706",
+      "name": "Mario Hezonja",
+      "inOfficialPool": false,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 12.1227,
+      "challengerMinutes": 12.1227,
+      "minutesSd": 4.84,
+      "ceiling": 34,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 12.23,
+       "sd": 4.81,
+       "p10": 6.12,
+       "p50": 12.22,
+       "p90": 18.35
+      },
+      "pts": {
+       "mean": 6.31,
+       "sd": 4.16,
+       "p10": 1.51,
+       "p50": 5.64,
+       "p90": 11.9
+      },
+      "reb": {
+       "mean": 2.29,
+       "sd": 1.5,
+       "p10": 0.55,
+       "p50": 2.07,
+       "p90": 4.26
+      },
+      "ast": {
+       "mean": 1.06,
+       "sd": 0.7,
+       "p10": 0.24,
+       "p50": 0.95,
+       "p90": 2
+      },
+      "threePm": {
+       "mean": 0.57,
+       "sd": 0.37,
+       "p10": 0.14,
+       "p50": 0.51,
+       "p90": 1.07
+      },
+      "pra": {
+       "mean": 9.66,
+       "sd": 5.23,
+       "p10": 3.59,
+       "p50": 8.9,
+       "p90": 16.7
+      },
+      "ptsReb": {
+       "mean": 8.6,
+       "sd": 4.91,
+       "p10": 2.91,
+       "p50": 7.87,
+       "p90": 15.24
+      },
+      "ptsAst": {
+       "mean": 7.38,
+       "sd": 4.46,
+       "p10": 2.17,
+       "p50": 6.66,
+       "p90": 13.31
+      }
+     },
+     {
+      "providerAthleteId": "4702099",
+      "name": "Zack Austin",
+      "inOfficialPool": false,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 4.1734,
+      "challengerMinutes": 4.1734,
+      "minutesSd": 2.0906,
+      "ceiling": 9,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 4.18,
+       "sd": 2.08,
+       "p10": 1.41,
+       "p50": 4.17,
+       "p90": 6.88
+      },
+      "pts": {
+       "mean": 2.13,
+       "sd": 1.57,
+       "p10": 0.31,
+       "p50": 1.85,
+       "p90": 4.23
+      },
+      "reb": {
+       "mean": 0.78,
+       "sd": 0.58,
+       "p10": 0.11,
+       "p50": 0.68,
+       "p90": 1.57
+      },
+      "ast": {
+       "mean": 0.36,
+       "sd": 0.27,
+       "p10": 0.05,
+       "p50": 0.31,
+       "p90": 0.73
+      },
+      "threePm": {
+       "mean": 0.19,
+       "sd": 0.14,
+       "p10": 0.03,
+       "p50": 0.17,
+       "p90": 0.39
+      },
+      "pra": {
+       "mean": 3.27,
+       "sd": 2.05,
+       "p10": 0.85,
+       "p50": 2.97,
+       "p90": 6.01
+      },
+      "ptsReb": {
+       "mean": 2.9,
+       "sd": 1.9,
+       "p10": 0.69,
+       "p50": 2.61,
+       "p90": 5.42
+      },
+      "ptsAst": {
+       "mean": 2.49,
+       "sd": 1.71,
+       "p10": 0.52,
+       "p50": 2.2,
+       "p90": 4.79
+      }
+     },
+     {
+      "providerAthleteId": "5041951",
+      "name": "Meleek Thomas",
+      "inOfficialPool": false,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 16.4948,
+      "challengerMinutes": 16.4948,
+      "minutesSd": 2.7782,
+      "ceiling": 34,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 16.5,
+       "sd": 2.78,
+       "p10": 12.94,
+       "p50": 16.51,
+       "p90": 20.08
+      },
+      "pts": {
+       "mean": 8.48,
+       "sd": 4.43,
+       "p10": 2.9,
+       "p50": 8.2,
+       "p90": 14.27
+      },
+      "reb": {
+       "mean": 3.08,
+       "sd": 1.63,
+       "p10": 1.03,
+       "p50": 2.98,
+       "p90": 5.21
+      },
+      "ast": {
+       "mean": 1.44,
+       "sd": 0.76,
+       "p10": 0.49,
+       "p50": 1.39,
+       "p90": 2.43
+      },
+      "threePm": {
+       "mean": 0.78,
+       "sd": 0.4,
+       "p10": 0.28,
+       "p50": 0.76,
+       "p90": 1.31
+      },
+      "pra": {
+       "mean": 13,
+       "sd": 5.05,
+       "p10": 6.79,
+       "p50": 12.62,
+       "p90": 19.77
+      },
+      "ptsReb": {
+       "mean": 11.56,
+       "sd": 4.9,
+       "p10": 5.51,
+       "p50": 11.22,
+       "p90": 18.02
+      },
+      "ptsAst": {
+       "mean": 9.93,
+       "sd": 4.57,
+       "p10": 4.15,
+       "p50": 9.62,
+       "p90": 15.92
+      }
+     }
+    ]
+   },
+   "away": {
+    "challenger": "nba-minutes-current-season@1",
+    "boxscoresUsed": 364,
+    "teamGamesUsed": 10,
+    "rawPool": 252.4631,
+    "factor": 0.9506,
+    "sum": 240,
+    "leftOut": [],
+    "engineRescaleFactor": 1,
+    "players": [
+     {
+      "providerAthleteId": "5104157",
+      "name": "Victor Wembanyama",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 33.0345,
+      "challengerMinutes": 33.0345,
+      "minutesSd": 2.3147,
+      "ceiling": 39,
+      "officialExpectedMinutes": 40.8093,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 33.07,
+       "sd": 2.3,
+       "p10": 30.12,
+       "p50": 33.06,
+       "p90": 36.03
+      },
+      "pts": {
+       "mean": 22.67,
+       "sd": 6.87,
+       "p10": 13.8,
+       "p50": 22.65,
+       "p90": 31.44
+      },
+      "reb": {
+       "mean": 7.98,
+       "sd": 2.99,
+       "p10": 4.18,
+       "p50": 7.93,
+       "p90": 11.79
+      },
+      "ast": {
+       "mean": 2.34,
+       "sd": 1.49,
+       "p10": 0.28,
+       "p50": 2.27,
+       "p90": 4.31
+      },
+      "threePm": {
+       "mean": 1.88,
+       "sd": 1.21,
+       "p10": 0.15,
+       "p50": 1.82,
+       "p90": 3.48
+      },
+      "pra": {
+       "mean": 32.98,
+       "sd": 7.79,
+       "p10": 23.1,
+       "p50": 32.8,
+       "p90": 43.06
+      },
+      "ptsReb": {
+       "mean": 30.64,
+       "sd": 7.58,
+       "p10": 20.99,
+       "p50": 30.48,
+       "p90": 40.46
+      },
+      "ptsAst": {
+       "mean": 25,
+       "sd": 7.08,
+       "p10": 16.04,
+       "p50": 24.93,
+       "p90": 34.06
+      }
+     },
+     {
+      "providerAthleteId": "4395630",
+      "name": "Devin Vassell",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 30.7055,
+      "challengerMinutes": 30.7055,
+      "minutesSd": 4.369,
+      "ceiling": 38,
+      "officialExpectedMinutes": 38.4279,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 30.7,
+       "sd": 4.29,
+       "p10": 25.14,
+       "p50": 30.76,
+       "p90": 36.21
+      },
+      "pts": {
+       "mean": 10.91,
+       "sd": 3.84,
+       "p10": 6.16,
+       "p50": 10.74,
+       "p90": 15.89
+      },
+      "reb": {
+       "mean": 5.04,
+       "sd": 2.14,
+       "p10": 2.36,
+       "p50": 4.98,
+       "p90": 7.84
+      },
+      "ast": {
+       "mean": 2.43,
+       "sd": 1.17,
+       "p10": 0.95,
+       "p50": 2.36,
+       "p90": 3.98
+      },
+      "threePm": {
+       "mean": 2.26,
+       "sd": 1.24,
+       "p10": 0.66,
+       "p50": 2.2,
+       "p90": 3.89
+      },
+      "pra": {
+       "mean": 18.39,
+       "sd": 4.94,
+       "p10": 12.26,
+       "p50": 18.09,
+       "p90": 24.79
+      },
+      "ptsReb": {
+       "mean": 15.96,
+       "sd": 4.63,
+       "p10": 10.22,
+       "p50": 15.72,
+       "p90": 21.93
+      },
+      "ptsAst": {
+       "mean": 13.34,
+       "sd": 4.15,
+       "p10": 8.21,
+       "p50": 13.15,
+       "p90": 18.72
+      }
+     },
+     {
+      "providerAthleteId": "6440",
+      "name": "Tobias Harris",
+      "inOfficialPool": true,
+      "minutesBasis": "fallback-v0.1",
+      "expectedMinutes": 32.606,
+      "challengerMinutes": 32.606,
+      "minutesSd": 5.6695,
+      "ceiling": 34.2992,
+      "officialExpectedMinutes": 37.1289,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 32.66,
+       "sd": 5.65,
+       "p10": 25.31,
+       "p50": 32.71,
+       "p90": 39.95
+      },
+      "pts": {
+       "mean": 16.95,
+       "sd": 7.24,
+       "p10": 8.12,
+       "p50": 16.56,
+       "p90": 26.38
+      },
+      "reb": {
+       "mean": 6.75,
+       "sd": 1.88,
+       "p10": 4.46,
+       "p50": 6.6,
+       "p90": 9.24
+      },
+      "ast": {
+       "mean": 1.74,
+       "sd": 1.46,
+       "p10": 0,
+       "p50": 1.55,
+       "p90": 3.75
+      },
+      "threePm": {
+       "mean": 1.59,
+       "sd": 1.21,
+       "p10": 0,
+       "p50": 1.48,
+       "p90": 3.24
+      },
+      "pra": {
+       "mean": 25.44,
+       "sd": 8.19,
+       "p10": 15.31,
+       "p50": 24.89,
+       "p90": 36.3
+      },
+      "ptsReb": {
+       "mean": 23.7,
+       "sd": 7.94,
+       "p10": 13.94,
+       "p50": 23.2,
+       "p90": 34.14
+      },
+      "ptsAst": {
+       "mean": 18.69,
+       "sd": 7.47,
+       "p10": 9.53,
+       "p50": 18.21,
+       "p90": 28.48
+      }
+     },
+     {
+      "providerAthleteId": "4845367",
+      "name": "Stephon Castle",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 32.2159,
+      "challengerMinutes": 32.2159,
+      "minutesSd": 2.5792,
+      "ceiling": 38,
+      "officialExpectedMinutes": 35.0722,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 32.21,
+       "sd": 2.55,
+       "p10": 28.97,
+       "p50": 32.18,
+       "p90": 35.47
+      },
+      "pts": {
+       "mean": 15.62,
+       "sd": 4.67,
+       "p10": 9.68,
+       "p50": 15.6,
+       "p90": 21.58
+      },
+      "reb": {
+       "mean": 5.05,
+       "sd": 1.22,
+       "p10": 3.51,
+       "p50": 5.03,
+       "p90": 6.64
+      },
+      "ast": {
+       "mean": 5.44,
+       "sd": 1.77,
+       "p10": 3.19,
+       "p50": 5.42,
+       "p90": 7.72
+      },
+      "threePm": {
+       "mean": 1.17,
+       "sd": 0.9,
+       "p10": 0,
+       "p50": 1.08,
+       "p90": 2.42
+      },
+      "pra": {
+       "mean": 26.12,
+       "sd": 5.32,
+       "p10": 19.45,
+       "p50": 25.99,
+       "p90": 32.98
+      },
+      "ptsReb": {
+       "mean": 20.67,
+       "sd": 4.9,
+       "p10": 14.47,
+       "p50": 20.6,
+       "p90": 27.04
+      },
+      "ptsAst": {
+       "mean": 21.07,
+       "sd": 5.07,
+       "p10": 14.68,
+       "p50": 20.99,
+       "p90": 27.59
+      }
+     },
+     {
+      "providerAthleteId": "4592479",
+      "name": "Julian Champagnie",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 28.424,
+      "challengerMinutes": 28.424,
+      "minutesSd": 4.3552,
+      "ceiling": 37,
+      "officialExpectedMinutes": 34.098,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 28.39,
+       "sd": 4.36,
+       "p10": 22.79,
+       "p50": 28.38,
+       "p90": 33.97
+      },
+      "pts": {
+       "mean": 10.73,
+       "sd": 5.77,
+       "p10": 3.36,
+       "p50": 10.45,
+       "p90": 18.22
+      },
+      "reb": {
+       "mean": 5.07,
+       "sd": 2.5,
+       "p10": 1.91,
+       "p50": 4.93,
+       "p90": 8.36
+      },
+      "ast": {
+       "mean": 1.53,
+       "sd": 0.87,
+       "p10": 0.41,
+       "p50": 1.48,
+       "p90": 2.65
+      },
+      "threePm": {
+       "mean": 2.66,
+       "sd": 1.55,
+       "p10": 0.61,
+       "p50": 2.56,
+       "p90": 4.73
+      },
+      "pra": {
+       "mean": 17.33,
+       "sd": 6.65,
+       "p10": 8.99,
+       "p50": 16.9,
+       "p90": 26.05
+      },
+      "ptsReb": {
+       "mean": 15.8,
+       "sd": 6.5,
+       "p10": 7.66,
+       "p50": 15.37,
+       "p90": 24.29
+      },
+      "ptsAst": {
+       "mean": 12.26,
+       "sd": 5.9,
+       "p10": 4.69,
+       "p50": 11.93,
+       "p90": 19.97
+      }
+     },
+     {
+      "providerAthleteId": "5037871",
+      "name": "Dylan Harper",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 24.8749,
+      "challengerMinutes": 24.8749,
+      "minutesSd": 9.3224,
+      "ceiling": 39,
+      "officialExpectedMinutes": 28.9021,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 24.94,
+       "sd": 9.31,
+       "p10": 13.01,
+       "p50": 24.86,
+       "p90": 37.12
+      },
+      "pts": {
+       "mean": 12.9,
+       "sd": 7.21,
+       "p10": 4.45,
+       "p50": 11.81,
+       "p90": 22.51
+      },
+      "reb": {
+       "mean": 5.52,
+       "sd": 2.55,
+       "p10": 2.47,
+       "p50": 5.26,
+       "p90": 8.86
+      },
+      "ast": {
+       "mean": 2.72,
+       "sd": 1.41,
+       "p10": 1.04,
+       "p50": 2.54,
+       "p90": 4.59
+      },
+      "threePm": {
+       "mean": 1.25,
+       "sd": 0.95,
+       "p10": 0.11,
+       "p50": 1.09,
+       "p90": 2.53
+      },
+      "pra": {
+       "mean": 21.13,
+       "sd": 9.7,
+       "p10": 9.59,
+       "p50": 20.11,
+       "p90": 34.03
+      },
+      "ptsReb": {
+       "mean": 18.41,
+       "sd": 8.85,
+       "p10": 7.91,
+       "p50": 17.39,
+       "p90": 30.2
+      },
+      "ptsAst": {
+       "mean": 15.61,
+       "sd": 7.98,
+       "p10": 6.24,
+       "p50": 14.59,
+       "p90": 26.21
+      }
+     },
+     {
+      "providerAthleteId": "6578",
+      "name": "Harrison Barnes",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 12.6751,
+      "challengerMinutes": 12.6751,
+      "minutesSd": 6.7722,
+      "ceiling": 26,
+      "officialExpectedMinutes": 8.6598,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 12.74,
+       "sd": 6.52,
+       "p10": 4.08,
+       "p50": 12.69,
+       "p90": 21.21
+      },
+      "pts": {
+       "mean": 2.74,
+       "sd": 2.83,
+       "p10": 0,
+       "p50": 1.98,
+       "p90": 6.61
+      },
+      "reb": {
+       "mean": 1.41,
+       "sd": 1.3,
+       "p10": 0,
+       "p50": 1.13,
+       "p90": 3.18
+      },
+      "ast": {
+       "mean": 0.3,
+       "sd": 0.38,
+       "p10": 0,
+       "p50": 0.16,
+       "p90": 0.81
+      },
+      "threePm": {
+       "mean": 0.58,
+       "sd": 0.72,
+       "p10": 0,
+       "p50": 0.33,
+       "p90": 1.57
+      },
+      "pra": {
+       "mean": 4.45,
+       "sd": 3.53,
+       "p10": 0.63,
+       "p50": 3.68,
+       "p90": 9.17
+      },
+      "ptsReb": {
+       "mean": 4.15,
+       "sd": 3.41,
+       "p10": 0.49,
+       "p50": 3.38,
+       "p90": 8.79
+      },
+      "ptsAst": {
+       "mean": 3.04,
+       "sd": 2.93,
+       "p10": 0.09,
+       "p50": 2.24,
+       "p90": 7.03
+      }
+     },
+     {
+      "providerAthleteId": "4713010",
+      "name": "David Jones Garcia",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 1.6636,
+      "challengerMinutes": 1.6636,
+      "minutesSd": 1.6235,
+      "ceiling": 8,
+      "officialExpectedMinutes": 6.8889,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 1.78,
+       "sd": 1.41,
+       "p10": 0,
+       "p50": 1.64,
+       "p90": 3.74
+      },
+      "pts": {
+       "mean": 0.88,
+       "sd": 1.16,
+       "p10": 0,
+       "p50": 0.43,
+       "p90": 2.44
+      },
+      "reb": {
+       "mean": 0.41,
+       "sd": 0.61,
+       "p10": 0,
+       "p50": 0.14,
+       "p90": 1.23
+      },
+      "ast": {
+       "mean": 0.48,
+       "sd": 0.55,
+       "p10": 0,
+       "p50": 0.3,
+       "p90": 1.22
+      },
+      "threePm": {
+       "mean": 0.09,
+       "sd": 0.13,
+       "p10": 0,
+       "p50": 0.04,
+       "p90": 0.27
+      },
+      "pra": {
+       "mean": 1.77,
+       "sd": 1.81,
+       "p10": 0,
+       "p50": 1.29,
+       "p90": 4.24
+      },
+      "ptsReb": {
+       "mean": 1.3,
+       "sd": 1.48,
+       "p10": 0,
+       "p50": 0.84,
+       "p90": 3.32
+      },
+      "ptsAst": {
+       "mean": 1.36,
+       "sd": 1.48,
+       "p10": 0,
+       "p50": 0.92,
+       "p90": 3.34
+      }
+     },
+     {
+      "providerAthleteId": "5061568",
+      "name": "Carter Bryant",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 17.7769,
+      "challengerMinutes": 17.7769,
+      "minutesSd": 4.8896,
+      "ceiling": 26,
+      "officialExpectedMinutes": 5.9536,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 17.74,
+       "sd": 4.83,
+       "p10": 11.56,
+       "p50": 17.72,
+       "p90": 23.94
+      },
+      "pts": {
+       "mean": 8.34,
+       "sd": 7.76,
+       "p10": 0,
+       "p50": 6.83,
+       "p90": 19.24
+      },
+      "reb": {
+       "mean": 3.73,
+       "sd": 2.99,
+       "p10": 0,
+       "p50": 3.27,
+       "p90": 7.84
+      },
+      "ast": {
+       "mean": 0.77,
+       "sd": 0.79,
+       "p10": 0,
+       "p50": 0.59,
+       "p90": 1.89
+      },
+      "threePm": {
+       "mean": 1.59,
+       "sd": 1.59,
+       "p10": 0,
+       "p50": 1.22,
+       "p90": 3.75
+      },
+      "pra": {
+       "mean": 12.85,
+       "sd": 8.71,
+       "p10": 3.13,
+       "p50": 11.14,
+       "p90": 24.89
+      },
+      "ptsReb": {
+       "mean": 12.08,
+       "sd": 8.61,
+       "p10": 2.51,
+       "p50": 10.4,
+       "p90": 23.93
+      },
+      "ptsAst": {
+       "mean": 9.12,
+       "sd": 7.85,
+       "p10": 0.56,
+       "p50": 7.56,
+       "p90": 20.05
+      }
+     },
+     {
+      "providerAthleteId": "3134916",
+      "name": "Jordan McLaughlin",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 10.5758,
+      "challengerMinutes": 10.5758,
+      "minutesSd": 4.3248,
+      "ceiling": 19,
+      "officialExpectedMinutes": 4.0593,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 10.6,
+       "sd": 4.27,
+       "p10": 5.11,
+       "p50": 10.59,
+       "p90": 16.11
+      },
+      "pts": {
+       "mean": 6.97,
+       "sd": 8.54,
+       "p10": 0,
+       "p50": 3.88,
+       "p90": 18.93
+      },
+      "reb": {
+       "mean": 4.29,
+       "sd": 3.26,
+       "p10": 0.42,
+       "p50": 3.73,
+       "p90": 8.66
+      },
+      "ast": {
+       "mean": 2.42,
+       "sd": 2.53,
+       "p10": 0,
+       "p50": 1.75,
+       "p90": 5.88
+      },
+      "threePm": {
+       "mean": 0.95,
+       "sd": 1.14,
+       "p10": 0,
+       "p50": 0.56,
+       "p90": 2.5
+      },
+      "pra": {
+       "mean": 13.68,
+       "sd": 10.42,
+       "p10": 3.11,
+       "p50": 11.02,
+       "p90": 27.93
+      },
+      "ptsReb": {
+       "mean": 11.26,
+       "sd": 9.68,
+       "p10": 1.76,
+       "p50": 8.42,
+       "p90": 24.26
+      },
+      "ptsAst": {
+       "mean": 9.39,
+       "sd": 9.2,
+       "p10": 0.44,
+       "p50": 6.53,
+       "p90": 22.12
+      }
+     },
+     {
+      "providerAthleteId": "5105337",
+      "name": "Maliq Brown",
+      "inOfficialPool": false,
+      "minutesBasis": "season",
+      "expectedMinutes": 0.6338,
+      "challengerMinutes": 0.6338,
+      "minutesSd": 0.5488,
+      "ceiling": 1,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 0.66,
+       "sd": 0.49,
+       "p10": 0,
+       "p50": 0.62,
+       "p90": 1.34
+      },
+      "pts": {
+       "mean": 0.31,
+       "sd": 0.3,
+       "p10": 0,
+       "p50": 0.24,
+       "p90": 0.73
+      },
+      "reb": {
+       "mean": 0.13,
+       "sd": 0.13,
+       "p10": 0,
+       "p50": 0.1,
+       "p90": 0.31
+      },
+      "ast": {
+       "mean": 0.06,
+       "sd": 0.06,
+       "p10": 0,
+       "p50": 0.04,
+       "p90": 0.13
+      },
+      "threePm": {
+       "mean": 0.04,
+       "sd": 0.04,
+       "p10": 0,
+       "p50": 0.03,
+       "p90": 0.09
+      },
+      "pra": {
+       "mean": 0.5,
+       "sd": 0.43,
+       "p10": 0,
+       "p50": 0.42,
+       "p90": 1.09
+      },
+      "ptsReb": {
+       "mean": 0.44,
+       "sd": 0.39,
+       "p10": 0,
+       "p50": 0.36,
+       "p90": 0.99
+      },
+      "ptsAst": {
+       "mean": 0.37,
+       "sd": 0.33,
+       "p10": 0,
+       "p50": 0.29,
+       "p90": 0.83
+      }
+     },
+     {
+      "providerAthleteId": "5105809",
+      "name": "Tarris Reed Jr.",
+      "inOfficialPool": false,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 8.8726,
+      "challengerMinutes": 8.8726,
+      "minutesSd": 3.2191,
+      "ceiling": 15,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 8.89,
+       "sd": 3.24,
+       "p10": 4.72,
+       "p50": 8.87,
+       "p90": 13
+      },
+      "pts": {
+       "mean": 4.19,
+       "sd": 2.67,
+       "p10": 1.05,
+       "p50": 3.82,
+       "p90": 7.78
+      },
+      "reb": {
+       "mean": 1.79,
+       "sd": 1.13,
+       "p10": 0.47,
+       "p50": 1.64,
+       "p90": 3.31
+      },
+      "ast": {
+       "mean": 0.77,
+       "sd": 0.49,
+       "p10": 0.19,
+       "p50": 0.7,
+       "p90": 1.44
+      },
+      "threePm": {
+       "mean": 0.52,
+       "sd": 0.33,
+       "p10": 0.13,
+       "p50": 0.47,
+       "p90": 0.96
+      },
+      "pra": {
+       "mean": 6.75,
+       "sd": 3.44,
+       "p10": 2.67,
+       "p50": 6.3,
+       "p90": 11.35
+      },
+      "ptsReb": {
+       "mean": 5.98,
+       "sd": 3.22,
+       "p10": 2.18,
+       "p50": 5.57,
+       "p90": 10.29
+      },
+      "ptsAst": {
+       "mean": 4.96,
+       "sd": 2.87,
+       "p10": 1.59,
+       "p50": 4.56,
+       "p90": 8.79
+      }
+     },
+     {
+      "providerAthleteId": "5107968",
+      "name": "Ja'Kobi Gillespie",
+      "inOfficialPool": false,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 5.9415,
+      "challengerMinutes": 5.9415,
+      "minutesSd": 6.1791,
+      "ceiling": 15,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 6.53,
+       "sd": 5.4,
+       "p10": 0,
+       "p50": 5.92,
+       "p90": 14.09
+      },
+      "pts": {
+       "mean": 3.06,
+       "sd": 3.19,
+       "p10": 0,
+       "p50": 2.2,
+       "p90": 7.48
+      },
+      "reb": {
+       "mean": 1.31,
+       "sd": 1.36,
+       "p10": 0,
+       "p50": 0.95,
+       "p90": 3.22
+      },
+      "ast": {
+       "mean": 0.57,
+       "sd": 0.59,
+       "p10": 0,
+       "p50": 0.41,
+       "p90": 1.39
+      },
+      "threePm": {
+       "mean": 0.39,
+       "sd": 0.4,
+       "p10": 0,
+       "p50": 0.28,
+       "p90": 0.94
+      },
+      "pra": {
+       "mean": 4.93,
+       "sd": 4.62,
+       "p10": 0,
+       "p50": 3.94,
+       "p90": 11.33
+      },
+      "ptsReb": {
+       "mean": 4.37,
+       "sd": 4.19,
+       "p10": 0,
+       "p50": 3.41,
+       "p90": 10.2
+      },
+      "ptsAst": {
+       "mean": 3.63,
+       "sd": 3.59,
+       "p10": 0,
+       "p50": 2.75,
+       "p90": 8.63
+      }
+     }
+    ]
+   }
+  },
+  {
+   "providerEventId": "401910116",
+   "tipUtc": "2026-12-16T04:00Z",
+   "frozenAt": "2026-12-15T05:40:55Z",
+   "officialInputAsOf": "2026-12-15T05:40:55Z",
+   "engine": {
+    "model": "nba-preseason-experimental-v0",
+    "simulations": 10000,
+    "seed": "2a89430a",
+    "seedPolicy": "fixed-per-game: hash(providerEventId)"
+   },
+   "home": {
+    "challenger": "nba-minutes-current-season@1",
+    "boxscoresUsed": 364,
+    "teamGamesUsed": 10,
+    "rawPool": 248.9105,
+    "factor": 0.9642,
+    "sum": 240,
+    "leftOut": [],
+    "engineRescaleFactor": 1,
+    "players": [
+     {
+      "providerAthleteId": "4683021",
+      "name": "Deni Avdija",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 31.7222,
+      "challengerMinutes": 31.7222,
+      "minutesSd": 6.515,
+      "ceiling": 39,
+      "officialExpectedMinutes": 37.3975,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 31.63,
+       "sd": 6.47,
+       "p10": 23.39,
+       "p50": 31.65,
+       "p90": 39.91
+      },
+      "pts": {
+       "mean": 23.56,
+       "sd": 7.76,
+       "p10": 14.02,
+       "p50": 23.08,
+       "p90": 33.71
+      },
+      "reb": {
+       "mean": 5,
+       "sd": 1.89,
+       "p10": 2.69,
+       "p50": 4.85,
+       "p90": 7.52
+      },
+      "ast": {
+       "mean": 5.56,
+       "sd": 2.95,
+       "p10": 1.92,
+       "p50": 5.34,
+       "p90": 9.51
+      },
+      "threePm": {
+       "mean": 1.62,
+       "sd": 1.2,
+       "p10": 0,
+       "p50": 1.49,
+       "p90": 3.24
+      },
+      "pra": {
+       "mean": 34.12,
+       "sd": 9.77,
+       "p10": 21.9,
+       "p50": 33.56,
+       "p90": 46.88
+      },
+      "ptsReb": {
+       "mean": 28.56,
+       "sd": 8.58,
+       "p10": 17.89,
+       "p50": 28.07,
+       "p90": 39.83
+      },
+      "ptsAst": {
+       "mean": 29.12,
+       "sd": 8.92,
+       "p10": 18.01,
+       "p50": 28.61,
+       "p90": 40.78
+      }
+     },
+     {
+      "providerAthleteId": "4431736",
+      "name": "Toumani Camara",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 32.4936,
+      "challengerMinutes": 32.4936,
+      "minutesSd": 2.9122,
+      "ceiling": 38,
+      "officialExpectedMinutes": 35.6265,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 32.49,
+       "sd": 2.9,
+       "p10": 28.76,
+       "p50": 32.47,
+       "p90": 36.21
+      },
+      "pts": {
+       "mean": 10.86,
+       "sd": 6.96,
+       "p10": 1.25,
+       "p50": 10.55,
+       "p90": 20.21
+      },
+      "reb": {
+       "mean": 4.3,
+       "sd": 2.32,
+       "p10": 1.24,
+       "p50": 4.24,
+       "p90": 7.38
+      },
+      "ast": {
+       "mean": 1.71,
+       "sd": 1.31,
+       "p10": 0,
+       "p50": 1.6,
+       "p90": 3.49
+      },
+      "threePm": {
+       "mean": 2.5,
+       "sd": 1.83,
+       "p10": 0,
+       "p50": 2.34,
+       "p90": 4.99
+      },
+      "pra": {
+       "mean": 16.88,
+       "sd": 7.54,
+       "p10": 7.27,
+       "p50": 16.49,
+       "p90": 26.9
+      },
+      "ptsReb": {
+       "mean": 15.17,
+       "sd": 7.4,
+       "p10": 5.66,
+       "p50": 14.81,
+       "p90": 25.07
+      },
+      "ptsAst": {
+       "mean": 12.58,
+       "sd": 7.1,
+       "p10": 3.13,
+       "p50": 12.22,
+       "p90": 22.14
+      }
+     },
+     {
+      "providerAthleteId": "4683678",
+      "name": "Scoot Henderson",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 26.8048,
+      "challengerMinutes": 26.8048,
+      "minutesSd": 4.7411,
+      "ceiling": 35,
+      "officialExpectedMinutes": 30.6263,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 26.8,
+       "sd": 4.72,
+       "p10": 20.75,
+       "p50": 26.78,
+       "p90": 32.87
+      },
+      "pts": {
+       "mean": 13.4,
+       "sd": 6.56,
+       "p10": 5.19,
+       "p50": 13.02,
+       "p90": 21.89
+      },
+      "reb": {
+       "mean": 1.89,
+       "sd": 1.33,
+       "p10": 0.1,
+       "p50": 1.77,
+       "p90": 3.66
+      },
+      "ast": {
+       "mean": 1.89,
+       "sd": 1.3,
+       "p10": 0.12,
+       "p50": 1.77,
+       "p90": 3.63
+      },
+      "threePm": {
+       "mean": 2.2,
+       "sd": 1.21,
+       "p10": 0.69,
+       "p50": 2.12,
+       "p90": 3.78
+      },
+      "pra": {
+       "mean": 17.17,
+       "sd": 7.05,
+       "p10": 8.44,
+       "p50": 16.72,
+       "p90": 26.46
+      },
+      "ptsReb": {
+       "mean": 15.29,
+       "sd": 6.81,
+       "p10": 6.81,
+       "p50": 14.84,
+       "p90": 24.16
+      },
+      "ptsAst": {
+       "mean": 15.28,
+       "sd": 6.79,
+       "p10": 6.82,
+       "p50": 14.89,
+       "p90": 24.18
+      }
+     },
+     {
+      "providerAthleteId": "4279888",
+      "name": "Ja Morant",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 30.051,
+      "challengerMinutes": 30.051,
+      "minutesSd": 4.4569,
+      "ceiling": 39,
+      "officialExpectedMinutes": 29.5846,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 30.07,
+       "sd": 4.43,
+       "p10": 24.47,
+       "p50": 30.08,
+       "p90": 35.72
+      },
+      "pts": {
+       "mean": 20.62,
+       "sd": 8.47,
+       "p10": 10.1,
+       "p50": 20.24,
+       "p90": 31.62
+      },
+      "reb": {
+       "mean": 3.43,
+       "sd": 1.78,
+       "p10": 1.18,
+       "p50": 3.34,
+       "p90": 5.79
+      },
+      "ast": {
+       "mean": 8.51,
+       "sd": 3.31,
+       "p10": 4.45,
+       "p50": 8.33,
+       "p90": 12.84
+      },
+      "threePm": {
+       "mean": 1.19,
+       "sd": 1.06,
+       "p10": 0,
+       "p50": 1.04,
+       "p90": 2.67
+      },
+      "pra": {
+       "mean": 32.57,
+       "sd": 9.92,
+       "p10": 20.19,
+       "p50": 32.14,
+       "p90": 45.52
+      },
+      "ptsReb": {
+       "mean": 24.06,
+       "sd": 8.83,
+       "p10": 13.01,
+       "p50": 23.68,
+       "p90": 35.59
+      },
+      "ptsAst": {
+       "mean": 29.14,
+       "sd": 9.53,
+       "p10": 17.26,
+       "p50": 28.74,
+       "p90": 41.62
+      }
+     },
+     {
+      "providerAthleteId": "5105565",
+      "name": "Donovan Clingan",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 28.9261,
+      "challengerMinutes": 28.9261,
+      "minutesSd": 4.0654,
+      "ceiling": 36,
+      "officialExpectedMinutes": 25.6261,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 28.92,
+       "sd": 4.04,
+       "p10": 23.63,
+       "p50": 28.92,
+       "p90": 34.1
+      },
+      "pts": {
+       "mean": 11.36,
+       "sd": 5.34,
+       "p10": 4.59,
+       "p50": 11.1,
+       "p90": 18.27
+      },
+      "reb": {
+       "mean": 11.32,
+       "sd": 3.2,
+       "p10": 7.38,
+       "p50": 11.14,
+       "p90": 15.54
+      },
+      "ast": {
+       "mean": 2.77,
+       "sd": 2.01,
+       "p10": 0,
+       "p50": 2.6,
+       "p90": 5.49
+      },
+      "threePm": {
+       "mean": 1.79,
+       "sd": 1.13,
+       "p10": 0.28,
+       "p50": 1.72,
+       "p90": 3.31
+      },
+      "pra": {
+       "mean": 25.45,
+       "sd": 7.07,
+       "p10": 16.66,
+       "p50": 25.05,
+       "p90": 34.56
+      },
+      "ptsReb": {
+       "mean": 22.68,
+       "sd": 6.6,
+       "p10": 14.48,
+       "p50": 22.34,
+       "p90": 31.31
+      },
+      "ptsAst": {
+       "mean": 14.13,
+       "sd": 5.79,
+       "p10": 6.79,
+       "p50": 13.83,
+       "p90": 21.67
+      }
+     },
+     {
+      "providerAthleteId": "4066399",
+      "name": "Micah Potter",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 11.0883,
+      "challengerMinutes": 11.0883,
+      "minutesSd": 5.0234,
+      "ceiling": 17,
+      "officialExpectedMinutes": 22.3968,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 11.06,
+       "sd": 4.93,
+       "p10": 4.67,
+       "p50": 11.08,
+       "p90": 17.39
+      },
+      "pts": {
+       "mean": 6.55,
+       "sd": 4.11,
+       "p10": 1.71,
+       "p50": 6.02,
+       "p90": 12.06
+      },
+      "reb": {
+       "mean": 3.62,
+       "sd": 2.47,
+       "p10": 0.72,
+       "p50": 3.24,
+       "p90": 7
+      },
+      "ast": {
+       "mean": 0.83,
+       "sd": 0.87,
+       "p10": 0,
+       "p50": 0.61,
+       "p90": 2.02
+      },
+      "threePm": {
+       "mean": 1.08,
+       "sd": 0.95,
+       "p10": 0,
+       "p50": 0.88,
+       "p90": 2.37
+      },
+      "pra": {
+       "mean": 11,
+       "sd": 6.01,
+       "p10": 3.73,
+       "p50": 10.37,
+       "p90": 19.13
+      },
+      "ptsReb": {
+       "mean": 10.16,
+       "sd": 5.69,
+       "p10": 3.33,
+       "p50": 9.49,
+       "p90": 17.93
+      },
+      "ptsAst": {
+       "mean": 7.38,
+       "sd": 4.43,
+       "p10": 2.15,
+       "p50": 6.83,
+       "p90": 13.28
+      }
+     },
+     {
+      "providerAthleteId": "4066211",
+      "name": "Robert Williams III",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 16.3914,
+      "challengerMinutes": 16.3914,
+      "minutesSd": 2.4265,
+      "ceiling": 21,
+      "officialExpectedMinutes": 20.9384,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 16.39,
+       "sd": 2.39,
+       "p10": 13.27,
+       "p50": 16.43,
+       "p90": 19.47
+      },
+      "pts": {
+       "mean": 6.5,
+       "sd": 3.6,
+       "p10": 1.88,
+       "p50": 6.31,
+       "p90": 11.28
+      },
+      "reb": {
+       "mean": 6.24,
+       "sd": 1.97,
+       "p10": 3.8,
+       "p50": 6.14,
+       "p90": 8.8
+      },
+      "ast": {
+       "mean": 1.58,
+       "sd": 1.07,
+       "p10": 0.1,
+       "p50": 1.52,
+       "p90": 3.01
+      },
+      "threePm": {
+       "mean": 0.52,
+       "sd": 0.51,
+       "p10": 0,
+       "p50": 0.42,
+       "p90": 1.24
+      },
+      "pra": {
+       "mean": 14.33,
+       "sd": 4.52,
+       "p10": 8.69,
+       "p50": 14.02,
+       "p90": 20.24
+      },
+      "ptsReb": {
+       "mean": 12.75,
+       "sd": 4.3,
+       "p10": 7.35,
+       "p50": 12.42,
+       "p90": 18.43
+      },
+      "ptsAst": {
+       "mean": 8.08,
+       "sd": 3.81,
+       "p10": 3.26,
+       "p50": 7.87,
+       "p90": 13.07
+      }
+     },
+     {
+      "providerAthleteId": "4592435",
+      "name": "Branden Carlson",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 5.5097,
+      "challengerMinutes": 5.5097,
+      "minutesSd": 3.135,
+      "ceiling": 14,
+      "officialExpectedMinutes": 12.1776,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 5.57,
+       "sd": 3.06,
+       "p10": 1.46,
+       "p50": 5.53,
+       "p90": 9.56
+      },
+      "pts": {
+       "mean": 2.82,
+       "sd": 2.6,
+       "p10": 0,
+       "p50": 2.24,
+       "p90": 6.36
+      },
+      "reb": {
+       "mean": 1.46,
+       "sd": 1.4,
+       "p10": 0,
+       "p50": 1.13,
+       "p90": 3.43
+      },
+      "ast": {
+       "mean": 0.44,
+       "sd": 0.57,
+       "p10": 0,
+       "p50": 0.22,
+       "p90": 1.22
+      },
+      "threePm": {
+       "mean": 0.4,
+       "sd": 0.46,
+       "p10": 0,
+       "p50": 0.26,
+       "p90": 1.03
+      },
+      "pra": {
+       "mean": 4.72,
+       "sd": 3.54,
+       "p10": 0.73,
+       "p50": 4.02,
+       "p90": 9.56
+      },
+      "ptsReb": {
+       "mean": 4.28,
+       "sd": 3.33,
+       "p10": 0.54,
+       "p50": 3.62,
+       "p90": 8.86
+      },
+      "ptsAst": {
+       "mean": 3.26,
+       "sd": 2.8,
+       "p10": 0.2,
+       "p50": 2.64,
+       "p90": 7.13
+      }
+     },
+     {
+      "providerAthleteId": "4593043",
+      "name": "John Tonje",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 2.6516,
+      "challengerMinutes": 2.6516,
+      "minutesSd": 1.6467,
+      "ceiling": 7,
+      "officialExpectedMinutes": 7.292,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 2.67,
+       "sd": 1.59,
+       "p10": 0.53,
+       "p50": 2.61,
+       "p90": 4.78
+      },
+      "pts": {
+       "mean": 0.96,
+       "sd": 0.88,
+       "p10": 0,
+       "p50": 0.75,
+       "p90": 2.15
+      },
+      "reb": {
+       "mean": 0.43,
+       "sd": 0.52,
+       "p10": 0,
+       "p50": 0.25,
+       "p90": 1.16
+      },
+      "ast": {
+       "mean": 0.17,
+       "sd": 0.23,
+       "p10": 0,
+       "p50": 0.08,
+       "p90": 0.48
+      },
+      "threePm": {
+       "mean": 0.19,
+       "sd": 0.18,
+       "p10": 0,
+       "p50": 0.15,
+       "p90": 0.44
+      },
+      "pra": {
+       "mean": 1.56,
+       "sd": 1.25,
+       "p10": 0.17,
+       "p50": 1.32,
+       "p90": 3.23
+      },
+      "ptsReb": {
+       "mean": 1.39,
+       "sd": 1.15,
+       "p10": 0.11,
+       "p50": 1.16,
+       "p90": 2.96
+      },
+      "ptsAst": {
+       "mean": 1.13,
+       "sd": 0.97,
+       "p10": 0.07,
+       "p50": 0.91,
+       "p90": 2.46
+      }
+     },
+     {
+      "providerAthleteId": "5081727",
+      "name": "Sidy Cissoko",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 26.3227,
+      "challengerMinutes": 26.3227,
+      "minutesSd": 4.1671,
+      "ceiling": 36,
+      "officialExpectedMinutes": 6.2503,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 26.37,
+       "sd": 4.19,
+       "p10": 21.05,
+       "p50": 26.35,
+       "p90": 31.75
+      },
+      "pts": {
+       "mean": 8.7,
+       "sd": 6.77,
+       "p10": 0,
+       "p50": 8.01,
+       "p90": 17.87
+      },
+      "reb": {
+       "mean": 5.47,
+       "sd": 6.57,
+       "p10": 0,
+       "p50": 3.12,
+       "p90": 14.88
+      },
+      "ast": {
+       "mean": 2.08,
+       "sd": 2.52,
+       "p10": 0,
+       "p50": 1.14,
+       "p90": 5.8
+      },
+      "threePm": {
+       "mean": 1.16,
+       "sd": 0.86,
+       "p10": 0,
+       "p50": 1.08,
+       "p90": 2.31
+      },
+      "pra": {
+       "mean": 16.26,
+       "sd": 10.01,
+       "p10": 4.43,
+       "p50": 14.89,
+       "p90": 29.75
+      },
+      "ptsReb": {
+       "mean": 14.18,
+       "sd": 9.58,
+       "p10": 2.64,
+       "p50": 13,
+       "p90": 27.16
+      },
+      "ptsAst": {
+       "mean": 10.78,
+       "sd": 7.31,
+       "p10": 1.59,
+       "p50": 9.96,
+       "p90": 20.86
+      }
+     },
+     {
+      "providerAthleteId": "4706557",
+      "name": "Chris Youngblood",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 9.642,
+      "challengerMinutes": 9.642,
+      "minutesSd": 3.3401,
+      "ceiling": 30,
+      "officialExpectedMinutes": 5.7294,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "fallback-0.5x-rate",
+      "minutes": {
+       "mean": 9.63,
+       "sd": 3.29,
+       "p10": 5.34,
+       "p50": 9.65,
+       "p90": 13.75
+      },
+      "pts": {
+       "mean": 4.92,
+       "sd": 3.04,
+       "p10": 1.31,
+       "p50": 4.5,
+       "p90": 9.12
+      },
+      "reb": {
+       "mean": 1.97,
+       "sd": 1.22,
+       "p10": 0.5,
+       "p50": 1.82,
+       "p90": 3.63
+      },
+      "ast": {
+       "mean": 1.06,
+       "sd": 0.65,
+       "p10": 0.29,
+       "p50": 0.99,
+       "p90": 1.94
+      },
+      "threePm": {
+       "mean": 0.57,
+       "sd": 0.35,
+       "p10": 0.15,
+       "p50": 0.53,
+       "p90": 1.05
+      },
+      "pra": {
+       "mean": 7.96,
+       "sd": 3.89,
+       "p10": 3.3,
+       "p50": 7.51,
+       "p90": 13.28
+      },
+      "ptsReb": {
+       "mean": 6.89,
+       "sd": 3.6,
+       "p10": 2.61,
+       "p50": 6.43,
+       "p90": 11.79
+      },
+      "ptsAst": {
+       "mean": 5.99,
+       "sd": 3.3,
+       "p10": 2.04,
+       "p50": 5.54,
+       "p90": 10.55
+      }
+     },
+     {
+      "providerAthleteId": "4703889",
+      "name": "Jayson Kent",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 10.2446,
+      "challengerMinutes": 10.2446,
+      "minutesSd": 7.1774,
+      "ceiling": 27,
+      "officialExpectedMinutes": 4.7919,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 10.45,
+       "sd": 6.65,
+       "p10": 1.11,
+       "p50": 10.12,
+       "p90": 19.36
+      },
+      "pts": {
+       "mean": 4.72,
+       "sd": 4.94,
+       "p10": 0,
+       "p50": 3.38,
+       "p90": 11.5
+      },
+      "reb": {
+       "mean": 3.04,
+       "sd": 4.1,
+       "p10": 0,
+       "p50": 1.38,
+       "p90": 8.69
+      },
+      "ast": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      },
+      "threePm": {
+       "mean": 0.74,
+       "sd": 1.1,
+       "p10": 0,
+       "p50": 0.22,
+       "p90": 2.2
+      },
+      "pra": {
+       "mean": 7.76,
+       "sd": 7.22,
+       "p10": 0,
+       "p50": 6.06,
+       "p90": 17.61
+      },
+      "ptsReb": {
+       "mean": 7.76,
+       "sd": 7.22,
+       "p10": 0,
+       "p50": 6.06,
+       "p90": 17.61
+      },
+      "ptsAst": {
+       "mean": 4.72,
+       "sd": 4.94,
+       "p10": 0,
+       "p50": 3.38,
+       "p90": 11.5
+      }
+     },
+     {
+      "providerAthleteId": "5217746",
+      "name": "Yang Hansen",
+      "inOfficialPool": true,
+      "minutesBasis": "season",
+      "expectedMinutes": 8.1519,
+      "challengerMinutes": 8.1519,
+      "minutesSd": 6.7682,
+      "ceiling": 26,
+      "officialExpectedMinutes": 1.5626,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 8.57,
+       "sd": 6.19,
+       "p10": 0,
+       "p50": 8.09,
+       "p90": 16.96
+      },
+      "pts": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      },
+      "reb": {
+       "mean": 2.56,
+       "sd": 3.75,
+       "p10": 0,
+       "p50": 0.83,
+       "p90": 7.68
+      },
+      "ast": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      },
+      "threePm": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      },
+      "pra": {
+       "mean": 2.56,
+       "sd": 3.75,
+       "p10": 0,
+       "p50": 0.83,
+       "p90": 7.68
+      },
+      "ptsReb": {
+       "mean": 2.56,
+       "sd": 3.75,
+       "p10": 0,
+       "p50": 0.83,
+       "p90": 7.68
+      },
+      "ptsAst": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      }
+     }
+    ]
+   },
+   "away": {
+    "challenger": "nba-minutes-current-season@1",
+    "boxscoresUsed": 364,
+    "teamGamesUsed": 10,
+    "rawPool": 284.6667,
+    "factor": 0.8431,
+    "sum": 240,
+    "leftOut": [],
+    "engineRescaleFactor": 1,
+    "players": [
+     {
+      "providerAthleteId": "3936299",
+      "name": "Jamal Murray",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 30.1639,
+      "challengerMinutes": 30.1639,
+      "minutesSd": 3.3665,
+      "ceiling": 45,
+      "officialExpectedMinutes": 30.4967,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 30.09,
+       "sd": 3.36,
+       "p10": 25.83,
+       "p50": 30.06,
+       "p90": 34.41
+      },
+      "pts": {
+       "mean": 18.28,
+       "sd": 5.42,
+       "p10": 11.58,
+       "p50": 18.08,
+       "p90": 25.3
+      },
+      "reb": {
+       "mean": 3.66,
+       "sd": 1.65,
+       "p10": 1.56,
+       "p50": 3.63,
+       "p90": 5.79
+      },
+      "ast": {
+       "mean": 4.46,
+       "sd": 1.11,
+       "p10": 3.05,
+       "p50": 4.43,
+       "p90": 5.9
+      },
+      "threePm": {
+       "mean": 1.98,
+       "sd": 1.58,
+       "p10": 0,
+       "p50": 1.81,
+       "p90": 4.19
+      },
+      "pra": {
+       "mean": 26.4,
+       "sd": 6.14,
+       "p10": 18.83,
+       "p50": 26.08,
+       "p90": 34.44
+      },
+      "ptsReb": {
+       "mean": 21.94,
+       "sd": 5.82,
+       "p10": 14.75,
+       "p50": 21.65,
+       "p90": 29.57
+      },
+      "ptsAst": {
+       "mean": 22.74,
+       "sd": 5.72,
+       "p10": 15.64,
+       "p50": 22.47,
+       "p90": 30.19
+      }
+     },
+     {
+      "providerAthleteId": "3112335",
+      "name": "Nikola Jokic",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 30.3513,
+      "challengerMinutes": 30.3513,
+      "minutesSd": 3.0785,
+      "ceiling": 44,
+      "officialExpectedMinutes": 28.6775,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 30.32,
+       "sd": 3.08,
+       "p10": 26.38,
+       "p50": 30.34,
+       "p90": 34.27
+      },
+      "pts": {
+       "mean": 20.96,
+       "sd": 7.43,
+       "p10": 11.54,
+       "p50": 20.7,
+       "p90": 30.64
+      },
+      "reb": {
+       "mean": 10.79,
+       "sd": 2.92,
+       "p10": 7.14,
+       "p50": 10.68,
+       "p90": 14.61
+      },
+      "ast": {
+       "mean": 7.44,
+       "sd": 3.51,
+       "p10": 2.95,
+       "p50": 7.32,
+       "p90": 12.04
+      },
+      "threePm": {
+       "mean": 0.85,
+       "sd": 0.61,
+       "p10": 0,
+       "p50": 0.8,
+       "p90": 1.68
+      },
+      "pra": {
+       "mean": 39.19,
+       "sd": 9.21,
+       "p10": 27.72,
+       "p50": 38.85,
+       "p90": 51.28
+      },
+      "ptsReb": {
+       "mean": 31.75,
+       "sd": 8.27,
+       "p10": 21.47,
+       "p50": 31.47,
+       "p90": 42.43
+      },
+      "ptsAst": {
+       "mean": 28.4,
+       "sd": 8.37,
+       "p10": 17.96,
+       "p50": 28.11,
+       "p90": 39.42
+      }
+     },
+     {
+      "providerAthleteId": "4431767",
+      "name": "Christian Braun",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 26.9789,
+      "challengerMinutes": 26.9789,
+      "minutesSd": 2.458,
+      "ceiling": 40,
+      "officialExpectedMinutes": 25.0053,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 26.98,
+       "sd": 2.47,
+       "p10": 23.81,
+       "p50": 26.99,
+       "p90": 30.2
+      },
+      "pts": {
+       "mean": 7.69,
+       "sd": 4.14,
+       "p10": 2.3,
+       "p50": 7.59,
+       "p90": 13.09
+      },
+      "reb": {
+       "mean": 3.09,
+       "sd": 1.64,
+       "p10": 0.93,
+       "p50": 3.05,
+       "p90": 5.21
+      },
+      "ast": {
+       "mean": 1.37,
+       "sd": 1.15,
+       "p10": 0,
+       "p50": 1.24,
+       "p90": 2.96
+      },
+      "threePm": {
+       "mean": 0.68,
+       "sd": 0.51,
+       "p10": 0,
+       "p50": 0.64,
+       "p90": 1.38
+      },
+      "pra": {
+       "mean": 12.16,
+       "sd": 4.7,
+       "p10": 6.12,
+       "p50": 12.01,
+       "p90": 18.27
+      },
+      "ptsReb": {
+       "mean": 10.79,
+       "sd": 4.51,
+       "p10": 4.91,
+       "p50": 10.63,
+       "p90": 16.66
+      },
+      "ptsAst": {
+       "mean": 9.07,
+       "sd": 4.33,
+       "p10": 3.43,
+       "p50": 8.96,
+       "p90": 14.68
+      }
+     },
+     {
+      "providerAthleteId": "3138196",
+      "name": "Cameron Johnson",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 23.8595,
+      "challengerMinutes": 23.8595,
+      "minutesSd": 5.2433,
+      "ceiling": 36,
+      "officialExpectedMinutes": 24.9073,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 23.82,
+       "sd": 5.19,
+       "p10": 17.25,
+       "p50": 23.77,
+       "p90": 30.57
+      },
+      "pts": {
+       "mean": 11.25,
+       "sd": 4.25,
+       "p10": 6.15,
+       "p50": 10.91,
+       "p90": 16.87
+      },
+      "reb": {
+       "mean": 2.66,
+       "sd": 1.73,
+       "p10": 0.45,
+       "p50": 2.5,
+       "p90": 4.97
+      },
+      "ast": {
+       "mean": 2.2,
+       "sd": 1.33,
+       "p10": 0.5,
+       "p50": 2.09,
+       "p90": 3.96
+      },
+      "threePm": {
+       "mean": 1.34,
+       "sd": 0.91,
+       "p10": 0.14,
+       "p50": 1.25,
+       "p90": 2.55
+      },
+      "pra": {
+       "mean": 16.11,
+       "sd": 5.36,
+       "p10": 9.58,
+       "p50": 15.64,
+       "p90": 23.27
+      },
+      "ptsReb": {
+       "mean": 13.91,
+       "sd": 4.88,
+       "p10": 7.97,
+       "p50": 13.47,
+       "p90": 20.34
+      },
+      "ptsAst": {
+       "mean": 13.45,
+       "sd": 4.73,
+       "p10": 7.74,
+       "p50": 13.06,
+       "p90": 19.72
+      }
+     },
+     {
+      "providerAthleteId": "3064290",
+      "name": "Aaron Gordon",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 22.7635,
+      "challengerMinutes": 22.7635,
+      "minutesSd": 4.3401,
+      "ceiling": 37,
+      "officialExpectedMinutes": 22.2792,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 22.69,
+       "sd": 4.32,
+       "p10": 17.1,
+       "p50": 22.78,
+       "p90": 28.14
+      },
+      "pts": {
+       "mean": 10.12,
+       "sd": 5.36,
+       "p10": 3.49,
+       "p50": 9.73,
+       "p90": 17.14
+      },
+      "reb": {
+       "mean": 4.34,
+       "sd": 2.55,
+       "p10": 1.15,
+       "p50": 4.14,
+       "p90": 7.7
+      },
+      "ast": {
+       "mean": 3,
+       "sd": 2.15,
+       "p10": 0.06,
+       "p50": 2.79,
+       "p90": 5.91
+      },
+      "threePm": {
+       "mean": 1.21,
+       "sd": 1,
+       "p10": 0,
+       "p50": 1.08,
+       "p90": 2.6
+      },
+      "pra": {
+       "mean": 17.46,
+       "sd": 6.8,
+       "p10": 9.18,
+       "p50": 16.89,
+       "p90": 26.47
+      },
+      "ptsReb": {
+       "mean": 14.46,
+       "sd": 6.22,
+       "p10": 7,
+       "p50": 13.92,
+       "p90": 22.65
+      },
+      "ptsAst": {
+       "mean": 13.12,
+       "sd": 5.94,
+       "p10": 5.88,
+       "p50": 12.62,
+       "p90": 21.07
+      }
+     },
+     {
+      "providerAthleteId": "3978",
+      "name": "DeMar DeRozan",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 17.2365,
+      "challengerMinutes": 17.2365,
+      "minutesSd": 4.5228,
+      "ceiling": 30,
+      "officialExpectedMinutes": 21.5732,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 17.27,
+       "sd": 4.52,
+       "p10": 11.4,
+       "p50": 17.28,
+       "p90": 23.14
+      },
+      "pts": {
+       "mean": 11.83,
+       "sd": 5.38,
+       "p10": 5.44,
+       "p50": 11.3,
+       "p90": 18.97
+      },
+      "reb": {
+       "mean": 1.79,
+       "sd": 1.19,
+       "p10": 0.31,
+       "p50": 1.65,
+       "p90": 3.39
+      },
+      "ast": {
+       "mean": 2.99,
+       "sd": 1.91,
+       "p10": 0.63,
+       "p50": 2.77,
+       "p90": 5.55
+      },
+      "threePm": {
+       "mean": 0.53,
+       "sd": 0.58,
+       "p10": 0,
+       "p50": 0.38,
+       "p90": 1.33
+      },
+      "pra": {
+       "mean": 16.61,
+       "sd": 6.55,
+       "p10": 8.76,
+       "p50": 15.97,
+       "p90": 25.35
+      },
+      "ptsReb": {
+       "mean": 13.62,
+       "sd": 5.77,
+       "p10": 6.67,
+       "p50": 13.05,
+       "p90": 21.24
+      },
+      "ptsAst": {
+       "mean": 14.82,
+       "sd": 6.15,
+       "p10": 7.47,
+       "p50": 14.22,
+       "p90": 23.15
+      }
+     },
+     {
+      "providerAthleteId": "4433629",
+      "name": "Ryan Nembhard",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 13.8508,
+      "challengerMinutes": 13.8508,
+      "minutesSd": 7.2828,
+      "ceiling": 35,
+      "officialExpectedMinutes": 18.7405,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 13.96,
+       "sd": 7.12,
+       "p10": 4.59,
+       "p50": 13.83,
+       "p90": 23.19
+      },
+      "pts": {
+       "mean": 4.66,
+       "sd": 3.44,
+       "p10": 0.69,
+       "p50": 4.08,
+       "p90": 9.27
+      },
+      "reb": {
+       "mean": 2.28,
+       "sd": 2.07,
+       "p10": 0,
+       "p50": 1.85,
+       "p90": 5.08
+      },
+      "ast": {
+       "mean": 4.17,
+       "sd": 2.91,
+       "p10": 0.77,
+       "p50": 3.67,
+       "p90": 8.15
+      },
+      "threePm": {
+       "mean": 0.39,
+       "sd": 0.46,
+       "p10": 0,
+       "p50": 0.24,
+       "p90": 1.01
+      },
+      "pra": {
+       "mean": 11.1,
+       "sd": 6.69,
+       "p10": 3.09,
+       "p50": 10.36,
+       "p90": 20
+      },
+      "ptsReb": {
+       "mean": 6.93,
+       "sd": 4.63,
+       "p10": 1.53,
+       "p50": 6.28,
+       "p90": 13.13
+      },
+      "ptsAst": {
+       "mean": 8.83,
+       "sd": 5.5,
+       "p10": 2.32,
+       "p50": 8.09,
+       "p90": 16.26
+      }
+     },
+     {
+      "providerAthleteId": "4277848",
+      "name": "Marvin Bagley III",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 10.8759,
+      "challengerMinutes": 10.8759,
+      "minutesSd": 4.5044,
+      "ceiling": 27,
+      "officialExpectedMinutes": 16.3431,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 10.88,
+       "sd": 4.43,
+       "p10": 5.14,
+       "p50": 10.88,
+       "p90": 16.53
+      },
+      "pts": {
+       "mean": 7.43,
+       "sd": 4.47,
+       "p10": 2.2,
+       "p50": 6.86,
+       "p90": 13.44
+      },
+      "reb": {
+       "mean": 2.97,
+       "sd": 1.64,
+       "p10": 1.03,
+       "p50": 2.79,
+       "p90": 5.11
+      },
+      "ast": {
+       "mean": 0.89,
+       "sd": 0.76,
+       "p10": 0,
+       "p50": 0.75,
+       "p90": 1.95
+      },
+      "threePm": {
+       "mean": 0.72,
+       "sd": 0.61,
+       "p10": 0,
+       "p50": 0.61,
+       "p90": 1.57
+      },
+      "pra": {
+       "mean": 11.29,
+       "sd": 5.82,
+       "p10": 4.29,
+       "p50": 10.67,
+       "p90": 19.1
+      },
+      "ptsReb": {
+       "mean": 10.39,
+       "sd": 5.49,
+       "p10": 3.83,
+       "p50": 9.79,
+       "p90": 17.78
+      },
+      "ptsAst": {
+       "mean": 8.32,
+       "sd": 4.78,
+       "p10": 2.67,
+       "p50": 7.72,
+       "p90": 14.75
+      }
+     },
+     {
+      "providerAthleteId": "4432181",
+      "name": "Julian Strawther",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 15.6574,
+      "challengerMinutes": 15.6574,
+      "minutesSd": 4.2673,
+      "ceiling": 28,
+      "officialExpectedMinutes": 15.6896,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 15.6,
+       "sd": 4.24,
+       "p10": 10.11,
+       "p50": 15.63,
+       "p90": 21.05
+      },
+      "pts": {
+       "mean": 9.66,
+       "sd": 5.03,
+       "p10": 3.56,
+       "p50": 9.17,
+       "p90": 16.4
+      },
+      "reb": {
+       "mean": 2.02,
+       "sd": 1.44,
+       "p10": 0.18,
+       "p50": 1.83,
+       "p90": 3.99
+      },
+      "ast": {
+       "mean": 0.92,
+       "sd": 0.71,
+       "p10": 0,
+       "p50": 0.83,
+       "p90": 1.87
+      },
+      "threePm": {
+       "mean": 1.57,
+       "sd": 0.91,
+       "p10": 0.47,
+       "p50": 1.46,
+       "p90": 2.77
+      },
+      "pra": {
+       "mean": 12.61,
+       "sd": 5.71,
+       "p10": 5.72,
+       "p50": 12.04,
+       "p90": 20.12
+      },
+      "ptsReb": {
+       "mean": 11.68,
+       "sd": 5.52,
+       "p10": 5.05,
+       "p50": 11.16,
+       "p90": 18.94
+      },
+      "ptsAst": {
+       "mean": 10.58,
+       "sd": 5.21,
+       "p10": 4.26,
+       "p50": 10.03,
+       "p90": 17.62
+      }
+     },
+     {
+      "providerAthleteId": "5105592",
+      "name": "Cam Whitmore",
+      "inOfficialPool": true,
+      "minutesBasis": "season",
+      "expectedMinutes": 6.7447,
+      "challengerMinutes": 6.7447,
+      "minutesSd": 3.0398,
+      "ceiling": 11,
+      "officialExpectedMinutes": 13.224,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 6.75,
+       "sd": 2.98,
+       "p10": 2.89,
+       "p50": 6.73,
+       "p90": 10.62
+      },
+      "pts": {
+       "mean": 3.71,
+       "sd": 2.6,
+       "p10": 0.74,
+       "p50": 3.29,
+       "p90": 7.19
+      },
+      "reb": {
+       "mean": 1.13,
+       "sd": 0.96,
+       "p10": 0,
+       "p50": 0.93,
+       "p90": 2.43
+      },
+      "ast": {
+       "mean": 0.31,
+       "sd": 0.3,
+       "p10": 0,
+       "p50": 0.23,
+       "p90": 0.72
+      },
+      "threePm": {
+       "mean": 0.32,
+       "sd": 0.3,
+       "p10": 0,
+       "p50": 0.25,
+       "p90": 0.74
+      },
+      "pra": {
+       "mean": 5.14,
+       "sd": 3.17,
+       "p10": 1.48,
+       "p50": 4.66,
+       "p90": 9.38
+      },
+      "ptsReb": {
+       "mean": 4.84,
+       "sd": 3.06,
+       "p10": 1.32,
+       "p50": 4.36,
+       "p90": 8.99
+      },
+      "ptsAst": {
+       "mean": 4.02,
+       "sd": 2.7,
+       "p10": 0.9,
+       "p50": 3.62,
+       "p90": 7.66
+      }
+     },
+     {
+      "providerAthleteId": "3135046",
+      "name": "Tyus Jones",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 7.3068,
+      "challengerMinutes": 7.3068,
+      "minutesSd": 3.7578,
+      "ceiling": 18,
+      "officialExpectedMinutes": 11.6103,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 7.38,
+       "sd": 3.65,
+       "p10": 2.56,
+       "p50": 7.34,
+       "p90": 12.06
+      },
+      "pts": {
+       "mean": 2.29,
+       "sd": 1.49,
+       "p10": 0.55,
+       "p50": 2.07,
+       "p90": 4.32
+      },
+      "reb": {
+       "mean": 0.96,
+       "sd": 0.94,
+       "p10": 0,
+       "p50": 0.73,
+       "p90": 2.26
+      },
+      "ast": {
+       "mean": 1.2,
+       "sd": 0.95,
+       "p10": 0.11,
+       "p50": 1.03,
+       "p90": 2.5
+      },
+      "threePm": {
+       "mean": 0.44,
+       "sd": 0.46,
+       "p10": 0,
+       "p50": 0.32,
+       "p90": 1.08
+      },
+      "pra": {
+       "mean": 4.46,
+       "sd": 2.64,
+       "p10": 1.32,
+       "p50": 4.15,
+       "p90": 7.99
+      },
+      "ptsReb": {
+       "mean": 3.26,
+       "sd": 2.04,
+       "p10": 0.89,
+       "p50": 2.96,
+       "p90": 6.01
+      },
+      "ptsAst": {
+       "mean": 3.49,
+       "sd": 2.11,
+       "p10": 1,
+       "p50": 3.21,
+       "p90": 6.36
+      }
+     },
+     {
+      "providerAthleteId": "4431690",
+      "name": "Zeke Nnaji",
+      "inOfficialPool": true,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 2.8665,
+      "challengerMinutes": 2.8665,
+      "minutesSd": 0.4618,
+      "ceiling": 4,
+      "officialExpectedMinutes": 9.4138,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 2.87,
+       "sd": 0.46,
+       "p10": 2.28,
+       "p50": 2.87,
+       "p90": 3.46
+      },
+      "pts": {
+       "mean": 1.03,
+       "sd": 0.72,
+       "p10": 0.05,
+       "p50": 0.97,
+       "p90": 2.03
+      },
+      "reb": {
+       "mean": 0.57,
+       "sd": 0.47,
+       "p10": 0,
+       "p50": 0.52,
+       "p90": 1.21
+      },
+      "ast": {
+       "mean": 0.29,
+       "sd": 0.17,
+       "p10": 0.06,
+       "p50": 0.28,
+       "p90": 0.52
+      },
+      "threePm": {
+       "mean": 0.11,
+       "sd": 0.09,
+       "p10": 0,
+       "p50": 0.09,
+       "p90": 0.24
+      },
+      "pra": {
+       "mean": 1.9,
+       "sd": 0.9,
+       "p10": 0.78,
+       "p50": 1.8,
+       "p90": 3.11
+      },
+      "ptsReb": {
+       "mean": 1.61,
+       "sd": 0.87,
+       "p10": 0.54,
+       "p50": 1.53,
+       "p90": 2.78
+      },
+      "ptsAst": {
+       "mean": 1.32,
+       "sd": 0.75,
+       "p10": 0.38,
+       "p50": 1.25,
+       "p90": 2.34
+      }
+     },
+     {
+      "providerAthleteId": "4433607",
+      "name": "DaRon Holmes II",
+      "inOfficialPool": true,
+      "minutesBasis": "season",
+      "expectedMinutes": 2.3888,
+      "challengerMinutes": 2.3888,
+      "minutesSd": 0.9856,
+      "ceiling": 4,
+      "officialExpectedMinutes": 2.0396,
+      "ratesBasis": "player-window",
+      "rateSdBasis": "official-reproduced",
+      "minutes": {
+       "mean": 2.39,
+       "sd": 0.98,
+       "p10": 1.12,
+       "p50": 2.4,
+       "p90": 3.66
+      },
+      "pts": {
+       "mean": 1.12,
+       "sd": 1.25,
+       "p10": 0,
+       "p50": 0.77,
+       "p90": 2.85
+      },
+      "reb": {
+       "mean": 1.43,
+       "sd": 1.41,
+       "p10": 0,
+       "p50": 1.1,
+       "p90": 3.39
+      },
+      "ast": {
+       "mean": 0,
+       "sd": 0,
+       "p10": 0,
+       "p50": 0,
+       "p90": 0
+      },
+      "threePm": {
+       "mean": 0.26,
+       "sd": 0.34,
+       "p10": 0,
+       "p50": 0.14,
+       "p90": 0.72
+      },
+      "pra": {
+       "mean": 2.55,
+       "sd": 2.02,
+       "p10": 0.3,
+       "p50": 2.13,
+       "p90": 5.35
+      },
+      "ptsReb": {
+       "mean": 2.55,
+       "sd": 2.02,
+       "p10": 0.3,
+       "p50": 2.13,
+       "p90": 5.35
+      },
+      "ptsAst": {
+       "mean": 1.12,
+       "sd": 1.25,
+       "p10": 0,
+       "p50": 0.77,
+       "p90": 2.85
+      }
+     },
+     {
+      "providerAthleteId": "4065813",
+      "name": "Alpha Diallo",
+      "inOfficialPool": false,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 4.7213,
+      "challengerMinutes": 4.7213,
+      "minutesSd": 2.6393,
+      "ceiling": 22,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 4.77,
+       "sd": 2.55,
+       "p10": 1.35,
+       "p50": 4.74,
+       "p90": 8.1
+      },
+      "pts": {
+       "mean": 2.49,
+       "sd": 1.92,
+       "p10": 0.29,
+       "p50": 2.14,
+       "p90": 5.12
+      },
+      "reb": {
+       "mean": 0.84,
+       "sd": 0.65,
+       "p10": 0.09,
+       "p50": 0.73,
+       "p90": 1.73
+      },
+      "ast": {
+       "mean": 0.65,
+       "sd": 0.5,
+       "p10": 0.07,
+       "p50": 0.56,
+       "p90": 1.34
+      },
+      "threePm": {
+       "mean": 0.22,
+       "sd": 0.17,
+       "p10": 0.02,
+       "p50": 0.19,
+       "p90": 0.44
+      },
+      "pra": {
+       "mean": 3.99,
+       "sd": 2.61,
+       "p10": 0.89,
+       "p50": 3.63,
+       "p90": 7.54
+      },
+      "ptsReb": {
+       "mean": 3.34,
+       "sd": 2.3,
+       "p10": 0.66,
+       "p50": 2.98,
+       "p90": 6.48
+      },
+      "ptsAst": {
+       "mean": 3.15,
+       "sd": 2.21,
+       "p10": 0.59,
+       "p50": 2.78,
+       "p90": 6.15
+      }
+     },
+     {
+      "providerAthleteId": "4565698",
+      "name": "Bryce Hopkins",
+      "inOfficialPool": false,
+      "minutesBasis": "season",
+      "expectedMinutes": 11.3349,
+      "challengerMinutes": 11.3349,
+      "minutesSd": 9.4365,
+      "ceiling": 31,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 11.87,
+       "sd": 8.54,
+       "p10": 0,
+       "p50": 11.4,
+       "p90": 23.35
+      },
+      "pts": {
+       "mean": 6.2,
+       "sd": 5.84,
+       "p10": 0,
+       "p50": 4.77,
+       "p90": 14.23
+      },
+      "reb": {
+       "mean": 2.1,
+       "sd": 1.98,
+       "p10": 0,
+       "p50": 1.65,
+       "p90": 4.8
+      },
+      "ast": {
+       "mean": 1.63,
+       "sd": 1.53,
+       "p10": 0,
+       "p50": 1.29,
+       "p90": 3.7
+      },
+      "threePm": {
+       "mean": 0.55,
+       "sd": 0.52,
+       "p10": 0,
+       "p50": 0.44,
+       "p90": 1.26
+      },
+      "pra": {
+       "mean": 9.92,
+       "sd": 8.25,
+       "p10": 0,
+       "p50": 8.5,
+       "p90": 21.24
+      },
+      "ptsReb": {
+       "mean": 8.3,
+       "sd": 7.2,
+       "p10": 0,
+       "p50": 6.86,
+       "p90": 18.12
+      },
+      "ptsAst": {
+       "mean": 7.82,
+       "sd": 6.85,
+       "p10": 0,
+       "p50": 6.41,
+       "p90": 17.13
+      }
+     },
+     {
+      "providerAthleteId": "4698719",
+      "name": "Trevon Brazile",
+      "inOfficialPool": false,
+      "minutesBasis": "trailing",
+      "expectedMinutes": 12.8993,
+      "challengerMinutes": 12.8993,
+      "minutesSd": 5.909,
+      "ceiling": 32,
+      "officialExpectedMinutes": null,
+      "ratesBasis": "team-pool-fallback",
+      "rateSdBasis": "team-pool-fallback",
+      "minutes": {
+       "mean": 12.91,
+       "sd": 5.83,
+       "p10": 5.28,
+       "p50": 12.85,
+       "p90": 20.46
+      },
+      "pts": {
+       "mean": 6.73,
+       "sd": 4.74,
+       "p10": 1.28,
+       "p50": 5.96,
+       "p90": 13.05
+      },
+      "reb": {
+       "mean": 2.28,
+       "sd": 1.57,
+       "p10": 0.46,
+       "p50": 2.03,
+       "p90": 4.4
+      },
+      "ast": {
+       "mean": 1.77,
+       "sd": 1.24,
+       "p10": 0.34,
+       "p50": 1.55,
+       "p90": 3.48
+      },
+      "threePm": {
+       "mean": 0.6,
+       "sd": 0.42,
+       "p10": 0.11,
+       "p50": 0.53,
+       "p90": 1.16
+      },
+      "pra": {
+       "mean": 10.78,
+       "sd": 6.27,
+       "p10": 3.47,
+       "p50": 9.91,
+       "p90": 19.26
+      },
+      "ptsReb": {
+       "mean": 9.01,
+       "sd": 5.58,
+       "p10": 2.53,
+       "p50": 8.2,
+       "p90": 16.42
+      },
+      "ptsAst": {
+       "mean": 8.5,
+       "sd": 5.39,
+       "p10": 2.28,
+       "p50": 7.65,
+       "p90": 15.83
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
