@@ -20,62 +20,62 @@
   "sharpness": "A range can always be made to land 8 in 10 times by making it wider. So beside each success rate we show the typical miss (how far the middle of our range was from the final number) and the average width of the range. Getting better means both shrink while about 8 in 10 still land inside."
  },
  "summary": {
-  "gamesFinal": 14,
-  "gamesPending": 1,
+  "gamesFinal": 15,
+  "gamesPending": 0,
   "overall": {
-   "checks": 516,
-   "hits": 433,
-   "rate": 0.8391472868217055
+   "checks": 557,
+   "hits": 470,
+   "rate": 0.8438061041292639
   },
   "props": [
    {
     "id": "winner",
     "label": "Model-favored team won",
     "group": "team",
-    "checks": 14,
-    "hits": 8,
+    "checks": 15,
+    "hits": 9,
     "voids": 0,
-    "rate": 0.5714285714285714,
-    "expectedHits": 9.2
+    "rate": 0.6,
+    "expectedHits": 9.8
    },
    {
     "id": "total_range",
     "label": "Total points landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 14,
-    "hits": 9,
+    "checks": 15,
+    "hits": 10,
     "voids": 0,
-    "rate": 0.6428571428571429,
-    "typicalMiss": 13,
+    "rate": 0.6666666666666666,
+    "typicalMiss": 12.6,
     "rangeWidth": 34,
-    "lean": -4.9
+    "lean": -4.1
    },
    {
     "id": "margin_range",
     "label": "Winning margin landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 14,
-    "hits": 11,
+    "checks": 15,
+    "hits": 12,
     "voids": 0,
-    "rate": 0.7857142857142857,
-    "typicalMiss": 10.6,
-    "rangeWidth": 33.4,
-    "lean": 0.1
+    "rate": 0.8,
+    "typicalMiss": 10.9,
+    "rangeWidth": 33.3,
+    "lean": -0.9
    },
    {
     "id": "player_receptions",
     "label": "Receptions landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 173,
-    "hits": 158,
+    "checks": 188,
+    "hits": 172,
     "voids": 17,
-    "rate": 0.9132947976878613,
+    "rate": 0.9148936170212766,
     "status": "PUBLISHED",
     "typicalMiss": 1.4,
-    "rangeWidth": 5.3,
+    "rangeWidth": 5.2,
     "lean": -0.5
    },
    {
@@ -83,51 +83,51 @@
     "label": "Receiving yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 173,
-    "hits": 146,
+    "checks": 188,
+    "hits": 159,
     "voids": 17,
-    "rate": 0.8439306358381503,
+    "rate": 0.8457446808510638,
     "status": "PUBLISHED",
-    "typicalMiss": 19.5,
-    "rangeWidth": 61.2,
-    "lean": -7.7
+    "typicalMiss": 19.3,
+    "rangeWidth": 60.6,
+    "lean": -7.4
    },
    {
     "id": "player_rush_yds",
     "label": "Rushing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 92,
-    "hits": 78,
+    "checks": 98,
+    "hits": 83,
     "voids": 25,
-    "rate": 0.8478260869565217,
+    "rate": 0.8469387755102041,
     "status": "PUBLISHED",
-    "typicalMiss": 19.4,
-    "rangeWidth": 61.6,
-    "lean": -12.5
+    "typicalMiss": 19,
+    "rangeWidth": 62.1,
+    "lean": -11.7
    },
    {
     "id": "player_pass_yds",
     "label": "Passing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 24,
-    "hits": 17,
+    "checks": 25,
+    "hits": 18,
     "voids": 0,
-    "rate": 0.7083333333333334,
+    "rate": 0.72,
     "status": "ESTIMATE",
-    "typicalMiss": 88.3,
-    "rangeWidth": 221.8,
-    "lean": -86.5
+    "typicalMiss": 86.5,
+    "rangeWidth": 222.1,
+    "lean": -81.3
    },
    {
     "id": "likeliest_scorer",
     "label": "Our likeliest touchdown scorer scored",
     "group": "player",
-    "checks": 12,
-    "hits": 6,
+    "checks": 13,
+    "hits": 7,
     "voids": 2,
-    "rate": 0.5
+    "rate": 0.5384615384615384
    }
   ],
   "context": {
@@ -135,12 +135,12 @@
     "oursCloser": 0,
     "booksCloser": 0,
     "even": 0,
-    "noLine": 14
+    "noLine": 15
    },
    "touchdowns": {
-    "playersGraded": 228,
-    "expectedScorers": 52.3,
-    "actualScorers": 61
+    "playersGraded": 246,
+    "expectedScorers": 55.9,
+    "actualScorers": 63
    }
   }
  },
@@ -8492,14 +8492,558 @@
     },
     "sportsbookTotal": null
    },
-   "state": "PENDING",
-   "final": null,
-   "team": [],
-   "players": [],
-   "touchdowns": [],
+   "state": "FINAL",
+   "final": {
+    "away": 9,
+    "home": 27,
+    "total": 36,
+    "margin": 18
+   },
+   "team": [
+    {
+     "prop": "winner",
+     "outcome": "HIT"
+    },
+    {
+     "prop": "total_range",
+     "outcome": "HIT",
+     "actual": 36
+    },
+    {
+     "prop": "margin_range",
+     "outcome": "HIT",
+     "actual": 18
+    },
+    {
+     "prop": "closer_than_sportsbook",
+     "outcome": "NO_LINE",
+     "oursOff": 7,
+     "booksOff": null
+    }
+   ],
+   "players": [
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 4,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 15,
+     "low": 0,
+     "high": 46,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 48,
+     "low": 13,
+     "high": 122,
+     "actual": 79,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1.8,
+     "low": 0,
+     "high": 5.4,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 21,
+     "low": 3,
+     "high": 53,
+     "actual": 22,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 54,
+     "low": 14,
+     "high": 139,
+     "actual": 42,
+     "outcome": "HIT"
+    },
+    {
+     "name": "DK Metcalf",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 3.6,
+     "low": 0.9,
+     "high": 7.2,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "DK Metcalf",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 37,
+     "low": 11,
+     "high": 84,
+     "actual": 91,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 9,
+     "actual": 9,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 51,
+     "low": 18,
+     "high": 108,
+     "actual": 88,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Pat Freiermuth",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2.7,
+     "low": 0,
+     "high": 5.4,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Pat Freiermuth",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 22,
+     "low": 4,
+     "high": 55,
+     "actual": 52,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 1,
+     "high": 7,
+     "actual": 0,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 31,
+     "low": 8,
+     "high": 74,
+     "actual": 0,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Ameer Abdullah",
+     "team": "JAX",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 14,
+     "low": 1,
+     "high": 59,
+     "actual": 0,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1.8,
+     "low": 0,
+     "high": 3.6,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 11,
+     "low": 0,
+     "high": 33,
+     "actual": 7,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 19,
+     "low": 2,
+     "high": 70,
+     "actual": 8,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Josh Cameron",
+     "team": "JAX",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 5,
+     "actual": 5,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Josh Cameron",
+     "team": "JAX",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 22,
+     "low": 0,
+     "high": 62,
+     "actual": 49,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 6,
+     "low": 0,
+     "high": 43,
+     "actual": 2,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 219,
+     "low": 106,
+     "high": 337,
+     "actual": 175,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Germie Bernard",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2.7,
+     "low": 0.9,
+     "high": 5.4,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Germie Bernard",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 26,
+     "low": 6,
+     "high": 63,
+     "actual": 26,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Brian Thomas Jr.",
+     "team": "JAX",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Brian Thomas Jr.",
+     "team": "JAX",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 12,
+     "low": 0,
+     "high": 42,
+     "actual": 10,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Roman Wilson",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1.8,
+     "low": 0,
+     "high": 3.6,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Roman Wilson",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 18,
+     "low": 0,
+     "high": 53,
+     "actual": 20,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Michael Pittman",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1.8,
+     "low": 0,
+     "high": 4.5,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Michael Pittman",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 19,
+     "low": 0,
+     "high": 51,
+     "actual": 7,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Darnell Washington",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 0.9,
+     "low": 0,
+     "high": 3.6,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Darnell Washington",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 15,
+     "low": 0,
+     "high": 47,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Max Hurleman",
+     "team": "PIT",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1.8,
+     "low": 0,
+     "high": 3.6,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Max Hurleman",
+     "team": "PIT",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 16,
+     "low": 0,
+     "high": 48,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Nate Boerkircher",
+     "team": "JAX",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Nate Boerkircher",
+     "team": "JAX",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 8,
+     "low": 0,
+     "high": 36,
+     "actual": 17,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Mason Rudolph",
+     "team": "PIT",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 18,
+     "actual": 6,
+     "outcome": "HIT"
+    }
+   ],
+   "touchdowns": [
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "probability": 0.5605,
+     "outcome": "SCORED",
+     "likeliest": true
+    },
+    {
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "probability": 0.3048,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "DK Metcalf",
+     "team": "PIT",
+     "probability": 0.2765,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "probability": 0.2615,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Pat Freiermuth",
+     "team": "PIT",
+     "probability": 0.2396,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "probability": 0.199,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Ameer Abdullah",
+     "team": "JAX",
+     "probability": 0.1944,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "probability": 0.1922,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Josh Cameron",
+     "team": "JAX",
+     "probability": 0.185,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "probability": 0.1831,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Germie Bernard",
+     "team": "PIT",
+     "probability": 0.1764,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Brian Thomas Jr.",
+     "team": "JAX",
+     "probability": 0.1528,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Roman Wilson",
+     "team": "PIT",
+     "probability": 0.1448,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Michael Pittman",
+     "team": "PIT",
+     "probability": 0.1374,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Darnell Washington",
+     "team": "PIT",
+     "probability": 0.1308,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Max Hurleman",
+     "team": "PIT",
+     "probability": 0.1305,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Nate Boerkircher",
+     "team": "JAX",
+     "probability": 0.098,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Mason Rudolph",
+     "team": "PIT",
+     "probability": 0.0333,
+     "outcome": "DID_NOT_SCORE"
+    }
+   ],
    "boardNote": null
   }
  ],
  "disclaimer": "Educational and paper-only — not betting advice. A range is not a bet: these are checks of how often what we published matched what happened.",
- "generatedAt": "2026-12-15T00:22:24Z"
+ "generatedAt": "2026-12-15T06:37:06Z"
 }
