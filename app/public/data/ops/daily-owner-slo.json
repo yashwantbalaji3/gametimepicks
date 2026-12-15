@@ -1,8 +1,8 @@
 {
   "kind": "daily-owner-slo",
   "date": "2026-12-15",
-  "checkedAt": "2026-12-15T05:07:12.001Z",
-  "treeHead": "fd0b10911",
+  "checkedAt": "2026-12-15T05:31:55.026Z",
+  "treeHead": "5309b554c",
   "state": "STALE",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
@@ -15,7 +15,7 @@
       "label": "MLB board (projections)",
       "workflow": "morning-projections",
       "dependsOn": [],
-      "receiptPath": null
+      "receiptPath": "mlb/boards/2026-12-15.json"
     },
     {
       "id": "mlb-markets",
@@ -39,7 +39,7 @@
       "dependsOn": [
         "mlb-board"
       ],
-      "receiptPath": null
+      "receiptPath": "mlb/game-simulations/2026-12-15.json"
     },
     {
       "id": "risk-ladder",
@@ -66,7 +66,7 @@
     {
       "id": "schedules",
       "state": "STALE",
-      "reason": "receipt is 28.3h old against a 24h bound",
+      "reason": "receipt is 28.8h old against a 24h bound",
       "dueAtIso": "2026-12-15T13:00:00.000Z",
       "receiptAt": "2026-12-14T00:46:33Z",
       "label": "Schedule capture (NFL) + injury capture",
@@ -101,7 +101,7 @@
     {
       "id": "ufc-card",
       "state": "STALE",
-      "reason": "receipt is 70.6h old against a 30h bound",
+      "reason": "receipt is 71.1h old against a 30h bound",
       "dueAtIso": "2026-12-15T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:28:34Z",
       "label": "UFC card + model read",
@@ -112,7 +112,7 @@
     {
       "id": "ufc-lane",
       "state": "STALE",
-      "reason": "receipt is 70.6h old against a 30h bound",
+      "reason": "receipt is 71.0h old against a 30h bound",
       "dueAtIso": "2026-12-15T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:29:28Z",
       "label": "UFC lane status",
@@ -135,7 +135,7 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1553.4h old against a 48h bound",
+      "reason": "receipt is 1553.8h old against a 48h bound",
       "dueAtIso": "2026-12-15T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
