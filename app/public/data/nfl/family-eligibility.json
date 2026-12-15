@@ -2,11 +2,11 @@
  "schema": "nfl-family-eligibility@1",
  "artifact": "nfl-family-eligibility",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-15T00:22:24Z",
+ "generatedAt": "2026-12-15T06:37:06Z",
  "slate": {
-  "from": "2026-12-14",
-  "to": "2026-12-14",
-  "events": 1
+  "from": "2026-12-17",
+  "to": "2026-12-21",
+  "events": 16
  },
  "prices": {
   "capturedAt": "2026-10-11T11:41:55Z",
@@ -44,9 +44,9 @@
    "gtpProbability": true,
    "blockers": [
     {
-     "code": "FORWARD_TEST_IN_PROGRESS",
-     "says": "the model's live 2026 forward test has not reached its sample size, so it has no verdict yet",
-     "clearsWhen": "the forward test reaches its sample size and passes its bars"
+     "code": "NO_FORWARD_TEST",
+     "says": "the published model has no live forward test registered",
+     "clearsWhen": "a forward test is registered and passes"
     },
     {
      "code": "ROLE_NOT_CONFIRMED",
@@ -65,16 +65,10 @@
     }
    ],
    "evidence": {
-    "forwardTest": {
-     "state": "FORWARD_HOLDING",
-     "n": 2906,
-     "needed": null,
-     "calibrationLevel": 1.053,
-     "ece": 0.016
-    },
+    "forwardTest": null,
     "slate": {
-     "candidates": 18,
-     "withGtpProbability": 18,
+     "candidates": 140,
+     "withGtpProbability": 140,
      "roleConfirmed": 0,
      "priced": 0
     },
@@ -121,7 +115,7 @@
    "evidence": {
     "forwardTest": null,
     "slate": {
-     "candidates": 1,
+     "candidates": 31,
      "withGtpProbability": 0,
      "roleConfirmed": 0,
      "priced": 0
@@ -141,9 +135,9 @@
      "clearsWhen": "a calibrated probability model for the market passes its own validation (a projection is never turned into a probability)"
     },
     {
-     "code": "FORWARD_TEST_IN_PROGRESS",
-     "says": "the model's live 2026 forward test has not reached its sample size, so it has no verdict yet",
-     "clearsWhen": "the forward test reaches its sample size and passes its bars"
+     "code": "NO_FORWARD_TEST",
+     "says": "the published model has no live forward test registered",
+     "clearsWhen": "a forward test is registered and passes"
     },
     {
      "code": "ROLE_NOT_CONFIRMED",
@@ -162,15 +156,9 @@
     }
    ],
    "evidence": {
-    "forwardTest": {
-     "state": "FORWARD_HOLDING",
-     "n": 2238,
-     "needed": null,
-     "calibrationLevel": 1.037,
-     "ece": 0.044
-    },
+    "forwardTest": null,
     "slate": {
-     "candidates": 15,
+     "candidates": 190,
      "withGtpProbability": 0,
      "roleConfirmed": 0,
      "priced": 0
@@ -190,9 +178,9 @@
      "clearsWhen": "a calibrated probability model for the market passes its own validation (a projection is never turned into a probability)"
     },
     {
-     "code": "FORWARD_TEST_IN_PROGRESS",
-     "says": "the model's live 2026 forward test has not reached its sample size, so it has no verdict yet",
-     "clearsWhen": "the forward test reaches its sample size and passes its bars"
+     "code": "NO_FORWARD_TEST",
+     "says": "the published model has no live forward test registered",
+     "clearsWhen": "a forward test is registered and passes"
     },
     {
      "code": "ROLE_NOT_CONFIRMED",
@@ -211,15 +199,9 @@
     }
    ],
    "evidence": {
-    "forwardTest": {
-     "state": "FORWARD_HOLDING",
-     "n": 2238,
-     "needed": null,
-     "calibrationLevel": 1.074,
-     "ece": 0.027
-    },
+    "forwardTest": null,
     "slate": {
-     "candidates": 15,
+     "candidates": 190,
      "withGtpProbability": 0,
      "roleConfirmed": 0,
      "priced": 0
@@ -234,14 +216,19 @@
    "gtpProbability": false,
    "blockers": [
     {
+     "code": "BELOW_PUBLICATION_BAR",
+     "says": "the model for this market has not cleared its own publication bar",
+     "clearsWhen": "the model clears its publication bar on fresh evidence"
+    },
+    {
      "code": "PROJECTION_ONLY",
      "says": "GameTimePicks publishes a projected range for this market, not a calibrated probability",
      "clearsWhen": "a calibrated probability model for the market passes its own validation (a projection is never turned into a probability)"
     },
     {
-     "code": "FORWARD_TEST_IN_PROGRESS",
-     "says": "the model's live 2026 forward test has not reached its sample size, so it has no verdict yet",
-     "clearsWhen": "the forward test reaches its sample size and passes its bars"
+     "code": "NO_FORWARD_TEST",
+     "says": "the published model has no live forward test registered",
+     "clearsWhen": "a forward test is registered and passes"
     },
     {
      "code": "ROLE_NOT_CONFIRMED",
@@ -260,15 +247,9 @@
     }
    ],
    "evidence": {
-    "forwardTest": {
-     "state": "FORWARD_HOLDING",
-     "n": 1178,
-     "needed": null,
-     "calibrationLevel": 1.026,
-     "ece": 0.047
-    },
+    "forwardTest": null,
     "slate": {
-     "candidates": 6,
+     "candidates": 109,
      "withGtpProbability": 0,
      "roleConfirmed": 0,
      "priced": 0
