@@ -3,14 +3,14 @@
  "artifact": "nfl-end-zone-vault",
  "dataClass": "PUBLIC_DERIVED",
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T09:28:41Z",
+ "generatedAt": "2026-12-16T19:42:10Z",
  "product": {
   "id": "end-zone-vault",
   "version": 2,
   "objective": "Surface the players our model thinks are most likely to score a touchdown, with honest uncertainty."
  },
  "state": "WATCHLIST_ONLY",
- "reason": "195 model candidates · no current comparable touchdown price is available",
+ "reason": "194 model candidates · no current comparable touchdown price is available",
  "isCard": false,
  "selections": [],
  "watchlist": [
@@ -183,27 +183,6 @@
    "modelVersion": "nfl-anytime-td-opportunity-v1"
   },
   {
-   "playerId": "nfl-athlete-4596448",
-   "name": "Bucky Irving",
-   "position": "RB",
-   "team": "TB",
-   "opponent": "NO",
-   "event": "NO @ TB",
-   "providerEventId": "401873134",
-   "kickoffUtc": "2026-12-20T18:00Z",
-   "tdProbability": 0.6353,
-   "probabilitySource": "the game's player board — the published anytime-touchdown family",
-   "probabilityRange": {
-    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
-   },
-   "roleState": "ACTIVE_EXPECTED",
-   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
-   "marketPrice": null,
-   "pricingState": "NOT_PROBED",
-   "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
-   "modelVersion": "nfl-anytime-td-opportunity-v1"
-  },
-  {
    "playerId": "nfl-athlete-4882093",
    "name": "Bhayshul Tuten",
    "position": "RB",
@@ -265,9 +244,30 @@
    "pricingState": "NOT_PROBED",
    "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
    "modelVersion": "nfl-anytime-td-opportunity-v1"
+  },
+  {
+   "playerId": "nfl-athlete-3916148",
+   "name": "Tony Pollard",
+   "position": "RB",
+   "team": "TEN",
+   "opponent": "IND",
+   "event": "IND @ TEN",
+   "providerEventId": "401873131",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "tdProbability": 0.5457,
+   "probabilitySource": "the game's player board — the published anytime-touchdown family",
+   "probabilityRange": {
+    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
+   },
+   "roleState": "ACTIVE_EXPECTED",
+   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+   "marketPrice": null,
+   "pricingState": "NOT_PROBED",
+   "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
+   "modelVersion": "nfl-anytime-td-opportunity-v1"
   }
  ],
- "candidateCount": 195,
+ "candidateCount": 194,
  "withheld": [
   {
    "event": "SF @ LAC",
@@ -321,7 +321,7 @@
    "event": "MIA @ GB",
    "team": "MIA",
    "player": "Ollie Gordon II",
-   "reason": "designated Doubtful — only players with no designation are listed"
+   "reason": "designated Questionable — only players with no designation are listed"
   },
   {
    "event": "MIA @ GB",
@@ -356,7 +356,7 @@
   {
    "event": "NO @ TB",
    "team": "TB",
-   "player": "Chris Godwin Jr.",
+   "player": "Bucky Irving",
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
@@ -427,6 +427,12 @@
   },
   {
    "event": "DET @ MIN",
+   "team": "MIN",
+   "player": "T.J. Hockenson",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "DET @ MIN",
    "team": "DET",
    "player": "Jahmyr Gibbs",
    "reason": "designated Questionable — only players with no designation are listed"
@@ -448,7 +454,7 @@
   ],
   "tdMarketOffered": true,
   "pricedCandidates": 0,
-  "roleReadyCandidates": 195,
+  "roleReadyCandidates": 194,
   "cardActivation": "FOUNDER_DECISION_PENDING"
  },
  "disclaimer": "Model touchdown probabilities. Educational."
