@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "artifact": "nfl-player-board",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-16T19:42:10Z",
- "sourceGeneratedAt": "2026-12-16T19:42:10Z",
+ "generatedAt": "2026-12-16T22:20:18Z",
+ "sourceGeneratedAt": "2026-12-16T22:20:18Z",
  "forecastInputHash": "fab22770ee500707",
  "providerEventId": "401873133",
  "matchup": "MIA @ GB",
@@ -12,8 +12,8 @@
  "week": 15,
  "participationBasis": "Availability refreshes until kickoff.",
  "availability": {
-  "injuriesCapturedAt": "2026-12-16T19:42:10Z",
-  "roleEvidenceAt": "2026-12-16T19:42:10Z",
+  "injuriesCapturedAt": "2026-12-16T22:20:18Z",
+  "roleEvidenceAt": "2026-12-16T22:20:18Z",
   "injuries": "FRESH",
   "rosters": "FRESH"
  },
@@ -32,23 +32,7 @@
    "conservation": {
     "version": "nfl-share-conservation-v1",
     "method": "proportional share normalisation per team pool over cleared players (mean exact; quantiles rescaled by the same factor)",
-    "pools": [
-     {
-      "team": "GB",
-      "pool": "carries",
-      "originalSum": 1.358,
-      "normalizedSum": 1,
-      "factor": 0.7364,
-      "playerIds": [
-       "nfl-athlete-4047365",
-       "nfl-athlete-4819231",
-       "nfl-athlete-4429023",
-       "nfl-athlete-3149687",
-       "nfl-athlete-4431487",
-       "nfl-athlete-4036378"
-      ]
-     }
-    ]
+    "pools": []
    }
   },
   "player_reception_yds": {
@@ -165,7 +149,7 @@
       "player_reception_yds",
       "player_receptions"
      ],
-     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+     "participation": "QUESTIONABLE"
     },
     {
      "playerId": "nfl-athlete-4249417",
@@ -300,7 +284,7 @@
       "player_receptions",
       "player_rush_yds"
      ],
-     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+     "participation": "QUESTIONABLE"
     },
     {
      "playerId": "nfl-athlete-4248528",
@@ -374,7 +358,7 @@
      "playerId": "nfl-athlete-4572680",
      "name": "Tucker Kraft",
      "state": "EXCLUDED_UNAVAILABLE",
-     "reason": "designation: Out"
+     "reason": "designation: Injured Reserve"
     },
     {
      "playerId": "nfl-athlete-4362249",
@@ -447,12 +431,12 @@
     "markets": [
      "player_rush_yds"
     ],
-    "sum": 1,
-    "originalSum": 1.358,
-    "residualOther": 0,
-    "joined": 6,
+    "sum": 0.7685,
+    "originalSum": 0.7685,
+    "residualOther": 0.2315,
+    "joined": 5,
     "missed": 0,
-    "state": "NORMALIZED"
+    "state": "CONSERVED"
    },
    {
     "team": "GB",
@@ -461,24 +445,10 @@
      "player_reception_yds",
      "player_receptions"
     ],
-    "sum": 0.8075,
-    "originalSum": 0.8075,
-    "residualOther": 0.1925,
-    "joined": 6,
-    "missed": 0,
-    "state": "CONSERVED"
-   },
-   {
-    "team": "MIA",
-    "pool": "targets",
-    "markets": [
-     "player_reception_yds",
-     "player_receptions"
-    ],
-    "sum": 0.4633,
-    "originalSum": 0.4633,
-    "residualOther": 0.5367,
-    "joined": 4,
+    "sum": 0.7071,
+    "originalSum": 0.7071,
+    "residualOther": 0.2929,
+    "joined": 5,
     "missed": 0,
     "state": "UNDER_ALLOCATED"
    },
@@ -494,6 +464,20 @@
     "joined": 3,
     "missed": 0,
     "state": "UNDER_ALLOCATED"
+   },
+   {
+    "team": "MIA",
+    "pool": "targets",
+    "markets": [
+     "player_reception_yds",
+     "player_receptions"
+    ],
+    "sum": 0.315,
+    "originalSum": 0.315,
+    "residualOther": 0.685,
+    "joined": 3,
+    "missed": 0,
+    "state": "UNDER_ALLOCATED"
    }
   ],
   "violations": 0
@@ -503,7 +487,7 @@
    "playerId": "nfl-athlete-4047365",
    "name": "Josh Jacobs",
    "team": "GB",
-   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "participation": "QUESTIONABLE",
    "markets": {
     "player_receptions": {
      "mean": 2.5087,
@@ -524,16 +508,12 @@
      "pricingState": "NOT_PROBED"
     },
     "player_rush_yds": {
-     "mean": 37.3393,
-     "p10": 7.2451,
-     "p25": 15.0604,
-     "median": 29.4262,
-     "p75": 51.1429,
-     "p90": 77.8653,
-     "conservation": {
-      "version": "nfl-share-conservation-v1",
-      "factor": 0.7364
-     },
+     "mean": 50.7068,
+     "p10": 9.8388,
+     "p25": 20.452,
+     "median": 39.9608,
+     "p75": 69.452,
+     "p90": 105.7411,
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
@@ -544,16 +524,19 @@
    "eligibility": {
     "state": "ELIGIBLE",
     "reasons": [],
+    "flags": [
+     "QUESTIONABLE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-14T05:24Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "status": "Questionable",
+      "statedAt": "2026-12-16T21:59Z",
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -595,11 +578,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T05:00Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -641,11 +624,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T05:04Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -699,11 +682,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-16T16:39Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -733,16 +716,12 @@
      "pricingState": "NOT_PROBED"
     },
     "player_rush_yds": {
-     "mean": 15.0976,
-     "p10": 0.8153,
-     "p25": 3.0684,
-     "median": 9.1568,
-     "p75": 20.8504,
-     "p90": 37.3049,
-     "conservation": {
-      "version": "nfl-share-conservation-v1",
-      "factor": 0.7364
-     },
+     "mean": 20.5025,
+     "p10": 1.1072,
+     "p25": 4.1669,
+     "median": 12.435,
+     "p75": 28.3149,
+     "p90": 50.66,
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
@@ -758,11 +737,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T00:00Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -806,12 +785,12 @@
     "sources": {
      "injuries": {
       "status": "Questionable",
-      "statedAt": "2026-12-14T17:19Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "statedAt": "2026-12-16T22:03Z",
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -841,16 +820,12 @@
      "pricingState": "NOT_PROBED"
     },
     "player_rush_yds": {
-     "mean": 6.6965,
+     "mean": 9.0938,
      "p10": 0,
-     "p25": 0.0076,
-     "median": 0.9784,
-     "p75": 7.0754,
-     "p90": 20.5069,
-     "conservation": {
-      "version": "nfl-share-conservation-v1",
-      "factor": 0.7364
-     },
+     "p25": 0.0103,
+     "median": 1.3286,
+     "p75": 9.6084,
+     "p90": 27.8484,
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
@@ -866,11 +841,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-15T16:39Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -882,16 +857,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_rush_yds": {
-     "mean": 19.4867,
-     "p10": 1.437,
-     "p25": 4.6498,
-     "median": 12.5747,
-     "p75": 27.0044,
-     "p90": 46.7476,
-     "conservation": {
-      "version": "nfl-share-conservation-v1",
-      "factor": 0.7364
-     },
+     "mean": 26.4629,
+     "p10": 1.9515,
+     "p25": 6.3144,
+     "median": 17.0764,
+     "p75": 36.672,
+     "p90": 63.4833,
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
@@ -907,11 +878,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-16T03:00Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -941,16 +912,12 @@
      "pricingState": "NOT_PROBED"
     },
     "player_rush_yds": {
-     "mean": 7.8079,
+     "mean": 10.6031,
      "p10": 0,
-     "p25": 0.1371,
-     "median": 2.0818,
-     "p75": 9.3882,
-     "p90": 23.0368,
-     "conservation": {
-      "version": "nfl-share-conservation-v1",
-      "factor": 0.7364
-     },
+     "p25": 0.1862,
+     "median": 2.8271,
+     "p75": 12.7492,
+     "p90": 31.284,
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
@@ -966,11 +933,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-15T16:29Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -1003,11 +970,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T02:41Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -1049,11 +1016,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-15T03:00Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -1062,7 +1029,7 @@
    "playerId": "nfl-athlete-4367209",
    "name": "Greg Dulcich",
    "team": "MIA",
-   "participation": "AVAILABLE_ROLE_UNCERTAIN",
+   "participation": "QUESTIONABLE",
    "markets": {
     "player_receptions": {
      "mean": 3.0804,
@@ -1090,16 +1057,19 @@
    "eligibility": {
     "state": "ELIGIBLE",
     "reasons": [],
+    "flags": [
+     "QUESTIONABLE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-14T04:02Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "status": "Questionable",
+      "statedAt": "2026-12-16T22:05Z",
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -1141,11 +1111,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T01:41Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -1178,11 +1148,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T02:46Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -1224,11 +1194,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-15T03:15Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -1271,11 +1241,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-16T17:33Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
@@ -1297,16 +1267,12 @@
      "pricingState": "NOT_PROBED"
     },
     "player_rush_yds": {
-     "mean": 3.537,
+     "mean": 4.8033,
      "p10": 0,
      "p25": 0,
-     "median": 0.1342,
-     "p75": 2.8367,
-     "p90": 10.9939,
-     "conservation": {
-      "version": "nfl-share-conservation-v1",
-      "factor": 0.7364
-     },
+     "median": 0.1822,
+     "p75": 3.8523,
+     "p90": 14.9297,
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
@@ -1322,11 +1288,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T05:02Z",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-16T19:42:10Z"
+      "fetchedAt": "2026-12-16T22:20:18Z"
      }
     }
    }
