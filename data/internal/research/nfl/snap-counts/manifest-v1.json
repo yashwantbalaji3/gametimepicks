@@ -10,7 +10,7 @@
   "project": "https://github.com/nflverse/nflverse-data",
   "upstream": "snap counts are sourced by nflverse from Pro-Football-Reference"
  },
- "capturedAt": "2026-12-08T22:32:54Z",
+ "capturedAt": "2026-12-16T05:09:52Z",
  "script": "app/scripts/nfl/capture-nfl-snap-counts.mjs",
  "consumers": "research only — no model, board, promotion or public page reads these files",
  "seasons": {
@@ -65,14 +65,14 @@
   "2026": {
    "file": "snap-counts-2026.json",
    "published": true,
-   "rowCount": 18018,
-   "offenseRows": 7148,
-   "teamGames": 386,
+   "rowCount": 19416,
+   "offenseRows": 7697,
+   "teamGames": 416,
    "weekRange": [
     1,
-    13
+    14
    ],
-   "contentSha256": "3fc41329ccb2dbb7dc3d92015952113cbe91b8c234ee0c04dbfbcf9619a0bef6"
+   "contentSha256": "f4e468e5ebb4d0561757d47547878cf77e88ae197b30b594550286eb8c112e82"
   }
  },
  "tablesOnDisk": [
@@ -84,10 +84,10 @@
  ],
  "bridge": {
   "file": "id-bridge-v1.json",
-  "pfrIdsInTables": 3851,
-  "inPlayersFile": 3842,
-  "withGsisId": 3842,
-  "withEspnId": 3831,
+  "pfrIdsInTables": 3857,
+  "inPlayersFile": 3856,
+  "withGsisId": 3856,
+  "withEspnId": 3844,
   "espnCollisions": 0
  },
  "joinAudit": {
@@ -183,35 +183,22 @@
    "method": "id join pfr_player_id → nflverse players.csv (pfr_id → espn_id); names are audited, never used to join",
    "forward": {
     "offenseRows": 10552,
-    "withEspnId": 10538,
-    "rate": 0.9987,
+    "withEspnId": 10549,
+    "rate": 0.9997,
     "skillOffenseRows": 6953,
-    "skillWithEspnId": 6939,
-    "skillRate": 0.998,
+    "skillWithEspnId": 6950,
+    "skillRate": 0.9996,
     "rowsWithoutPfrId": 0
    },
    "reverse": {
     "playerGames": 5324,
-    "matched": 5322,
-    "unbridged": 2,
+    "matched": 5324,
+    "unbridged": 0,
     "ambiguous": 0,
     "noSnapRow": 0,
-    "teamAgree": 5322,
-    "nameAgree": 5244,
-    "examplesUnmatched": [
-     {
-      "playerId": "nfl-athlete-4242526",
-      "name": "John Samuel Shenker",
-      "week": 8,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 9,
-      "why": "UNBRIDGED"
-     }
-    ],
+    "teamAgree": 5324,
+    "nameAgree": 5246,
+    "examplesUnmatched": [],
     "examplesNameDisagree": [
      {
       "espn": "Kenny Gainwell",
@@ -262,7 +249,7 @@
       "nflverse": "Chigoziem Okonkwo"
      }
     ],
-    "rate": 0.9996,
+    "rate": 1,
     "teamAgreeRate": 1,
     "nameAgreeRate": 0.9853
    }
@@ -272,53 +259,22 @@
    "method": "id join pfr_player_id → nflverse players.csv (pfr_id → espn_id); names are audited, never used to join",
    "forward": {
     "offenseRows": 10573,
-    "withEspnId": 10560,
-    "rate": 0.9988,
+    "withEspnId": 10573,
+    "rate": 1,
     "skillOffenseRows": 6876,
-    "skillWithEspnId": 6863,
-    "skillRate": 0.9981,
+    "skillWithEspnId": 6876,
+    "skillRate": 1,
     "rowsWithoutPfrId": 0
    },
    "reverse": {
     "playerGames": 5370,
-    "matched": 5365,
-    "unbridged": 5,
+    "matched": 5370,
+    "unbridged": 0,
     "ambiguous": 0,
     "noSnapRow": 0,
-    "teamAgree": 5365,
-    "nameAgree": 5273,
-    "examplesUnmatched": [
-     {
-      "playerId": "nfl-athlete-4605841",
-      "name": "Nathan Carter",
-      "week": 3,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4605841",
-      "name": "Nathan Carter",
-      "week": 8,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 9,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 13,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 14,
-      "why": "UNBRIDGED"
-     }
-    ],
+    "teamAgree": 5370,
+    "nameAgree": 5278,
+    "examplesUnmatched": [],
     "examplesNameDisagree": [
      {
       "espn": "Hollywood Brown",
@@ -369,7 +325,7 @@
       "nflverse": "Kenneth Gainwell"
      }
     ],
-    "rate": 0.9991,
+    "rate": 1,
     "teamAgreeRate": 1,
     "nameAgreeRate": 0.9829
    }
@@ -378,87 +334,27 @@
    "season": 2026,
    "method": "id join pfr_player_id → nflverse players.csv (pfr_id → espn_id); names are audited, never used to join",
    "forward": {
-    "offenseRows": 7148,
-    "withEspnId": 7132,
-    "rate": 0.9978,
-    "skillOffenseRows": 4709,
-    "skillWithEspnId": 4693,
-    "skillRate": 0.9966,
+    "offenseRows": 7697,
+    "withEspnId": 7695,
+    "rate": 0.9997,
+    "skillOffenseRows": 5072,
+    "skillWithEspnId": 5070,
+    "skillRate": 0.9996,
     "rowsWithoutPfrId": 0
    },
    "reverse": {
-    "playerGames": 3777,
-    "matched": 3765,
-    "unbridged": 12,
+    "playerGames": 4079,
+    "matched": 4077,
+    "unbridged": 2,
     "ambiguous": 0,
     "noSnapRow": 0,
-    "teamAgree": 3765,
-    "nameAgree": 3727,
+    "teamAgree": 4077,
+    "nameAgree": 4035,
     "examplesUnmatched": [
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 1,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 2,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 3,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 4,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 5,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 6,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 7,
-      "why": "UNBRIDGED"
-     },
      {
       "playerId": "nfl-athlete-4691889",
       "name": "Greg Desrosiers Jr.",
       "week": 9,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4605841",
-      "name": "Nate Carter",
-      "week": 10,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4241983",
-      "name": "Cody White",
-      "week": 10,
-      "why": "UNBRIDGED"
-     },
-     {
-      "playerId": "nfl-athlete-4605841",
-      "name": "Nate Carter",
-      "week": 11,
       "why": "UNBRIDGED"
      },
      {
@@ -518,9 +414,9 @@
       "nflverse": "Kenneth Gainwell"
      }
     ],
-    "rate": 0.9968,
+    "rate": 0.9995,
     "teamAgreeRate": 1,
-    "nameAgreeRate": 0.9899
+    "nameAgreeRate": 0.9897
    }
   }
  }
