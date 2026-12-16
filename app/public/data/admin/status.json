@@ -1,6 +1,6 @@
 {
   "_note": "Machine-readable ops status derived from CANONICAL data. Read-only; never a source of truth for money. Regenerate with build-admin-status.mjs.",
-  "generatedAt": "2026-12-15T08:59:40.541Z",
+  "generatedAt": "2026-12-16T01:16:11.919Z",
   "canonical": {
     "record": "47-52",
     "bankroll": 14065.4,
@@ -105,7 +105,7 @@
     "forwardCoverage": {
       "present": true,
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T08:28:15Z",
+      "generatedAt": "2026-12-15T09:07:40Z",
       "sports": [
         {
           "sport": "epl",
@@ -168,7 +168,7 @@
     "dailyLifecycle": {
       "receiptDate": "2026-12-15",
       "present": true,
-      "generatedAt": "2026-12-15T05:36:26Z",
+      "generatedAt": "2026-12-15T09:02:55Z",
       "watchdog": [
         {
           "product": "homer-nukes",
@@ -178,11 +178,11 @@
       ],
       "states": {
         "bank-builder": {
-          "state": "OFF_SEASON",
+          "state": "NO_PLAY",
           "policyVersion": "bank-builder@1"
         },
         "moonshot": {
-          "state": "OFF_SEASON",
+          "state": "NO_PLAY",
           "policyVersion": "moonshot@2"
         },
         "end-zone-vault": {
@@ -202,7 +202,7 @@
           "policyVersion": "epl-cards@1"
         },
         "mlb-cards": {
-          "state": "OFF_SEASON",
+          "state": "NO_PLAY",
           "policyVersion": "mlb-cards@1"
         },
         "multi-cards": {
@@ -217,16 +217,16 @@
     "pendingApprovals": 4
   },
   "workflowHealth": {
-    "lastRunAt": "2026-12-15T08:59:40.001Z",
+    "lastRunAt": "2026-12-16T01:16:11.337Z",
     "ageHours": 0,
     "ok": true,
     "status": "pass",
-    "phase": "mlb-daily-production"
+    "phase": "nightly-settle"
   },
   "todayReadiness": {
     "_note": "Answers 'is TODAY's slate ready?' — distinct from workflowHealth, which answers 'did the last workflow finish?'.",
     "etDate": "2026-12-15",
-    "etTime": "03:59",
+    "etTime": "20:16",
     "stages": [
       {
         "stage": "schedule",
@@ -245,14 +245,14 @@
       {
         "stage": "teamMarkets",
         "present": false,
-        "state": "pending",
+        "state": "late",
         "dueEt": "07:17",
         "producedBy": "mlb-daily-production"
       },
       {
         "stage": "playerProps",
         "present": false,
-        "state": "pending",
+        "state": "late",
         "dueEt": "07:17",
         "producedBy": "mlb-daily-production"
       },
@@ -273,9 +273,9 @@
     ],
     "readyCount": 4,
     "totalStages": 6,
-    "lateCount": 0,
-    "signal": "YELLOW",
-    "summary": "4/6 produced; the rest are not due yet"
+    "lateCount": 2,
+    "signal": "RED",
+    "summary": "2 stage(s) overdue: teamMarkets (due 07:17 ET via mlb-daily-production), playerProps (due 07:17 ET via mlb-daily-production)"
   },
   "learningLoop": {
     "signal": "GREEN",
