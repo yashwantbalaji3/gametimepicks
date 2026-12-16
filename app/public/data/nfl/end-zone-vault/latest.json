@@ -2,15 +2,15 @@
  "schemaVersion": 1,
  "artifact": "nfl-end-zone-vault",
  "dataClass": "PUBLIC_DERIVED",
- "date": "2026-12-15",
- "generatedAt": "2026-12-15T15:19:23Z",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T04:23:37Z",
  "product": {
   "id": "end-zone-vault",
   "version": 2,
   "objective": "Surface the players our model thinks are most likely to score a touchdown, with honest uncertainty."
  },
  "state": "WATCHLIST_ONLY",
- "reason": "196 model candidates · no current comparable touchdown price is available",
+ "reason": "195 model candidates · no current comparable touchdown price is available",
  "isCard": false,
  "selections": [],
  "watchlist": [
@@ -162,6 +162,27 @@
    "modelVersion": "nfl-anytime-td-opportunity-v1"
   },
   {
+   "playerId": "nfl-athlete-4259545",
+   "name": "D'Andre Swift",
+   "position": "RB",
+   "team": "CHI",
+   "opponent": "BUF",
+   "event": "CHI @ BUF",
+   "providerEventId": "401873126",
+   "kickoffUtc": "2026-12-20T01:20Z",
+   "tdProbability": 0.6442,
+   "probabilitySource": "the game's player board — the published anytime-touchdown family",
+   "probabilityRange": {
+    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
+   },
+   "roleState": "ACTIVE_EXPECTED",
+   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+   "marketPrice": null,
+   "pricingState": "NOT_PROBED",
+   "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
+   "modelVersion": "nfl-anytime-td-opportunity-v1"
+  },
+  {
    "playerId": "nfl-athlete-4596448",
    "name": "Bucky Irving",
    "position": "RB",
@@ -244,30 +265,9 @@
    "pricingState": "NOT_PROBED",
    "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
    "modelVersion": "nfl-anytime-td-opportunity-v1"
-  },
-  {
-   "playerId": "nfl-athlete-3916148",
-   "name": "Tony Pollard",
-   "position": "RB",
-   "team": "TEN",
-   "opponent": "IND",
-   "event": "IND @ TEN",
-   "providerEventId": "401873131",
-   "kickoffUtc": "2026-12-20T18:00Z",
-   "tdProbability": 0.5457,
-   "probabilitySource": "the game's player board — the published anytime-touchdown family",
-   "probabilityRange": {
-    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
-   },
-   "roleState": "ACTIVE_EXPECTED",
-   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
-   "marketPrice": null,
-   "pricingState": "NOT_PROBED",
-   "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
-   "modelVersion": "nfl-anytime-td-opportunity-v1"
   }
  ],
- "candidateCount": 196,
+ "candidateCount": 195,
  "withheld": [
   {
    "event": "SF @ LAC",
@@ -302,13 +302,19 @@
   {
    "event": "SEA @ PHI",
    "team": "PHI",
-   "player": "Dallas Goedert",
-   "reason": "designated Doubtful — only players with no designation are listed"
+   "player": "Darius Cooper",
+   "reason": "designated Questionable — only players with no designation are listed"
   },
   {
-   "event": "CHI @ BUF",
-   "team": "CHI",
-   "player": "D'Andre Swift",
+   "event": "SEA @ PHI",
+   "team": "PHI",
+   "player": "Dallas Goedert",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "SEA @ PHI",
+   "team": "SEA",
+   "player": "Rashid Shaheed",
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
@@ -442,7 +448,7 @@
   ],
   "tdMarketOffered": true,
   "pricedCandidates": 0,
-  "roleReadyCandidates": 196,
+  "roleReadyCandidates": 195,
   "cardActivation": "FOUNDER_DECISION_PENDING"
  },
  "disclaimer": "Model touchdown probabilities. Educational."
