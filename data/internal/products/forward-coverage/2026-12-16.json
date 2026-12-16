@@ -3,15 +3,15 @@
  "artifact": "forward-coverage",
  "dataClass": "PRIVATE_OPERATING_RECORD",
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T05:13:06Z",
+ "generatedAt": "2026-12-16T10:02:01Z",
  "sources": {
   "eplFixturesCapture": "capture-2026-27-2026-10-24T1416.json",
   "eplOddsCapturedAt": "2026-12-12T10:01:43Z",
   "eplForecastDays": 694,
   "ufcCardGeneratedAt": "2026-12-12T06:28:34Z",
-  "nflIndexGeneratedAt": "2026-12-16T04:23:37Z"
+  "nflIndexGeneratedAt": "2026-12-16T09:28:41Z"
  },
- "derivedAtMs": 1797397986000,
+ "derivedAtMs": 1797415321000,
  "sports": [
   {
    "sport": "epl",
@@ -332,12 +332,17 @@
   },
   {
    "sport": "mlb",
-   "state": "REFUSED",
-   "reason": "required snapshot missing: board 2026-12-16 — coverage cannot be derived, and zeros would be a lie",
+   "state": "DAILY_BY_CONTRACT",
    "events": [],
-   "counts": null,
+   "counts": {
+    "scheduled": 0,
+    "priced": 0,
+    "generated": 0,
+    "frozen": 0,
+    "started": 0
+   },
    "findings": [
-    "MISSING_SNAPSHOT:board 2026-12-16"
+    "FUTURE_STAGING_ABSENT_BY_DESIGN:game-specific inputs (probables, lineups, current odds) arrive per game day; a pre-series artifact would be dishonest for repeated matchups"
    ]
   }
  ]
