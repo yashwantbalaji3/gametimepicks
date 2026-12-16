@@ -1,0 +1,6766 @@
+{
+ "schemaVersion": 2,
+ "artifact": "nba-top-boards",
+ "schema": "nba-top-board@2",
+ "dataClass": "PRIVATE_RESEARCH",
+ "productEligible": false,
+ "publicState": "PRIVATE",
+ "neverReadBy": "public routes under app/src/app/** — private artifact; sport-capability-registry keeps NBA HISTORICAL_ONLY",
+ "date": "2026-12-15",
+ "family": "v1",
+ "modelVersion": "nba-sim-v1-coherent",
+ "categories": [
+  {
+   "key": "points",
+   "stat": "pts",
+   "label": "Points",
+   "basis": "MARGINAL",
+   "modelled": true
+  },
+  {
+   "key": "rebounds",
+   "stat": "reb",
+   "label": "Rebounds",
+   "basis": "MARGINAL",
+   "modelled": true
+  },
+  {
+   "key": "assists",
+   "stat": "ast",
+   "label": "Assists",
+   "basis": "MARGINAL",
+   "modelled": true
+  },
+  {
+   "key": "threes",
+   "stat": "threePm",
+   "label": "3PM",
+   "basis": "MARGINAL",
+   "modelled": true
+  },
+  {
+   "key": "pra",
+   "stat": "pra",
+   "label": "PRA",
+   "basis": "JOINT_SIMULATED_SUM",
+   "components": [
+    "pts",
+    "reb",
+    "ast"
+   ],
+   "modelled": true
+  },
+  {
+   "key": "ptsReb",
+   "stat": "ptsReb",
+   "label": "P+R",
+   "basis": "JOINT_SIMULATED_SUM",
+   "components": [
+    "pts",
+    "reb"
+   ],
+   "modelled": true
+  },
+  {
+   "key": "ptsAst",
+   "stat": "ptsAst",
+   "label": "P+A",
+   "basis": "JOINT_SIMULATED_SUM",
+   "components": [
+    "pts",
+    "ast"
+   ],
+   "modelled": true
+  },
+  {
+   "key": "rebAst",
+   "stat": null,
+   "label": "R+A",
+   "basis": "NOT_MODELLED",
+   "components": [
+    "reb",
+    "ast"
+   ],
+   "modelled": false
+  }
+ ],
+ "maxRows": 10,
+ "eligibility": {
+  "version": "nba-top-board-eligibility@1",
+  "minExpectedMinutes": 20,
+  "maxMinutesCv": 0.35,
+  "minPlayRate": 0.95,
+  "minGamesUsed": 3,
+  "playerRateBases": [
+   "player-window",
+   "v1-shrunk-to-league"
+  ],
+  "tradedHistoryPolicy": "INCLUDE_WITH_FLAG",
+  "rules": [
+   {
+    "id": "MISSING_ATHLETE_ID",
+    "scope": "player",
+    "description": "no providerAthleteId — the row could never be joined to a box score"
+   },
+   {
+    "id": "AVAILABILITY_OUT",
+    "scope": "player",
+    "description": "ruled Out by the injury feed at the forecast instant"
+   },
+   {
+    "id": "INJURY_DESIGNATION",
+    "scope": "player",
+    "description": "ANY injury designation, including Day-To-Day — an unresolved status is withheld (founder rule)"
+   },
+   {
+    "id": "INSUFFICIENT_HISTORY",
+    "scope": "player",
+    "description": "minutes basis \"insufficient\", or fewer than 3 appearances used (the minutes model's MIN_GAMES_FOR_RATES)"
+   },
+   {
+    "id": "NULL_MINUTES",
+    "scope": "player",
+    "description": "expected minutes absent (never read as zero)"
+   },
+   {
+    "id": "AVAILABILITY_UNVERIFIED",
+    "scope": "player",
+    "description": "availability not read from an injury feed (\"unknown\" or absent) — unknown is not active"
+   },
+   {
+    "id": "LOW_PLAY_RATE",
+    "scope": "player",
+    "description": "conditional-on-playing quantiles with playRate below 0.95 (or no playRate recorded)"
+   },
+   {
+    "id": "TEAM_POOL_FALLBACK_RATES",
+    "scope": "player",
+    "description": "per-minute rates not from the player's own history (team-pool fallback, or an unknown basis)"
+   },
+   {
+    "id": "LOW_EXPECTED_MINUTES",
+    "scope": "player",
+    "description": "expected minutes below 20 (the preregistered graded population)"
+   },
+   {
+    "id": "MINUTES_TOO_UNCERTAIN",
+    "scope": "player",
+    "description": "minutesSd / expectedMinutes above 0.35, or no measured minutes spread"
+   },
+   {
+    "id": "MISSING_DISTRIBUTION",
+    "scope": "category",
+    "description": "the category's frozen distribution (mean, p10, p50, p90) is incomplete"
+   }
+  ],
+  "flags": [
+   "TRADED_HISTORY_OTHER_TEAM",
+   "LEGACY_NO_RECEIPT"
+  ]
+ },
+ "ranking": {
+  "id": "nba-top-board-ranking@2",
+  "metric": "MODEL_MEDIAN_P50_OR_MEAN_WHEN_DISCRETE",
+  "metrics": {
+   "CONTINUOUS": "MODEL_MEDIAN_P50",
+   "DISCRETE": "MODEL_MEAN"
+  },
+  "rule": "per board: continuous quantile summaries → frozen p50 desc, then mean desc, then providerAthleteId asc; whole-number (discrete) summaries on every candidate → frozen mean desc, then providerAthleteId asc (deterministic, no clock)"
+ },
+ "market": {
+  "state": "NO_AUTHORIZED_PRICE",
+  "note": "no NBA odds authorization exists; no line, odds, edge or over/under probability is ever recorded"
+ },
+ "confidence": {
+  "value": null,
+  "reason": "no calibrated confidence until the preregistered bars are met"
+ },
+ "writeOnce": {
+  "rule": "an edition, once written, is never rewritten; a later freeze only adds a new edition for games on no earlier edition that have not tipped"
+ },
+ "editions": [
+  {
+   "edition": 1,
+   "frozenAt": "2026-12-16T01:11:48Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2026-12-15.json",
+    "sha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+    "artifactGeneratedAt": "2026-12-16T01:11:48Z",
+    "artifactInputAsOf": "2026-12-16T01:11:48Z",
+    "runs": 1,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401910116",
+     "tipoffUtc": "2026-12-16T04:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Portland Trail Blazers",
+      "abbr": "POR",
+      "espnAbbr": "POR",
+      "providerTeamId": "22"
+     },
+     "away": {
+      "name": "Denver Nuggets",
+      "abbr": "DEN",
+      "espnAbbr": "DEN",
+      "providerTeamId": "7"
+     },
+     "forecastGeneratedAt": "2026-12-16T01:11:48Z",
+     "forecastInputAsOf": "2026-12-16T01:11:48Z",
+     "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-15|v1|e1|points|401910116|4683021",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.72
+       },
+       "range": {
+        "p10": 15,
+        "p25": 20,
+        "p75": 33,
+        "p90": 38
+       },
+       "playRate": 0.9717,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.81,
+       "minutesSd": 8.12,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.72,
+        "expectedMinutes": 37.81,
+        "p90": 38
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-15|v1|e1|points|401910116|3112335",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.75
+       },
+       "range": {
+        "p10": 13,
+        "p25": 17,
+        "p75": 28,
+        "p90": 33
+       },
+       "playRate": 0.9744,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.95,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.75,
+        "expectedMinutes": 33.95,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-15|v1|e1|points|401910116|3936299",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.41
+       },
+       "range": {
+        "p10": 12,
+        "p25": 17,
+        "p75": 28,
+        "p90": 33
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.04,
+       "minutesSd": 6.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.41,
+        "expectedMinutes": 34.04,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-15|v1|e1|points|401910116|4683678",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.48
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.51,
+       "minutesSd": 7.96,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.48,
+        "expectedMinutes": 29.51,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-15|v1|e1|points|401910116|5105565",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.08
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 23
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.04,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.08,
+        "expectedMinutes": 32.04,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-15|v1|e1|points|401910116|4431767",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.72
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 15,
+        "p90": 19
+       },
+       "playRate": 0.9735,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.22,
+       "minutesSd": 6.47,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.72,
+        "expectedMinutes": 30.22,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-15|v1|e1|points|401910116|3064290",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aaron Gordon",
+        "providerAthleteId": "3064290"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.91
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 14,
+        "p90": 18
+       },
+       "playRate": 0.973,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.67,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.91,
+        "expectedMinutes": 24.67,
+        "p90": 18
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-15|v1|e1|points|401910116|3138196",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.43
+       },
+       "range": {
+        "p10": 4,
+        "p25": 6,
+        "p75": 14,
+        "p90": 18
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.85,
+       "minutesSd": 7.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.43,
+        "expectedMinutes": 25.85,
+        "p90": 18
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-15|v1|e1|points|401910116|5081727",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Sidy Cissoko",
+        "providerAthleteId": "5081727"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 8,
+        "mean": 8.28
+       },
+       "range": {
+        "p10": 2,
+        "p25": 4,
+        "p75": 11,
+        "p90": 15
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.76,
+       "minutesSd": 9.3,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 8.28,
+        "expectedMinutes": 26.76,
+        "p90": 15
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 6
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 7,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6
+      },
+      "players": [
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3978",
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3995",
+        "name": "Jrue Holiday",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431690",
+        "name": "Zeke Nnaji",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431736",
+        "name": "Toumani Camara",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|5105565",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.71
+       },
+       "range": {
+        "p10": 7,
+        "p25": 9,
+        "p75": 16,
+        "p90": 19
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.04,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.71,
+        "expectedMinutes": 32.04,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|3112335",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.85
+       },
+       "range": {
+        "p10": 6,
+        "p25": 8,
+        "p75": 13,
+        "p90": 16
+       },
+       "playRate": 0.9744,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.95,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.85,
+        "expectedMinutes": 33.95,
+        "p90": 16
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|4683021",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 8,
+        "mean": 7.8
+       },
+       "range": {
+        "p10": 4,
+        "p25": 5,
+        "p75": 10,
+        "p90": 12
+       },
+       "playRate": 0.9717,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.81,
+       "minutesSd": 8.12,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.8,
+        "expectedMinutes": 37.81,
+        "p90": 12
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|3064290",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aaron Gordon",
+        "providerAthleteId": "3064290"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.56
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.973,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.67,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.56,
+        "expectedMinutes": 24.67,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|4431767",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.27
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 7
+       },
+       "playRate": 0.9735,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.22,
+       "minutesSd": 6.47,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.27,
+        "expectedMinutes": 30.22,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|3936299",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.19
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 7
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.04,
+       "minutesSd": 6.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.19,
+        "expectedMinutes": 34.04,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|5081727",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Sidy Cissoko",
+        "providerAthleteId": "5081727"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.58
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.76,
+       "minutesSd": 9.3,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.58,
+        "expectedMinutes": 26.76,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|4683678",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.27
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.51,
+       "minutesSd": 7.96,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.27,
+        "expectedMinutes": 29.51,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-15|v1|e1|rebounds|401910116|3138196",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.21
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.85,
+       "minutesSd": 7.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.21,
+        "expectedMinutes": 25.85,
+        "p90": 6
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 6
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 7,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6
+      },
+      "players": [
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3978",
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3995",
+        "name": "Jrue Holiday",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431690",
+        "name": "Zeke Nnaji",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431736",
+        "name": "Toumani Camara",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|3112335",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 8,
+        "mean": 8.69
+       },
+       "range": {
+        "p10": 5,
+        "p25": 6,
+        "p75": 11,
+        "p90": 13
+       },
+       "playRate": 0.9744,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.95,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 8.69,
+        "expectedMinutes": 33.95,
+        "p90": 13
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|4683021",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 7.29
+       },
+       "range": {
+        "p10": 4,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.9717,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.81,
+       "minutesSd": 8.12,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.29,
+        "expectedMinutes": 37.81,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|3936299",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 5.64
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.04,
+       "minutesSd": 6.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.64,
+        "expectedMinutes": 34.04,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|4683678",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.22
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.51,
+       "minutesSd": 7.96,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.22,
+        "expectedMinutes": 29.51,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|5105565",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.63
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.04,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.63,
+        "expectedMinutes": 32.04,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|4431767",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.45
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 3,
+        "p90": 5
+       },
+       "playRate": 0.9735,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.22,
+       "minutesSd": 6.47,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.45,
+        "expectedMinutes": 30.22,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|3064290",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aaron Gordon",
+        "providerAthleteId": "3064290"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.22
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.973,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.67,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.22,
+        "expectedMinutes": 24.67,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|5081727",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Sidy Cissoko",
+        "providerAthleteId": "5081727"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.19
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.76,
+       "minutesSd": 9.3,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.19,
+        "expectedMinutes": 26.76,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-15|v1|e1|assists|401910116|3138196",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.16
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.85,
+       "minutesSd": 7.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.16,
+        "expectedMinutes": 25.85,
+        "p90": 4
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 6
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 7,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6
+      },
+      "players": [
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3978",
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3995",
+        "name": "Jrue Holiday",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431690",
+        "name": "Zeke Nnaji",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431736",
+        "name": "Toumani Camara",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|3936299",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.84
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.04,
+       "minutesSd": 6.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.84,
+        "expectedMinutes": 34.04,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|4683021",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.28
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9717,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.81,
+       "minutesSd": 8.12,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.28,
+        "expectedMinutes": 37.81,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|4683678",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.08
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.51,
+       "minutesSd": 7.96,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.08,
+        "expectedMinutes": 29.51,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|3138196",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.73
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.85,
+       "minutesSd": 7.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.73,
+        "expectedMinutes": 25.85,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|3112335",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.46
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9744,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.95,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.46,
+        "expectedMinutes": 33.95,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|4431767",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.32
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9735,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.22,
+       "minutesSd": 6.47,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.32,
+        "expectedMinutes": 30.22,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|5081727",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Sidy Cissoko",
+        "providerAthleteId": "5081727"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.32
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.76,
+       "minutesSd": 9.3,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.32,
+        "expectedMinutes": 26.76,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|5105565",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.26
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.04,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.26,
+        "expectedMinutes": 32.04,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-15|v1|e1|threes|401910116|3064290",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aaron Gordon",
+        "providerAthleteId": "3064290"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.15
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.973,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.67,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.15,
+        "expectedMinutes": 24.67,
+        "p90": 3
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 6
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 7,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6
+      },
+      "players": [
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3978",
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3995",
+        "name": "Jrue Holiday",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431690",
+        "name": "Zeke Nnaji",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431736",
+        "name": "Toumani Camara",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|3112335",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 42,
+        "mean": 42.29
+       },
+       "range": {
+        "p10": 27,
+        "p25": 34,
+        "p75": 50,
+        "p90": 58
+       },
+       "playRate": 0.9744,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.95,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 42.29,
+        "expectedMinutes": 33.95,
+        "p90": 58
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|4683021",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 41,
+        "mean": 41.81
+       },
+       "range": {
+        "p10": 26,
+        "p25": 33,
+        "p75": 50,
+        "p90": 58
+       },
+       "playRate": 0.9717,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.81,
+       "minutesSd": 8.12,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 41.81,
+        "expectedMinutes": 37.81,
+        "p90": 58
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|3936299",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.24
+       },
+       "range": {
+        "p10": 20,
+        "p25": 25,
+        "p75": 39,
+        "p90": 45
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.04,
+       "minutesSd": 6.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.24,
+        "expectedMinutes": 34.04,
+        "p90": 45
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|5105565",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 29,
+        "mean": 29.42
+       },
+       "range": {
+        "p10": 17,
+        "p25": 22,
+        "p75": 36,
+        "p90": 43
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.04,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 29.42,
+        "expectedMinutes": 32.04,
+        "p90": 43
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|4683678",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.97
+       },
+       "range": {
+        "p10": 11,
+        "p25": 16,
+        "p75": 27,
+        "p90": 33
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.51,
+       "minutesSd": 7.96,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.97,
+        "expectedMinutes": 29.51,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|4431767",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.43
+       },
+       "range": {
+        "p10": 10,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9735,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.22,
+       "minutesSd": 6.47,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.43,
+        "expectedMinutes": 30.22,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|3064290",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aaron Gordon",
+        "providerAthleteId": "3064290"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.69
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.973,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.67,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.69,
+        "expectedMinutes": 24.67,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|3138196",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.79
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.85,
+       "minutesSd": 7.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.79,
+        "expectedMinutes": 25.85,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-15|v1|e1|pra|401910116|5081727",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Sidy Cissoko",
+        "providerAthleteId": "5081727"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 14.05
+       },
+       "range": {
+        "p10": 5,
+        "p25": 9,
+        "p75": 19,
+        "p90": 24
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.76,
+       "minutesSd": 9.3,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.05,
+        "expectedMinutes": 26.76,
+        "p90": 24
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 6
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 7,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6
+      },
+      "players": [
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3978",
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3995",
+        "name": "Jrue Holiday",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431690",
+        "name": "Zeke Nnaji",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431736",
+        "name": "Toumani Camara",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|4683021",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 34,
+        "mean": 34.52
+       },
+       "range": {
+        "p10": 21,
+        "p25": 27,
+        "p75": 42,
+        "p90": 48
+       },
+       "playRate": 0.9717,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.81,
+       "minutesSd": 8.12,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 34.52,
+        "expectedMinutes": 37.81,
+        "p90": 48
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|3112335",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 33,
+        "mean": 33.6
+       },
+       "range": {
+        "p10": 21,
+        "p25": 26,
+        "p75": 40,
+        "p90": 47
+       },
+       "playRate": 0.9744,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.95,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 33.6,
+        "expectedMinutes": 33.95,
+        "p90": 47
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|5105565",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.79
+       },
+       "range": {
+        "p10": 15,
+        "p25": 20,
+        "p75": 33,
+        "p90": 39
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.04,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.79,
+        "expectedMinutes": 32.04,
+        "p90": 39
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|3936299",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.6
+       },
+       "range": {
+        "p10": 16,
+        "p25": 20,
+        "p75": 32,
+        "p90": 38
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.04,
+       "minutesSd": 6.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.6,
+        "expectedMinutes": 34.04,
+        "p90": 38
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|4683678",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.75
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 24,
+        "p90": 29
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.51,
+       "minutesSd": 7.96,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.75,
+        "expectedMinutes": 29.51,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|4431767",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.98
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9735,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.22,
+       "minutesSd": 6.47,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.98,
+        "expectedMinutes": 30.22,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|3064290",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aaron Gordon",
+        "providerAthleteId": "3064290"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.47
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 20,
+        "p90": 24
+       },
+       "playRate": 0.973,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.67,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.47,
+        "expectedMinutes": 24.67,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|3138196",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.64
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.85,
+       "minutesSd": 7.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.64,
+        "expectedMinutes": 25.85,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-15|v1|e1|ptsReb|401910116|5081727",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Sidy Cissoko",
+        "providerAthleteId": "5081727"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.86
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.76,
+       "minutesSd": 9.3,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.86,
+        "expectedMinutes": 26.76,
+        "p90": 20
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 6
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 7,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6
+      },
+      "players": [
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3978",
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3995",
+        "name": "Jrue Holiday",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431690",
+        "name": "Zeke Nnaji",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431736",
+        "name": "Toumani Camara",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|4683021",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Deni Avdija",
+        "providerAthleteId": "4683021"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 34,
+        "mean": 34.01
+       },
+       "range": {
+        "p10": 21,
+        "p25": 27,
+        "p75": 41,
+        "p90": 48
+       },
+       "playRate": 0.9717,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.81,
+       "minutesSd": 8.12,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 34.01,
+        "expectedMinutes": 37.81,
+        "p90": 48
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|3112335",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 31,
+        "mean": 31.45
+       },
+       "range": {
+        "p10": 20,
+        "p25": 25,
+        "p75": 38,
+        "p90": 44
+       },
+       "playRate": 0.9744,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.95,
+       "minutesSd": 6.95,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 31.45,
+        "expectedMinutes": 33.95,
+        "p90": 44
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|3936299",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 28,
+        "mean": 28.05
+       },
+       "range": {
+        "p10": 17,
+        "p25": 22,
+        "p75": 34,
+        "p90": 40
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.04,
+       "minutesSd": 6.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 28.05,
+        "expectedMinutes": 34.04,
+        "p90": 40
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|4683678",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Scoot Henderson",
+        "providerAthleteId": "4683678"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.7
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 24,
+        "p90": 29
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.51,
+       "minutesSd": 7.96,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.7,
+        "expectedMinutes": 29.51,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|5105565",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Donovan Clingan",
+        "providerAthleteId": "5105565"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.71
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.04,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.71,
+        "expectedMinutes": 32.04,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|4431767",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.17
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9735,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.22,
+       "minutesSd": 6.47,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.17,
+        "expectedMinutes": 30.22,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|3064290",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aaron Gordon",
+        "providerAthleteId": "3064290"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 13.13
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 17,
+        "p90": 21
+       },
+       "playRate": 0.973,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.67,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.13,
+        "expectedMinutes": 24.67,
+        "p90": 21
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|3138196",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "homeAway": "away",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.59
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 17,
+        "p90": 21
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.85,
+       "minutesSd": 7.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.59,
+        "expectedMinutes": 25.85,
+        "p90": 21
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-15|v1|e1|ptsAst|401910116|5081727",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Sidy Cissoko",
+        "providerAthleteId": "5081727"
+       },
+       "team": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR",
+        "espnAbbr": "POR",
+        "providerTeamId": "22"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "home",
+       "eventId": "401910116",
+       "tipoffUtc": "2026-12-16T04:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.47
+       },
+       "range": {
+        "p10": 3,
+        "p25": 6,
+        "p75": 14,
+        "p90": 18
+       },
+       "playRate": 0.9701,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.76,
+       "minutesSd": 9.3,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-16T01:11:48Z",
+        "generatedAt": "2026-12-16T01:11:48Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "bb5e3e43a446a243df8c96d0ffe5ce9be93adce3aa34273e0a0b45effb44c071",
+        "gamePayloadSha256": "f0dc14db816eeb8e9488488e39ce243e1ce4bc3b2c26f3bfd5709ad6f538606a"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.47,
+        "expectedMinutes": 26.76,
+        "p90": 18
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 6
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 7,
+       "LOW_PLAY_RATE": 14,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 15,
+       "AVAILABILITY_OUT": 6,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6
+      },
+      "players": [
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3978",
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3995",
+        "name": "Jrue Holiday",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066211",
+        "name": "Robert Williams III",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066399",
+        "name": "Micah Potter",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4279888",
+        "name": "Ja Morant",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431690",
+        "name": "Zeke Nnaji",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431736",
+        "name": "Toumani Camara",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4578893",
+        "name": "Vit Krejci",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4592435",
+        "name": "Branden Carlson",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593043",
+        "name": "John Tonje",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4703889",
+        "name": "Jayson Kent",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4706557",
+        "name": "Chris Youngblood",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4914336",
+        "name": "Shaedon Sharpe",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910116",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5217746",
+        "name": "Yang Hansen",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6606",
+        "name": "Damian Lillard",
+        "team": "POR",
+        "eventId": "401910116",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
+  }
+ ]
+}
