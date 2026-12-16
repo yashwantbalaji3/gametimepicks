@@ -1,6 +1,6 @@
 {
   "_note": "Machine-readable ops status derived from CANONICAL data. Read-only; never a source of truth for money. Regenerate with build-admin-status.mjs.",
-  "generatedAt": "2026-12-16T01:38:18.308Z",
+  "generatedAt": "2026-12-16T02:46:33.741Z",
   "canonical": {
     "record": "47-52",
     "bankroll": 14065.4,
@@ -105,7 +105,7 @@
     "forwardCoverage": {
       "present": true,
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T09:07:40Z",
+      "generatedAt": "2026-12-16T01:42:36Z",
       "sports": [
         {
           "sport": "epl",
@@ -113,12 +113,12 @@
           "counts": {
             "scheduled": 10,
             "priced": 9,
-            "generated": 0,
+            "generated": 3,
             "frozen": 0,
             "started": 0
           },
           "findings": [
-            "GENERATION_PENDING:9 priced future fixture(s) without live distributions (typed-refusal rows published for 0 of them — the odds-freshness bar re-prices night-before by design)"
+            "GENERATION_PENDING:6 priced future fixture(s) without live distributions (typed-refusal rows published for 0 of them — the odds-freshness bar re-prices night-before by design)"
           ]
         },
         {
@@ -168,7 +168,7 @@
     "dailyLifecycle": {
       "receiptDate": "2026-12-15",
       "present": true,
-      "generatedAt": "2026-12-15T09:02:55Z",
+      "generatedAt": "2026-12-16T01:42:35Z",
       "watchdog": [
         {
           "product": "homer-nukes",
@@ -178,11 +178,11 @@
       ],
       "states": {
         "bank-builder": {
-          "state": "NO_PLAY",
+          "state": "OFF_SEASON",
           "policyVersion": "bank-builder@1"
         },
         "moonshot": {
-          "state": "NO_PLAY",
+          "state": "OFF_SEASON",
           "policyVersion": "moonshot@2"
         },
         "end-zone-vault": {
@@ -202,7 +202,7 @@
           "policyVersion": "epl-cards@1"
         },
         "mlb-cards": {
-          "state": "NO_PLAY",
+          "state": "OFF_SEASON",
           "policyVersion": "mlb-cards@1"
         },
         "multi-cards": {
@@ -217,16 +217,16 @@
     "pendingApprovals": 4
   },
   "workflowHealth": {
-    "lastRunAt": "2026-12-16T01:38:17.703Z",
+    "lastRunAt": "2026-12-16T02:46:33.220Z",
     "ageHours": 0,
     "ok": true,
     "status": "pass",
-    "phase": "mlb-daily-production"
+    "phase": "nightly-settle"
   },
   "todayReadiness": {
     "_note": "Answers 'is TODAY's slate ready?' — distinct from workflowHealth, which answers 'did the last workflow finish?'.",
     "etDate": "2026-12-15",
-    "etTime": "20:38",
+    "etTime": "21:46",
     "stages": [
       {
         "stage": "schedule",
