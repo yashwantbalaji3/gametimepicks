@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "artifact": "nfl-player-board",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-17T01:43:54Z",
- "sourceGeneratedAt": "2026-12-17T01:43:54Z",
+ "generatedAt": "2026-12-17T15:54:39Z",
+ "sourceGeneratedAt": "2026-12-17T15:54:39Z",
  "forecastInputHash": "23cdcece597c658a",
  "providerEventId": "401873135",
  "matchup": "NYJ @ ARI",
@@ -12,8 +12,8 @@
  "week": 15,
  "participationBasis": "Availability refreshes until kickoff.",
  "availability": {
-  "injuriesCapturedAt": "2026-12-17T01:43:54Z",
-  "roleEvidenceAt": "2026-12-17T01:43:54Z",
+  "injuriesCapturedAt": "2026-12-17T15:54:39Z",
+  "roleEvidenceAt": "2026-12-17T15:54:39Z",
   "injuries": "FRESH",
   "rosters": "FRESH"
  },
@@ -22,7 +22,15 @@
    "label": "Passing yards",
    "state": "ESTIMATE",
    "reason": "RESEARCH_ONLY — failed bar(s): beatsRolling, beatsShareVol, coverOk, calOk",
-   "caveat": "on held-out 2025 a simple rolling recent-form baseline predicted passing yards better than this model — read the line as a rough indication, not a validated forecast."
+   "caveat": "on held-out 2025 a simple rolling recent-form baseline predicted passing yards better than this model — read the line as a rough indication, not a validated forecast.",
+   "withheldPassers": [
+    {
+     "team": "ARI",
+     "playerId": "nfl-athlete-4428512",
+     "name": "Kedon Slovis",
+     "reason": "Kedon Slovis starts for ARI (depth chart QB1) — experimental projection in research (limited individual history: 36 verified NFL pass attempts, little of it as ARI's starter)"
+    }
+   ]
   },
   "player_rush_yds": {
    "label": "Rushing yards",
@@ -135,7 +143,7 @@
  "marketCoverage": {
   "probed": false,
   "priced": 0,
-  "absent": 65,
+  "absent": 64,
   "referenceBook": "draftkings"
  },
  "coverage": {
@@ -285,7 +293,7 @@
     "EXCLUDED_UNAVAILABLE": 5,
     "EXCLUDED_NO_CURRENT_ROLE": 1,
     "WITHHELD_ROLE_UNCERTAIN": 0,
-    "NOT_MODELED_BY_FAMILY": 0,
+    "NOT_MODELED_BY_FAMILY": 1,
     "WITHHELD_POOL_OVER_ALLOCATED": 0
    },
    "players": [
@@ -295,10 +303,16 @@
      "state": "PROJECTED",
      "families": [
       "anytime_td",
-      "player_pass_yds",
       "player_rush_yds"
      ],
-     "participation": "QUESTIONABLE"
+     "participation": "QUESTIONABLE",
+     "notModeled": [
+      {
+       "family": "player_pass_yds",
+       "state": "NOT_MODELED_BY_FAMILY",
+       "reason": "not ARI's starting quarterback (Kedon Slovis, depth chart QB1) — the team's passing projection belongs to the starter"
+      }
+     ]
     },
     {
      "playerId": "nfl-athlete-4360739",
@@ -443,6 +457,19 @@
      "name": "Zay Jones",
      "state": "EXCLUDED_NO_CURRENT_ROLE",
      "reason": "on ARI's practice squad — no game-day elevation source"
+    },
+    {
+     "playerId": "nfl-athlete-4428512",
+     "name": "Kedon Slovis",
+     "state": "NOT_MODELED_BY_FAMILY",
+     "reason": "Kedon Slovis starts for ARI (depth chart QB1) — experimental projection in research (limited individual history: 36 verified NFL pass attempts, little of it as ARI's starter)",
+     "notModeled": [
+      {
+       "family": "player_pass_yds",
+       "state": "NOT_MODELED_BY_FAMILY",
+       "reason": "Kedon Slovis starts for ARI (depth chart QB1) — experimental projection in research (limited individual history: 36 verified NFL pass attempts, little of it as ARI's starter)"
+      }
+     ]
     }
    ]
   }
@@ -451,7 +478,7 @@
   "qbStarter": [
    {
     "team": "NYJ",
-    "snapshotAt": "2026-12-16T07:01:10Z",
+    "snapshotAt": "2026-12-17T07:01:06Z",
     "skipped": [],
     "state": "APPLIED",
     "tier": "A_CLUB_HISTORY",
@@ -468,20 +495,26 @@
    },
    {
     "team": "ARI",
-    "snapshotAt": "2026-12-16T07:01:10Z",
+    "snapshotAt": "2026-12-17T07:01:06Z",
     "skipped": [],
-    "state": "APPLIED",
-    "tier": "A_CLUB_HISTORY",
+    "state": "WITHHELD_STARTER_NOT_CONFIRMED",
+    "tier": "B_ALL_CLUB_HISTORY",
     "starter": {
-     "playerId": "nfl-athlete-4430841",
-     "name": "Carson Beck"
+     "playerId": "nfl-athlete-4428512",
+     "name": "Kedon Slovis"
     },
     "source": "depth chart QB1",
-    "basis": "club share 1.00 ≥ 0.75",
-    "passers": [
-     "nfl-athlete-4430841"
-    ],
-    "removed": []
+    "reason": "Kedon Slovis starts for ARI (depth chart QB1) — experimental projection in research (limited individual history: 36 verified NFL pass attempts, little of it as ARI's starter)",
+    "experimental": true,
+    "careerAttempts": 36,
+    "passers": [],
+    "removed": [
+     {
+      "playerId": "nfl-athlete-4430841",
+      "name": "Carson Beck",
+      "reason": "not ARI's starting quarterback (Kedon Slovis, depth chart QB1) — the team's passing projection belongs to the starter"
+     }
+    ]
    }
   ],
   "pools": [
@@ -580,11 +613,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T01:44Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -639,11 +672,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-13T22:28Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -694,11 +727,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T02:12Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -740,11 +773,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-13T22:28Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -789,11 +822,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-16T23:44Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -848,11 +881,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T00:13Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -894,11 +927,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T03:02Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -940,11 +973,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T03:04Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -986,11 +1019,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T02:17Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1026,11 +1059,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-17T00:08Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1072,11 +1105,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T17:21Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1118,11 +1151,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-07T02:54Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1166,11 +1199,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1212,11 +1245,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T03:14Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1258,11 +1291,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-16T02:44Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1306,11 +1339,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1352,11 +1385,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-08T04:23Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1389,11 +1422,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-09T02:32Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1432,11 +1465,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1447,16 +1480,6 @@
    "team": "ARI",
    "participation": "QUESTIONABLE",
    "markets": {
-    "player_pass_yds": {
-     "mean": 67.134,
-     "p10": 0,
-     "p25": 9.72,
-     "median": 46.53,
-     "p75": 103.92,
-     "p90": 168.08,
-     "tier": "A_CLUB_HISTORY",
-     "pricingState": "NOT_PROBED"
-    },
     "player_rush_yds": {
      "mean": 9.8572,
      "p10": 0,
@@ -1482,11 +1505,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-16T19:51Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1521,11 +1544,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
@@ -1572,11 +1595,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-14T00:15Z",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-17T01:43:54Z"
+      "fetchedAt": "2026-12-17T15:54:39Z"
      }
     }
    }
