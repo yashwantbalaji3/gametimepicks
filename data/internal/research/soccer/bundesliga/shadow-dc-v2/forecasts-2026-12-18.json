@@ -1,0 +1,163 @@
+{
+ "schemaVersion": 1,
+ "artifact": "soccer-dc-v2-shadow-forecasts",
+ "dataClass": "PRIVATE_RESEARCH",
+ "public": false,
+ "league": "bundesliga",
+ "season": "2026-27",
+ "date": "2026-12-18",
+ "modelId": "soccer-dixon-coles-v2",
+ "preregistration": "data/internal/research/soccer/preregistration-dixon-coles-v2.json",
+ "preregistrationSha256": "e670858640e70fc29deb1b117fcf7c0fb5046876ffe976265287fe06844171f0",
+ "rule": "one forecast per match, the first one written; never overwritten; scored only if the match kicked off after frozenAt",
+ "firstWrittenAt": "2026-12-18T15:58:25.000Z",
+ "runs": [
+  {
+   "at": "2026-12-18T15:58:25.000Z",
+   "added": 2
+  }
+ ],
+ "rows": [
+  {
+   "pairingKey": "2026-27|Union Berlin|Hoffenheim",
+   "league": "bundesliga",
+   "season": "2026-27",
+   "eventId": "soccer:bundesliga:401884694",
+   "providerEventId": "401884694",
+   "kickoffUtc": "2026-12-20T16:30:00.000Z",
+   "matchup": "1. FC Union Berlin v TSG Hoffenheim",
+   "homeClub": "1. FC Union Berlin",
+   "awayClub": "TSG Hoffenheim",
+   "historyNames": {
+    "home": "Union Berlin",
+    "away": "Hoffenheim"
+   },
+   "espnTeamIds": {
+    "home": "598",
+    "away": "7911"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-12-18T15:58:25.000Z",
+   "probs": {
+    "home": 0.333556,
+    "draw": 0.250102,
+    "away": 0.416342
+   },
+   "over25": 0.622202,
+   "under25": 0.377798,
+   "expectedGoals": {
+    "home": 1.5079,
+    "away": 1.7022
+   },
+   "lambdas": {
+    "home": 1.5079,
+    "away": 1.7022
+   },
+   "rho": -0.083905,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 140,
+    "away": 140
+   },
+   "fit": {
+    "cutoffIso": "2026-12-18T15:58:25.000Z",
+    "matchesFitted": 1260,
+    "lastFoldedUtc": "2026-09-20T17:30:00.000Z",
+    "sweeps": 20,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 18
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.380279,
+     "draw": 0.242534,
+     "away": 0.377187
+    },
+    "empirical": {
+     "home": 0.436263,
+     "draw": 0.250198,
+     "away": 0.313539
+    }
+   }
+  },
+  {
+   "pairingKey": "2026-27|Schalke 04|M'gladbach",
+   "league": "bundesliga",
+   "season": "2026-27",
+   "eventId": "soccer:bundesliga:401884693",
+   "providerEventId": "401884693",
+   "kickoffUtc": "2026-12-20T18:30:00.000Z",
+   "matchup": "Schalke 04 v Borussia Mönchengladbach",
+   "homeClub": "Schalke 04",
+   "awayClub": "Borussia Mönchengladbach",
+   "historyNames": {
+    "home": "Schalke 04",
+    "away": "M'gladbach"
+   },
+   "espnTeamIds": {
+    "home": "133",
+    "away": "268"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-12-18T15:58:25.000Z",
+   "probs": {
+    "home": 0.409694,
+    "draw": 0.291723,
+    "away": 0.298583
+   },
+   "over25": 0.446382,
+   "under25": 0.553618,
+   "expectedGoals": {
+    "home": 1.347,
+    "away": 1.1149
+   },
+   "lambdas": {
+    "home": 1.347,
+    "away": 1.1149
+   },
+   "rho": -0.083905,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 38,
+    "away": 140
+   },
+   "fit": {
+    "cutoffIso": "2026-12-18T15:58:25.000Z",
+    "matchesFitted": 1260,
+    "lastFoldedUtc": "2026-09-20T17:30:00.000Z",
+    "sweeps": 20,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 18
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.31181,
+     "draw": 0.232278,
+     "away": 0.455912
+    },
+    "empirical": {
+     "home": 0.436263,
+     "draw": 0.250198,
+     "away": 0.313539
+    }
+   }
+  }
+ ],
+ "counts": {
+  "forecasts": 2
+ }
+}
