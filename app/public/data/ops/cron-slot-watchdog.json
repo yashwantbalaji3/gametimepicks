@@ -1,6 +1,6 @@
 {
   "kind": "cron-slot-watchdog",
-  "generatedAt": "2026-12-05T18:24:52Z",
+  "generatedAt": "2026-12-18T16:38:35Z",
   "lookbackHours": 168,
   "sports": {
     "mlb": {
@@ -8,12 +8,14 @@
       "crons": [
         "17 11 * * *"
       ],
-      "createdAt": "2026-11-25T22:45:18.000Z",
+      "createdAt": "2026-12-07T20:44:36.000Z",
       "expected": 7,
       "ran": 100,
       "missed": [
-        "2026-12-01T11:17:00.000Z",
-        "2026-12-02T11:17:00.000Z"
+        "2026-12-12T11:17:00.000Z",
+        "2026-12-13T11:17:00.000Z",
+        "2026-12-14T11:17:00.000Z",
+        "2026-12-15T11:17:00.000Z"
       ],
       "lastConclusion": "success",
       "consecutiveFailures": 0,
@@ -27,18 +29,18 @@
         "0 11 * * 6",
         "0 13 * * 0,1,3,5"
       ],
-      "createdAt": "2026-11-25T22:45:18.000Z",
+      "createdAt": "2026-12-07T20:44:36.000Z",
       "expected": 7,
       "ran": 100,
       "missed": [
-        "2026-11-29T13:00:00.000Z",
-        "2026-11-30T13:00:00.000Z",
-        "2026-12-01T11:00:00.000Z",
-        "2026-12-02T13:00:00.000Z",
-        "2026-12-04T13:00:00.000Z"
+        "2026-12-12T11:00:00.000Z",
+        "2026-12-13T13:00:00.000Z",
+        "2026-12-14T13:00:00.000Z",
+        "2026-12-15T11:00:00.000Z",
+        "2026-12-16T13:00:00.000Z"
       ],
-      "lastConclusion": "success",
-      "consecutiveFailures": 0,
+      "lastConclusion": "failure",
+      "consecutiveFailures": 6,
       "state": "MISSED"
     },
     "nfl": {
@@ -51,7 +53,7 @@
         "0 13 * * 6",
         "0 13 * * 0"
       ],
-      "createdAt": "2026-11-25T22:45:18.000Z",
+      "createdAt": "2026-12-07T20:44:36.000Z",
       "expected": 24,
       "ran": 100,
       "missed": [],
@@ -81,36 +83,35 @@
         "0 15 * * 0",
         "30 18 * * 1"
       ],
-      "createdAt": "2026-11-25T22:45:18.000Z",
+      "createdAt": "2026-12-07T20:44:36.000Z",
       "expected": 18,
       "ran": 100,
       "missed": [],
-      "lastConclusion": "success",
-      "consecutiveFailures": 0,
-      "state": "OK"
+      "lastConclusion": "failure",
+      "consecutiveFailures": 14,
+      "state": "FAILING"
     },
     "nba": {
       "workflow": "sport-schedules.yml",
       "crons": [
         "7 9 * * *"
       ],
-      "createdAt": "2026-11-25T22:45:18.000Z",
+      "createdAt": "2026-12-07T20:44:36.000Z",
       "expected": 7,
       "ran": 100,
       "missed": [
-        "2026-11-29T09:07:00.000Z",
-        "2026-11-30T09:07:00.000Z",
-        "2026-12-01T09:07:00.000Z",
-        "2026-12-02T09:07:00.000Z",
-        "2026-12-04T09:07:00.000Z",
-        "2026-12-05T09:07:00.000Z"
+        "2026-12-12T09:07:00.000Z",
+        "2026-12-13T09:07:00.000Z",
+        "2026-12-14T09:07:00.000Z",
+        "2026-12-15T09:07:00.000Z",
+        "2026-12-16T09:07:00.000Z"
       ],
       "lastConclusion": "failure",
-      "consecutiveFailures": 16,
+      "consecutiveFailures": 29,
       "state": "MISSED"
     }
   },
-  "missedTotal": 13,
-  "failingTotal": 1,
+  "missedTotal": 14,
+  "failingTotal": 3,
   "unknown": []
 }

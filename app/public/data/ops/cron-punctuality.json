@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "artifact": "cron-punctuality",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-12-05T18:25:07.000Z",
+  "generatedAt": "2026-12-18T16:38:49.000Z",
   "windowDays": 7,
   "bands": {
     "onTimeMaxMinutes": 60,
@@ -12,11 +12,12 @@
   "summary": {
     "measurableWorkflows": 14,
     "unmeasurableWorkflows": 21,
-    "fleetMedianDelayMinutes": 129,
-    "worstWorkflow": "mlb-afternoon-topup.yml",
+    "fleetMedianDelayMinutes": 322,
+    "worstWorkflow": "ufc-post-card.yml",
     "missedTotal": 159,
     "underCoveredWorkflows": [
       "deploy-flush.yml",
+      "nba-finals-waiter.yml",
       "nba-forecast-window.yml",
       "nba-props-pilot.yml",
       "nba-results-refresh.yml",
@@ -28,97 +29,241 @@
   },
   "workflows": [
     {
-      "workflow": "mlb-afternoon-topup.yml",
+      "workflow": "ufc-post-card.yml",
       "crons": [
-        "30 19 * * *"
+        "0 8 * * *"
       ],
       "minGapMinutes": 1440,
       "attributable": true,
       "judgedSlots": 7,
-      "servedSlots": 4,
-      "missedSlots": 3,
+      "servedSlots": 2,
+      "missedSlots": 5,
       "observedRuns": 100,
       "coverageRatio": 1,
-      "medianDelayMinutes": 315,
-      "maxDelayMinutes": 389,
+      "medianDelayMinutes": 406,
+      "maxDelayMinutes": 416,
       "state": "SEVERE",
       "samples": [
         {
-          "slot": "2026-11-30T19:30:00.000Z",
+          "slot": "2026-12-14T08:00:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-01T19:30:00.000Z",
+          "slot": "2026-12-15T08:00:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-02T19:30:00.000Z",
+          "slot": "2026-12-16T08:00:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-03T19:30:00.000Z",
-          "run": "2026-12-03T20:14:46.000Z",
-          "delayMinutes": 45,
-          "state": "ON_TIME"
+          "slot": "2026-12-17T08:00:00.000Z",
+          "run": "2026-12-17T14:56:05.000Z",
+          "delayMinutes": 416,
+          "state": "SEVERE"
         },
         {
-          "slot": "2026-12-04T19:30:00.000Z",
-          "run": "2026-12-05T01:58:56.000Z",
-          "delayMinutes": 389,
+          "slot": "2026-12-18T08:00:00.000Z",
+          "run": "2026-12-18T14:46:16.000Z",
+          "delayMinutes": 406,
           "state": "SEVERE"
         }
       ]
     },
     {
-      "workflow": "epl-settle.yml",
+      "workflow": "sport-schedules.yml",
       "crons": [
-        "0 23 * * *"
+        "7 9 * * *"
       ],
       "minGapMinutes": 1440,
       "attributable": true,
-      "judgedSlots": 7,
-      "servedSlots": 3,
-      "missedSlots": 4,
-      "observedRuns": 100,
+      "judgedSlots": 6,
+      "servedSlots": 1,
+      "missedSlots": 5,
+      "observedRuns": 98,
       "coverageRatio": 1,
-      "medianDelayMinutes": 296,
-      "maxDelayMinutes": 303,
+      "medianDelayMinutes": 396,
+      "maxDelayMinutes": 396,
       "state": "SEVERE",
       "samples": [
         {
-          "slot": "2026-11-30T23:00:00.000Z",
+          "slot": "2026-12-13T09:07:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-01T23:00:00.000Z",
+          "slot": "2026-12-14T09:07:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-02T23:00:00.000Z",
+          "slot": "2026-12-15T09:07:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-03T23:00:00.000Z",
+          "slot": "2026-12-16T09:07:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-04T23:00:00.000Z",
-          "run": "2026-12-05T04:03:12.000Z",
-          "delayMinutes": 303,
+          "slot": "2026-12-17T09:07:00.000Z",
+          "run": "2026-12-17T15:43:28.000Z",
+          "delayMinutes": 396,
+          "state": "SEVERE"
+        }
+      ]
+    },
+    {
+      "workflow": "soccer-dc-shadow.yml",
+      "crons": [
+        "45 9 * * *"
+      ],
+      "minGapMinutes": 1440,
+      "attributable": true,
+      "judgedSlots": 6,
+      "servedSlots": 1,
+      "missedSlots": 5,
+      "observedRuns": 97,
+      "coverageRatio": 1,
+      "medianDelayMinutes": 379,
+      "maxDelayMinutes": 379,
+      "state": "SEVERE",
+      "samples": [
+        {
+          "slot": "2026-12-13T09:45:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-14T09:45:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-15T09:45:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-16T09:45:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-17T09:45:00.000Z",
+          "run": "2026-12-17T16:04:10.000Z",
+          "delayMinutes": 379,
+          "state": "SEVERE"
+        }
+      ]
+    },
+    {
+      "workflow": "morning-projections.yml",
+      "crons": [
+        "47 10 * * *"
+      ],
+      "minGapMinutes": 1440,
+      "attributable": true,
+      "judgedSlots": 6,
+      "servedSlots": 1,
+      "missedSlots": 5,
+      "observedRuns": 17,
+      "coverageRatio": 1,
+      "medianDelayMinutes": 371,
+      "maxDelayMinutes": 371,
+      "state": "SEVERE",
+      "samples": [
+        {
+          "slot": "2026-12-13T10:47:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-14T10:47:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-15T10:47:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-16T10:47:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-17T10:47:00.000Z",
+          "run": "2026-12-17T16:57:39.000Z",
+          "delayMinutes": 371,
+          "state": "SEVERE"
+        }
+      ]
+    },
+    {
+      "workflow": "mlb-daily-production.yml",
+      "crons": [
+        "17 11 * * *"
+      ],
+      "minGapMinutes": 1440,
+      "attributable": true,
+      "judgedSlots": 6,
+      "servedSlots": 1,
+      "missedSlots": 5,
+      "observedRuns": 14,
+      "coverageRatio": 1,
+      "medianDelayMinutes": 358,
+      "maxDelayMinutes": 358,
+      "state": "SEVERE",
+      "samples": [
+        {
+          "slot": "2026-12-13T11:17:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-14T11:17:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-15T11:17:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-16T11:17:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-17T11:17:00.000Z",
+          "run": "2026-12-17T17:14:38.000Z",
+          "delayMinutes": 358,
           "state": "SEVERE"
         }
       ]
@@ -136,41 +281,89 @@
       "judgedSlots": 6,
       "servedSlots": 1,
       "missedSlots": 5,
-      "observedRuns": 96,
+      "observedRuns": 97,
       "coverageRatio": 1,
-      "medianDelayMinutes": 282,
-      "maxDelayMinutes": 282,
+      "medianDelayMinutes": 358,
+      "maxDelayMinutes": 358,
       "state": "SEVERE",
       "samples": [
         {
-          "slot": "2026-11-30T13:00:00.000Z",
+          "slot": "2026-12-13T13:00:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-01T11:00:00.000Z",
+          "slot": "2026-12-14T13:00:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-02T13:00:00.000Z",
+          "slot": "2026-12-15T11:00:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-03T11:00:00.000Z",
-          "run": "2026-12-03T15:42:09.000Z",
-          "delayMinutes": 282,
+          "slot": "2026-12-16T13:00:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-17T11:00:00.000Z",
+          "run": "2026-12-17T16:58:04.000Z",
+          "delayMinutes": 358,
           "state": "SEVERE"
-        },
+        }
+      ]
+    },
+    {
+      "workflow": "daily-products.yml",
+      "crons": [
+        "41 11 * * *"
+      ],
+      "minGapMinutes": 1440,
+      "attributable": true,
+      "judgedSlots": 6,
+      "servedSlots": 1,
+      "missedSlots": 5,
+      "observedRuns": 12,
+      "coverageRatio": 1,
+      "medianDelayMinutes": 338,
+      "maxDelayMinutes": 338,
+      "state": "SEVERE",
+      "samples": [
         {
-          "slot": "2026-12-04T13:00:00.000Z",
+          "slot": "2026-12-13T11:41:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-14T11:41:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-15T11:41:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-16T11:41:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-17T11:41:00.000Z",
+          "run": "2026-12-17T17:19:00.000Z",
+          "delayMinutes": 338,
+          "state": "SEVERE"
         }
       ]
     },
@@ -186,39 +379,87 @@
       "missedSlots": 5,
       "observedRuns": 100,
       "coverageRatio": 1,
-      "medianDelayMinutes": 157,
-      "maxDelayMinutes": 157,
+      "medianDelayMinutes": 322,
+      "maxDelayMinutes": 322,
       "state": "SEVERE",
       "samples": [
         {
-          "slot": "2026-11-30T12:40:00.000Z",
+          "slot": "2026-12-13T12:40:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-01T12:40:00.000Z",
+          "slot": "2026-12-14T12:40:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-02T12:40:00.000Z",
+          "slot": "2026-12-15T12:40:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-03T12:40:00.000Z",
-          "run": "2026-12-03T15:16:33.000Z",
-          "delayMinutes": 157,
+          "slot": "2026-12-16T12:40:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-17T12:40:00.000Z",
+          "run": "2026-12-17T18:02:05.000Z",
+          "delayMinutes": 322,
+          "state": "SEVERE"
+        }
+      ]
+    },
+    {
+      "workflow": "mlb-afternoon-topup.yml",
+      "crons": [
+        "30 19 * * *"
+      ],
+      "minGapMinutes": 1440,
+      "attributable": true,
+      "judgedSlots": 7,
+      "servedSlots": 2,
+      "missedSlots": 5,
+      "observedRuns": 100,
+      "coverageRatio": 1,
+      "medianDelayMinutes": 208,
+      "maxDelayMinutes": 329,
+      "state": "SEVERE",
+      "samples": [
+        {
+          "slot": "2026-12-13T19:30:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-14T19:30:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-15T19:30:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-16T19:30:00.000Z",
+          "run": "2026-12-17T00:59:16.000Z",
+          "delayMinutes": 329,
           "state": "SEVERE"
         },
         {
-          "slot": "2026-12-04T12:40:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
+          "slot": "2026-12-17T19:30:00.000Z",
+          "run": "2026-12-17T22:57:54.000Z",
+          "delayMinutes": 208,
+          "state": "SEVERE"
         }
       ]
     },
@@ -231,283 +472,91 @@
       "minGapMinutes": 390,
       "attributable": true,
       "judgedSlots": 7,
-      "servedSlots": 1,
-      "missedSlots": 6,
-      "observedRuns": 92,
-      "coverageRatio": 1,
-      "medianDelayMinutes": 149,
-      "maxDelayMinutes": 149,
-      "state": "SEVERE",
-      "samples": [
-        {
-          "slot": "2026-12-01T13:30:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-02T13:30:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-03T13:30:00.000Z",
-          "run": "2026-12-03T15:59:20.000Z",
-          "delayMinutes": 149,
-          "state": "SEVERE"
-        },
-        {
-          "slot": "2026-12-03T20:00:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-04T13:30:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        }
-      ]
-    },
-    {
-      "workflow": "soccer-dc-shadow.yml",
-      "crons": [
-        "45 9 * * *"
-      ],
-      "minGapMinutes": 1440,
-      "attributable": true,
-      "judgedSlots": 7,
-      "servedSlots": 1,
-      "missedSlots": 6,
-      "observedRuns": 84,
-      "coverageRatio": 1,
-      "medianDelayMinutes": 138,
-      "maxDelayMinutes": 138,
-      "state": "SEVERE",
-      "samples": [
-        {
-          "slot": "2026-12-01T09:45:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-02T09:45:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-03T09:45:00.000Z",
-          "run": "2026-12-03T12:02:31.000Z",
-          "delayMinutes": 138,
-          "state": "SEVERE"
-        },
-        {
-          "slot": "2026-12-04T09:45:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-05T09:45:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        }
-      ]
-    },
-    {
-      "workflow": "mlb-daily-production.yml",
-      "crons": [
-        "17 11 * * *"
-      ],
-      "minGapMinutes": 1440,
-      "attributable": true,
-      "judgedSlots": 6,
-      "servedSlots": 1,
-      "missedSlots": 5,
-      "observedRuns": 14,
-      "coverageRatio": 1,
-      "medianDelayMinutes": 136,
-      "maxDelayMinutes": 136,
-      "state": "SEVERE",
-      "samples": [
-        {
-          "slot": "2026-11-30T11:17:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-01T11:17:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-02T11:17:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-03T11:17:00.000Z",
-          "run": "2026-12-03T13:33:25.000Z",
-          "delayMinutes": 136,
-          "state": "SEVERE"
-        },
-        {
-          "slot": "2026-12-04T11:17:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        }
-      ]
-    },
-    {
-      "workflow": "morning-projections.yml",
-      "crons": [
-        "47 10 * * *"
-      ],
-      "minGapMinutes": 1440,
-      "attributable": true,
-      "judgedSlots": 6,
-      "servedSlots": 1,
-      "missedSlots": 5,
-      "observedRuns": 17,
-      "coverageRatio": 1,
-      "medianDelayMinutes": 129,
-      "maxDelayMinutes": 129,
-      "state": "SEVERE",
-      "samples": [
-        {
-          "slot": "2026-11-30T10:47:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-01T10:47:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-02T10:47:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-03T10:47:00.000Z",
-          "run": "2026-12-03T12:56:05.000Z",
-          "delayMinutes": 129,
-          "state": "SEVERE"
-        },
-        {
-          "slot": "2026-12-04T10:47:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        }
-      ]
-    },
-    {
-      "workflow": "sport-schedules.yml",
-      "crons": [
-        "7 9 * * *"
-      ],
-      "minGapMinutes": 1440,
-      "attributable": true,
-      "judgedSlots": 7,
-      "servedSlots": 1,
-      "missedSlots": 6,
-      "observedRuns": 97,
-      "coverageRatio": 1,
-      "medianDelayMinutes": 129,
-      "maxDelayMinutes": 129,
-      "state": "SEVERE",
-      "samples": [
-        {
-          "slot": "2026-12-01T09:07:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-02T09:07:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-03T09:07:00.000Z",
-          "run": "2026-12-03T11:16:14.000Z",
-          "delayMinutes": 129,
-          "state": "SEVERE"
-        },
-        {
-          "slot": "2026-12-04T09:07:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-05T09:07:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        }
-      ]
-    },
-    {
-      "workflow": "daily-products.yml",
-      "crons": [
-        "41 11 * * *"
-      ],
-      "minGapMinutes": 1440,
-      "attributable": true,
-      "judgedSlots": 6,
       "servedSlots": 2,
-      "missedSlots": 4,
-      "observedRuns": 12,
+      "missedSlots": 5,
+      "observedRuns": 100,
       "coverageRatio": 1,
-      "medianDelayMinutes": 127,
-      "maxDelayMinutes": 470,
+      "medianDelayMinutes": 206,
+      "maxDelayMinutes": 304,
       "state": "SEVERE",
       "samples": [
         {
-          "slot": "2026-11-30T11:41:00.000Z",
+          "slot": "2026-12-14T13:30:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-01T11:41:00.000Z",
+          "slot": "2026-12-15T13:30:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-02T11:41:00.000Z",
+          "slot": "2026-12-16T13:30:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-03T11:41:00.000Z",
-          "run": "2026-12-03T13:47:49.000Z",
-          "delayMinutes": 127,
+          "slot": "2026-12-17T13:30:00.000Z",
+          "run": "2026-12-17T18:33:35.000Z",
+          "delayMinutes": 304,
           "state": "SEVERE"
         },
         {
-          "slot": "2026-12-04T11:41:00.000Z",
+          "slot": "2026-12-17T20:00:00.000Z",
+          "run": "2026-12-17T23:26:03.000Z",
+          "delayMinutes": 206,
+          "state": "SEVERE"
+        }
+      ]
+    },
+    {
+      "workflow": "epl-settle.yml",
+      "crons": [
+        "0 23 * * *"
+      ],
+      "minGapMinutes": 1440,
+      "attributable": true,
+      "judgedSlots": 7,
+      "servedSlots": 2,
+      "missedSlots": 5,
+      "observedRuns": 100,
+      "coverageRatio": 1,
+      "medianDelayMinutes": 176,
+      "maxDelayMinutes": 240,
+      "state": "SEVERE",
+      "samples": [
+        {
+          "slot": "2026-12-13T23:00:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-14T23:00:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-15T23:00:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-16T23:00:00.000Z",
+          "run": "2026-12-17T02:59:49.000Z",
+          "delayMinutes": 240,
+          "state": "SEVERE"
+        },
+        {
+          "slot": "2026-12-17T23:00:00.000Z",
+          "run": "2026-12-18T01:55:40.000Z",
+          "delayMinutes": 176,
+          "state": "SEVERE"
         }
       ]
     },
@@ -519,139 +568,43 @@
       "minGapMinutes": 180,
       "attributable": true,
       "judgedSlots": 55,
-      "servedSlots": 13,
-      "missedSlots": 42,
+      "servedSlots": 14,
+      "missedSlots": 41,
       "observedRuns": 100,
       "coverageRatio": 1,
-      "medianDelayMinutes": 127,
-      "maxDelayMinutes": 169,
-      "state": "SEVERE",
-      "samples": [
-        {
-          "slot": "2026-12-05T00:47:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-05T03:47:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-05T06:47:00.000Z",
-          "run": "2026-12-05T08:26:57.000Z",
-          "delayMinutes": 100,
-          "state": "DEGRADED"
-        },
-        {
-          "slot": "2026-12-05T09:47:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-05T12:47:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        }
-      ]
-    },
-    {
-      "workflow": "ufc-post-card.yml",
-      "crons": [
-        "0 8 * * *"
-      ],
-      "minGapMinutes": 1440,
-      "attributable": true,
-      "judgedSlots": 7,
-      "servedSlots": 1,
-      "missedSlots": 6,
-      "observedRuns": 100,
-      "coverageRatio": 1,
-      "medianDelayMinutes": 116,
-      "maxDelayMinutes": 116,
+      "medianDelayMinutes": 117,
+      "maxDelayMinutes": 157,
       "state": "DEGRADED",
       "samples": [
         {
-          "slot": "2026-12-01T08:00:00.000Z",
+          "slot": "2026-12-18T00:47:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-02T08:00:00.000Z",
+          "slot": "2026-12-18T03:47:00.000Z",
+          "run": "2026-12-18T05:54:45.000Z",
+          "delayMinutes": 128,
+          "state": "SEVERE"
+        },
+        {
+          "slot": "2026-12-18T06:47:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-03T08:00:00.000Z",
-          "run": "2026-12-03T09:55:50.000Z",
-          "delayMinutes": 116,
-          "state": "DEGRADED"
-        },
-        {
-          "slot": "2026-12-04T08:00:00.000Z",
+          "slot": "2026-12-18T09:47:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-05T08:00:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        }
-      ]
-    },
-    {
-      "workflow": "pipeline-monitor.yml",
-      "crons": [
-        "41 */3 * * *"
-      ],
-      "minGapMinutes": 180,
-      "attributable": true,
-      "judgedSlots": 55,
-      "servedSlots": 1,
-      "missedSlots": 54,
-      "observedRuns": 2,
-      "coverageRatio": 0.04,
-      "medianDelayMinutes": 105,
-      "maxDelayMinutes": 105,
-      "state": "DEGRADED",
-      "samples": [
-        {
-          "slot": "2026-12-05T00:41:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-05T03:41:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-05T06:41:00.000Z",
-          "run": "2026-12-05T08:25:43.000Z",
-          "delayMinutes": 105,
-          "state": "DEGRADED"
-        },
-        {
-          "slot": "2026-12-05T09:41:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
-        },
-        {
-          "slot": "2026-12-05T12:41:00.000Z",
-          "run": null,
-          "delayMinutes": null,
-          "state": "MISSED"
+          "slot": "2026-12-18T12:47:00.000Z",
+          "run": "2026-12-18T13:22:59.000Z",
+          "delayMinutes": 36,
+          "state": "ON_TIME"
         }
       ]
     },
@@ -664,43 +617,91 @@
       "minGapMinutes": 420,
       "attributable": true,
       "judgedSlots": 13,
-      "servedSlots": 6,
-      "missedSlots": 7,
+      "servedSlots": 4,
+      "missedSlots": 9,
       "observedRuns": 100,
       "coverageRatio": 1,
-      "medianDelayMinutes": 66,
-      "maxDelayMinutes": 172,
+      "medianDelayMinutes": 107,
+      "maxDelayMinutes": 311,
       "state": "DEGRADED",
       "samples": [
         {
-          "slot": "2026-12-02T20:10:00.000Z",
+          "slot": "2026-12-15T20:10:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-03T13:10:00.000Z",
-          "run": "2026-12-03T15:48:41.000Z",
-          "delayMinutes": 159,
+          "slot": "2026-12-16T13:10:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-16T20:10:00.000Z",
+          "run": "2026-12-16T21:40:15.000Z",
+          "delayMinutes": 90,
+          "state": "DEGRADED"
+        },
+        {
+          "slot": "2026-12-17T13:10:00.000Z",
+          "run": "2026-12-17T18:20:58.000Z",
+          "delayMinutes": 311,
           "state": "SEVERE"
         },
         {
-          "slot": "2026-12-03T20:10:00.000Z",
-          "run": "2026-12-03T20:30:14.000Z",
-          "delayMinutes": 20,
-          "state": "ON_TIME"
-        },
+          "slot": "2026-12-17T20:10:00.000Z",
+          "run": "2026-12-17T23:31:04.000Z",
+          "delayMinutes": 201,
+          "state": "SEVERE"
+        }
+      ]
+    },
+    {
+      "workflow": "pipeline-monitor.yml",
+      "crons": [
+        "41 */3 * * *"
+      ],
+      "minGapMinutes": 180,
+      "attributable": true,
+      "judgedSlots": 55,
+      "servedSlots": 2,
+      "missedSlots": 53,
+      "observedRuns": 2,
+      "coverageRatio": 0.04,
+      "medianDelayMinutes": 40,
+      "maxDelayMinutes": 133,
+      "state": "ON_TIME",
+      "samples": [
         {
-          "slot": "2026-12-04T13:10:00.000Z",
+          "slot": "2026-12-18T00:41:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
         },
         {
-          "slot": "2026-12-04T20:10:00.000Z",
-          "run": "2026-12-04T21:27:31.000Z",
-          "delayMinutes": 78,
-          "state": "DEGRADED"
+          "slot": "2026-12-18T03:41:00.000Z",
+          "run": "2026-12-18T05:53:43.000Z",
+          "delayMinutes": 133,
+          "state": "SEVERE"
+        },
+        {
+          "slot": "2026-12-18T06:41:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-18T09:41:00.000Z",
+          "run": null,
+          "delayMinutes": null,
+          "state": "MISSED"
+        },
+        {
+          "slot": "2026-12-18T12:41:00.000Z",
+          "run": "2026-12-18T13:21:16.000Z",
+          "delayMinutes": 40,
+          "state": "ON_TIME"
         }
       ]
     },
@@ -784,7 +785,7 @@
       "judgedSlots": 18,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 99,
+      "observedRuns": 98,
       "coverageRatio": 1,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
@@ -830,8 +831,8 @@
       "judgedSlots": 27,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 15,
-      "coverageRatio": 0.56,
+      "observedRuns": 14,
+      "coverageRatio": 0.52,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
       "state": "NOT_ATTRIBUTABLE",
@@ -869,11 +870,11 @@
       "judgedSlots": 21,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 11,
-      "coverageRatio": 0.52,
+      "observedRuns": 9,
+      "coverageRatio": 0.43,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
-      "state": "NOT_ATTRIBUTABLE",
+      "state": "UNDER_COVERED",
       "samples": []
     },
     {
@@ -884,11 +885,11 @@
       ],
       "minGapMinutes": 13,
       "attributable": false,
-      "judgedSlots": 195,
+      "judgedSlots": 196,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 11,
-      "coverageRatio": 0.06,
+      "observedRuns": 14,
+      "coverageRatio": 0.07,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
       "state": "UNDER_COVERED",
@@ -922,8 +923,8 @@
       "judgedSlots": 280,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 16,
-      "coverageRatio": 0.06,
+      "observedRuns": 19,
+      "coverageRatio": 0.07,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
       "state": "UNDER_COVERED",
@@ -944,7 +945,7 @@
       "judgedSlots": 24,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 39,
+      "observedRuns": 51,
       "coverageRatio": 1,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
@@ -963,8 +964,8 @@
       "judgedSlots": 56,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 2,
-      "coverageRatio": 0.04,
+      "observedRuns": 3,
+      "coverageRatio": 0.05,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
       "state": "UNDER_COVERED",
@@ -1029,8 +1030,8 @@
       "judgedSlots": 167,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 44,
-      "coverageRatio": 0.26,
+      "observedRuns": 39,
+      "coverageRatio": 0.23,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
       "state": "UNDER_COVERED",
@@ -1046,14 +1047,14 @@
       "judgedSlots": 1,
       "servedSlots": 0,
       "missedSlots": 1,
-      "observedRuns": 12,
+      "observedRuns": 14,
       "coverageRatio": 1,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
       "state": "MISSED",
       "samples": [
         {
-          "slot": "2026-12-01T11:30:00.000Z",
+          "slot": "2026-12-15T11:30:00.000Z",
           "run": null,
           "delayMinutes": null,
           "state": "MISSED"
@@ -1073,7 +1074,7 @@
       "judgedSlots": 28,
       "servedSlots": null,
       "missedSlots": null,
-      "observedRuns": 82,
+      "observedRuns": 83,
       "coverageRatio": 1,
       "medianDelayMinutes": null,
       "maxDelayMinutes": null,
