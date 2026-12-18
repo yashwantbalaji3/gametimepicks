@@ -4,7 +4,7 @@
  "dataClass": "PRIVATE_RESEARCH",
  "public": false,
  "competition": "epl",
- "generatedAt": "2026-12-18T00:24:46Z",
+ "generatedAt": "2026-12-18T21:24:05Z",
  "lookaheadHours": 96,
  "matchModel": {
   "modelId": "epl-model-v2-elo-poisson",
@@ -13,15 +13,16 @@
   "forwardState": "FORWARD_HOLDING",
   "controlModelId": "epl-model-v1-split-poisson"
  },
- "oddsCapturedAt": "2026-12-12T10:01:43Z",
+ "oddsCapturedAt": "2026-12-18T21:23:45Z",
  "fixturesConsidered": 10,
  "counts": {
-  "READY_EXCEPT_ODDS": 10
+  "CURRENT_PRE_EVENT": 3,
+  "READY_EXCEPT_ODDS": 7
  },
  "kickoffSource": {
   "source": "ESPN eng.1 scheduled events",
   "scheduleState": "FRESH",
-  "scheduleCapturedAt": "2026-12-18T00:24:25Z"
+  "scheduleCapturedAt": "2026-12-18T21:23:44Z"
  },
  "unverifiedKickoffs": [],
  "gradedRecord": {
@@ -49,11 +50,11 @@
    "kickoffSource": "ESPN",
    "espnEventId": "401879201",
    "matchweek": 16,
-   "state": "READY_EXCEPT_ODDS",
+   "state": "CURRENT_PRE_EVENT",
    "rule": null,
-   "reason": "odds snapshot stale/post-start or carries no three-way rows for this fixture — no market comparison exists yet",
-   "model": null,
-   "modelOnly": {
+   "reason": null,
+   "model": {
+    "state": "PREDICTED",
     "modelId": "epl-model-v2-elo-poisson",
     "probs": {
      "home": 0.477796,
@@ -160,56 +161,6 @@
      "yes": 0.554199,
      "no": 0.445801
     },
-    "topScorelines": [
-     {
-      "score": "1-1",
-      "p": 0.116304
-     },
-     {
-      "score": "1-0",
-      "p": 0.099105
-     },
-     {
-      "score": "2-1",
-      "p": 0.094276
-     },
-     {
-      "score": "2-0",
-      "p": 0.080334
-     },
-     {
-      "score": "0-1",
-      "p": 0.07174
-     },
-     {
-      "score": "1-2",
-      "p": 0.068244
-     },
-     {
-      "score": "0-0",
-      "p": 0.061131
-     },
-     {
-      "score": "2-2",
-      "p": 0.055319
-     },
-     {
-      "score": "3-1",
-      "p": 0.050946
-     },
-     {
-      "score": "3-0",
-      "p": 0.043412
-     }
-    ],
-    "lambdas": {
-     "home": 1.6212,
-     "away": 1.1735
-    },
-    "coldStart": {
-     "home": false,
-     "away": false
-    },
     "cleanSheet": {
      "home": 0.309268,
      "away": 0.197664
@@ -308,9 +259,59 @@
       }
      ]
     },
+    "topScorelines": [
+     {
+      "score": "1-1",
+      "p": 0.116304
+     },
+     {
+      "score": "1-0",
+      "p": 0.099105
+     },
+     {
+      "score": "2-1",
+      "p": 0.094276
+     },
+     {
+      "score": "2-0",
+      "p": 0.080334
+     },
+     {
+      "score": "0-1",
+      "p": 0.07174
+     },
+     {
+      "score": "1-2",
+      "p": 0.068244
+     },
+     {
+      "score": "0-0",
+      "p": 0.061131
+     },
+     {
+      "score": "2-2",
+      "p": 0.055319
+     },
+     {
+      "score": "3-1",
+      "p": 0.050946
+     },
+     {
+      "score": "3-0",
+      "p": 0.043412
+     }
+    ],
     "topScorelinesMass": 0.740812,
-    "note": "model-only pre-odds snapshot — no market comparison exists; refreshed until kickoff; never part of the paired model-vs-market evaluation"
+    "lambdas": {
+     "home": 1.6212,
+     "away": 1.1735
+    },
+    "coldStart": {
+     "home": false,
+     "away": false
+    }
    },
+   "modelOnly": null,
    "control": {
     "modelId": "epl-model-v1-split-poisson",
     "probs": {
@@ -389,7 +390,24 @@
      ]
     }
    },
-   "market": null,
+   "market": {
+    "books": 1,
+    "impliedSum": 1.045652,
+    "noVig": [
+     {
+      "name": "Fulham",
+      "prob": 0.212993
+     },
+     {
+      "name": "Leeds United",
+      "prob": 0.5313
+     },
+     {
+      "name": "Draw",
+      "prob": 0.255706
+     }
+    ]
+   },
    "publicActivation": "OFF"
   },
   {
@@ -1465,11 +1483,11 @@
    "kickoffSource": "ESPN",
    "espnEventId": "401879199",
    "matchweek": 16,
-   "state": "READY_EXCEPT_ODDS",
+   "state": "CURRENT_PRE_EVENT",
    "rule": null,
-   "reason": "odds snapshot stale/post-start or carries no three-way rows for this fixture — no market comparison exists yet",
-   "model": null,
-   "modelOnly": {
+   "reason": null,
+   "model": {
+    "state": "PREDICTED",
     "modelId": "epl-model-v2-elo-poisson",
     "probs": {
      "home": 0.813625,
@@ -1576,56 +1594,6 @@
      "yes": 0.307951,
      "no": 0.692049
     },
-    "topScorelines": [
-     {
-      "score": "2-0",
-      "p": 0.173171
-     },
-     {
-      "score": "1-0",
-      "p": 0.14551
-     },
-     {
-      "score": "3-0",
-      "p": 0.137394
-     },
-     {
-      "score": "4-0",
-      "p": 0.081756
-     },
-     {
-      "score": "2-1",
-      "p": 0.071786
-     },
-     {
-      "score": "0-0",
-      "p": 0.061133
-     },
-     {
-      "score": "1-1",
-      "p": 0.060319
-     },
-     {
-      "score": "3-1",
-      "p": 0.056955
-     },
-     {
-      "score": "5-0",
-      "p": 0.038919
-     },
-     {
-      "score": "4-1",
-      "p": 0.033891
-     }
-    ],
-    "lambdas": {
-     "home": 2.3802,
-     "away": 0.4145
-    },
-    "coldStart": {
-     "home": false,
-     "away": false
-    },
     "cleanSheet": {
      "home": 0.660647,
      "away": 0.092536
@@ -1724,9 +1692,59 @@
       }
      ]
     },
+    "topScorelines": [
+     {
+      "score": "2-0",
+      "p": 0.173171
+     },
+     {
+      "score": "1-0",
+      "p": 0.14551
+     },
+     {
+      "score": "3-0",
+      "p": 0.137394
+     },
+     {
+      "score": "4-0",
+      "p": 0.081756
+     },
+     {
+      "score": "2-1",
+      "p": 0.071786
+     },
+     {
+      "score": "0-0",
+      "p": 0.061133
+     },
+     {
+      "score": "1-1",
+      "p": 0.060319
+     },
+     {
+      "score": "3-1",
+      "p": 0.056955
+     },
+     {
+      "score": "5-0",
+      "p": 0.038919
+     },
+     {
+      "score": "4-1",
+      "p": 0.033891
+     }
+    ],
     "topScorelinesMass": 0.860835,
-    "note": "model-only pre-odds snapshot — no market comparison exists; refreshed until kickoff; never part of the paired model-vs-market evaluation"
+    "lambdas": {
+     "home": 2.3802,
+     "away": 0.4145
+    },
+    "coldStart": {
+     "home": false,
+     "away": false
+    }
    },
+   "modelOnly": null,
    "control": {
     "modelId": "epl-model-v1-split-poisson",
     "probs": {
@@ -1805,7 +1823,24 @@
      ]
     }
    },
-   "market": null,
+   "market": {
+    "books": 1,
+    "impliedSum": 1.045752,
+    "noVig": [
+     {
+      "name": "Hull City",
+      "prob": 0.089286
+     },
+     {
+      "name": "Manchester City",
+      "prob": 0.774107
+     },
+     {
+      "name": "Draw",
+      "prob": 0.136607
+     }
+    ]
+   },
    "publicActivation": "OFF"
   },
   {
@@ -2173,11 +2208,11 @@
    "kickoffSource": "ESPN",
    "espnEventId": "401878740",
    "matchweek": 16,
-   "state": "READY_EXCEPT_ODDS",
+   "state": "CURRENT_PRE_EVENT",
    "rule": null,
-   "reason": "odds snapshot stale/post-start or carries no three-way rows for this fixture — no market comparison exists yet",
-   "model": null,
-   "modelOnly": {
+   "reason": null,
+   "model": {
+    "state": "PREDICTED",
     "modelId": "epl-model-v2-elo-poisson",
     "probs": {
      "home": 0.686011,
@@ -2284,56 +2319,6 @@
      "yes": 0.451358,
      "no": 0.548642
     },
-    "topScorelines": [
-     {
-      "score": "2-0",
-      "p": 0.130665
-     },
-     {
-      "score": "1-0",
-      "p": 0.126394
-     },
-     {
-      "score": "2-1",
-      "p": 0.095014
-     },
-     {
-      "score": "1-1",
-      "p": 0.091909
-     },
-     {
-      "score": "3-0",
-      "p": 0.090054
-     },
-     {
-      "score": "3-1",
-      "p": 0.065483
-     },
-     {
-      "score": "0-0",
-      "p": 0.061132
-     },
-     {
-      "score": "4-0",
-      "p": 0.046548
-     },
-     {
-      "score": "0-1",
-      "p": 0.044452
-     },
-     {
-      "score": "2-2",
-      "p": 0.034545
-     }
-    ],
-    "lambdas": {
-     "home": 2.0676,
-     "away": 0.7272
-    },
-    "coldStart": {
-     "home": false,
-     "away": false
-    },
     "cleanSheet": {
      "home": 0.48328,
      "away": 0.126493
@@ -2432,9 +2417,59 @@
       }
      ]
     },
+    "topScorelines": [
+     {
+      "score": "2-0",
+      "p": 0.130665
+     },
+     {
+      "score": "1-0",
+      "p": 0.126394
+     },
+     {
+      "score": "2-1",
+      "p": 0.095014
+     },
+     {
+      "score": "1-1",
+      "p": 0.091909
+     },
+     {
+      "score": "3-0",
+      "p": 0.090054
+     },
+     {
+      "score": "3-1",
+      "p": 0.065483
+     },
+     {
+      "score": "0-0",
+      "p": 0.061132
+     },
+     {
+      "score": "4-0",
+      "p": 0.046548
+     },
+     {
+      "score": "0-1",
+      "p": 0.044452
+     },
+     {
+      "score": "2-2",
+      "p": 0.034545
+     }
+    ],
     "topScorelinesMass": 0.786197,
-    "note": "model-only pre-odds snapshot — no market comparison exists; refreshed until kickoff; never part of the paired model-vs-market evaluation"
+    "lambdas": {
+     "home": 2.0676,
+     "away": 0.7272
+    },
+    "coldStart": {
+     "home": false,
+     "away": false
+    }
    },
+   "modelOnly": null,
    "control": {
     "modelId": "epl-model-v1-split-poisson",
     "probs": {
@@ -2513,7 +2548,24 @@
      ]
     }
    },
-   "market": null,
+   "market": {
+    "books": 1,
+    "impliedSum": 1.050847,
+    "noVig": [
+     {
+      "name": "Bournemouth",
+      "prob": 0.682796
+     },
+     {
+      "name": "Coventry City",
+      "prob": 0.126882
+     },
+     {
+      "name": "Draw",
+      "prob": 0.190323
+     }
+    ]
+   },
    "publicActivation": "OFF"
   },
   {
