@@ -1,0 +1,94 @@
+{
+ "schemaVersion": 1,
+ "artifact": "soccer-dc-v2-shadow-forecasts",
+ "dataClass": "PRIVATE_RESEARCH",
+ "public": false,
+ "league": "laliga",
+ "season": "2026-27",
+ "date": "2026-12-19",
+ "modelId": "soccer-dixon-coles-v2",
+ "preregistration": "data/internal/research/soccer/preregistration-dixon-coles-v2.json",
+ "preregistrationSha256": "e670858640e70fc29deb1b117fcf7c0fb5046876ffe976265287fe06844171f0",
+ "rule": "one forecast per match, the first one written; never overwritten; scored only if the match kicked off after frozenAt",
+ "firstWrittenAt": "2026-12-19T15:13:21.000Z",
+ "runs": [
+  {
+   "at": "2026-12-19T15:13:21.000Z",
+   "added": 1
+  }
+ ],
+ "rows": [
+  {
+   "pairingKey": "2026-27|Ath Bilbao|Betis",
+   "league": "laliga",
+   "season": "2026-27",
+   "eventId": "soccer:laliga:401882765",
+   "providerEventId": "401882765",
+   "kickoffUtc": "2026-12-21T20:00:00.000Z",
+   "matchup": "Athletic Club v Real Betis",
+   "homeClub": "Athletic Club",
+   "awayClub": "Real Betis",
+   "historyNames": {
+    "home": "Ath Bilbao",
+    "away": "Betis"
+   },
+   "espnTeamIds": {
+    "home": "93",
+    "away": "244"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-12-19T15:13:21.000Z",
+   "probs": {
+    "home": 0.412864,
+    "draw": 0.274774,
+    "away": 0.312362
+   },
+   "over25": 0.435938,
+   "under25": 0.564062,
+   "expectedGoals": {
+    "home": 1.315,
+    "away": 1.1066
+   },
+   "lambdas": {
+    "home": 1.315,
+    "away": 1.1066
+   },
+   "rho": -0.005717,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 158,
+    "away": 159
+   },
+   "fit": {
+    "cutoffIso": "2026-12-19T15:13:21.000Z",
+    "matchesFitted": 1589,
+    "lastFoldedUtc": "2026-09-20T19:00:00.000Z",
+    "sweeps": 23,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 21
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.490088,
+     "draw": 0.264925,
+     "away": 0.244988
+    },
+    "empirical": {
+     "home": 0.462312,
+     "draw": 0.253769,
+     "away": 0.28392
+    }
+   }
+  }
+ ],
+ "counts": {
+  "forecasts": 1
+ }
+}
