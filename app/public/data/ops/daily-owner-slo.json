@@ -1,26 +1,26 @@
 {
   "kind": "daily-owner-slo",
-  "date": "2026-12-18",
-  "checkedAt": "2026-12-19T02:31:55.487Z",
-  "treeHead": "92dbdee7c",
-  "state": "INCIDENT",
+  "date": "2026-12-19",
+  "checkedAt": "2026-12-19T07:40:53.172Z",
+  "treeHead": "526ee081b",
+  "state": "STALE",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
   "owners": [
     {
       "id": "mlb-board",
       "state": "NO_WORK",
-      "reason": "no MLB events scheduled for 2026-12-18",
+      "reason": "no MLB events scheduled for 2026-12-19",
       "dueAtIso": null,
       "label": "MLB board (projections)",
       "workflow": "morning-projections",
       "dependsOn": [],
-      "receiptPath": "mlb/boards/2026-12-18.json"
+      "receiptPath": null
     },
     {
       "id": "mlb-markets",
       "state": "NO_WORK",
-      "reason": "no MLB events scheduled for 2026-12-18",
+      "reason": "no MLB events scheduled for 2026-12-19",
       "dueAtIso": null,
       "label": "MLB team markets + player props",
       "workflow": "mlb-daily-production",
@@ -32,32 +32,32 @@
     {
       "id": "mlb-simulations",
       "state": "NO_WORK",
-      "reason": "no MLB events scheduled for 2026-12-18",
+      "reason": "no MLB events scheduled for 2026-12-19",
       "dueAtIso": null,
       "label": "MLB game simulations",
       "workflow": "mlb-daily-production",
       "dependsOn": [
         "mlb-board"
       ],
-      "receiptPath": "mlb/game-simulations/2026-12-18.json"
+      "receiptPath": null
     },
     {
       "id": "risk-ladder",
       "state": "NO_WORK",
-      "reason": "no MLB events scheduled for 2026-12-18",
+      "reason": "no MLB events scheduled for 2026-12-19",
       "dueAtIso": null,
       "label": "Suggested-card risk ladder",
       "workflow": "daily-products",
       "dependsOn": [
         "mlb-markets"
       ],
-      "receiptPath": "parlays/risk-ladder/2026-12-18.json"
+      "receiptPath": null
     },
     {
       "id": "settlement",
-      "state": "INCIDENT",
-      "reason": "no receipt for 2026-12-18; due 2026-12-18T12:00:00.000Z plus 120m grace has passed",
-      "dueAtIso": "2026-12-18T12:00:00.000Z",
+      "state": "NOT_DUE",
+      "reason": "not due until 2026-12-19T12:00:00.000Z",
+      "dueAtIso": "2026-12-19T12:00:00.000Z",
       "label": "Nightly settlement (previous day)",
       "workflow": "nightly-settle",
       "dependsOn": [],
@@ -67,7 +67,7 @@
       "id": "schedules",
       "state": "HEALTHY",
       "reason": "receipt present",
-      "dueAtIso": "2026-12-18T13:00:00.000Z",
+      "dueAtIso": "2026-12-19T13:00:00.000Z",
       "receiptAt": "2026-12-18T15:44:04Z",
       "label": "Schedule capture (NFL) + injury capture",
       "workflow": "sport-schedules",
@@ -78,7 +78,7 @@
       "id": "nfl-index",
       "state": "HEALTHY",
       "reason": "receipt present",
-      "dueAtIso": "2026-12-18T15:00:00.000Z",
+      "dueAtIso": "2026-12-19T15:00:00.000Z",
       "receiptAt": "2026-12-19T00:07:42Z",
       "label": "NFL canonical index",
       "workflow": "nfl-event-window",
@@ -89,7 +89,7 @@
       "id": "nfl-products",
       "state": "HEALTHY",
       "reason": "receipt present",
-      "dueAtIso": "2026-12-18T15:00:00.000Z",
+      "dueAtIso": "2026-12-19T15:00:00.000Z",
       "receiptAt": "2026-12-19T00:07:42Z",
       "label": "NFL product eligibility + run receipts",
       "workflow": "nfl-event-window",
@@ -101,8 +101,8 @@
     {
       "id": "ufc-card",
       "state": "STALE",
-      "reason": "receipt is 164.1h old against a 30h bound",
-      "dueAtIso": "2026-12-18T13:00:00.000Z",
+      "reason": "receipt is 169.2h old against a 30h bound",
+      "dueAtIso": "2026-12-19T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:28:34Z",
       "label": "UFC card + model read",
       "workflow": "ufc-fight-week",
@@ -112,8 +112,8 @@
     {
       "id": "ufc-lane",
       "state": "STALE",
-      "reason": "receipt is 164.0h old against a 30h bound",
-      "dueAtIso": "2026-12-18T13:00:00.000Z",
+      "reason": "receipt is 169.2h old against a 30h bound",
+      "dueAtIso": "2026-12-19T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:29:28Z",
       "label": "UFC lane status",
       "workflow": "ufc-fight-week",
@@ -126,7 +126,7 @@
       "id": "epl-lane",
       "state": "HEALTHY",
       "reason": "receipt present",
-      "dueAtIso": "2026-12-18T21:00:00.000Z",
+      "dueAtIso": "2026-12-19T21:00:00.000Z",
       "receiptAt": "2026-12-19T00:10:26Z",
       "label": "EPL lane status",
       "workflow": "epl-matchweek",
@@ -136,8 +136,8 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1646.8h old against a 48h bound",
-      "dueAtIso": "2026-12-18T15:00:00.000Z",
+      "reason": "receipt is 1652.0h old against a 48h bound",
+      "dueAtIso": "2026-12-19T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
       "workflow": "nfl-odds-capture",
@@ -148,7 +148,7 @@
       "id": "offered-window",
       "state": "HEALTHY",
       "reason": "receipt present",
-      "dueAtIso": "2026-12-18T12:00:00.000Z",
+      "dueAtIso": "2026-12-19T12:00:00.000Z",
       "receiptAt": "2026-12-18T16:05:23Z",
       "label": "Offered-window matrix (all sports)",
       "workflow": "nightly-settle",
