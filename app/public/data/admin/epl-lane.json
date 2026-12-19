@@ -2,36 +2,36 @@
   "schemaVersion": 1,
   "artifact": "epl-lane-status",
   "dataClass": "INTERNAL_ADMIN",
-  "generatedAt": "2026-12-19T15:45:18Z",
+  "generatedAt": "2026-12-19T17:28:05Z",
   "nextCluster": {
     "kickoffUtc": "2026-12-26T12:30:00.000Z",
     "fixtures": 1,
-    "hoursAway": 164.75
+    "hoursAway": 163.03
   },
   "freshness": {
     "fixtures": {
       "state": "READ",
-      "stampedAt": "2026-12-19T15:44:57Z",
+      "stampedAt": "2026-12-19T17:27:37Z",
       "ageHours": 0.01
     },
     "odds": {
       "state": "READ",
       "stampedAt": "2026-12-19T00:09:56Z",
-      "ageHours": 15.59
+      "ageHours": 17.3
     },
     "forecasts": {
       "state": "READ",
-      "stampedAt": "2026-12-19T15:45:16Z",
+      "stampedAt": "2026-12-19T17:27:56Z",
       "ageHours": 0
     },
     "playerProjections": {
       "state": "READ",
-      "stampedAt": "2026-12-19T15:45:17Z",
+      "stampedAt": "2026-12-19T17:28:03Z",
       "ageHours": 0
     },
     "results": {
       "state": "READ",
-      "stampedAt": "2026-12-19T15:44:59Z",
+      "stampedAt": "2026-12-19T17:27:39Z",
       "ageHours": 0.01
     }
   },
@@ -130,23 +130,23 @@
       "headroom": 74,
       "kickoffWindowHours": 30,
       "spendingFirings": 102,
-      "skippedFirings": 318
+      "skippedFirings": 317
     }
   },
   "forecastSet": {
-    "generatedAt": "2026-12-19T15:45:16Z",
+    "generatedAt": "2026-12-19T17:27:56Z",
     "counts": {
       "READY_EXCEPT_ODDS": 6
     },
     "rows": 6
   },
   "playerSet": {
-    "generatedAt": "2026-12-19T15:45:17Z",
+    "generatedAt": "2026-12-19T17:28:03Z",
     "validation": "VALIDATED_OUT_OF_SAMPLE",
     "counts": {
       "fixtures": 6,
-      "withLineup": 0,
-      "awaitingLineup": 6
+      "withLineup": 1,
+      "awaitingLineup": 5
     },
     "markets": [
       "anytime_goalscorer",
@@ -155,11 +155,11 @@
   },
   "record": {
     "sampleState": "ACCUMULATING",
-    "matches": 101,
-    "hits": 46,
-    "meanLogLoss": 1.0392731089108909,
-    "playerRows": 6824,
-    "playerVoided": 8656
+    "matches": 104,
+    "hits": 48,
+    "meanLogLoss": 1.0341505192307687,
+    "playerRows": 6956,
+    "playerVoided": 8888
   },
   "gate": {
     "maturity": "SCAFFOLDED",
@@ -188,7 +188,7 @@
     {
       "id": "calibration-backtest",
       "state": "ENGINEERING",
-      "detail": "90 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
+      "detail": "93 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
     }
   ]
 }
