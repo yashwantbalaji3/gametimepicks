@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "artifact": "nfl-model-differentiation",
   "dataClass": "PRIVATE_RESEARCH",
-  "generatedAt": "2026-12-19T21:53:58Z",
+  "generatedAt": "2026-12-19T23:36:56Z",
   "slateDate": "2026-12-19",
-  "eventCount": 15,
+  "eventCount": 14,
   "engineVersion": "nfl-regular-season-public-v1@v2",
   "config": {
     "lambda": 0.25,
@@ -22,11 +22,11 @@
       "observedVariationIsNoise": false,
       "teamSignalState": "APPLIED",
       "tStatistic": -0.5746,
-      "distinctValues": 15,
-      "spread": 0.616601,
+      "distinctValues": 14,
+      "spread": 0.58882,
       "classification": "EVENT_SPECIFIC",
       "declaredSharedPrior": false,
-      "reading": "win probability spans 18.24%-79.90% across 15 events, so the engine is consuming team-specific evidence"
+      "reading": "win probability spans 21.02%-79.90% across 14 events, so the engine is consuming team-specific evidence"
     },
     {
       "head": "total",
@@ -40,37 +40,10 @@
       "spread": 12,
       "classification": "EVENT_SPECIFIC",
       "declaredSharedPrior": false,
-      "reading": "published totals span 42-54 across 15 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
+      "reading": "published totals span 42-54 across 14 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
     }
   ],
   "events": [
-    {
-      "canonicalEventId": "nfl-401873125",
-      "matchup": "SEA @ PHI",
-      "kickoffUtc": "2026-12-19T22:00Z",
-      "inputHash": "69b1c41f532b3cae",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": -4,
-        "marginMedian": -4,
-        "totalMedian": 42,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.18242146522497818,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 19,
-          "away": 23,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -20,
-        "marginP90": 13,
-        "totalP10": 25,
-        "totalP90": 59
-      },
-      "receiptGeneratedAt": "2026-12-19T00:07:42Z"
-    },
     {
       "canonicalEventId": "nfl-401873126",
       "matchup": "CHI @ BUF",
