@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-20T15:18:57Z",
+ "generatedAt": "2026-12-20T16:34:10Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -22,7 +22,7 @@
   "forecastsUpcoming": 13,
   "forecastsStarted": 3,
   "marketEvents": 14,
-  "settled": 1
+  "settled": 3
  },
  "nextKickoffUtc": "2026-12-20T18:00Z",
  "nextMatchup": "MIA @ GB",
@@ -33,17 +33,17 @@
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-12-20T00:34:17Z",
+  "generatedAt": "2026-12-20T15:18:57Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
-  "settledForecasts": 209,
-  "decisive": 208,
-  "winnerAccuracy": 0.6202,
-  "marginMAE": 9.8325,
-  "totalMAE": 11.2105,
-  "marginInterval80Coverage": 0.7943,
-  "totalInterval80Coverage": 0.7895,
+  "settledForecasts": 211,
+  "decisive": 210,
+  "winnerAccuracy": 0.6238,
+  "marginMAE": 9.763,
+  "totalMAE": 11.1611,
+  "marginInterval80Coverage": 0.7962,
+  "totalInterval80Coverage": 0.7915,
   "cohorts": {
    "preseason": {
     "label": "preseason",
@@ -57,13 +57,13 @@
    },
    "regular-season": {
     "label": "regular-season",
-    "settledForecasts": 209,
-    "decisive": 208,
-    "winnerAccuracy": 0.6202,
-    "marginMAE": 9.8325,
-    "totalMAE": 11.2105,
-    "marginInterval80Coverage": 0.7943,
-    "totalInterval80Coverage": 0.7895
+    "settledForecasts": 211,
+    "decisive": 210,
+    "winnerAccuracy": 0.6238,
+    "marginMAE": 9.763,
+    "totalMAE": 11.1611,
+    "marginInterval80Coverage": 0.7962,
+    "totalInterval80Coverage": 0.7915
    }
   },
   "unknownSeasonTypeRows": 0,
@@ -657,10 +657,10 @@
     "name": "Seattle Seahawks"
    },
    "kickoffUtc": "2026-12-19T22:00Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 19,
@@ -698,10 +698,10 @@
     "name": "Chicago Bears"
    },
    "kickoffUtc": "2026-12-20T01:20Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 28,
