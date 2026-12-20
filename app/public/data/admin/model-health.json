@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "model-health",
  "dataClass": "INTERNAL_OPS",
- "generatedAt": "2026-12-18T16:05:27Z",
+ "generatedAt": "2026-12-20T09:25:59Z",
  "worst": "BREACHED",
  "counts": {
   "INSUFFICIENT_SAMPLE": 1,
@@ -213,16 +213,16 @@
    "label": "EPL blind forward test · match model vs the one it replaced",
    "baseline": "the previous model (epl-model-v1-split-poisson), paired per match",
    "state": "HOLDING",
-   "n": 65,
+   "n": 68,
    "judgement": {
     "receiptState": "FORWARD_HOLDING",
     "watch": false,
     "needed": 60,
-    "meanDiff": -0.1375,
-    "lo95": -0.341,
-    "hi95": 0.0103,
-    "modelLogLoss": 1.0286,
-    "controlLogLoss": 1.1661,
+    "meanDiff": -0.1377,
+    "lo95": -0.3279,
+    "hi95": 0.0016,
+    "modelLogLoss": 1.0212,
+    "controlLogLoss": 1.159,
     "modelId": "epl-model-v2-elo-poisson"
    },
    "context": null,
@@ -239,28 +239,28 @@
    "label": "EPL match result (home/draw/away)",
    "baseline": "even odds (log loss 1.0986)",
    "state": "HOLDING",
-   "n": 101,
+   "n": 104,
    "judgement": {
     "state": "HOLDING",
-    "n": 101,
+    "n": 104,
     "needed": 60,
-    "meanDiff": -0.0593,
-    "lo95": -0.1479,
-    "hi95": 0.0287
+    "meanDiff": -0.0645,
+    "lo95": -0.1539,
+    "hi95": 0.0251
    },
    "context": {
-    "modelLogLoss": 1.0393,
+    "modelLogLoss": 1.0342,
     "market": {
      "model": {
-      "logLoss": 1.041887,
-      "brier": 0.633716
+      "logLoss": 1.036074,
+      "brier": 0.630482
      },
      "market": {
-      "logLoss": 1.018684,
-      "brier": 0.611332
+      "logLoss": 1.01327,
+      "brier": 0.608276
      },
-     "logLossDelta": 0.023203,
-     "brierDelta": 0.022384
+     "logLossDelta": 0.022804,
+     "brierDelta": 0.022206
     },
     "marketComparisonState": "MODEL_BEHIND",
     "stoppingRule": "STOP_AND_DEMOTE"
@@ -281,13 +281,13 @@
    "label": "EPL totals SHADOW (research, not public) · club-specific total vs live P304",
    "baseline": "live P304 constant total, paired per match",
    "state": "HOLDING",
-   "n": 65,
+   "n": 68,
    "judgement": {
     "receiptState": "SHADOW_INCONCLUSIVE",
     "needed": 60,
-    "meanDiff": -0.0064,
-    "lo95": -0.0197,
-    "hi95": 0.0063,
+    "meanDiff": -0.0063,
+    "lo95": -0.0187,
+    "hi95": 0.0058,
     "failedBars": [
      "overLinesCalibrated",
      "level"
@@ -824,22 +824,6 @@
    "from": "BREACHED",
    "to": "HOLDING",
    "at": "2026-12-09T09:28:08Z"
-  },
-  {
-   "id": "epl_forward_match_model",
-   "sport": "epl",
-   "label": "EPL blind forward test · match model vs the one it replaced",
-   "from": "INSUFFICIENT_SAMPLE",
-   "to": "HOLDING",
-   "at": "2026-12-06T09:25:41Z"
-  },
-  {
-   "id": "epl_shadow_totals",
-   "sport": "epl",
-   "label": "EPL totals SHADOW (research, not public) · club-specific total vs live P304",
-   "from": "INSUFFICIENT_SAMPLE",
-   "to": "HOLDING",
-   "at": "2026-12-06T09:25:41Z"
   }
  ]
 }
