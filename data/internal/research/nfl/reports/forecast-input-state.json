@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-12-19T23:44:34Z",
+  "generatedAt": "2026-12-20T00:26:49Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
     "upcomingEvents": 14,
     "eventsWhereTeamForecastIsBlindToAnExclusion": 14,
-    "eventsWithAMaterialExclusion": 8,
+    "eventsWithAMaterialExclusion": 9,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
@@ -23,15 +23,26 @@
         "version": 2,
         "inputHash": "ca3ea52b30e53215",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "0df56a66e55c54c6",
-        "excludedCount": 7,
-        "materialExclusions": [],
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "d73cc4ae3dcd9150",
+        "excludedCount": 10,
+        "materialExclusions": [
+          {
+            "name": "Case Keenum",
+            "team": "CHI",
+            "state": "Out",
+            "statedAt": "2026-12-20T00:06Z",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          }
+        ],
         "excluded": [
           {
             "name": "Frank Gore Jr.",
@@ -50,10 +61,36 @@
             ]
           },
           {
+            "name": "Skyler Bell",
+            "team": "BUF",
+            "state": "Out",
+            "families": [
+              "targets"
+            ]
+          },
+          {
             "name": "Keleki Latu",
             "team": "BUF",
             "state": "Out",
             "families": [
+              "targets"
+            ]
+          },
+          {
+            "name": "Case Keenum",
+            "team": "CHI",
+            "state": "Out",
+            "families": [
+              "passAttempts",
+              "rushAttempts"
+            ]
+          },
+          {
+            "name": "Salvon Ahmed",
+            "team": "CHI",
+            "state": "Out",
+            "families": [
+              "rushAttempts",
               "targets"
             ]
           },
@@ -104,13 +141,13 @@
         "version": 2,
         "inputHash": "668f3eca7aa6565e",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "465297a48767b353",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "0fd18e86c0ef323a",
         "excludedCount": 9,
         "materialExclusions": [
           {
@@ -214,13 +251,13 @@
         "version": 2,
         "inputHash": "24cb83bc24aacbc9",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "8f74df33f487e67b",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "fafed3416edbf662",
         "excludedCount": 10,
         "materialExclusions": [],
         "excluded": [
@@ -319,13 +356,13 @@
         "version": 2,
         "inputHash": "005390380a22330e",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "73de239eaa30be95",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "6dad586259e6971b",
         "excludedCount": 8,
         "materialExclusions": [
           {
@@ -342,7 +379,7 @@
             "name": "Gunner Olszewski",
             "team": "NYG",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-19T23:44:34Z",
+            "statedAt": "2026-12-20T00:26:49Z",
             "families": [
               "passAttempts",
               "targets"
@@ -444,13 +481,13 @@
         "version": 2,
         "inputHash": "a06f58271448d087",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "84c67143a6fc9567",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "817b8e8262d41423",
         "excludedCount": 8,
         "materialExclusions": [
           {
@@ -556,13 +593,13 @@
         "version": 2,
         "inputHash": "c8b3f29d53ae15bb",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "66f6445b8473123f",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "3518fafb8c2f8c24",
         "excludedCount": 8,
         "materialExclusions": [
           {
@@ -661,13 +698,13 @@
         "version": 2,
         "inputHash": "ec575a9b35d0ebf2",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "cd993f089ed2e23b",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "72e1c8cb8c663f99",
         "excludedCount": 6,
         "materialExclusions": [
           {
@@ -746,13 +783,13 @@
         "version": 2,
         "inputHash": "902830ac319ca9be",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "48b608d9ff22ba13",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "a469682b6df82693",
         "excludedCount": 4,
         "materialExclusions": [],
         "excluded": [
@@ -802,13 +839,13 @@
         "version": 2,
         "inputHash": "4c49db235d7bc7f2",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "c612eb1eb9e64a39",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "2e948cc5b6dbfda4",
         "excludedCount": 8,
         "materialExclusions": [
           {
@@ -903,13 +940,13 @@
         "version": 2,
         "inputHash": "b7ca60c8b747331c",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "de3bce1fa8912037",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "87f95368382d085f",
         "excludedCount": 10,
         "materialExclusions": [
           {
@@ -1024,13 +1061,13 @@
         "version": 2,
         "inputHash": "c9ac6b43eab83024",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "cf4acdb1dcd93498",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "51d44c7003b226dd",
         "excludedCount": 4,
         "materialExclusions": [],
         "excluded": [
@@ -1080,13 +1117,13 @@
         "version": 2,
         "inputHash": "0548cea9990e7c84",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "8739572d11382708",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "8b632413b22a3b42",
         "excludedCount": 9,
         "materialExclusions": [],
         "excluded": [
@@ -1180,13 +1217,13 @@
         "version": 2,
         "inputHash": "b36050d461afd54d",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "1132b32e96fc05a0",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "74ce23dfd3e652b4",
         "excludedCount": 6,
         "materialExclusions": [],
         "excluded": [
@@ -1255,13 +1292,13 @@
         "version": 2,
         "inputHash": "dc0a1f9b8c2b0f8f",
         "simulations": 10000,
-        "generatedAt": "2026-12-19T23:36:56Z"
+        "generatedAt": "2026-12-20T00:26:49Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-19T23:44:34Z",
-        "participationInputHash": "28ce5c448ee356bd",
+        "snapshotAsOf": "2026-12-20T00:26:49Z",
+        "participationInputHash": "4f61fa43787a2ee5",
         "excludedCount": 10,
         "materialExclusions": [
           {
