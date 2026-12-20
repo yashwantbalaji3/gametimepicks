@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "artifact": "nfl-weekly-boards",
   "dataClass": "PUBLIC",
-  "generatedAt": "2026-12-20T00:34:17Z",
+  "generatedAt": "2026-12-20T15:18:57Z",
   "period": {
     "seasonType": 2,
     "week": 15
   },
   "scope": {
     "kind": "FULL_WEEK",
-    "eventsIncluded": 14,
+    "eventsIncluded": 13,
     "eventsDroppedAfterKickoff": 0
   },
   "model": {
@@ -53,18 +53,6 @@
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-4379399",
-          "name": "James Cook",
-          "team": "BUF",
-          "opponent": "CHI",
-          "providerEventId": "401873126",
-          "kickoffUtc": "2026-12-20T01:20Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 0.7655,
-          "probability": 0.7655,
-          "pricingState": "NOT_PROBED"
-        },
-        {
           "playerId": "nfl-athlete-4361579",
           "name": "Javonte Williams",
           "team": "DAL",
@@ -86,6 +74,18 @@
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
           "value": 0.6668,
           "probability": 0.6668,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4702555",
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "opponent": "LV",
+          "providerEventId": "401873137",
+          "kickoffUtc": "2026-12-20T21:25Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 0.6481,
+          "probability": 0.6481,
           "pricingState": "NOT_PROBED"
         }
       ],
@@ -447,13 +447,8 @@
       "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1280 graded player-games).",
       "conservation": {
         "version": "nfl-share-conservation-v1",
-        "teamsReconciled": 16,
+        "teamsReconciled": 15,
         "teams": [
-          {
-            "team": "CHI",
-            "factor": 0.8392,
-            "originalSum": 1.1916
-          },
           {
             "team": "WSH",
             "factor": 0.7237,
@@ -561,20 +556,6 @@
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-4379399",
-          "name": "James Cook",
-          "team": "BUF",
-          "opponent": "CHI",
-          "providerEventId": "401873126",
-          "kickoffUtc": "2026-12-20T01:20Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 79.4659,
-          "p10": 27,
-          "median": 79,
-          "p90": 178,
-          "pricingState": "NOT_PROBED"
-        },
-        {
           "playerId": "nfl-athlete-3916148",
           "name": "Tony Pollard",
           "team": "TEN",
@@ -670,6 +651,20 @@
           "p10": 14,
           "median": 53,
           "p90": 135,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4361579",
+          "name": "Javonte Williams",
+          "team": "DAL",
+          "opponent": "LAR",
+          "providerEventId": "401873136",
+          "kickoffUtc": "2026-12-20T21:25Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 50.6532,
+          "p10": 16,
+          "median": 51,
+          "p90": 119,
           "pricingState": "NOT_PROBED"
         }
       ],
@@ -1046,20 +1041,6 @@
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-3918298",
-          "name": "Josh Allen",
-          "team": "BUF",
-          "opponent": "CHI",
-          "providerEventId": "401873126",
-          "kickoffUtc": "2026-12-20T01:20Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 220.91,
-          "p10": 116,
-          "median": 221,
-          "p90": 340,
-          "pricingState": "NOT_PROBED"
-        },
-        {
           "playerId": "nfl-athlete-4688380",
           "name": "Cam Ward",
           "team": "TEN",
@@ -1114,9 +1095,30 @@
           "median": 181,
           "p90": 284,
           "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-15864",
+          "name": "Geno Smith",
+          "team": "NYJ",
+          "opponent": "ARI",
+          "providerEventId": "401873135",
+          "kickoffUtc": "2026-12-20T21:05Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 175.26,
+          "p10": 57,
+          "median": 175,
+          "p90": 298,
+          "pricingState": "NOT_PROBED"
         }
       ],
       "excludedForAvailability": [
+        {
+          "playerId": "nfl-athlete-4242512",
+          "name": "Malik Willis",
+          "team": "MIA",
+          "providerEventId": "401873133",
+          "reason": "QUESTIONABLE"
+        },
         {
           "playerId": "nfl-athlete-4240391",
           "name": "Tommy DeVito",
@@ -1136,10 +1138,9 @@
     "weekly": {
       "scope": {
         "kind": "FULL_WEEK",
-        "eventsIncluded": 14,
+        "eventsIncluded": 13,
         "eventsDroppedAfterKickoff": 0,
         "events": [
-          "401873126",
           "401873127",
           "401873128",
           "401873129",
@@ -1242,7 +1243,7 @@
               "p90": 340.73
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 2
         },
         {
           "id": "top5_rush_yds",
@@ -1287,21 +1288,6 @@
             },
             {
               "rank": 3,
-              "playerId": "nfl-athlete-4379399",
-              "name": "James Cook",
-              "team": "BUF",
-              "opponent": "CHI",
-              "providerEventId": "401873126",
-              "kickoffUtc": "2026-12-20T01:20Z",
-              "etDate": "2026-12-19",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 79.4659,
-              "p10": 26.7161,
-              "p90": 178.2068,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 4,
               "playerId": "nfl-athlete-3916148",
               "name": "Tony Pollard",
               "team": "TEN",
@@ -1316,7 +1302,7 @@
               "pricingState": "NOT_PROBED"
             },
             {
-              "rank": 5,
+              "rank": 4,
               "playerId": "nfl-athlete-4567048",
               "name": "Kenneth Walker III",
               "team": "KC",
@@ -1328,6 +1314,21 @@
               "value": 65.6682,
               "p10": 20.8808,
               "p90": 151.8995,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 5,
+              "playerId": "nfl-athlete-4430807",
+              "name": "Bijan Robinson",
+              "team": "ATL",
+              "opponent": "WSH",
+              "providerEventId": "401873127",
+              "kickoffUtc": "2026-12-20T18:00Z",
+              "etDate": "2026-12-20",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 65.4885,
+              "p10": 20.4373,
+              "p90": 153.0476,
               "pricingState": "NOT_PROBED"
             }
           ],
@@ -1550,19 +1551,6 @@
             },
             {
               "rank": 3,
-              "playerId": "nfl-athlete-4379399",
-              "name": "James Cook",
-              "team": "BUF",
-              "opponent": "CHI",
-              "providerEventId": "401873126",
-              "kickoffUtc": "2026-12-20T01:20Z",
-              "etDate": "2026-12-19",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 0.7655,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 4,
               "playerId": "nfl-athlete-4361579",
               "name": "Javonte Williams",
               "team": "DAL",
@@ -1575,7 +1563,7 @@
               "pricingState": "NOT_PROBED"
             },
             {
-              "rank": 5,
+              "rank": 4,
               "playerId": "nfl-athlete-3043078",
               "name": "Derrick Henry",
               "team": "BAL",
@@ -1586,6 +1574,19 @@
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
               "value": 0.6668,
               "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 5,
+              "playerId": "nfl-athlete-4702555",
+              "name": "Jonah Coleman",
+              "team": "DEN",
+              "opponent": "LV",
+              "providerEventId": "401873137",
+              "kickoffUtc": "2026-12-20T21:25Z",
+              "etDate": "2026-12-20",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.6481,
+              "pricingState": "NOT_PROBED"
             }
           ],
           "availabilityExcluded": 14
@@ -1593,411 +1594,6 @@
       ]
     },
     "daily": [
-      {
-        "etDate": "2026-12-19",
-        "scope": {
-          "kind": "FULL_DAY",
-          "eventsIncluded": 1,
-          "eventsDroppedAfterKickoff": 0,
-          "events": [
-            "401873126"
-          ]
-        },
-        "boards": [
-          {
-            "id": "top5_pass_yds",
-            "family": "player_pass_yds",
-            "method": "median",
-            "title": "Top 5 · Passing yards",
-            "label": "Passing yards",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "ESTIMATE",
-            "estimate": {
-              "label": "Estimate · calibration standard not yet met",
-              "reason": "RESEARCH_ONLY — failed bar(s): beatsRolling, beatsShareVol, coverOk, calOk",
-              "caveat": "on held-out 2025 a simple rolling recent-form baseline predicted passing yards better than this model — read the line as a rough indication, not a validated forecast."
-            },
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-3918298",
-                "name": "Josh Allen",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 220.91,
-                "p10": 115.51,
-                "p90": 339.62
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4431611",
-                "name": "Caleb Williams",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 109.38,
-                "p10": 9.16,
-                "p90": 250.92
-              }
-            ],
-            "availabilityExcluded": 0
-          },
-          {
-            "id": "top5_rush_yds",
-            "family": "player_rush_yds",
-            "method": "median",
-            "title": "Top 5 · Rushing yards",
-            "label": "Rushing yards",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "PUBLISHED",
-            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1280 graded player-games).",
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4379399",
-                "name": "James Cook",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 79.4659,
-                "p10": 26.7161,
-                "p90": 178.2068,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4259545",
-                "name": "D'Andre Swift",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 39.0308,
-                "p10": 10.8114,
-                "p90": 97.2217,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4608686",
-                "name": "Kyle Monangai",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 36.2199,
-                "p10": 8.9804,
-                "p90": 95.5056,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-3918298",
-                "name": "Josh Allen",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 22.0255,
-                "p10": 2.7492,
-                "p90": 79.1503,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-4431611",
-                "name": "Caleb Williams",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 7.5671,
-                "p10": 0.312,
-                "p90": 38.9438,
-                "pricingState": "NOT_PROBED"
-              }
-            ],
-            "availabilityExcluded": 0
-          },
-          {
-            "id": "top5_reception_yds",
-            "family": "player_reception_yds",
-            "method": "median",
-            "title": "Top 5 · Receiving yards",
-            "label": "Receiving yards",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "PUBLISHED",
-            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4431299",
-                "name": "Rome Odunze",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 54.1037,
-                "p10": 17.6232,
-                "p90": 118.7057,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4373678",
-                "name": "Khalil Shakir",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 49.9278,
-                "p10": 17.2913,
-                "p90": 107.0746,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4685278",
-                "name": "Luther Burden III",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 47.9333,
-                "p10": 16.0072,
-                "p90": 104.2163,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-3915416",
-                "name": "DJ Moore",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 47.9134,
-                "p10": 15.7773,
-                "p90": 104.7551,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-4385690",
-                "name": "Dalton Kincaid",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 35.2355,
-                "p10": 8.7223,
-                "p90": 83.4896,
-                "pricingState": "NOT_PROBED"
-              }
-            ],
-            "availabilityExcluded": 0
-          },
-          {
-            "id": "top5_receptions",
-            "family": "player_receptions",
-            "method": "median",
-            "title": "Top 5 · Receptions",
-            "label": "Receptions",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "PUBLISHED",
-            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4373678",
-                "name": "Khalil Shakir",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4,
-                "p10": 1,
-                "p90": 9,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4685278",
-                "name": "Luther Burden III",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4,
-                "p10": 1,
-                "p90": 8,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-3915416",
-                "name": "DJ Moore",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4,
-                "p10": 1,
-                "p90": 9,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4431299",
-                "name": "Rome Odunze",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4,
-                "p10": 1,
-                "p90": 8,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-2973405",
-                "name": "Kalif Raymond",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3,
-                "p10": 1,
-                "p90": 7,
-                "pricingState": "NOT_PROBED"
-              }
-            ],
-            "availabilityExcluded": 0
-          },
-          {
-            "id": "top5_anytime_td",
-            "family": "anytime_td",
-            "method": "probability",
-            "title": "Top 5 · Anytime touchdown",
-            "label": "Anytime touchdown",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "PUBLISHED",
-            "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3164 graded player-games).",
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4379399",
-                "name": "James Cook",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.7655,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4259545",
-                "name": "D'Andre Swift",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.6442,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4608686",
-                "name": "Kyle Monangai",
-                "team": "CHI",
-                "opponent": "BUF",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.5438,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-3918298",
-                "name": "Josh Allen",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.5028,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-3915416",
-                "name": "DJ Moore",
-                "team": "BUF",
-                "opponent": "CHI",
-                "providerEventId": "401873126",
-                "kickoffUtc": "2026-12-20T01:20Z",
-                "etDate": "2026-12-19",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.3748,
-                "pricingState": "NOT_PROBED"
-              }
-            ],
-            "availabilityExcluded": 0
-          }
-        ]
-      },
       {
         "etDate": "2026-12-20",
         "scope": {
@@ -2106,7 +1702,7 @@
                 "p90": 311.93
               }
             ],
-            "availabilityExcluded": 0
+            "availabilityExcluded": 1
           },
           {
             "id": "top5_rush_yds",
@@ -2851,10 +2447,9 @@
     "fullWeek": {
       "scope": {
         "kind": "FULL_WEEK_WITH_COMPLETED",
-        "eventsIncluded": 14,
+        "eventsIncluded": 13,
         "eventsCompleted": 0,
         "events": [
-          "401873126",
           "401873127",
           "401873128",
           "401873129",
@@ -2958,7 +2553,7 @@
               "p90": 340.73
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 2
         },
         {
           "id": "top5_rush_yds",
@@ -3003,21 +2598,6 @@
             },
             {
               "rank": 3,
-              "playerId": "nfl-athlete-4379399",
-              "name": "James Cook",
-              "team": "BUF",
-              "opponent": "CHI",
-              "providerEventId": "401873126",
-              "kickoffUtc": "2026-12-20T01:20Z",
-              "etDate": "2026-12-19",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 79.4659,
-              "p10": 26.7161,
-              "p90": 178.2068,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 4,
               "playerId": "nfl-athlete-3916148",
               "name": "Tony Pollard",
               "team": "TEN",
@@ -3032,7 +2612,7 @@
               "pricingState": "NOT_PROBED"
             },
             {
-              "rank": 5,
+              "rank": 4,
               "playerId": "nfl-athlete-4567048",
               "name": "Kenneth Walker III",
               "team": "KC",
@@ -3044,6 +2624,21 @@
               "value": 65.6682,
               "p10": 20.8808,
               "p90": 151.8995,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 5,
+              "playerId": "nfl-athlete-4430807",
+              "name": "Bijan Robinson",
+              "team": "ATL",
+              "opponent": "WSH",
+              "providerEventId": "401873127",
+              "kickoffUtc": "2026-12-20T18:00Z",
+              "etDate": "2026-12-20",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 65.4885,
+              "p10": 20.4373,
+              "p90": 153.0476,
               "pricingState": "NOT_PROBED"
             }
           ],
@@ -3266,19 +2861,6 @@
             },
             {
               "rank": 3,
-              "playerId": "nfl-athlete-4379399",
-              "name": "James Cook",
-              "team": "BUF",
-              "opponent": "CHI",
-              "providerEventId": "401873126",
-              "kickoffUtc": "2026-12-20T01:20Z",
-              "etDate": "2026-12-19",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 0.7655,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 4,
               "playerId": "nfl-athlete-4361579",
               "name": "Javonte Williams",
               "team": "DAL",
@@ -3291,7 +2873,7 @@
               "pricingState": "NOT_PROBED"
             },
             {
-              "rank": 5,
+              "rank": 4,
               "playerId": "nfl-athlete-3043078",
               "name": "Derrick Henry",
               "team": "BAL",
@@ -3301,6 +2883,19 @@
               "etDate": "2026-12-20",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
               "value": 0.6668,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 5,
+              "playerId": "nfl-athlete-4702555",
+              "name": "Jonah Coleman",
+              "team": "DEN",
+              "opponent": "LV",
+              "providerEventId": "401873137",
+              "kickoffUtc": "2026-12-20T21:25Z",
+              "etDate": "2026-12-20",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.6481,
               "pricingState": "NOT_PROBED"
             }
           ],
