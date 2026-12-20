@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "artifact": "nfl-weekly-boards",
   "dataClass": "PUBLIC",
-  "generatedAt": "2026-12-20T19:03:00Z",
+  "generatedAt": "2026-12-20T19:50:45Z",
   "period": {
     "seasonType": 2,
     "week": 15
@@ -90,13 +90,6 @@
         }
       ],
       "excludedForAvailability": [
-        {
-          "playerId": "nfl-athlete-4430841",
-          "name": "Carson Beck",
-          "team": "ARI",
-          "providerEventId": "401873135",
-          "reason": "QUESTIONABLE"
-        },
         {
           "playerId": "nfl-athlete-4242355",
           "name": "Jake Ferguson",
@@ -355,12 +348,17 @@
       "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1280 graded player-games).",
       "conservation": {
         "version": "nfl-share-conservation-v1",
-        "teamsReconciled": 5,
+        "teamsReconciled": 6,
         "teams": [
           {
             "team": "NYJ",
             "factor": 0.832,
             "originalSum": 1.2019
+          },
+          {
+            "team": "ARI",
+            "factor": 0.9916,
+            "originalSum": 1.0085
           },
           {
             "team": "DAL",
@@ -442,20 +440,6 @@
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-4373626",
-          "name": "Tyler Allgeier",
-          "team": "ARI",
-          "opponent": "NYJ",
-          "providerEventId": "401873135",
-          "kickoffUtc": "2026-12-20T21:05Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 44.8929,
-          "p10": 11,
-          "median": 45,
-          "p90": 119,
-          "pricingState": "NOT_PROBED"
-        },
-        {
           "playerId": "nfl-athlete-4702555",
           "name": "Jonah Coleman",
           "team": "DEN",
@@ -467,6 +451,20 @@
           "p10": 12,
           "median": 45,
           "p90": 115,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4373626",
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "opponent": "NYJ",
+          "providerEventId": "401873135",
+          "kickoffUtc": "2026-12-20T21:05Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 44.5145,
+          "p10": 11,
+          "median": 45,
+          "p90": 118,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -527,13 +525,6 @@
         }
       ],
       "excludedForAvailability": [
-        {
-          "playerId": "nfl-athlete-4430841",
-          "name": "Carson Beck",
-          "team": "ARI",
-          "providerEventId": "401873135",
-          "reason": "QUESTIONABLE"
-        },
         {
           "playerId": "nfl-athlete-4240391",
           "name": "Tommy DeVito",
@@ -1062,21 +1053,21 @@
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-4373626",
-              "name": "Tyler Allgeier",
-              "team": "ARI",
-              "opponent": "NYJ",
-              "providerEventId": "401873135",
-              "kickoffUtc": "2026-12-20T21:05Z",
+              "playerId": "nfl-athlete-4702555",
+              "name": "Jonah Coleman",
+              "team": "DEN",
+              "opponent": "LV",
+              "providerEventId": "401873137",
+              "kickoffUtc": "2026-12-20T21:25Z",
               "etDate": "2026-12-20",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 44.8929,
-              "p10": 10.9758,
-              "p90": 119.2119,
+              "value": 44.8899,
+              "p10": 11.7856,
+              "p90": 114.9678,
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 2
+          "availabilityExcluded": 1
         },
         {
           "id": "top5_reception_yds",
@@ -1333,7 +1324,7 @@
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 7
+          "availabilityExcluded": 6
         }
       ]
     },
@@ -1498,21 +1489,6 @@
               },
               {
                 "rank": 4,
-                "playerId": "nfl-athlete-4373626",
-                "name": "Tyler Allgeier",
-                "team": "ARI",
-                "opponent": "NYJ",
-                "providerEventId": "401873135",
-                "kickoffUtc": "2026-12-20T21:05Z",
-                "etDate": "2026-12-20",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 44.8929,
-                "p10": 10.9758,
-                "p90": 119.2119,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
                 "playerId": "nfl-athlete-4702555",
                 "name": "Jonah Coleman",
                 "team": "DEN",
@@ -1525,9 +1501,24 @@
                 "p10": 11.7856,
                 "p90": 114.9678,
                 "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4373626",
+                "name": "Tyler Allgeier",
+                "team": "ARI",
+                "opponent": "NYJ",
+                "providerEventId": "401873135",
+                "kickoffUtc": "2026-12-20T21:05Z",
+                "etDate": "2026-12-20",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 44.5145,
+                "p10": 10.8833,
+                "p90": 118.2071,
+                "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 1
+            "availabilityExcluded": 0
           },
           {
             "id": "top5_reception_yds",
@@ -1784,7 +1775,7 @@
                 "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 5
+            "availabilityExcluded": 4
           }
         ]
       },
@@ -2356,21 +2347,21 @@
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-4373626",
-              "name": "Tyler Allgeier",
-              "team": "ARI",
-              "opponent": "NYJ",
-              "providerEventId": "401873135",
-              "kickoffUtc": "2026-12-20T21:05Z",
+              "playerId": "nfl-athlete-4702555",
+              "name": "Jonah Coleman",
+              "team": "DEN",
+              "opponent": "LV",
+              "providerEventId": "401873137",
+              "kickoffUtc": "2026-12-20T21:25Z",
               "etDate": "2026-12-20",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 44.8929,
-              "p10": 10.9758,
-              "p90": 119.2119,
+              "value": 44.8899,
+              "p10": 11.7856,
+              "p90": 114.9678,
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 2
+          "availabilityExcluded": 1
         },
         {
           "id": "top5_reception_yds",
@@ -2627,7 +2618,7 @@
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 7
+          "availabilityExcluded": 6
         }
       ]
     }
