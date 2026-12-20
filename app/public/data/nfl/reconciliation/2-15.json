@@ -20,114 +20,114 @@
   "sharpness": "A range can always be made to land 8 in 10 times by making it wider. So beside each success rate we show the typical miss (how far the middle of our range was from the final number) and the average width of the range. Getting better means both shrink while about 8 in 10 still land inside."
  },
  "summary": {
-  "gamesFinal": 3,
-  "gamesPending": 13,
+  "gamesFinal": 4,
+  "gamesPending": 12,
   "overall": {
-   "checks": 120,
-   "hits": 99,
-   "rate": 0.825
+   "checks": 154,
+   "hits": 130,
+   "rate": 0.8441558441558441
   },
   "props": [
    {
     "id": "winner",
     "label": "Model-favored team won",
     "group": "team",
-    "checks": 3,
-    "hits": 3,
+    "checks": 4,
+    "hits": 4,
     "voids": 0,
     "rate": 1,
-    "expectedHits": 2.2
+    "expectedHits": 3
    },
    {
     "id": "total_range",
     "label": "Total points landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 3,
-    "hits": 3,
+    "checks": 4,
+    "hits": 4,
     "voids": 0,
     "rate": 1,
-    "typicalMiss": 6,
+    "typicalMiss": 7,
     "rangeWidth": 34,
-    "lean": -6
+    "lean": -2
    },
    {
     "id": "margin_range",
     "label": "Winning margin landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 3,
-    "hits": 3,
+    "checks": 4,
+    "hits": 4,
     "voids": 0,
     "rate": 1,
-    "typicalMiss": 2.3,
-    "rangeWidth": 33.7,
-    "lean": 1.7
+    "typicalMiss": 4.5,
+    "rangeWidth": 33.5,
+    "lean": -1.5
    },
    {
     "id": "player_receptions",
     "label": "Receptions landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 39,
-    "hits": 34,
+    "checks": 49,
+    "hits": 43,
     "voids": 1,
-    "rate": 0.8717948717948718,
+    "rate": 0.8775510204081632,
     "status": "PUBLISHED",
     "typicalMiss": 1.4,
     "rangeWidth": 5.1,
-    "lean": -0.7
+    "lean": -0.6
    },
    {
     "id": "player_reception_yds",
     "label": "Receiving yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 39,
-    "hits": 32,
+    "checks": 49,
+    "hits": 41,
     "voids": 1,
-    "rate": 0.8205128205128205,
+    "rate": 0.8367346938775511,
     "status": "PUBLISHED",
-    "typicalMiss": 24.1,
-    "rangeWidth": 58.9,
-    "lean": -15
+    "typicalMiss": 22.6,
+    "rangeWidth": 60.3,
+    "lean": -12.4
    },
    {
     "id": "player_rush_yds",
     "label": "Rushing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 24,
-    "hits": 19,
-    "voids": 3,
-    "rate": 0.7916666666666666,
+    "checks": 32,
+    "hits": 26,
+    "voids": 4,
+    "rate": 0.8125,
     "status": "PUBLISHED",
-    "typicalMiss": 10.5,
-    "rangeWidth": 61.3,
-    "lean": -6.2
+    "typicalMiss": 13.7,
+    "rangeWidth": 56.6,
+    "lean": -9.6
    },
    {
     "id": "player_pass_yds",
     "label": "Passing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 6,
-    "hits": 3,
+    "checks": 8,
+    "hits": 5,
     "voids": 0,
-    "rate": 0.5,
+    "rate": 0.625,
     "status": "ESTIMATE",
-    "typicalMiss": 154.5,
-    "rangeWidth": 234.5,
-    "lean": -154.5
+    "typicalMiss": 119,
+    "rangeWidth": 232.5,
+    "lean": -114.5
    },
    {
     "id": "likeliest_scorer",
     "label": "Our likeliest touchdown scorer scored",
     "group": "player",
-    "checks": 3,
-    "hits": 2,
+    "checks": 4,
+    "hits": 3,
     "voids": 0,
-    "rate": 0.6666666666666666
+    "rate": 0.75
    }
   ],
   "context": {
@@ -135,12 +135,12 @@
     "oursCloser": 0,
     "booksCloser": 0,
     "even": 0,
-    "noLine": 3
+    "noLine": 4
    },
    "touchdowns": {
-    "playersGraded": 54,
-    "expectedScorers": 14.3,
-    "actualScorers": 16
+    "playersGraded": 69,
+    "expectedScorers": 17.5,
+    "actualScorers": 21
    }
   }
  },
@@ -2226,11 +2226,477 @@
     },
     "sportsbookTotal": null
    },
-   "state": "PENDING",
-   "final": null,
-   "team": [],
-   "players": [],
-   "touchdowns": [],
+   "state": "FINAL",
+   "final": {
+    "away": 7,
+    "home": 28,
+    "total": 35,
+    "margin": 21
+   },
+   "team": [
+    {
+     "prop": "winner",
+     "outcome": "HIT"
+    },
+    {
+     "prop": "total_range",
+     "outcome": "HIT",
+     "actual": 35
+    },
+    {
+     "prop": "margin_range",
+     "outcome": "HIT",
+     "actual": 21
+    },
+    {
+     "prop": "closer_than_sportsbook",
+     "outcome": "NO_LINE",
+     "oursOff": 10,
+     "booksOff": null
+    }
+   ],
+   "players": [
+    {
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 5,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 18,
+     "low": 1,
+     "high": 47,
+     "actual": 23,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 36,
+     "low": 9,
+     "high": 95,
+     "actual": 82,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Matthew Golden",
+     "team": "GB",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 5,
+     "low": 2,
+     "high": 10,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Matthew Golden",
+     "team": "GB",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 68,
+     "low": 26,
+     "high": 140,
+     "actual": 38,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Christian Watson",
+     "team": "GB",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 5,
+     "low": 1,
+     "high": 9,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Christian Watson",
+     "team": "GB",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 65,
+     "low": 24,
+     "high": 136,
+     "actual": 56,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Caleb Douglas",
+     "team": "MIA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 1,
+     "high": 7,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Caleb Douglas",
+     "team": "MIA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 44,
+     "low": 12,
+     "high": 100,
+     "actual": 26,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Savion Williams",
+     "team": "GB",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 4,
+     "actual": 5,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Savion Williams",
+     "team": "GB",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 17,
+     "low": 0,
+     "high": 50,
+     "actual": 62,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Savion Williams",
+     "team": "GB",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 25,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kaleb Johnson",
+     "team": "GB",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 15,
+     "low": 2,
+     "high": 57,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Chris Brooks",
+     "team": "GB",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 4,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Chris Brooks",
+     "team": "GB",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 12,
+     "low": 0,
+     "high": 39,
+     "actual": 29,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Chris Brooks",
+     "team": "GB",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 0,
+     "high": 28,
+     "actual": 25,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jaylen Wright",
+     "team": "MIA",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 8,
+     "low": 0,
+     "high": 36,
+     "actual": 36,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Chris Bell",
+     "team": "MIA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 5,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Chris Bell",
+     "team": "MIA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 21,
+     "low": 0,
+     "high": 57,
+     "actual": 19,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Malik Willis",
+     "team": "MIA",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 9,
+     "low": 0,
+     "high": 55,
+     "actual": 38,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Malik Willis",
+     "team": "MIA",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 103,
+     "low": 11,
+     "high": 229,
+     "actual": 110,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Greg Dulcich",
+     "team": "MIA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 0,
+     "high": 6,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Greg Dulcich",
+     "team": "MIA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 26,
+     "low": 5,
+     "high": 65,
+     "actual": 22,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kevin Coleman Jr.",
+     "team": "MIA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 4,
+     "actual": 2,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kevin Coleman Jr.",
+     "team": "MIA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 15,
+     "low": 0,
+     "high": 48,
+     "actual": 43,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kaytron Allen",
+     "team": "MIA",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 8,
+     "low": 0,
+     "high": 44,
+     "actual": 7,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jalen Tolbert",
+     "team": "MIA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jalen Tolbert",
+     "team": "MIA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 11,
+     "low": 0,
+     "high": 44,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kyle McCord",
+     "team": "MIA",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 28,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Jordan Love",
+     "team": "GB",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 0,
+     "low": 0,
+     "high": 13,
+     "actual": 47,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Jordan Love",
+     "team": "GB",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 233,
+     "low": 121,
+     "high": 356,
+     "actual": 215,
+     "outcome": "HIT"
+    }
+   ],
+   "touchdowns": [
+    {
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "probability": 0.492,
+     "outcome": "SCORED",
+     "likeliest": true
+    },
+    {
+     "name": "Matthew Golden",
+     "team": "GB",
+     "probability": 0.4851,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Christian Watson",
+     "team": "GB",
+     "probability": 0.4837,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Caleb Douglas",
+     "team": "MIA",
+     "probability": 0.2087,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Savion Williams",
+     "team": "GB",
+     "probability": 0.1998,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Kaleb Johnson",
+     "team": "GB",
+     "probability": 0.186,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Chris Brooks",
+     "team": "GB",
+     "probability": 0.1698,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Jaylen Wright",
+     "team": "MIA",
+     "probability": 0.1646,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Chris Bell",
+     "team": "MIA",
+     "probability": 0.1422,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Malik Willis",
+     "team": "MIA",
+     "probability": 0.1364,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Greg Dulcich",
+     "team": "MIA",
+     "probability": 0.1277,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Kevin Coleman Jr.",
+     "team": "MIA",
+     "probability": 0.1177,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Kaytron Allen",
+     "team": "MIA",
+     "probability": 0.1133,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Jalen Tolbert",
+     "team": "MIA",
+     "probability": 0.0751,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Kyle McCord",
+     "team": "MIA",
+     "probability": 0.0674,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Jordan Love",
+     "team": "GB",
+     "probability": 0.0623,
+     "outcome": "SCORED"
+    }
+   ],
    "boardNote": null
   },
   {
@@ -2481,5 +2947,5 @@
   }
  ],
  "disclaimer": "Educational and paper-only — not betting advice. A range is not a bet: these are checks of how often what we published matched what happened.",
- "generatedAt": "2026-12-20T15:18:57Z"
+ "generatedAt": "2026-12-20T20:59:06Z"
 }
