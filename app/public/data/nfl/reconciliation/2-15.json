@@ -20,35 +20,35 @@
   "sharpness": "A range can always be made to land 8 in 10 times by making it wider. So beside each success rate we show the typical miss (how far the middle of our range was from the final number) and the average width of the range. Getting better means both shrink while about 8 in 10 still land inside."
  },
  "summary": {
-  "gamesFinal": 1,
-  "gamesPending": 15,
+  "gamesFinal": 3,
+  "gamesPending": 13,
   "overall": {
-   "checks": 46,
-   "hits": 38,
-   "rate": 0.8260869565217391
+   "checks": 120,
+   "hits": 99,
+   "rate": 0.825
   },
   "props": [
    {
     "id": "winner",
     "label": "Model-favored team won",
     "group": "team",
-    "checks": 1,
-    "hits": 1,
+    "checks": 3,
+    "hits": 3,
     "voids": 0,
     "rate": 1,
-    "expectedHits": 0.8
+    "expectedHits": 2.2
    },
    {
     "id": "total_range",
     "label": "Total points landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 1,
-    "hits": 1,
+    "checks": 3,
+    "hits": 3,
     "voids": 0,
     "rate": 1,
     "typicalMiss": 6,
-    "rangeWidth": 33,
+    "rangeWidth": 34,
     "lean": -6
    },
    {
@@ -56,78 +56,78 @@
     "label": "Winning margin landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 1,
-    "hits": 1,
+    "checks": 3,
+    "hits": 3,
     "voids": 0,
     "rate": 1,
-    "typicalMiss": 2,
-    "rangeWidth": 33,
-    "lean": 2
+    "typicalMiss": 2.3,
+    "rangeWidth": 33.7,
+    "lean": 1.7
    },
    {
     "id": "player_receptions",
     "label": "Receptions landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 16,
-    "hits": 13,
-    "voids": 0,
-    "rate": 0.8125,
+    "checks": 39,
+    "hits": 34,
+    "voids": 1,
+    "rate": 0.8717948717948718,
     "status": "PUBLISHED",
-    "typicalMiss": 1.5,
-    "rangeWidth": 4.5,
-    "lean": -1.1
+    "typicalMiss": 1.4,
+    "rangeWidth": 5.1,
+    "lean": -0.7
    },
    {
     "id": "player_reception_yds",
     "label": "Receiving yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 16,
-    "hits": 13,
-    "voids": 0,
-    "rate": 0.8125,
+    "checks": 39,
+    "hits": 32,
+    "voids": 1,
+    "rate": 0.8205128205128205,
     "status": "PUBLISHED",
-    "typicalMiss": 21.9,
-    "rangeWidth": 53.4,
-    "lean": -14.4
+    "typicalMiss": 24.1,
+    "rangeWidth": 58.9,
+    "lean": -15
    },
    {
     "id": "player_rush_yds",
     "label": "Rushing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 8,
-    "hits": 7,
-    "voids": 1,
-    "rate": 0.875,
+    "checks": 24,
+    "hits": 19,
+    "voids": 3,
+    "rate": 0.7916666666666666,
     "status": "PUBLISHED",
-    "typicalMiss": 6,
-    "rangeWidth": 63.6,
-    "lean": 1.3
+    "typicalMiss": 10.5,
+    "rangeWidth": 61.3,
+    "lean": -6.2
    },
    {
     "id": "player_pass_yds",
     "label": "Passing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 2,
-    "hits": 1,
+    "checks": 6,
+    "hits": 3,
     "voids": 0,
     "rate": 0.5,
     "status": "ESTIMATE",
-    "typicalMiss": 145,
-    "rangeWidth": 256.5,
-    "lean": -145
+    "typicalMiss": 154.5,
+    "rangeWidth": 234.5,
+    "lean": -154.5
    },
    {
     "id": "likeliest_scorer",
     "label": "Our likeliest touchdown scorer scored",
     "group": "player",
-    "checks": 1,
-    "hits": 1,
+    "checks": 3,
+    "hits": 2,
     "voids": 0,
-    "rate": 1
+    "rate": 0.6666666666666666
    }
   ],
   "context": {
@@ -135,12 +135,12 @@
     "oursCloser": 0,
     "booksCloser": 0,
     "even": 0,
-    "noLine": 1
+    "noLine": 3
    },
    "touchdowns": {
-    "playersGraded": 20,
-    "expectedScorers": 4.8,
-    "actualScorers": 5
+    "playersGraded": 54,
+    "expectedScorers": 14.3,
+    "actualScorers": 16
    }
   }
  },
@@ -848,11 +848,511 @@
     },
     "sportsbookTotal": null
    },
-   "state": "PENDING",
-   "final": null,
-   "team": [],
-   "players": [],
-   "touchdowns": [],
+   "state": "FINAL",
+   "final": {
+    "away": 25,
+    "home": 17,
+    "total": 42,
+    "margin": -8
+   },
+   "team": [
+    {
+     "prop": "winner",
+     "outcome": "HIT"
+    },
+    {
+     "prop": "total_range",
+     "outcome": "HIT",
+     "actual": 42
+    },
+    {
+     "prop": "margin_range",
+     "outcome": "HIT",
+     "actual": -8
+    },
+    {
+     "prop": "closer_than_sportsbook",
+     "outcome": "NO_LINE",
+     "oursOff": 0,
+     "booksOff": null
+    }
+   ],
+   "players": [
+    {
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 7,
+     "low": 2,
+     "high": 14,
+     "actual": 5,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 103,
+     "low": 45,
+     "high": 197,
+     "actual": 65,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Zach Charbonnet",
+     "team": "SEA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 4,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Zach Charbonnet",
+     "team": "SEA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 14,
+     "low": 0,
+     "high": 43,
+     "actual": 7,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Zach Charbonnet",
+     "team": "SEA",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 49,
+     "low": 14,
+     "high": 121,
+     "actual": 60,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Saquon Barkley",
+     "team": "PHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 34,
+     "low": 7,
+     "high": 97,
+     "actual": 37,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Emanuel Wilson",
+     "team": "SEA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Emanuel Wilson",
+     "team": "SEA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 6,
+     "low": 0,
+     "high": 32,
+     "actual": 37,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Emanuel Wilson",
+     "team": "SEA",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 44,
+     "low": 12,
+     "high": 111,
+     "actual": 49,
+     "outcome": "HIT"
+    },
+    {
+     "name": "DeVonta Smith",
+     "team": "PHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 5,
+     "low": 2,
+     "high": 11,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "DeVonta Smith",
+     "team": "PHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 67,
+     "low": 27,
+     "high": 135,
+     "actual": 99,
+     "outcome": "HIT"
+    },
+    {
+     "name": "AJ Barner",
+     "team": "SEA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 6,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "AJ Barner",
+     "team": "SEA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 23,
+     "low": 3,
+     "high": 59,
+     "actual": 48,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Cooper Kupp",
+     "team": "SEA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 4,
+     "actual": 6,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Cooper Kupp",
+     "team": "SEA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 17,
+     "low": 0,
+     "high": 51,
+     "actual": 46,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Tank Bigsby",
+     "team": "PHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 11,
+     "low": 1,
+     "high": 46,
+     "actual": 13,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Makai Lemon",
+     "team": "PHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 8,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Makai Lemon",
+     "team": "PHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 34,
+     "low": 10,
+     "high": 77,
+     "actual": 64,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Will Shipley",
+     "team": "PHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 8,
+     "low": 0,
+     "high": 41,
+     "actual": 17,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Joe Milton III",
+     "team": "PHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 9,
+     "low": 0,
+     "high": 43,
+     "actual": 34,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Joe Milton III",
+     "team": "PHI",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 56,
+     "low": 0,
+     "high": 180,
+     "actual": 235,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Rashid Shaheed",
+     "team": "SEA",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 5,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Rashid Shaheed",
+     "team": "SEA",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 19,
+     "low": 0,
+     "high": 54,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "AJ Dillon",
+     "team": "PHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 4,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "AJ Dillon",
+     "team": "PHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 12,
+     "low": 0,
+     "high": 41,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Zach Ertz",
+     "team": "PHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 4,
+     "actual": 2,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Zach Ertz",
+     "team": "PHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 12,
+     "low": 0,
+     "high": 39,
+     "actual": 12,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Velus Jones Jr.",
+     "team": "SEA",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 19,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Eli Stowers",
+     "team": "PHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 4,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Eli Stowers",
+     "team": "PHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 10,
+     "low": 0,
+     "high": 38,
+     "actual": 38,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Tanner McKee",
+     "team": "PHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 0,
+     "low": 0,
+     "high": 16,
+     "actual": 20,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Sam Darnold",
+     "team": "SEA",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 21,
+     "actual": -1,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Sam Darnold",
+     "team": "SEA",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 120,
+     "low": 16,
+     "high": 264,
+     "actual": 221,
+     "outcome": "HIT"
+    }
+   ],
+   "touchdowns": [
+    {
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "probability": 0.6728,
+     "outcome": "SCORED",
+     "likeliest": true
+    },
+    {
+     "name": "Zach Charbonnet",
+     "team": "SEA",
+     "probability": 0.4938,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Saquon Barkley",
+     "team": "PHI",
+     "probability": 0.4866,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Emanuel Wilson",
+     "team": "SEA",
+     "probability": 0.3976,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "DeVonta Smith",
+     "team": "PHI",
+     "probability": 0.3749,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "AJ Barner",
+     "team": "SEA",
+     "probability": 0.2545,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Cooper Kupp",
+     "team": "SEA",
+     "probability": 0.2437,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Tank Bigsby",
+     "team": "PHI",
+     "probability": 0.2178,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Makai Lemon",
+     "team": "PHI",
+     "probability": 0.1949,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Will Shipley",
+     "team": "PHI",
+     "probability": 0.1889,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Joe Milton III",
+     "team": "PHI",
+     "probability": 0.1809,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Rashid Shaheed",
+     "team": "SEA",
+     "probability": 0.179,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "AJ Dillon",
+     "team": "PHI",
+     "probability": 0.0891,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Zach Ertz",
+     "team": "PHI",
+     "probability": 0.0875,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Velus Jones Jr.",
+     "team": "SEA",
+     "probability": 0.0852,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Eli Stowers",
+     "team": "PHI",
+     "probability": 0.0782,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Tanner McKee",
+     "team": "PHI",
+     "probability": 0.0551,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Sam Darnold",
+     "team": "SEA",
+     "probability": 0.0448,
+     "outcome": "DID_NOT_SCORE"
+    }
+   ],
    "boardNote": null
   },
   {
@@ -889,11 +1389,561 @@
     },
     "sportsbookTotal": null
    },
-   "state": "PENDING",
-   "final": null,
-   "team": [],
-   "players": [],
-   "touchdowns": [],
+   "state": "FINAL",
+   "final": {
+    "away": 28,
+    "home": 34,
+    "total": 62,
+    "margin": 6
+   },
+   "team": [
+    {
+     "prop": "winner",
+     "outcome": "HIT"
+    },
+    {
+     "prop": "total_range",
+     "outcome": "HIT",
+     "actual": 62
+    },
+    {
+     "prop": "margin_range",
+     "outcome": "HIT",
+     "actual": 6
+    },
+    {
+     "prop": "closer_than_sportsbook",
+     "outcome": "NO_LINE",
+     "oursOff": 12,
+     "booksOff": null
+    }
+   ],
+   "players": [
+    {
+     "name": "James Cook",
+     "team": "BUF",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "James Cook",
+     "team": "BUF",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 10,
+     "low": 0,
+     "high": 35,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "James Cook",
+     "team": "BUF",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 79,
+     "low": 27,
+     "high": 178,
+     "actual": 115,
+     "outcome": "HIT"
+    },
+    {
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 5,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 18,
+     "low": 0,
+     "high": 49,
+     "actual": 40,
+     "outcome": "HIT"
+    },
+    {
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 39,
+     "low": 11,
+     "high": 97,
+     "actual": 25,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kyle Monangai",
+     "team": "CHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kyle Monangai",
+     "team": "CHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 7,
+     "low": 0,
+     "high": 33,
+     "actual": 17,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kyle Monangai",
+     "team": "CHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 36,
+     "low": 9,
+     "high": 96,
+     "actual": 42,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Josh Allen",
+     "team": "BUF",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 22,
+     "low": 3,
+     "high": 79,
+     "actual": 47,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Josh Allen",
+     "team": "BUF",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 221,
+     "low": 116,
+     "high": 340,
+     "actual": 296,
+     "outcome": "HIT"
+    },
+    {
+     "name": "DJ Moore",
+     "team": "BUF",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 9,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "DJ Moore",
+     "team": "BUF",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 48,
+     "low": 16,
+     "high": 105,
+     "actual": 113,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Rome Odunze",
+     "team": "CHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 8,
+     "actual": 5,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Rome Odunze",
+     "team": "CHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 54,
+     "low": 18,
+     "high": 119,
+     "actual": 102,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Luther Burden III",
+     "team": "CHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 8,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Luther Burden III",
+     "team": "CHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 48,
+     "low": 16,
+     "high": 104,
+     "actual": 92,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Khalil Shakir",
+     "team": "BUF",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 9,
+     "actual": 5,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Khalil Shakir",
+     "team": "BUF",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 50,
+     "low": 17,
+     "high": 107,
+     "actual": 130,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Dalton Kincaid",
+     "team": "BUF",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 1,
+     "high": 7,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Dalton Kincaid",
+     "team": "BUF",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 35,
+     "low": 9,
+     "high": 83,
+     "actual": 6,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Kalif Raymond",
+     "team": "CHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 1,
+     "high": 7,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kalif Raymond",
+     "team": "CHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 30,
+     "low": 8,
+     "high": 70,
+     "actual": 46,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Keon Coleman",
+     "team": "BUF",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 5,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Keon Coleman",
+     "team": "BUF",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 20,
+     "low": 0,
+     "high": 57,
+     "actual": 23,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Caleb Williams",
+     "team": "CHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 8,
+     "low": 0,
+     "high": 39,
+     "actual": 48,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Caleb Williams",
+     "team": "CHI",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 109,
+     "low": 9,
+     "high": 251,
+     "actual": 391,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Ty Johnson",
+     "team": "BUF",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 4,
+     "actual": 2,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Ty Johnson",
+     "team": "BUF",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 16,
+     "low": 0,
+     "high": 48,
+     "actual": 24,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Dawson Knox",
+     "team": "BUF",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 4,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Dawson Knox",
+     "team": "BUF",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 12,
+     "low": 0,
+     "high": 41,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Roschon Johnson",
+     "team": "CHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 22,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Ray Davis",
+     "team": "BUF",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 19,
+     "actual": -3,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Zavion Thomas",
+     "team": "CHI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Zavion Thomas",
+     "team": "CHI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 7,
+     "low": 0,
+     "high": 35,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Tyson Bagent",
+     "team": "CHI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 20,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Kyle Allen",
+     "team": "BUF",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 16,
+     "actual": null,
+     "outcome": "VOID"
+    }
+   ],
+   "touchdowns": [
+    {
+     "name": "James Cook",
+     "team": "BUF",
+     "probability": 0.7655,
+     "outcome": "DID_NOT_SCORE",
+     "likeliest": true
+    },
+    {
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "probability": 0.6442,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Kyle Monangai",
+     "team": "CHI",
+     "probability": 0.5438,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Josh Allen",
+     "team": "BUF",
+     "probability": 0.5028,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "DJ Moore",
+     "team": "BUF",
+     "probability": 0.3748,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Rome Odunze",
+     "team": "CHI",
+     "probability": 0.3505,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Luther Burden III",
+     "team": "CHI",
+     "probability": 0.3301,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Khalil Shakir",
+     "team": "BUF",
+     "probability": 0.3239,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Dalton Kincaid",
+     "team": "BUF",
+     "probability": 0.2466,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Kalif Raymond",
+     "team": "CHI",
+     "probability": 0.2385,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Keon Coleman",
+     "team": "BUF",
+     "probability": 0.1938,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Caleb Williams",
+     "team": "CHI",
+     "probability": 0.1641,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Ty Johnson",
+     "team": "BUF",
+     "probability": 0.1631,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Dawson Knox",
+     "team": "BUF",
+     "probability": 0.1225,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Roschon Johnson",
+     "team": "CHI",
+     "probability": 0.1194,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Ray Davis",
+     "team": "BUF",
+     "probability": 0.0954,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Zavion Thomas",
+     "team": "CHI",
+     "probability": 0.0931,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Tyson Bagent",
+     "team": "CHI",
+     "probability": 0.0767,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Kyle Allen",
+     "team": "BUF",
+     "probability": 0.0754,
+     "outcome": "VOID"
+    }
+   ],
    "boardNote": null
   },
   {
@@ -909,14 +1959,14 @@
     "name": "Washington Commanders"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 20,
      "home": 25
     },
     "pick": {
      "abbr": "WSH",
-     "probability": 0.6487
+     "probability": 0.6488
     },
     "total": {
      "median": 45,
@@ -950,14 +2000,14 @@
     "name": "Pittsburgh Steelers"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 18,
      "home": 26
     },
     "pick": {
      "abbr": "PIT",
-     "probability": 0.7034
+     "probability": 0.7043
     },
     "total": {
      "median": 44,
@@ -991,14 +2041,14 @@
     "name": "Carolina Panthers"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 27,
      "home": 25
     },
     "pick": {
      "abbr": "CIN",
-     "probability": 0.5755
+     "probability": 0.5757
     },
     "total": {
      "median": 52,
@@ -1032,14 +2082,14 @@
     "name": "New York Giants"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 21,
      "home": 23
     },
     "pick": {
      "abbr": "NYG",
-     "probability": 0.5046
+     "probability": 0.5048
     },
     "total": {
      "median": 44,
@@ -1073,14 +2123,14 @@
     "name": "Tennessee Titans"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 25,
      "home": 23
     },
     "pick": {
      "abbr": "IND",
-     "probability": 0.5729
+     "probability": 0.5732
     },
     "total": {
      "median": 48,
@@ -1114,14 +2164,14 @@
     "name": "Houston Texans"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 23,
      "home": 22
     },
     "pick": {
      "abbr": "JAX",
-     "probability": 0.5878
+     "probability": 0.5873
     },
     "total": {
      "median": 45,
@@ -1155,14 +2205,14 @@
     "name": "Green Bay Packers"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 17,
      "home": 28
     },
     "pick": {
      "abbr": "GB",
-     "probability": 0.8025
+     "probability": 0.8021
     },
     "total": {
      "median": 45,
@@ -1196,17 +2246,17 @@
     "name": "Tampa Bay Buccaneers"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 20,
-     "home": 27
+     "home": 26
     },
     "pick": {
      "abbr": "TB",
-     "probability": 0.6808
+     "probability": 0.681
     },
     "total": {
-     "median": 47,
+     "median": 46,
      "low": 30,
      "high": 64
     },
@@ -1237,7 +2287,7 @@
     "name": "Arizona Cardinals"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 22,
      "home": 25
@@ -1278,14 +2328,14 @@
     "name": "Los Angeles Rams"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 23,
      "home": 31
     },
     "pick": {
      "abbr": "LAR",
-     "probability": 0.7237
+     "probability": 0.7235
     },
     "total": {
      "median": 54,
@@ -1319,14 +2369,14 @@
     "name": "Las Vegas Raiders"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 27,
      "home": 19
     },
     "pick": {
      "abbr": "DEN",
-     "probability": 0.7643
+     "probability": 0.765
     },
     "total": {
      "median": 46,
@@ -1360,14 +2410,14 @@
     "name": "Minnesota Vikings"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 21,
      "home": 23
     },
     "pick": {
      "abbr": "MIN",
-     "probability": 0.5268
+     "probability": 0.527
     },
     "total": {
      "median": 44,
@@ -1401,14 +2451,14 @@
     "name": "Kansas City Chiefs"
    },
    "published": {
-    "generatedAt": "2026-12-20T00:26:49Z",
+    "generatedAt": "2026-12-20T15:18:57Z",
     "projectedScore": {
      "away": 19,
      "home": 23
     },
     "pick": {
      "abbr": "KC",
-     "probability": 0.574
+     "probability": 0.5735
     },
     "total": {
      "median": 42,
@@ -1431,5 +2481,5 @@
   }
  ],
  "disclaimer": "Educational and paper-only — not betting advice. A range is not a bet: these are checks of how often what we published matched what happened.",
- "generatedAt": "2026-12-20T00:26:49Z"
+ "generatedAt": "2026-12-20T15:18:57Z"
 }
