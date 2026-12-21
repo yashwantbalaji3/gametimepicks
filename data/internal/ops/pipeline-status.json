@@ -10,7 +10,7 @@
  },
  "state": "ATTENTION",
  "counts": {
-  "CRON_SLOT_MISSED": 10,
+  "CRON_SLOT_MISSED": 11,
   "RUN_ZOMBIE": 3
  },
  "conditions": [
@@ -31,6 +31,12 @@
    "kind": "CRON_SLOT_MISSED",
    "detail": "mlb-daily-production.yml (mlb) missed its 2026-12-15T11:17:00.000Z slot",
    "since": "2026-12-18T16:51:09Z"
+  },
+  {
+   "key": "CRON_SLOT_MISSED:report-stale:2026-12-20T15:30:57Z",
+   "kind": "CRON_SLOT_MISSED",
+   "detail": "cron-watchdog's cron-slot report is older than 26 h (generated 2026-12-20T15:30:57Z) — the watchdog is not publishing",
+   "since": "2026-12-21T17:47:50Z"
   },
   {
    "key": "CRON_SLOT_MISSED:sport-schedules.yml:2026-12-14T09:07:00.000Z",
