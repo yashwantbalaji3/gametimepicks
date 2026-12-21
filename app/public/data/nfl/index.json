@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-public-index",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-21T18:57:20Z",
+ "generatedAt": "2026-12-21T22:12:09Z",
  "note": "The ONE canonical NFL state. Every public surface consumes these counts and labels verbatim; a surface that computes its own is a defect.",
  "model": {
   "id": "nfl-regular-season-public-v1",
@@ -22,7 +22,7 @@
   "forecastsUpcoming": 1,
   "forecastsStarted": 15,
   "marketEvents": 14,
-  "settled": 14
+  "settled": 15
  },
  "nextKickoffUtc": "2026-12-22T01:15Z",
  "nextMatchup": "NE @ KC",
@@ -33,17 +33,17 @@
   "schemaVersion": 2,
   "artifact": "nfl-experimental-record",
   "dataClass": "PUBLIC_DERIVED",
-  "generatedAt": "2026-12-21T01:03:52Z",
+  "generatedAt": "2026-12-21T18:57:20Z",
   "ledger": "experimental-forecast",
   "modelVersion": "nfl-regular-season-public-v1",
   "seasonTypeScope": "regular-season",
-  "settledForecasts": 222,
-  "decisive": 220,
-  "winnerAccuracy": 0.6182,
-  "marginMAE": 9.8198,
-  "totalMAE": 11.1036,
-  "marginInterval80Coverage": 0.7928,
-  "totalInterval80Coverage": 0.7973,
+  "settledForecasts": 223,
+  "decisive": 221,
+  "winnerAccuracy": 0.6154,
+  "marginMAE": 9.8027,
+  "totalMAE": 11.0852,
+  "marginInterval80Coverage": 0.7937,
+  "totalInterval80Coverage": 0.7982,
   "cohorts": {
    "preseason": {
     "label": "preseason",
@@ -57,13 +57,13 @@
    },
    "regular-season": {
     "label": "regular-season",
-    "settledForecasts": 222,
-    "decisive": 220,
-    "winnerAccuracy": 0.6182,
-    "marginMAE": 9.8198,
-    "totalMAE": 11.1036,
-    "marginInterval80Coverage": 0.7928,
-    "totalInterval80Coverage": 0.7973
+    "settledForecasts": 223,
+    "decisive": 221,
+    "winnerAccuracy": 0.6154,
+    "marginMAE": 9.8027,
+    "totalMAE": 11.0852,
+    "marginInterval80Coverage": 0.7937,
+    "totalInterval80Coverage": 0.7982
    }
   },
   "unknownSeasonTypeRows": 0,
@@ -698,10 +698,10 @@
     "name": "Detroit Lions"
    },
    "kickoffUtc": "2026-12-21T01:20Z",
-   "lifecycle": "STARTED",
+   "lifecycle": "SETTLED",
    "locked": true,
-   "state": "STARTED",
-   "stateMeaning": "This game has kicked off. The pre-game forecast is locked as it was.",
+   "state": "SETTLED",
+   "stateMeaning": "The official result is in and the original forecast has been graded.",
    "lean": null,
    "projectedScore": {
     "home": 24,
