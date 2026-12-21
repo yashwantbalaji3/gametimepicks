@@ -20,62 +20,62 @@
   "sharpness": "A range can always be made to land 8 in 10 times by making it wider. So beside each success rate we show the typical miss (how far the middle of our range was from the final number) and the average width of the range. Getting better means both shrink while about 8 in 10 still land inside."
  },
  "summary": {
-  "gamesFinal": 11,
-  "gamesPending": 5,
+  "gamesFinal": 12,
+  "gamesPending": 4,
   "overall": {
-   "checks": 421,
-   "hits": 350,
-   "rate": 0.831353919239905
+   "checks": 462,
+   "hits": 384,
+   "rate": 0.8311688311688312
   },
   "props": [
    {
     "id": "winner",
     "label": "Model-favored team won",
     "group": "team",
-    "checks": 10,
+    "checks": 11,
     "hits": 6,
     "voids": 1,
-    "rate": 0.6,
-    "expectedHits": 6.6
+    "rate": 0.5454545454545454,
+    "expectedHits": 7.1
    },
    {
     "id": "total_range",
     "label": "Total points landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 11,
-    "hits": 10,
+    "checks": 12,
+    "hits": 11,
     "voids": 0,
-    "rate": 0.9090909090909091,
-    "typicalMiss": 10,
+    "rate": 0.9166666666666666,
+    "typicalMiss": 9.3,
     "rangeWidth": 34.1,
-    "lean": 3.3
+    "lean": 2.8
    },
    {
     "id": "margin_range",
     "label": "Winning margin landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 11,
+    "checks": 12,
     "hits": 9,
     "voids": 0,
-    "rate": 0.8181818181818182,
-    "typicalMiss": 8.6,
+    "rate": 0.75,
+    "typicalMiss": 9.9,
     "rangeWidth": 33.5,
-    "lean": -1
+    "lean": 1.1
    },
    {
     "id": "player_receptions",
     "label": "Receptions landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 142,
-    "hits": 128,
-    "voids": 6,
-    "rate": 0.9014084507042254,
+    "checks": 156,
+    "hits": 141,
+    "voids": 8,
+    "rate": 0.9038461538461539,
     "status": "PUBLISHED",
-    "typicalMiss": 1.5,
-    "rangeWidth": 5.3,
+    "typicalMiss": 1.4,
+    "rangeWidth": 5.2,
     "lean": -0.4
    },
    {
@@ -83,51 +83,51 @@
     "label": "Receiving yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 142,
-    "hits": 115,
-    "voids": 6,
-    "rate": 0.8098591549295775,
+    "checks": 156,
+    "hits": 127,
+    "voids": 8,
+    "rate": 0.8141025641025641,
     "status": "PUBLISHED",
-    "typicalMiss": 21.6,
-    "rangeWidth": 60.4,
-    "lean": -6.4
+    "typicalMiss": 21.4,
+    "rangeWidth": 59.7,
+    "lean": -7.2
    },
    {
     "id": "player_rush_yds",
     "label": "Rushing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 77,
-    "hits": 61,
-    "voids": 12,
-    "rate": 0.7922077922077922,
+    "checks": 85,
+    "hits": 68,
+    "voids": 13,
+    "rate": 0.8,
     "status": "PUBLISHED",
-    "typicalMiss": 18.4,
-    "rangeWidth": 60.5,
-    "lean": -11.6
+    "typicalMiss": 17.4,
+    "rangeWidth": 60.3,
+    "lean": -11
    },
    {
     "id": "player_pass_yds",
     "label": "Passing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 17,
-    "hits": 13,
+    "checks": 18,
+    "hits": 14,
     "voids": 0,
-    "rate": 0.7647058823529411,
+    "rate": 0.7777777777777778,
     "status": "ESTIMATE",
-    "typicalMiss": 102.8,
-    "rangeWidth": 225.8,
-    "lean": -100.6
+    "typicalMiss": 101.8,
+    "rangeWidth": 226.7,
+    "lean": -99.8
    },
    {
     "id": "likeliest_scorer",
     "label": "Our likeliest touchdown scorer scored",
     "group": "player",
-    "checks": 11,
+    "checks": 12,
     "hits": 8,
     "voids": 0,
-    "rate": 0.7272727272727273
+    "rate": 0.6666666666666666
    }
   ],
   "context": {
@@ -135,12 +135,12 @@
     "oursCloser": 0,
     "booksCloser": 0,
     "even": 0,
-    "noLine": 11
+    "noLine": 12
    },
    "touchdowns": {
-    "playersGraded": 188,
-    "expectedScorers": 44,
-    "actualScorers": 48
+    "playersGraded": 207,
+    "expectedScorers": 47.2,
+    "actualScorers": 54
    }
   }
  },
@@ -6607,11 +6607,634 @@
     },
     "sportsbookTotal": null
    },
-   "state": "PENDING",
-   "final": null,
-   "team": [],
-   "players": [],
-   "touchdowns": [],
+   "state": "FINAL",
+   "final": {
+    "away": 35,
+    "home": 14,
+    "total": 49,
+    "margin": -21
+   },
+   "team": [
+    {
+     "prop": "winner",
+     "outcome": "MISS"
+    },
+    {
+     "prop": "total_range",
+     "outcome": "HIT",
+     "actual": 49
+    },
+    {
+     "prop": "margin_range",
+     "outcome": "MISS",
+     "actual": -21
+    },
+    {
+     "prop": "closer_than_sportsbook",
+     "outcome": "NO_LINE",
+     "oursOff": 2,
+     "booksOff": null
+    }
+   ],
+   "players": [
+    {
+     "name": "Trey McBride",
+     "team": "ARI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 6,
+     "low": 2,
+     "high": 12,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Trey McBride",
+     "team": "ARI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 60,
+     "low": 26,
+     "high": 115,
+     "actual": 71,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Breece Hall",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1.7,
+     "low": 0,
+     "high": 4.3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Breece Hall",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 19,
+     "low": 2,
+     "high": 50,
+     "actual": 9,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Breece Hall",
+     "team": "NYJ",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 34,
+     "low": 9,
+     "high": 88,
+     "actual": 40,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 10,
+     "low": 0,
+     "high": 34,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 45,
+     "low": 11,
+     "high": 118,
+     "actual": 48,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Garrett Wilson",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4.3,
+     "low": 0.9,
+     "high": 8.6,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Garrett Wilson",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 48,
+     "low": 18,
+     "high": 101,
+     "actual": 77,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Adonai Mitchell",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2.6,
+     "low": 0,
+     "high": 5.2,
+     "actual": 2,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Adonai Mitchell",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 29,
+     "low": 6,
+     "high": 72,
+     "actual": 49,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Braelon Allen",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 0.9,
+     "low": 0,
+     "high": 3.4,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Braelon Allen",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 10,
+     "low": 0,
+     "high": 34,
+     "actual": 10,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Braelon Allen",
+     "team": "NYJ",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 43,
+     "low": 11,
+     "high": 111,
+     "actual": 86,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Harrison Wallace III",
+     "team": "ARI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 5,
+     "low": 1,
+     "high": 9,
+     "actual": 5,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Harrison Wallace III",
+     "team": "ARI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 50,
+     "low": 18,
+     "high": 104,
+     "actual": 84,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Omar Cooper Jr.",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2.6,
+     "low": 0,
+     "high": 5.2,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Omar Cooper Jr.",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 25,
+     "low": 4,
+     "high": 62,
+     "actual": 14,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Mason Taylor",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1.7,
+     "low": 0,
+     "high": 5.2,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Mason Taylor",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 21,
+     "low": 3,
+     "high": 54,
+     "actual": 47,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Bam Knight",
+     "team": "ARI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 22,
+     "low": 3,
+     "high": 80,
+     "actual": 18,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Simi Fehoko",
+     "team": "ARI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 4,
+     "actual": 2,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Simi Fehoko",
+     "team": "ARI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 13,
+     "low": 0,
+     "high": 43,
+     "actual": 22,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Reggie Virgil",
+     "team": "ARI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 5,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Reggie Virgil",
+     "team": "ARI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 11,
+     "low": 0,
+     "high": 47,
+     "actual": 79,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Sterling Shepard",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 0.9,
+     "low": 0,
+     "high": 2.6,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Sterling Shepard",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 9,
+     "low": 0,
+     "high": 33,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Kenyon Sadiq",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1.7,
+     "low": 0,
+     "high": 4.3,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kenyon Sadiq",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 15,
+     "low": 0,
+     "high": 44,
+     "actual": 48,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Isaiah Williams",
+     "team": "NYJ",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 0.9,
+     "low": 0,
+     "high": 2.6,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Isaiah Williams",
+     "team": "NYJ",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 8,
+     "low": 0,
+     "high": 31,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jalen Brooks",
+     "team": "ARI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Jalen Brooks",
+     "team": "ARI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 9,
+     "low": 0,
+     "high": 39,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Elijah Higgins",
+     "team": "ARI",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Elijah Higgins",
+     "team": "ARI",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 7,
+     "low": 0,
+     "high": 32,
+     "actual": 23,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Evan Hull",
+     "team": "ARI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 19,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Cade Klubnik",
+     "team": "NYJ",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 6,
+     "low": 0,
+     "high": 39,
+     "actual": 0,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Carson Beck",
+     "team": "ARI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 0,
+     "high": 29,
+     "actual": 5,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jerome Ford",
+     "team": "ARI",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 25,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Geno Smith",
+     "team": "NYJ",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 17,
+     "actual": -1,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Geno Smith",
+     "team": "NYJ",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 175,
+     "low": 57,
+     "high": 298,
+     "actual": 261,
+     "outcome": "HIT"
+    }
+   ],
+   "touchdowns": [
+    {
+     "name": "Trey McBride",
+     "team": "ARI",
+     "probability": 0.3961,
+     "outcome": "DID_NOT_SCORE",
+     "likeliest": true
+    },
+    {
+     "name": "Breece Hall",
+     "team": "NYJ",
+     "probability": 0.2786,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "probability": 0.2751,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Garrett Wilson",
+     "team": "NYJ",
+     "probability": 0.2595,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Adonai Mitchell",
+     "team": "NYJ",
+     "probability": 0.2544,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Braelon Allen",
+     "team": "NYJ",
+     "probability": 0.2448,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Harrison Wallace III",
+     "team": "ARI",
+     "probability": 0.2357,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Omar Cooper Jr.",
+     "team": "NYJ",
+     "probability": 0.1766,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Mason Taylor",
+     "team": "NYJ",
+     "probability": 0.1571,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Bam Knight",
+     "team": "ARI",
+     "probability": 0.1499,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Simi Fehoko",
+     "team": "ARI",
+     "probability": 0.131,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Reggie Virgil",
+     "team": "ARI",
+     "probability": 0.1244,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Sterling Shepard",
+     "team": "NYJ",
+     "probability": 0.1187,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Kenyon Sadiq",
+     "team": "NYJ",
+     "probability": 0.1148,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Isaiah Williams",
+     "team": "NYJ",
+     "probability": 0.099,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Jalen Brooks",
+     "team": "ARI",
+     "probability": 0.0928,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Elijah Higgins",
+     "team": "ARI",
+     "probability": 0.0738,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Evan Hull",
+     "team": "ARI",
+     "probability": 0.0659,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Cade Klubnik",
+     "team": "NYJ",
+     "probability": 0.0653,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Carson Beck",
+     "team": "ARI",
+     "probability": 0.045,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Jerome Ford",
+     "team": "ARI",
+     "probability": 0.0371,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Geno Smith",
+     "team": "NYJ",
+     "probability": 0.031,
+     "outcome": "DID_NOT_SCORE"
+    }
+   ],
    "boardNote": null
   },
   {
@@ -6780,5 +7403,5 @@
   }
  ],
  "disclaimer": "Educational and paper-only — not betting advice. A range is not a bet: these are checks of how often what we published matched what happened.",
- "generatedAt": "2026-12-21T00:06:50Z"
+ "generatedAt": "2026-12-21T00:14:30Z"
 }
