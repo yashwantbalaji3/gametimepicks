@@ -20,114 +20,114 @@
   "sharpness": "A range can always be made to land 8 in 10 times by making it wider. So beside each success rate we show the typical miss (how far the middle of our range was from the final number) and the average width of the range. Getting better means both shrink while about 8 in 10 still land inside."
  },
  "summary": {
-  "gamesFinal": 14,
-  "gamesPending": 2,
+  "gamesFinal": 15,
+  "gamesPending": 1,
   "overall": {
-   "checks": 536,
-   "hits": 446,
-   "rate": 0.832089552238806
+   "checks": 569,
+   "hits": 474,
+   "rate": 0.8330404217926186
   },
   "props": [
    {
     "id": "winner",
     "label": "Model-favored team won",
     "group": "team",
-    "checks": 13,
+    "checks": 14,
     "hits": 8,
     "voids": 1,
-    "rate": 0.6153846153846154,
-    "expectedHits": 8.6
+    "rate": 0.5714285714285714,
+    "expectedHits": 9.1
    },
    {
     "id": "total_range",
     "label": "Total points landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 14,
-    "hits": 13,
+    "checks": 15,
+    "hits": 14,
     "voids": 0,
-    "rate": 0.9285714285714286,
-    "typicalMiss": 9.1,
-    "rangeWidth": 34,
-    "lean": 1.4
+    "rate": 0.9333333333333333,
+    "typicalMiss": 9,
+    "rangeWidth": 34.1,
+    "lean": 0.9
    },
    {
     "id": "margin_range",
     "label": "Winning margin landed in our range",
     "group": "team",
     "target": 0.8,
-    "checks": 14,
-    "hits": 11,
+    "checks": 15,
+    "hits": 12,
     "voids": 0,
-    "rate": 0.7857142857142857,
-    "typicalMiss": 9.1,
+    "rate": 0.8,
+    "typicalMiss": 8.9,
     "rangeWidth": 33.5,
-    "lean": 0.4
+    "lean": 0.7
    },
    {
     "id": "player_receptions",
     "label": "Receptions landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 180,
-    "hits": 162,
+    "checks": 191,
+    "hits": 172,
     "voids": 9,
-    "rate": 0.9,
+    "rate": 0.900523560209424,
     "status": "PUBLISHED",
     "typicalMiss": 1.5,
     "rangeWidth": 5.3,
-    "lean": -0.4
+    "lean": -0.5
    },
    {
     "id": "player_reception_yds",
     "label": "Receiving yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 180,
-    "hits": 147,
+    "checks": 191,
+    "hits": 157,
     "voids": 9,
-    "rate": 0.8166666666666667,
+    "rate": 0.8219895287958116,
     "status": "PUBLISHED",
     "typicalMiss": 21.5,
-    "rangeWidth": 60.2,
-    "lean": -6.9
+    "rangeWidth": 60.8,
+    "lean": -6.4
    },
    {
     "id": "player_rush_yds",
     "label": "Rushing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 99,
-    "hits": 79,
-    "voids": 15,
-    "rate": 0.797979797979798,
+    "checks": 104,
+    "hits": 83,
+    "voids": 17,
+    "rate": 0.7980769230769231,
     "status": "PUBLISHED",
-    "typicalMiss": 17.9,
-    "rangeWidth": 60.6,
-    "lean": -11.9
+    "typicalMiss": 17.6,
+    "rangeWidth": 61.2,
+    "lean": -11.6
    },
    {
     "id": "player_pass_yds",
     "label": "Passing yards landed in our range",
     "group": "player",
     "target": 0.8,
-    "checks": 22,
-    "hits": 17,
+    "checks": 24,
+    "hits": 18,
     "voids": 0,
-    "rate": 0.7727272727272727,
+    "rate": 0.75,
     "status": "ESTIMATE",
-    "typicalMiss": 96.3,
-    "rangeWidth": 224.9,
-    "lean": -87.9
+    "typicalMiss": 100.1,
+    "rangeWidth": 224.3,
+    "lean": -85.6
    },
    {
     "id": "likeliest_scorer",
     "label": "Our likeliest touchdown scorer scored",
     "group": "player",
-    "checks": 14,
-    "hits": 9,
+    "checks": 15,
+    "hits": 10,
     "voids": 0,
-    "rate": 0.6428571428571429
+    "rate": 0.6666666666666666
    }
   ],
   "context": {
@@ -135,12 +135,12 @@
     "oursCloser": 0,
     "booksCloser": 0,
     "even": 0,
-    "noLine": 14
+    "noLine": 15
    },
    "touchdowns": {
-    "playersGraded": 239,
-    "expectedScorers": 55.1,
-    "actualScorers": 65
+    "playersGraded": 253,
+    "expectedScorers": 59,
+    "actualScorers": 69
    }
   }
  },
@@ -8391,11 +8391,477 @@
     },
     "sportsbookTotal": null
    },
-   "state": "PENDING",
-   "final": null,
-   "team": [],
-   "players": [],
-   "touchdowns": [],
+   "state": "FINAL",
+   "final": {
+    "away": 27,
+    "home": 24,
+    "total": 51,
+    "margin": -3
+   },
+   "team": [
+    {
+     "prop": "winner",
+     "outcome": "MISS"
+    },
+    {
+     "prop": "total_range",
+     "outcome": "HIT",
+     "actual": 51
+    },
+    {
+     "prop": "margin_range",
+     "outcome": "HIT",
+     "actual": -3
+    },
+    {
+     "prop": "closer_than_sportsbook",
+     "outcome": "NO_LINE",
+     "oursOff": 7,
+     "booksOff": null
+    }
+   ],
+   "players": [
+    {
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 8,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 39,
+     "low": 12,
+     "high": 85,
+     "actual": 19,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 88,
+     "low": 29,
+     "high": 197,
+     "actual": 133,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 7,
+     "low": 2,
+     "high": 13,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 76,
+     "low": 33,
+     "high": 145,
+     "actual": 34,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jordan Mason",
+     "team": "MIN",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 33,
+     "low": 8,
+     "high": 90,
+     "actual": 26,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jameson Williams",
+     "team": "DET",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 8,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jameson Williams",
+     "team": "DET",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 51,
+     "low": 16,
+     "high": 115,
+     "actual": 78,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Aaron Jones",
+     "team": "MIN",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 2,
+     "low": 0,
+     "high": 4,
+     "actual": 4,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Aaron Jones",
+     "team": "MIN",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 14,
+     "low": 0,
+     "high": 42,
+     "actual": 21,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Aaron Jones",
+     "team": "MIN",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 29,
+     "low": 6,
+     "high": 83,
+     "actual": 32,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 7,
+     "low": 2,
+     "high": 13,
+     "actual": 8,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 78,
+     "low": 34,
+     "high": 150,
+     "actual": 54,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 1,
+     "high": 7,
+     "actual": 5,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 36,
+     "low": 10,
+     "high": 82,
+     "actual": 13,
+     "outcome": "HIT"
+    },
+    {
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 1,
+     "high": 8,
+     "actual": 6,
+     "outcome": "HIT"
+    },
+    {
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 41,
+     "low": 14,
+     "high": 90,
+     "actual": 32,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Justin Jackson",
+     "team": "DET",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 5,
+     "low": 0,
+     "high": 37,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Jared Goff",
+     "team": "DET",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 4,
+     "low": 0,
+     "high": 28,
+     "actual": -1,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Jared Goff",
+     "team": "DET",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 249,
+     "low": 134,
+     "high": 374,
+     "actual": 167,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jordan Addison",
+     "team": "MIN",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 1,
+     "high": 7,
+     "actual": 7,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Jordan Addison",
+     "team": "MIN",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 34,
+     "low": 8,
+     "high": 82,
+     "actual": 91,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Isaac TeSlaa",
+     "team": "DET",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Isaac TeSlaa",
+     "team": "DET",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 9,
+     "low": 0,
+     "high": 40,
+     "actual": 8,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kyler Murray",
+     "team": "MIN",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 12,
+     "low": 1,
+     "high": 55,
+     "actual": null,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "prop": "player_rush_yds",
+     "status": "PUBLISHED",
+     "median": 3,
+     "low": 0,
+     "high": 18,
+     "actual": 3,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "prop": "player_pass_yds",
+     "status": "ESTIMATE",
+     "median": 59,
+     "low": 0,
+     "high": 194,
+     "actual": 262,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Myles Price",
+     "team": "MIN",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 5,
+     "outcome": "MISS"
+    },
+    {
+     "name": "Myles Price",
+     "team": "MIN",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 9,
+     "low": 0,
+     "high": 36,
+     "actual": 20,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Tai Felton",
+     "team": "MIN",
+     "prop": "player_receptions",
+     "status": "PUBLISHED",
+     "median": 1,
+     "low": 0,
+     "high": 3,
+     "actual": 1,
+     "outcome": "HIT"
+    },
+    {
+     "name": "Tai Felton",
+     "team": "MIN",
+     "prop": "player_reception_yds",
+     "status": "PUBLISHED",
+     "median": 10,
+     "low": 0,
+     "high": 37,
+     "actual": 6,
+     "outcome": "HIT"
+    }
+   ],
+   "touchdowns": [
+    {
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "probability": 0.8642,
+     "outcome": "SCORED",
+     "likeliest": true
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "probability": 0.4709,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Jordan Mason",
+     "team": "MIN",
+     "probability": 0.3779,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Jameson Williams",
+     "team": "DET",
+     "probability": 0.3745,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Aaron Jones",
+     "team": "MIN",
+     "probability": 0.351,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "probability": 0.2971,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "probability": 0.2682,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "probability": 0.1998,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Justin Jackson",
+     "team": "DET",
+     "probability": 0.1976,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Jared Goff",
+     "team": "DET",
+     "probability": 0.1815,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Jordan Addison",
+     "team": "MIN",
+     "probability": 0.1607,
+     "outcome": "SCORED"
+    },
+    {
+     "name": "Isaac TeSlaa",
+     "team": "DET",
+     "probability": 0.1257,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Kyler Murray",
+     "team": "MIN",
+     "probability": 0.1168,
+     "outcome": "VOID"
+    },
+    {
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "probability": 0.1077,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Myles Price",
+     "team": "MIN",
+     "probability": 0.0795,
+     "outcome": "DID_NOT_SCORE"
+    },
+    {
+     "name": "Tai Felton",
+     "team": "MIN",
+     "probability": 0.0729,
+     "outcome": "DID_NOT_SCORE"
+    }
+   ],
    "boardNote": null
   },
   {
@@ -8411,14 +8877,14 @@
     "name": "Kansas City Chiefs"
    },
    "published": {
-    "generatedAt": "2026-12-21T00:06:50Z",
+    "generatedAt": "2026-12-21T18:57:20Z",
     "projectedScore": {
      "away": 19,
      "home": 23
     },
     "pick": {
      "abbr": "KC",
-     "probability": 0.5705
+     "probability": 0.5707
     },
     "total": {
      "median": 42,
@@ -8441,5 +8907,5 @@
   }
  ],
  "disclaimer": "Educational and paper-only — not betting advice. A range is not a bet: these are checks of how often what we published matched what happened.",
- "generatedAt": "2026-12-21T00:27:06Z"
+ "generatedAt": "2026-12-21T18:57:20Z"
 }
