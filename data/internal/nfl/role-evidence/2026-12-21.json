@@ -1,0 +1,3468 @@
+{
+ "schemaVersion": 1,
+ "artifact": "nfl-role-evidence",
+ "dataClass": "PRIVATE_RESEARCH",
+ "generatedAt": "2026-12-21T00:06:50Z",
+ "date": "2026-12-21",
+ "states": [
+  "ACTIVE_EXPECTED",
+  "ACTIVE_UNCERTAIN",
+  "QUESTIONABLE",
+  "OUT",
+  "NOT_ON_ROSTER",
+  "SOURCE_STALE",
+  "NOT_YET_PUBLISHED",
+  "UNSUPPORTED"
+ ],
+ "sources": {
+  "rosters": {
+   "id": "espn_site_api_nfl",
+   "establishes": "team membership and position",
+   "cannotEstablish": "whether the player dresses, or how much he plays",
+   "freshnessBoundH": 168,
+   "rights": "keyless public JSON, point-in-time, attributed, facts only"
+  },
+  "injuries": {
+   "id": "espn_injuries_nfl",
+   "establishes": "a published injury designation when one exists",
+   "cannotEstablish": "health in the absence of a designation — silence is not a clean bill",
+   "freshnessBoundH": 24,
+   "rights": "keyless public JSON, designations only; editorial prose is never stored"
+  },
+  "gameDayActives": {
+   "id": null,
+   "establishes": null,
+   "cannotEstablish": "everything — no authorized source carries the official inactive list",
+   "status": "UNSUPPORTED",
+   "nextObservationWindow": "~90 minutes before kickoff, if a rights-cleared source is ever added"
+  },
+  "snapScripting": {
+   "id": null,
+   "establishes": null,
+   "cannotEstablish": "preseason series/snap plans are not published by anyone",
+   "status": "UNSUPPORTED"
+  }
+ },
+ "freshness": {
+  "rosters": "FRESH",
+  "injuries": "FRESH"
+ },
+ "accounting": {
+  "eventsInWindow": 2,
+  "evented": 2,
+  "exact": true
+ },
+ "honesty": [
+  "a roster spot is not evidence of playing time, and absence from an injury report is not evidence of health",
+  "ACTIVE_EXPECTED is unreachable today by construction: no authorized source carries the official game-day inactive list",
+  "NOT_YET_PUBLISHED names a real future observation window; UNSUPPORTED means no source exists at all — they are different answers"
+ ],
+ "events": [
+  {
+   "providerEventId": "401873138",
+   "canonicalEventId": "nfl-401873138",
+   "matchup": "DET @ MIN",
+   "kickoffUtc": "2026-12-21T01:20Z",
+   "seasonType": 2,
+   "familyVerdict": "ROLE_UNCERTAIN",
+   "verdictReason": "no event-bound active evidence is available from an authorized source",
+   "nextObservationWindow": "~90 minutes before 2026-12-21T01:20Z, if a rights-cleared actives source is added",
+   "teams": {
+    "MIN": {
+     "teamAbbr": "MIN",
+     "rosterSize": 82,
+     "counts": {
+      "ACTIVE_UNCERTAIN": 71,
+      "OUT": 11
+     },
+     "players": [
+      {
+       "playerId": "nfl-athlete-4429205",
+       "name": "Jordan Addison",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-11T04:56Z"
+      },
+      {
+       "playerId": "nfl-athlete-3930270",
+       "name": "Blake Brandel",
+       "position": "C",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4878695",
+       "name": "Max Bredeson",
+       "position": "FB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4573398",
+       "name": "Max Brosmer",
+       "position": "QB",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:55Z"
+      },
+      {
+       "playerId": "nfl-athlete-4367995",
+       "name": "Henry Byrd",
+       "position": "G",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-14880",
+       "name": "Kirk Cousins",
+       "position": "QB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-11T04:51Z"
+      },
+      {
+       "playerId": "nfl-athlete-4361112",
+       "name": "Devin Culp",
+       "position": "TE",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-17T00:21Z"
+      },
+      {
+       "playerId": "nfl-athlete-4240631",
+       "name": "DeeJay Dallas",
+       "position": "RB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T01:29Z"
+      },
+      {
+       "playerId": "nfl-athlete-4361985",
+       "name": "Christian Darrisaw",
+       "position": "OT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4565185",
+       "name": "Tai Felton",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T01:08Z"
+      },
+      {
+       "playerId": "nfl-athlete-4045176",
+       "name": "Will Fries",
+       "position": "G",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4036133",
+       "name": "T.J. Hockenson",
+       "position": "TE",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-20T23:56Z"
+      },
+      {
+       "playerId": "nfl-athlete-4690210",
+       "name": "Joe Huber",
+       "position": "G",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4262921",
+       "name": "Justin Jefferson",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4360637",
+       "name": "Jeshaun Jones",
+       "position": "WR",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:55Z"
+      },
+      {
+       "playerId": "nfl-athlete-3042519",
+       "name": "Aaron Jones Sr.",
+       "position": "RB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-11T04:41Z"
+      },
+      {
+       "playerId": "nfl-athlete-4362010",
+       "name": "Michael Jurgens",
+       "position": "C",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4360569",
+       "name": "Jordan Mason",
+       "position": "RB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3917315",
+       "name": "Kyler Murray",
+       "position": "QB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-16T01:29Z"
+      },
+      {
+       "playerId": "nfl-athlete-3123954",
+       "name": "Brian O'Neill",
+       "position": "OT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4430656",
+       "name": "Myles Price",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-18T23:50Z"
+      },
+      {
+       "playerId": "nfl-athlete-4592836",
+       "name": "Caleb Tiernan",
+       "position": "OT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4239140",
+       "name": "Ryan Van Demark",
+       "position": "OT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-2573079",
+       "name": "Carson Wentz",
+       "position": "QB",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T22:04Z"
+      },
+      {
+       "playerId": "nfl-athlete-4241983",
+       "name": "Cody White",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4433959",
+       "name": "Ben Yurosek",
+       "position": "TE",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T01:34Z"
+      },
+      {
+       "playerId": "nfl-athlete-4602019",
+       "name": "Caleb Banks",
+       "position": "DT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361508",
+       "name": "Keshawn Banks",
+       "position": "DE",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:55Z"
+      },
+      {
+       "playerId": "nfl-athlete-3728281",
+       "name": "Blake Cashman",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T01:44Z"
+      },
+      {
+       "playerId": "nfl-athlete-4431520",
+       "name": "Chaz Chambliss",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5091793",
+       "name": "Charles Demmings",
+       "position": "CB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4574008",
+       "name": "Kenny Dyson Jr.",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4877652",
+       "name": "Jake Golday",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4629149",
+       "name": "Tyrion Ingram-Dawkins",
+       "position": "DE",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4242436",
+       "name": "Theo Jackson",
+       "position": "S",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4046537",
+       "name": "Joshua Metellus",
+       "position": "S",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4038999",
+       "name": "Byron Murphy Jr.",
+       "position": "CB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4698728",
+       "name": "Domonique Orange",
+       "position": "DT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4430280",
+       "name": "Ivan Pace Jr.",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T01:48Z"
+      },
+      {
+       "playerId": "nfl-athlete-4259252",
+       "name": "James Pierre",
+       "position": "CB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4360277",
+       "name": "Jalen Redmond",
+       "position": "DT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T01:50Z"
+      },
+      {
+       "playerId": "nfl-athlete-4044540",
+       "name": "Isaiah Rodgers",
+       "position": "CB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-17T01:30Z"
+      },
+      {
+       "playerId": "nfl-athlete-5093973",
+       "name": "Levi Drake Rodriguez",
+       "position": "DT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4258198",
+       "name": "Josh Ross",
+       "position": "LB",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:55Z"
+      },
+      {
+       "playerId": "nfl-athlete-14945",
+       "name": "Harrison Smith",
+       "position": "S",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5082397",
+       "name": "Jacob Thomas",
+       "position": "S",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4710865",
+       "name": "Jakobe Thomas",
+       "position": "S",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:55Z"
+      },
+      {
+       "playerId": "nfl-athlete-4565190",
+       "name": "Dallas Turner",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-16772",
+       "name": "Kyle Van Noy",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4695609",
+       "name": "Zemaiah Vaughn",
+       "position": "CB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4568007",
+       "name": "Jay Ward",
+       "position": "S",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3115914",
+       "name": "Jihad Ward",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4696782",
+       "name": "Elijah Williams",
+       "position": "DE",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3056916",
+       "name": "Eric Wilson",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T01:52Z"
+      },
+      {
+       "playerId": "nfl-athlete-15726",
+       "name": "Andrew DePaola",
+       "position": "LS",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4567104",
+       "name": "Will Reichard",
+       "position": "PK",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T01:11Z"
+      },
+      {
+       "playerId": "nfl-athlete-4799994",
+       "name": "Brett Thorson",
+       "position": "P",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3115373",
+       "name": "Jamal Adams",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4708049",
+       "name": "Gavin Bartholomew",
+       "position": "TE",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-15T22:51Z"
+      },
+      {
+       "playerId": "nfl-athlete-4608794",
+       "name": "Tyler Batty",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4832846",
+       "name": "Demond Claiborne",
+       "position": "RB",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-11-10T00:10Z"
+      },
+      {
+       "playerId": "nfl-athlete-4431553",
+       "name": "Donovan Jackson",
+       "position": "G",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4429128",
+       "name": "Dwight McGlothern Jr.",
+       "position": "CB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3921690",
+       "name": "Josh Oliver",
+       "position": "TE",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-11T22:07Z"
+      },
+      {
+       "playerId": "nfl-athlete-4875564",
+       "name": "Bo Richter",
+       "position": "LB",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-11-19T01:59Z"
+      },
+      {
+       "playerId": "nfl-athlete-4428421",
+       "name": "Nick Samac",
+       "position": "C",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3133487",
+       "name": "Andrew Van Ginkel",
+       "position": "LB",
+       "team": "MIN",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-15T22:47Z"
+      },
+      {
+       "playerId": "nfl-athlete-4705513",
+       "name": "Da'Veawn Armstead",
+       "position": "CB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4876378",
+       "name": "Damon Bankston",
+       "position": "RB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5452151",
+       "name": "Maceo Beard-Aigret",
+       "position": "DB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-16733",
+       "name": "Odell Beckham Jr.",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4608386",
+       "name": "D'Anthony Bell",
+       "position": "S",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4688418",
+       "name": "Michael Briscoe",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4043016",
+       "name": "Dee Eskridge",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4432325",
+       "name": "Bangally Kamara",
+       "position": "LB",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4819215",
+       "name": "Josh Kattus",
+       "position": "TE",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4687486",
+       "name": "Matt Lauter",
+       "position": "TE",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431443",
+       "name": "Tristan Leigh",
+       "position": "OT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4693369",
+       "name": "Jack Nelson",
+       "position": "OT",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4432503",
+       "name": "Josh Priebe",
+       "position": "G",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431584",
+       "name": "Jahvaree Ritzie",
+       "position": "DE",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4428763",
+       "name": "Dayton Wade",
+       "position": "WR",
+       "team": "MIN",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      }
+     ],
+     "accounting": {
+      "input": 82,
+      "classified": 82,
+      "exact": true
+     }
+    },
+    "DET": {
+     "teamAbbr": "DET",
+     "rosterSize": 90,
+     "counts": {
+      "ACTIVE_UNCERTAIN": 72,
+      "OUT": 18
+     },
+     "players": [
+      {
+       "playerId": "nfl-athlete-15035",
+       "name": "Kelvin Beachum",
+       "position": "OT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4241217",
+       "name": "Larry Borom",
+       "position": "OT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-2580216",
+       "name": "DeAndre Carter",
+       "position": "WR",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-4035270",
+       "name": "Devin Cochran",
+       "position": "OT",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-3915486",
+       "name": "Tyler Conklin",
+       "position": "TE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3044720",
+       "name": "Joshua Dobbs",
+       "position": "QB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4608890",
+       "name": "Miles Frazier",
+       "position": "G",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4429795",
+       "name": "Jahmyr Gibbs",
+       "position": "RB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-18T20:51Z"
+      },
+      {
+       "playerId": "nfl-athlete-3046779",
+       "name": "Jared Goff",
+       "position": "QB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T23:06Z"
+      },
+      {
+       "playerId": "nfl-athlete-16076",
+       "name": "Chris Hubbard",
+       "position": "G",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3116136",
+       "name": "Justin Jackson",
+       "position": "RB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4430027",
+       "name": "Sam LaPorta",
+       "position": "TE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T01:17Z"
+      },
+      {
+       "playerId": "nfl-athlete-4427864",
+       "name": "Christian Mahogany",
+       "position": "G",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4245144",
+       "name": "Tay Martin",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5081450",
+       "name": "Blake Miller",
+       "position": "OT",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-4046165",
+       "name": "Jimmy Morrissey",
+       "position": "C",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361529",
+       "name": "Isiah Pacheco",
+       "position": "RB",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-4429035",
+       "name": "Tate Ratledge",
+       "position": "G",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4383429",
+       "name": "Jacob Saylors",
+       "position": "RB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-18T21:09Z"
+      },
+      {
+       "playerId": "nfl-athlete-4361425",
+       "name": "Juice Scruggs",
+       "position": "G",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4432545",
+       "name": "Jabari Small",
+       "position": "RB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-20T01:03Z"
+      },
+      {
+       "playerId": "nfl-athlete-4374302",
+       "name": "Amon-Ra St. Brown",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T22:01Z"
+      },
+      {
+       "playerId": "nfl-athlete-5123663",
+       "name": "Isaac TeSlaa",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-15T02:54Z"
+      },
+      {
+       "playerId": "nfl-athlete-4912274",
+       "name": "Sione Vaki",
+       "position": "RB",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-4426388",
+       "name": "Jameson Williams",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T23:00Z"
+      },
+      {
+       "playerId": "nfl-athlete-4036335",
+       "name": "Cedrick Wilson Jr.",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-20T01:06Z"
+      },
+      {
+       "playerId": "nfl-athlete-4242392",
+       "name": "Brock Wright",
+       "position": "TE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5093004",
+       "name": "Keith Abney II",
+       "position": "CB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T16:31Z"
+      },
+      {
+       "playerId": "nfl-athlete-4260409",
+       "name": "Derrick Barnes",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4692025",
+       "name": "Brian Branch",
+       "position": "S",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4242521",
+       "name": "K.J. Britt",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361939",
+       "name": "Andre Cisco",
+       "position": "S",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3045463",
+       "name": "Chuck Clark",
+       "position": "S",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Suspension",
+       "injuryStatus": "Suspension",
+       "injuryStatedAt": "2026-12-17T00:24Z"
+      },
+      {
+       "playerId": "nfl-athlete-4027919",
+       "name": "Khalil Dorsey",
+       "position": "CB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4569323",
+       "name": "Thomas Harper",
+       "position": "S",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-19T00:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-4710422",
+       "name": "Ahmed Hassanein",
+       "position": "DE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4372459",
+       "name": "Christian Izien",
+       "position": "S",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4360383",
+       "name": "Kerby Joseph",
+       "position": "S",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361861",
+       "name": "Tyler Lacy",
+       "position": "DT",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-4371973",
+       "name": "Roger McCreary",
+       "position": "CB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361662",
+       "name": "Alim McNeill",
+       "position": "DT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4685461",
+       "name": "Derrick Moore",
+       "position": "DE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T17:29Z"
+      },
+      {
+       "playerId": "nfl-athlete-5144894",
+       "name": "Trevor Nowaske",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4892218",
+       "name": "Eric O'Neill",
+       "position": "DE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4038432",
+       "name": "Amen Ogbongbemiga",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4039020",
+       "name": "Levi Onwuzurike",
+       "position": "DE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4566092",
+       "name": "Ennis Rakestraw Jr.",
+       "position": "CB",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T23:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-3139387",
+       "name": "D.J. Reed",
+       "position": "CB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4034861",
+       "name": "Ben Stille",
+       "position": "DT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-14979",
+       "name": "Bobby Wagner",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-11T18:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-4689333",
+       "name": "Tyrus Wheat",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4035434",
+       "name": "Devin White",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431615",
+       "name": "Tyleik Williams",
+       "position": "DT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4586333",
+       "name": "Mekhi Wingo",
+       "position": "DT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4038849",
+       "name": "DJ Wonnum",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3910229",
+       "name": "Rock Ya-Sin",
+       "position": "CB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4689936",
+       "name": "Jake Bates",
+       "position": "PK",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-15T01:39Z"
+      },
+      {
+       "playerId": "nfl-athlete-3916370",
+       "name": "Jack Fox",
+       "position": "P",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4571755",
+       "name": "Hogan Hatten",
+       "position": "LS",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4036507",
+       "name": "Joe Bachie",
+       "position": "LB",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-13T00:31Z"
+      },
+      {
+       "playerId": "nfl-athlete-4611506",
+       "name": "Ben Bartch",
+       "position": "G",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4569465",
+       "name": "Jack Campbell",
+       "position": "LB",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-01T00:33Z"
+      },
+      {
+       "playerId": "nfl-athlete-4362636",
+       "name": "Damone Clark",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5103940",
+       "name": "Skyler Gill-Howard",
+       "position": "DT",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-11-26T03:23Z"
+      },
+      {
+       "playerId": "nfl-athlete-4372099",
+       "name": "Aidan Hutchinson",
+       "position": "DE",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-11-18T22:02Z"
+      },
+      {
+       "playerId": "nfl-athlete-3126997",
+       "name": "Tom Kennedy",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4685441",
+       "name": "Kendrick Law",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3123938",
+       "name": "Avonte Maddox",
+       "position": "CB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5209589",
+       "name": "Giovanni Manu",
+       "position": "OT",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-19T02:42Z"
+      },
+      {
+       "playerId": "nfl-athlete-4361788",
+       "name": "Cade Mays",
+       "position": "C",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-11-22T00:57Z"
+      },
+      {
+       "playerId": "nfl-athlete-4241411",
+       "name": "Malcolm Rodriguez",
+       "position": "LB",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-06T01:33Z"
+      },
+      {
+       "playerId": "nfl-athlete-4896353",
+       "name": "Jimmy Rolder",
+       "position": "LB",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-11-04T02:07Z"
+      },
+      {
+       "playerId": "nfl-athlete-4373825",
+       "name": "Penei Sewell",
+       "position": "OT",
+       "team": "DET",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-12T23:12Z"
+      },
+      {
+       "playerId": "nfl-athlete-4240269",
+       "name": "Payton Turner",
+       "position": "DE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4597679",
+       "name": "Luke Altmyer",
+       "position": "QB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4565445",
+       "name": "Aamaris Brown",
+       "position": "CB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4569615",
+       "name": "Thomas Gordon",
+       "position": "TE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3895840",
+       "name": "Charlie Heck",
+       "position": "OT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3915802",
+       "name": "Lucky Jackson",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4430121",
+       "name": "Aidan Keanaaina",
+       "position": "DT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5089453",
+       "name": "Miles Kitselman",
+       "position": "TE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4596439",
+       "name": "Dominic Lovett",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4685442",
+       "name": "Anthony Lucas",
+       "position": "DE",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5081056",
+       "name": "Jeffrey M'ba",
+       "position": "DT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4602788",
+       "name": "Jackson Meeks",
+       "position": "WR",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4693332",
+       "name": "Mason Miller",
+       "position": "G",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4567219",
+       "name": "Owen Pappoe",
+       "position": "LB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4367775",
+       "name": "Colby Sorsdal",
+       "position": "OT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361114",
+       "name": "Taki Taimani",
+       "position": "DT",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5143915",
+       "name": "Nick Whiteside",
+       "position": "CB",
+       "team": "DET",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      }
+     ],
+     "accounting": {
+      "input": 90,
+      "classified": 90,
+      "exact": true
+     }
+    }
+   }
+  },
+  {
+   "providerEventId": "401873139",
+   "canonicalEventId": "nfl-401873139",
+   "matchup": "NE @ KC",
+   "kickoffUtc": "2026-12-22T01:15Z",
+   "seasonType": 2,
+   "familyVerdict": "ROLE_UNCERTAIN",
+   "verdictReason": "no event-bound active evidence is available from an authorized source",
+   "nextObservationWindow": "~90 minutes before 2026-12-22T01:15Z, if a rights-cleared actives source is added",
+   "teams": {
+    "KC": {
+     "teamAbbr": "KC",
+     "rosterSize": 82,
+     "counts": {
+      "ACTIVE_UNCERTAIN": 72,
+      "QUESTIONABLE": 4,
+      "OUT": 6
+     },
+     "players": [
+      {
+       "playerId": "nfl-athlete-4912218",
+       "name": "Cyrus Allen",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T02:05Z"
+      },
+      {
+       "playerId": "nfl-athlete-5093923",
+       "name": "Andrew Armstrong",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4566190",
+       "name": "Kahlil Benson",
+       "position": "OT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T17:52Z"
+      },
+      {
+       "playerId": "nfl-athlete-4431196",
+       "name": "Jake Briningstool",
+       "position": "TE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-16T02:50Z"
+      },
+      {
+       "playerId": "nfl-athlete-4043039",
+       "name": "Mike Caliendo",
+       "position": "G",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4688813",
+       "name": "Josh Downs",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T23:40Z"
+      },
+      {
+       "playerId": "nfl-athlete-4373280",
+       "name": "Joshua Ezeudu",
+       "position": "G",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-11T02:09Z"
+      },
+      {
+       "playerId": "nfl-athlete-4362887",
+       "name": "Justin Fields",
+       "position": "QB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4379401",
+       "name": "John FitzPatrick",
+       "position": "TE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4240472",
+       "name": "Noah Gray",
+       "position": "TE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-15T02:35Z"
+      },
+      {
+       "playerId": "nfl-athlete-4241385",
+       "name": "Creed Humphrey",
+       "position": "C",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4832955",
+       "name": "Emmett Johnson",
+       "position": "RB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T03:54Z"
+      },
+      {
+       "playerId": "nfl-athlete-3915106",
+       "name": "Fred Johnson",
+       "position": "OT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-15847",
+       "name": "Travis Kelce",
+       "position": "TE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T23:19Z"
+      },
+      {
+       "playerId": "nfl-athlete-3139477",
+       "name": "Patrick Mahomes",
+       "position": "QB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-19T19:16Z"
+      },
+      {
+       "playerId": "nfl-athlete-4043041",
+       "name": "Jaylon Moore",
+       "position": "OT",
+       "team": "KC",
+       "state": "QUESTIONABLE",
+       "because": "published designation: Questionable",
+       "injuryStatus": "Questionable",
+       "injuryStatedAt": "2026-12-20T01:36Z"
+      },
+      {
+       "playerId": "nfl-athlete-4367645",
+       "name": "Hunter Nourzad",
+       "position": "C",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4567747",
+       "name": "Garrett Nussmeier",
+       "position": "QB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T17:22Z"
+      },
+      {
+       "playerId": "nfl-athlete-4685489",
+       "name": "Jaydn Ott",
+       "position": "RB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-19T23:45Z"
+      },
+      {
+       "playerId": "nfl-athlete-4602984",
+       "name": "Diego Pounds",
+       "position": "OT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T16:37Z"
+      },
+      {
+       "playerId": "nfl-athlete-4428331",
+       "name": "Rashee Rice",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T23:35Z"
+      },
+      {
+       "playerId": "nfl-athlete-4242459",
+       "name": "Trey Smith",
+       "position": "G",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431595",
+       "name": "Kingsley Suamataia",
+       "position": "OT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4567048",
+       "name": "Kenneth Walker III",
+       "position": "RB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T22:14Z"
+      },
+      {
+       "playerId": "nfl-athlete-4683062",
+       "name": "Xavier Worthy",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T03:03Z"
+      },
+      {
+       "playerId": "nfl-athlete-4612387",
+       "name": "Felix Anudike-Uzomah",
+       "position": "DE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4602389",
+       "name": "Jeffrey Bassa",
+       "position": "LB",
+       "team": "KC",
+       "state": "QUESTIONABLE",
+       "because": "published designation: Questionable",
+       "injuryStatus": "Questionable",
+       "injuryStatedAt": "2026-12-17T22:07Z"
+      },
+      {
+       "playerId": "nfl-athlete-4362759",
+       "name": "Nick Bolton",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4710706",
+       "name": "Jadon Canady",
+       "position": "CB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4249766",
+       "name": "Jack Cochrane",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361964",
+       "name": "Chamarri Conner",
+       "position": "S",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4880124",
+       "name": "Mansoor Delane",
+       "position": "CB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431561",
+       "name": "Bryson Eason",
+       "position": "DT",
+       "team": "KC",
+       "state": "QUESTIONABLE",
+       "because": "published designation: Questionable",
+       "injuryStatus": "Questionable",
+       "injuryStatedAt": "2026-12-19T19:12Z"
+      },
+      {
+       "playerId": "nfl-athlete-4035433",
+       "name": "Kristian Fulton",
+       "position": "CB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4684432",
+       "name": "Ashton Gillotte",
+       "position": "DE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4039413",
+       "name": "Alohi Gilman",
+       "position": "S",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4573152",
+       "name": "Marcus Harris",
+       "position": "DT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4685232",
+       "name": "Jaden Hicks",
+       "position": "S",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3044859",
+       "name": "Chris Jones",
+       "position": "DT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4426659",
+       "name": "George Karlaftis",
+       "position": "DE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4567826",
+       "name": "Cooper McDonald",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4591008",
+       "name": "Omarr Norman-Lott",
+       "position": "DT",
+       "team": "KC",
+       "state": "QUESTIONABLE",
+       "because": "published designation: Questionable",
+       "injuryStatus": "Questionable",
+       "injuryStatedAt": "2026-12-15T12:03Z"
+      },
+      {
+       "playerId": "nfl-athlete-4685491",
+       "name": "Xavier Nwankpa",
+       "position": "S",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4428383",
+       "name": "Chris Roland-Wallace",
+       "position": "CB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5081927",
+       "name": "R Mason Thomas",
+       "position": "DE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-10T01:58Z"
+      },
+      {
+       "playerId": "nfl-athlete-4256074",
+       "name": "Khyiris Tonga",
+       "position": "DT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3129310",
+       "name": "Drue Tranquill",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4610705",
+       "name": "Nohl Williams",
+       "position": "CB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4871063",
+       "name": "Peter Woods",
+       "position": "DT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361496",
+       "name": "Matt Araiza",
+       "position": "P",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3055899",
+       "name": "Harrison Butker",
+       "position": "PK",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-16T23:05Z"
+      },
+      {
+       "playerId": "nfl-athlete-15683",
+       "name": "Justin Tucker",
+       "position": "PK",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-16T21:39Z"
+      },
+      {
+       "playerId": "nfl-athlete-16665",
+       "name": "James Winchester",
+       "position": "LS",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4885466",
+       "name": "Jeff Caldwell",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431534",
+       "name": "Ethan Downs",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4708490",
+       "name": "John Michael Gyllenborg",
+       "position": "TE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431142",
+       "name": "Jimmy Holiday",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5082630",
+       "name": "Jalen Royals",
+       "position": "WR",
+       "team": "KC",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-03T01:23Z"
+      },
+      {
+       "playerId": "nfl-athlete-4569659",
+       "name": "Josh Simmons",
+       "position": "OT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4596602",
+       "name": "Brashard Smith",
+       "position": "RB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5278708",
+       "name": "Melvin Smith Jr.",
+       "position": "CB",
+       "team": "KC",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-17T01:53Z"
+      },
+      {
+       "playerId": "nfl-athlete-4040432",
+       "name": "L'Jarius Sneed",
+       "position": "CB",
+       "team": "KC",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-19T23:50Z"
+      },
+      {
+       "playerId": "nfl-athlete-4362921",
+       "name": "Tyquan Thornton",
+       "position": "WR",
+       "team": "KC",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-07T18:41Z"
+      },
+      {
+       "playerId": "nfl-athlete-4372070",
+       "name": "Ben VanSumeren",
+       "position": "FB",
+       "team": "KC",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-11-24T21:28Z"
+      },
+      {
+       "playerId": "nfl-athlete-4370876",
+       "name": "Matt Waletzko",
+       "position": "OT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4430723",
+       "name": "Jared Wiley",
+       "position": "TE",
+       "team": "KC",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-11-19T01:06Z"
+      },
+      {
+       "playerId": "nfl-athlete-4605841",
+       "name": "Nate Carter",
+       "position": "RB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4036959",
+       "name": "Cole Christiansen",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4571627",
+       "name": "Ethan Driskell",
+       "position": "OT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4702908",
+       "name": "Omari Evans",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4912338",
+       "name": "Aiden Fisher",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4705926",
+       "name": "Michael Heldman",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4682626",
+       "name": "Pete Nygra",
+       "position": "C",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4363554",
+       "name": "Thomas Odukoya",
+       "position": "TE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-2977740",
+       "name": "Emmanuel Ogbah",
+       "position": "DE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4880312",
+       "name": "D'Arco Perkins-McAllister",
+       "position": "CB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4837252",
+       "name": "Jack Pyburn",
+       "position": "LB",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4569001",
+       "name": "Cameron Ross",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5081093",
+       "name": "DeShon Singleton",
+       "position": "S",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4686447",
+       "name": "J.R. Singleton",
+       "position": "DT",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4361340",
+       "name": "Tyreke Smith",
+       "position": "DE",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T16:37Z"
+      },
+      {
+       "playerId": "nfl-athlete-3118892",
+       "name": "Justin Watson",
+       "position": "WR",
+       "team": "KC",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      }
+     ],
+     "accounting": {
+      "input": 82,
+      "classified": 82,
+      "exact": true
+     }
+    },
+    "NE": {
+     "teamAbbr": "NE",
+     "rosterSize": 78,
+     "counts": {
+      "ACTIVE_UNCERTAIN": 71,
+      "QUESTIONABLE": 2,
+      "OUT": 5
+     },
+     "players": [
+      {
+       "playerId": "nfl-athlete-4362890",
+       "name": "Ben Brown",
+       "position": "C",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4565293",
+       "name": "Marcus Bryant",
+       "position": "OT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T16:43Z"
+      },
+      {
+       "playerId": "nfl-athlete-4685298",
+       "name": "Will Campbell",
+       "position": "OT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-19T20:18Z"
+      },
+      {
+       "playerId": "nfl-athlete-4695193",
+       "name": "Efton Chism III",
+       "position": "WR",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431526",
+       "name": "Dametrious Crownover",
+       "position": "OT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T16:43Z"
+      },
+      {
+       "playerId": "nfl-athlete-4240391",
+       "name": "Tommy DeVito",
+       "position": "QB",
+       "team": "NE",
+       "state": "QUESTIONABLE",
+       "because": "published designation: Questionable",
+       "injuryStatus": "Questionable",
+       "injuryStatedAt": "2026-12-19T18:15Z"
+      },
+      {
+       "playerId": "nfl-athlete-4361432",
+       "name": "Romeo Doubs",
+       "position": "WR",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4427095",
+       "name": "DeMario Douglas",
+       "position": "WR",
+       "team": "NE",
+       "state": "QUESTIONABLE",
+       "because": "published designation: Questionable",
+       "injuryStatus": "Questionable",
+       "injuryStatedAt": "2026-12-19T20:29Z"
+      },
+      {
+       "playerId": "nfl-athlete-4039505",
+       "name": "Reggie Gilliam",
+       "position": "FB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-19T20:19Z"
+      },
+      {
+       "playerId": "nfl-athlete-3046439",
+       "name": "Hunter Henry",
+       "position": "TE",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-2991662",
+       "name": "Mack Hollins",
+       "position": "WR",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4431431",
+       "name": "Corey Kiner",
+       "position": "RB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4698253",
+       "name": "Lan Larison",
+       "position": "RB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4372026",
+       "name": "Cameron Latu",
+       "position": "TE",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4921438",
+       "name": "Caleb Lomu",
+       "position": "OT",
+       "team": "NE",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-20T01:27Z"
+      },
+      {
+       "playerId": "nfl-athlete-4431452",
+       "name": "Drake Maye",
+       "position": "QB",
+       "team": "NE",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-14T14:23Z"
+      },
+      {
+       "playerId": "nfl-athlete-4431465",
+       "name": "Behren Morton",
+       "position": "QB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-13T17:02Z"
+      },
+      {
+       "playerId": "nfl-athlete-16771",
+       "name": "Morgan Moses",
+       "position": "OT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-19T20:19Z"
+      },
+      {
+       "playerId": "nfl-athlete-3055886",
+       "name": "Matt Pryor",
+       "position": "OT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-19T20:19Z"
+      },
+      {
+       "playerId": "nfl-athlete-4831959",
+       "name": "Eli Raridon",
+       "position": "TE",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4428394",
+       "name": "Walter Rouse",
+       "position": "OT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4916597",
+       "name": "Andrew Rupcich",
+       "position": "G",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4569173",
+       "name": "Rhamondre Stevenson",
+       "position": "RB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-20T19:09Z"
+      },
+      {
+       "playerId": "nfl-athlete-4259646",
+       "name": "Alijah Vera-Tucker",
+       "position": "G",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4613202",
+       "name": "Kyle Williams",
+       "position": "WR",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T16:43Z"
+      },
+      {
+       "playerId": "nfl-athlete-4599198",
+       "name": "Jared Wilson",
+       "position": "C",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4244310",
+       "name": "Mike Brown",
+       "position": "S",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-2574056",
+       "name": "Kevin Byard",
+       "position": "S",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T02:38Z"
+      },
+      {
+       "playerId": "nfl-athlete-4688779",
+       "name": "Channing Canada",
+       "position": "CB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T16:43Z"
+      },
+      {
+       "playerId": "nfl-athlete-3916923",
+       "name": "Carlton Davis III",
+       "position": "CB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4240042",
+       "name": "Cory Durden",
+       "position": "DT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-18T21:41Z"
+      },
+      {
+       "playerId": "nfl-athlete-4245273",
+       "name": "Christian Elliss",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T02:33Z"
+      },
+      {
+       "playerId": "nfl-athlete-4611993",
+       "name": "Joshua Farmer",
+       "position": "DT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4686772",
+       "name": "Christian Gonzalez",
+       "position": "CB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T02:26Z"
+      },
+      {
+       "playerId": "nfl-athlete-4567171",
+       "name": "Eric Gregory",
+       "position": "DT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-14T16:43Z"
+      },
+      {
+       "playerId": "nfl-athlete-4890074",
+       "name": "Erick Hunter",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4837244",
+       "name": "Gabe Jacas",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-16910",
+       "name": "DaQuan Jones",
+       "position": "DT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3915525",
+       "name": "Dre'Mont Jones",
+       "position": "DE",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4241720",
+       "name": "Marcus Jones",
+       "position": "CB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-19T01:16Z"
+      },
+      {
+       "playerId": "nfl-athlete-4428072",
+       "name": "Darius Muasau",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-19T20:19Z"
+      },
+      {
+       "playerId": "nfl-athlete-5085407",
+       "name": "Namdi Obiazor",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4688432",
+       "name": "Elijah Ponder",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4606666",
+       "name": "Karon Prunty",
+       "position": "CB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4432758",
+       "name": "Jaylen Reed",
+       "position": "S",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4047941",
+       "name": "Brenden Schooler",
+       "position": "S",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3129446",
+       "name": "Robert Spillane",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-12T02:31Z"
+      },
+      {
+       "playerId": "nfl-athlete-4431598",
+       "name": "Leonard Taylor III",
+       "position": "DT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4247722",
+       "name": "Benton Whitley",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4239699",
+       "name": "Milton Williams",
+       "position": "DT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4368113",
+       "name": "Charles Woods",
+       "position": "CB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4428930",
+       "name": "Craig Woodson",
+       "position": "S",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4695254",
+       "name": "Julian Ashby",
+       "position": "LS",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4569923",
+       "name": "Andy Borregales",
+       "position": "PK",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4035685",
+       "name": "Mitch Wishnowsky",
+       "position": "P",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4047646",
+       "name": "A.J. Brown",
+       "position": "WR",
+       "team": "NE",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-15T21:18Z"
+      },
+      {
+       "playerId": "nfl-athlete-4432710",
+       "name": "TreVeyon Henderson",
+       "position": "RB",
+       "team": "NE",
+       "state": "OUT",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-20T18:50Z"
+      },
+      {
+       "playerId": "nfl-athlete-4365395",
+       "name": "Julian Hill",
+       "position": "TE",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4698181",
+       "name": "Quintayvious Hutchins",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4912116",
+       "name": "Khalil Jacobs",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-3122793",
+       "name": "Harold Landry III",
+       "position": "LB",
+       "team": "NE",
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-15T19:10Z"
+      },
+      {
+       "playerId": "nfl-athlete-4676889",
+       "name": "Myles Montgomery",
+       "position": "RB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4046545",
+       "name": "Mike Onwenu",
+       "position": "G",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4683450",
+       "name": "Tommy Akingbesote",
+       "position": "DT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-2574511",
+       "name": "Brandon Allen",
+       "position": "QB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4573243",
+       "name": "Chandler Brayboy",
+       "position": "WR",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4688366",
+       "name": "Elliott Davison",
+       "position": "S",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5011554",
+       "name": "Kyle Dixon",
+       "position": "WR",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4690606",
+       "name": "Al'zillion Hamilton",
+       "position": "CB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4360413",
+       "name": "Shaka Heyward",
+       "position": "LB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4427600",
+       "name": "Terrell Jennings",
+       "position": "RB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5097854",
+       "name": "Lance Mason",
+       "position": "TE",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4360063",
+       "name": "Lorenz Metz",
+       "position": "OT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4369466",
+       "name": "Ryan Miller",
+       "position": "WR",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4242996",
+       "name": "Arron Mosby",
+       "position": "DE",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-5081728",
+       "name": "Jeremiah Pharms Jr.",
+       "position": "DT",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-15718",
+       "name": "Greg Van Roten",
+       "position": "G",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4036651",
+       "name": "Kindle Vildor",
+       "position": "CB",
+       "team": "NE",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      }
+     ],
+     "accounting": {
+      "input": 78,
+      "classified": 78,
+      "exact": true
+     }
+    }
+   }
+  }
+ ]
+}
