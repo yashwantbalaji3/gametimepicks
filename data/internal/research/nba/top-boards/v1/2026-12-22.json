@@ -14226,6 +14226,5684 @@
      "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
     }
    }
+  },
+  {
+   "edition": 3,
+   "frozenAt": "2026-12-22T19:33:29Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2026-12-22.json",
+    "sha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+    "artifactGeneratedAt": "2026-12-22T16:30:54Z",
+    "artifactInputAsOf": "2026-12-22T16:30:54Z",
+    "runs": 3,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401910169",
+     "tipoffUtc": "2026-12-23T00:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Washington Wizards",
+      "abbr": "WAS",
+      "espnAbbr": "WSH",
+      "providerTeamId": "27"
+     },
+     "away": {
+      "name": "Toronto Raptors",
+      "abbr": "TOR",
+      "espnAbbr": "TOR",
+      "providerTeamId": "28"
+     },
+     "forecastGeneratedAt": "2026-12-22T16:30:54Z",
+     "forecastInputAsOf": "2026-12-22T16:30:54Z",
+     "gamePayloadSha256": "43b3c5c127cdd4e2ab13913bb317ed10ea31e92bdc9f5b2219d5dd7710eda686",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401910170",
+     "tipoffUtc": "2026-12-23T01:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Oklahoma City Thunder",
+      "abbr": "OKC",
+      "espnAbbr": "OKC",
+      "providerTeamId": "25"
+     },
+     "away": {
+      "name": "Detroit Pistons",
+      "abbr": "DET",
+      "espnAbbr": "DET",
+      "providerTeamId": "8"
+     },
+     "forecastGeneratedAt": "2026-12-22T17:26:44Z",
+     "forecastInputAsOf": "2026-12-22T17:26:44Z",
+     "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401910171",
+     "tipoffUtc": "2026-12-23T03:30Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Golden State Warriors",
+      "abbr": "GSW",
+      "espnAbbr": "GS",
+      "providerTeamId": "9"
+     },
+     "away": {
+      "name": "Dallas Mavericks",
+      "abbr": "DAL",
+      "espnAbbr": "DAL",
+      "providerTeamId": "6"
+     },
+     "forecastGeneratedAt": "2026-12-22T19:33:29Z",
+     "forecastInputAsOf": "2026-12-22T19:33:29Z",
+     "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e3|points|401910171|5041939",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 29,
+        "mean": 29.13
+       },
+       "range": {
+        "p10": 18,
+        "p25": 23,
+        "p75": 35,
+        "p90": 40
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 41.44,
+       "minutesSd": 7.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 29.13,
+        "expectedMinutes": 41.44,
+        "p90": 40
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e3|points|401910171|5175737",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Yaxel Lendeborg",
+        "providerAthleteId": "5175737"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.51
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.19,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.51,
+        "expectedMinutes": 32.19,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e3|points|401910171|4709138",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Brandin Podziemski",
+        "providerAthleteId": "4709138"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 15,
+        "mean": 16.06
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.55,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.06,
+        "expectedMinutes": 33.55,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e3|points|401910171|4278049",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniel Gafford",
+        "providerAthleteId": "4278049"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.79
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 17,
+        "p90": 21
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.66,
+       "minutesSd": 8.32,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.79,
+        "expectedMinutes": 28.66,
+        "p90": 21
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e3|points|401910171|5211175",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Zaccharie Risacher",
+        "providerAthleteId": "5211175"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.26
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 15,
+        "p90": 19
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.9,
+       "minutesSd": 8.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.26,
+        "expectedMinutes": 26.9,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e3|points|401910171|4997536",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Gui Santos",
+        "providerAthleteId": "4997536"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 8,
+        "mean": 8.96
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 12,
+        "p90": 16
+       },
+       "playRate": 0.9714,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.2,
+       "minutesSd": 7.11,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 8.96,
+        "expectedMinutes": 21.2,
+        "p90": 16
+       }
+      }
+     ],
+     "eligibleCount": 6,
+     "shownCount": 6,
+     "withheld": {
+      "count": 30,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 5,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 10,
+       "MINUTES_TOO_UNCERTAIN": 3
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 15,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 14,
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "AVAILABILITY_OUT": 10,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990969",
+        "name": "Georges Niang",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3102531",
+        "name": "Kristaps Porzingis",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3134903",
+        "name": "Gary Payton II",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3213",
+        "name": "Al Horford",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3975",
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066436",
+        "name": "De'Anthony Melton",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278078",
+        "name": "P.J. Washington",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278594",
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4397040",
+        "name": "Brandon Williams",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397886",
+        "name": "Charles Bassey",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432171",
+        "name": "Moses Moody",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4433149",
+        "name": "LJ Cryer",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703396",
+        "name": "Graham Ike",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4897262",
+        "name": "Will Richard",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4897449",
+        "name": "Malevy Leons",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6430",
+        "name": "Jimmy Butler III",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6442",
+        "name": "Kyrie Irving",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6589",
+        "name": "Draymond Green",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e3|rebounds|401910171|5041939",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 8,
+        "mean": 8.03
+       },
+       "range": {
+        "p10": 4,
+        "p25": 6,
+        "p75": 10,
+        "p90": 12
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 41.44,
+       "minutesSd": 7.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 8.03,
+        "expectedMinutes": 41.44,
+        "p90": 12
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e3|rebounds|401910171|4278049",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniel Gafford",
+        "providerAthleteId": "4278049"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 8,
+        "mean": 7.88
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 10,
+        "p90": 13
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.66,
+       "minutesSd": 8.32,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.88,
+        "expectedMinutes": 28.66,
+        "p90": 13
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e3|rebounds|401910171|5175737",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Yaxel Lendeborg",
+        "providerAthleteId": "5175737"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 7,
+        "mean": 6.88
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.19,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.88,
+        "expectedMinutes": 32.19,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e3|rebounds|401910171|4709138",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Brandin Podziemski",
+        "providerAthleteId": "4709138"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 5,
+        "mean": 5.47
+       },
+       "range": {
+        "p10": 2,
+        "p25": 4,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.55,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.47,
+        "expectedMinutes": 33.55,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e3|rebounds|401910171|5211175",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Zaccharie Risacher",
+        "providerAthleteId": "5211175"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.85
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 9
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.9,
+       "minutesSd": 8.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.85,
+        "expectedMinutes": 26.9,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e3|rebounds|401910171|4997536",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Gui Santos",
+        "providerAthleteId": "4997536"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.81
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9714,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.2,
+       "minutesSd": 7.11,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.81,
+        "expectedMinutes": 21.2,
+        "p90": 7
+       }
+      }
+     ],
+     "eligibleCount": 6,
+     "shownCount": 6,
+     "withheld": {
+      "count": 30,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 5,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 10,
+       "MINUTES_TOO_UNCERTAIN": 3
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 15,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 14,
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "AVAILABILITY_OUT": 10,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990969",
+        "name": "Georges Niang",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3102531",
+        "name": "Kristaps Porzingis",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3134903",
+        "name": "Gary Payton II",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3213",
+        "name": "Al Horford",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3975",
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066436",
+        "name": "De'Anthony Melton",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278078",
+        "name": "P.J. Washington",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278594",
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4397040",
+        "name": "Brandon Williams",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397886",
+        "name": "Charles Bassey",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432171",
+        "name": "Moses Moody",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4433149",
+        "name": "LJ Cryer",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703396",
+        "name": "Graham Ike",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4897262",
+        "name": "Will Richard",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4897449",
+        "name": "Malevy Leons",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6430",
+        "name": "Jimmy Butler III",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6442",
+        "name": "Kyrie Irving",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6589",
+        "name": "Draymond Green",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e3|assists|401910171|5041939",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 7,
+        "mean": 7.3
+       },
+       "range": {
+        "p10": 4,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 41.44,
+       "minutesSd": 7.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.3,
+        "expectedMinutes": 41.44,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e3|assists|401910171|4709138",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Brandin Podziemski",
+        "providerAthleteId": "4709138"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 3.94
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.55,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.94,
+        "expectedMinutes": 33.55,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e3|assists|401910171|5175737",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Yaxel Lendeborg",
+        "providerAthleteId": "5175737"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 3.92
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.19,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.92,
+        "expectedMinutes": 32.19,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e3|assists|401910171|4997536",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Gui Santos",
+        "providerAthleteId": "4997536"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.27
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 5
+       },
+       "playRate": 0.9714,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.2,
+       "minutesSd": 7.11,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.27,
+        "expectedMinutes": 21.2,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e3|assists|401910171|4278049",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniel Gafford",
+        "providerAthleteId": "4278049"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.99
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.66,
+       "minutesSd": 8.32,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.99,
+        "expectedMinutes": 28.66,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e3|assists|401910171|5211175",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Zaccharie Risacher",
+        "providerAthleteId": "5211175"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.43
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.9,
+       "minutesSd": 8.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.43,
+        "expectedMinutes": 26.9,
+        "p90": 3
+       }
+      }
+     ],
+     "eligibleCount": 6,
+     "shownCount": 6,
+     "withheld": {
+      "count": 30,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 5,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 10,
+       "MINUTES_TOO_UNCERTAIN": 3
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 15,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 14,
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "AVAILABILITY_OUT": 10,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990969",
+        "name": "Georges Niang",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3102531",
+        "name": "Kristaps Porzingis",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3134903",
+        "name": "Gary Payton II",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3213",
+        "name": "Al Horford",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3975",
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066436",
+        "name": "De'Anthony Melton",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278078",
+        "name": "P.J. Washington",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278594",
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4397040",
+        "name": "Brandon Williams",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397886",
+        "name": "Charles Bassey",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432171",
+        "name": "Moses Moody",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4433149",
+        "name": "LJ Cryer",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703396",
+        "name": "Graham Ike",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4897262",
+        "name": "Will Richard",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4897449",
+        "name": "Malevy Leons",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6430",
+        "name": "Jimmy Butler III",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6442",
+        "name": "Kyrie Irving",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6589",
+        "name": "Draymond Green",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e3|threes|401910171|4709138",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Brandin Podziemski",
+        "providerAthleteId": "4709138"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.37
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 5
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.55,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.37,
+        "expectedMinutes": 33.55,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e3|threes|401910171|5175737",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Yaxel Lendeborg",
+        "providerAthleteId": "5175737"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.78
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.19,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.78,
+        "expectedMinutes": 32.19,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e3|threes|401910171|5041939",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.66
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 41.44,
+       "minutesSd": 7.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.66,
+        "expectedMinutes": 41.44,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e3|threes|401910171|5211175",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Zaccharie Risacher",
+        "providerAthleteId": "5211175"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.46
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.9,
+       "minutesSd": 8.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.46,
+        "expectedMinutes": 26.9,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e3|threes|401910171|4997536",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Gui Santos",
+        "providerAthleteId": "4997536"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.09
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9714,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.2,
+       "minutesSd": 7.11,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.09,
+        "expectedMinutes": 21.2,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e3|threes|401910171|4278049",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniel Gafford",
+        "providerAthleteId": "4278049"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 0,
+        "mean": 0.25
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.66,
+       "minutesSd": 8.32,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.25,
+        "expectedMinutes": 28.66,
+        "p90": 1
+       }
+      }
+     ],
+     "eligibleCount": 6,
+     "shownCount": 6,
+     "withheld": {
+      "count": 30,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 5,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 10,
+       "MINUTES_TOO_UNCERTAIN": 3
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 15,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 14,
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "AVAILABILITY_OUT": 10,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990969",
+        "name": "Georges Niang",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3102531",
+        "name": "Kristaps Porzingis",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3134903",
+        "name": "Gary Payton II",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3213",
+        "name": "Al Horford",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3975",
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066436",
+        "name": "De'Anthony Melton",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278078",
+        "name": "P.J. Washington",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278594",
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4397040",
+        "name": "Brandon Williams",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397886",
+        "name": "Charles Bassey",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432171",
+        "name": "Moses Moody",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4433149",
+        "name": "LJ Cryer",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703396",
+        "name": "Graham Ike",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4897262",
+        "name": "Will Richard",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4897449",
+        "name": "Malevy Leons",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6430",
+        "name": "Jimmy Butler III",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6442",
+        "name": "Kyrie Irving",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6589",
+        "name": "Draymond Green",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e3|pra|401910171|5041939",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 44,
+        "mean": 44.47
+       },
+       "range": {
+        "p10": 30,
+        "p25": 37,
+        "p75": 52,
+        "p90": 59
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 41.44,
+       "minutesSd": 7.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 44.47,
+        "expectedMinutes": 41.44,
+        "p90": 59
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e3|pra|401910171|5175737",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Yaxel Lendeborg",
+        "providerAthleteId": "5175737"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 28,
+        "mean": 28.31
+       },
+       "range": {
+        "p10": 17,
+        "p25": 22,
+        "p75": 34,
+        "p90": 41
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.19,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 28.31,
+        "expectedMinutes": 32.19,
+        "p90": 41
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e3|pra|401910171|4709138",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Brandin Podziemski",
+        "providerAthleteId": "4709138"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 25,
+        "mean": 25.47
+       },
+       "range": {
+        "p10": 15,
+        "p25": 19,
+        "p75": 31,
+        "p90": 37
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.55,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.47,
+        "expectedMinutes": 33.55,
+        "p90": 37
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e3|pra|401910171|4278049",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniel Gafford",
+        "providerAthleteId": "4278049"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.66
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 28,
+        "p90": 35
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.66,
+       "minutesSd": 8.32,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.66,
+        "expectedMinutes": 28.66,
+        "p90": 35
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e3|pra|401910171|5211175",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Zaccharie Risacher",
+        "providerAthleteId": "5211175"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.54
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 22,
+        "p90": 28
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.9,
+       "minutesSd": 8.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.54,
+        "expectedMinutes": 26.9,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e3|pra|401910171|4997536",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Gui Santos",
+        "providerAthleteId": "4997536"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 14,
+        "mean": 15.04
+       },
+       "range": {
+        "p10": 6,
+        "p25": 10,
+        "p75": 19,
+        "p90": 25
+       },
+       "playRate": 0.9714,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.2,
+       "minutesSd": 7.11,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.04,
+        "expectedMinutes": 21.2,
+        "p90": 25
+       }
+      }
+     ],
+     "eligibleCount": 6,
+     "shownCount": 6,
+     "withheld": {
+      "count": 30,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 5,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 10,
+       "MINUTES_TOO_UNCERTAIN": 3
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 15,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 14,
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "AVAILABILITY_OUT": 10,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990969",
+        "name": "Georges Niang",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3102531",
+        "name": "Kristaps Porzingis",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3134903",
+        "name": "Gary Payton II",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3213",
+        "name": "Al Horford",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3975",
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066436",
+        "name": "De'Anthony Melton",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278078",
+        "name": "P.J. Washington",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278594",
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4397040",
+        "name": "Brandon Williams",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397886",
+        "name": "Charles Bassey",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432171",
+        "name": "Moses Moody",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4433149",
+        "name": "LJ Cryer",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703396",
+        "name": "Graham Ike",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4897262",
+        "name": "Will Richard",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4897449",
+        "name": "Malevy Leons",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6430",
+        "name": "Jimmy Butler III",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6442",
+        "name": "Kyrie Irving",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6589",
+        "name": "Draymond Green",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e3|ptsReb|401910171|5041939",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 37,
+        "mean": 37.17
+       },
+       "range": {
+        "p10": 24,
+        "p25": 30,
+        "p75": 44,
+        "p90": 50
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 41.44,
+       "minutesSd": 7.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 37.17,
+        "expectedMinutes": 41.44,
+        "p90": 50
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e3|ptsReb|401910171|5175737",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Yaxel Lendeborg",
+        "providerAthleteId": "5175737"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 24,
+        "mean": 24.4
+       },
+       "range": {
+        "p10": 14,
+        "p25": 18,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.19,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 24.4,
+        "expectedMinutes": 32.19,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e3|ptsReb|401910171|4709138",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Brandin Podziemski",
+        "providerAthleteId": "4709138"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.53
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 32
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.55,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.53,
+        "expectedMinutes": 33.55,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e3|ptsReb|401910171|4278049",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniel Gafford",
+        "providerAthleteId": "4278049"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.67
+       },
+       "range": {
+        "p10": 10,
+        "p25": 15,
+        "p75": 26,
+        "p90": 32
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.66,
+       "minutesSd": 8.32,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.67,
+        "expectedMinutes": 28.66,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e3|ptsReb|401910171|5211175",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Zaccharie Risacher",
+        "providerAthleteId": "5211175"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 15,
+        "mean": 16.11
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.9,
+       "minutesSd": 8.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.11,
+        "expectedMinutes": 26.9,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e3|ptsReb|401910171|4997536",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Gui Santos",
+        "providerAthleteId": "4997536"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.77
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 17,
+        "p90": 22
+       },
+       "playRate": 0.9714,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.2,
+       "minutesSd": 7.11,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.77,
+        "expectedMinutes": 21.2,
+        "p90": 22
+       }
+      }
+     ],
+     "eligibleCount": 6,
+     "shownCount": 6,
+     "withheld": {
+      "count": 30,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 5,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 10,
+       "MINUTES_TOO_UNCERTAIN": 3
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 15,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 14,
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "AVAILABILITY_OUT": 10,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990969",
+        "name": "Georges Niang",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3102531",
+        "name": "Kristaps Porzingis",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3134903",
+        "name": "Gary Payton II",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3213",
+        "name": "Al Horford",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3975",
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066436",
+        "name": "De'Anthony Melton",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278078",
+        "name": "P.J. Washington",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278594",
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4397040",
+        "name": "Brandon Williams",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397886",
+        "name": "Charles Bassey",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432171",
+        "name": "Moses Moody",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4433149",
+        "name": "LJ Cryer",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703396",
+        "name": "Graham Ike",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4897262",
+        "name": "Will Richard",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4897449",
+        "name": "Malevy Leons",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6430",
+        "name": "Jimmy Butler III",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6442",
+        "name": "Kyrie Irving",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6589",
+        "name": "Draymond Green",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e3|ptsAst|401910171|5041939",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cooper Flagg",
+        "providerAthleteId": "5041939"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 36,
+        "mean": 36.43
+       },
+       "range": {
+        "p10": 24,
+        "p25": 30,
+        "p75": 43,
+        "p90": 49
+       },
+       "playRate": 0.9768,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 41.44,
+       "minutesSd": 7.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 36.43,
+        "expectedMinutes": 41.44,
+        "p90": 49
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e3|ptsAst|401910171|5175737",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Yaxel Lendeborg",
+        "providerAthleteId": "5175737"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.43
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 26,
+        "p90": 32
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.19,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.43,
+        "expectedMinutes": 32.19,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e3|ptsAst|401910171|4709138",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Brandin Podziemski",
+        "providerAthleteId": "4709138"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 19,
+        "mean": 20.01
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 25,
+        "p90": 30
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.55,
+       "minutesSd": 7.02,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.01,
+        "expectedMinutes": 33.55,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e3|ptsAst|401910171|4278049",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniel Gafford",
+        "providerAthleteId": "4278049"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.78
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 24
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.66,
+       "minutesSd": 8.32,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.78,
+        "expectedMinutes": 28.66,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e3|ptsAst|401910171|5211175",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Zaccharie Risacher",
+        "providerAthleteId": "5211175"
+       },
+       "team": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "opponent": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "homeAway": "away",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.7
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 17,
+        "p90": 21
+       },
+       "playRate": 0.9656,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.9,
+       "minutesSd": 8.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.7,
+        "expectedMinutes": 26.9,
+        "p90": 21
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e3|ptsAst|401910171|4997536",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Gui Santos",
+        "providerAthleteId": "4997536"
+       },
+       "team": {
+        "name": "Golden State Warriors",
+        "abbr": "GSW",
+        "espnAbbr": "GS",
+        "providerTeamId": "9"
+       },
+       "opponent": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL",
+        "espnAbbr": "DAL",
+        "providerTeamId": "6"
+       },
+       "homeAway": "home",
+       "eventId": "401910171",
+       "tipoffUtc": "2026-12-23T03:30Z",
+       "projection": {
+        "p50": 10,
+        "mean": 11.23
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 15,
+        "p90": 19
+       },
+       "playRate": 0.9714,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 21.2,
+       "minutesSd": 7.11,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T19:33:29Z",
+        "generatedAt": "2026-12-22T19:33:29Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "90e5f5c1be730e88063f0f30a4efbba364747fe257699157f68bbc8b7d906186",
+        "gamePayloadSha256": "e34eaacfb9b74b2e54959d1cf8682229819bb98681b073ea7e45b7816815d332"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.23,
+        "expectedMinutes": 21.2,
+        "p90": 19
+       }
+      }
+     ],
+     "eligibleCount": 6,
+     "shownCount": 6,
+     "withheld": {
+      "count": 30,
+      "byPrimaryReason": {
+       "INJURY_DESIGNATION": 5,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 4,
+       "AVAILABILITY_OUT": 10,
+       "MINUTES_TOO_UNCERTAIN": 3
+      },
+      "byReason": {
+       "INJURY_DESIGNATION": 15,
+       "LOW_PLAY_RATE": 8,
+       "LOW_EXPECTED_MINUTES": 14,
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "AVAILABILITY_OUT": 10,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990969",
+        "name": "Georges Niang",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3102531",
+        "name": "Kristaps Porzingis",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3134903",
+        "name": "Gary Payton II",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3138160",
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3213",
+        "name": "Al Horford",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3975",
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4066436",
+        "name": "De'Anthony Melton",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278078",
+        "name": "P.J. Washington",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4278594",
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4397040",
+        "name": "Brandon Williams",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397886",
+        "name": "Charles Bassey",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432107",
+        "name": "Marcus Sasser",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432171",
+        "name": "Moses Moody",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432582",
+        "name": "Max Christie",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4433149",
+        "name": "LJ Cryer",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593125",
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4683688",
+        "name": "Dereck Lively II",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4701208",
+        "name": "Moussa Cisse",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4703396",
+        "name": "Graham Ike",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4873153",
+        "name": "Morez Johnson Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4896372",
+        "name": "Walter Clayton Jr.",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4897262",
+        "name": "Will Richard",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4897449",
+        "name": "Malevy Leons",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105806",
+        "name": "Jett Howard",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5106040",
+        "name": "Tobi Lawal",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5148538",
+        "name": "Tarik Biberovic",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6430",
+        "name": "Jimmy Butler III",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6442",
+        "name": "Kyrie Irving",
+        "team": "DAL",
+        "eventId": "401910171",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6589",
+        "name": "Draymond Green",
+        "team": "GSW",
+        "eventId": "401910171",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
   }
  ]
 }
