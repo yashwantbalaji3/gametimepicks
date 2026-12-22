@@ -7369,6 +7369,6863 @@
      "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
     }
    }
+  },
+  {
+   "edition": 2,
+   "frozenAt": "2026-12-22T17:26:44Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2026-12-22.json",
+    "sha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+    "artifactGeneratedAt": "2026-12-22T16:30:54Z",
+    "artifactInputAsOf": "2026-12-22T16:30:54Z",
+    "runs": 2,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401910169",
+     "tipoffUtc": "2026-12-23T00:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Washington Wizards",
+      "abbr": "WAS",
+      "espnAbbr": "WSH",
+      "providerTeamId": "27"
+     },
+     "away": {
+      "name": "Toronto Raptors",
+      "abbr": "TOR",
+      "espnAbbr": "TOR",
+      "providerTeamId": "28"
+     },
+     "forecastGeneratedAt": "2026-12-22T16:30:54Z",
+     "forecastInputAsOf": "2026-12-22T16:30:54Z",
+     "gamePayloadSha256": "43b3c5c127cdd4e2ab13913bb317ed10ea31e92bdc9f5b2219d5dd7710eda686",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401910170",
+     "tipoffUtc": "2026-12-23T01:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Oklahoma City Thunder",
+      "abbr": "OKC",
+      "espnAbbr": "OKC",
+      "providerTeamId": "25"
+     },
+     "away": {
+      "name": "Detroit Pistons",
+      "abbr": "DET",
+      "espnAbbr": "DET",
+      "providerTeamId": "8"
+     },
+     "forecastGeneratedAt": "2026-12-22T17:26:44Z",
+     "forecastInputAsOf": "2026-12-22T17:26:44Z",
+     "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e2|points|401910170|4278073",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Shai Gilgeous-Alexander",
+        "providerAthleteId": "4278073"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 31,
+        "mean": 31.77
+       },
+       "range": {
+        "p10": 20,
+        "p25": 25,
+        "p75": 38,
+        "p90": 44
+       },
+       "playRate": 0.9741,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.77,
+       "minutesSd": 6.93,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 31.77,
+        "expectedMinutes": 38.77,
+        "p90": 44
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e2|points|401910170|4683778",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jared McCain",
+        "providerAthleteId": "4683778"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 15.06
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 25
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.14,
+       "minutesSd": 8.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.06,
+        "expectedMinutes": 30.14,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e2|points|401910170|5107199",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniss Jenkins",
+        "providerAthleteId": "5107199"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.39
+       },
+       "range": {
+        "p10": 6,
+        "p25": 10,
+        "p75": 19,
+        "p90": 23
+       },
+       "playRate": 0.9692,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.02,
+       "minutesSd": 8.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.39,
+        "expectedMinutes": 32.02,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e2|points|401910170|3157465",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Duncan Robinson",
+        "providerAthleteId": "3157465"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.32
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 17,
+        "p90": 22
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.04,
+       "minutesSd": 7.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.32,
+        "expectedMinutes": 29.04,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e2|points|401910170|3908845",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "John Collins",
+        "providerAthleteId": "3908845"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.93
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.61,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.93,
+        "expectedMinutes": 25.61,
+        "p90": 20
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e2|points|401910170|5174983",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aday Mara",
+        "providerAthleteId": "5174983"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.6
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 15,
+        "p90": 20
+       },
+       "playRate": 0.9666,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.95,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.6,
+        "expectedMinutes": 26.95,
+        "p90": 20
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-22|v1|e2|points|401910170|4684742",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ausar Thompson",
+        "providerAthleteId": "4684742"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.8
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 14,
+        "p90": 18
+       },
+       "playRate": 0.9762,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.83,
+       "minutesSd": 7.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.8,
+        "expectedMinutes": 29.83,
+        "p90": 18
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-22|v1|e2|points|401910170|4066372",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kevin Huerter",
+        "providerAthleteId": "4066372"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.73
+       },
+       "range": {
+        "p10": 4,
+        "p25": 6,
+        "p75": 14,
+        "p90": 19
+       },
+       "playRate": 0.963,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.37,
+       "minutesSd": 7.76,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.73,
+        "expectedMinutes": 26.37,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-22|v1|e2|points|401910170|4222252",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Isaiah Hartenstein",
+        "providerAthleteId": "4222252"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.41
+       },
+       "range": {
+        "p10": 3,
+        "p25": 6,
+        "p75": 12,
+        "p90": 16
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.41,
+        "expectedMinutes": 29.18,
+        "p90": 16
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "LOW_EXPECTED_MINUTES": 2,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_UNVERIFIED": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2596112",
+        "name": "Javonte Green",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "2990962",
+        "name": "Taurean Prince",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "2991350",
+        "name": "Alex Caruso",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3133626",
+        "name": "Kenrich Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4278562",
+        "name": "Paul Reed",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4395702",
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4397449",
+        "name": "Elijah Harkless",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397882",
+        "name": "Tolu Smith",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432166",
+        "name": "Cade Cunningham",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432185",
+        "name": "Micah Peavy",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432823",
+        "name": "Jaylin Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4433255",
+        "name": "Chet Holmgren",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433621",
+        "name": "Jalen Duren",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4593803",
+        "name": "Jalen Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683692",
+        "name": "Cason Wallace",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683771",
+        "name": "Ronald Holland II",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4684208",
+        "name": "Brooks Barnhizer",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700852",
+        "name": "Chaz Lanier",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702384",
+        "name": "Nique Clifford",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4900671",
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5037878",
+        "name": "Ugonna Onyenso",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5061603",
+        "name": "Thomas Sorber",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105800",
+        "name": "Josh Dix",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5107818",
+        "name": "Isaac Jones",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5159925",
+        "name": "Nikola Topic",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5241364",
+        "name": "Bennett Stirtz",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5258459",
+        "name": "Ebuka Okorie",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|4222252",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Isaiah Hartenstein",
+        "providerAthleteId": "4222252"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.8
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 14,
+        "p90": 17
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.8,
+        "expectedMinutes": 29.18,
+        "p90": 17
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|5174983",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aday Mara",
+        "providerAthleteId": "5174983"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 7.84
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 10,
+        "p90": 13
+       },
+       "playRate": 0.9666,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.95,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.84,
+        "expectedMinutes": 26.95,
+        "p90": 13
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|4684742",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ausar Thompson",
+        "providerAthleteId": "4684742"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 7.09
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 12
+       },
+       "playRate": 0.9762,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.83,
+       "minutesSd": 7.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.09,
+        "expectedMinutes": 29.83,
+        "p90": 12
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|3908845",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "John Collins",
+        "providerAthleteId": "3908845"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 5.13
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.61,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.13,
+        "expectedMinutes": 25.61,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|4278073",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Shai Gilgeous-Alexander",
+        "providerAthleteId": "4278073"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.75
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9741,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.77,
+       "minutesSd": 6.93,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.75,
+        "expectedMinutes": 38.77,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|4066372",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kevin Huerter",
+        "providerAthleteId": "4066372"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.5
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.963,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.37,
+       "minutesSd": 7.76,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.5,
+        "expectedMinutes": 26.37,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|5107199",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniss Jenkins",
+        "providerAthleteId": "5107199"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.49
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9692,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.02,
+       "minutesSd": 8.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.49,
+        "expectedMinutes": 32.02,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|4683778",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jared McCain",
+        "providerAthleteId": "4683778"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.18
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.14,
+       "minutesSd": 8.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.18,
+        "expectedMinutes": 30.14,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-22|v1|e2|rebounds|401910170|3157465",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Duncan Robinson",
+        "providerAthleteId": "3157465"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.58
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.04,
+       "minutesSd": 7.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.58,
+        "expectedMinutes": 29.04,
+        "p90": 5
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "LOW_EXPECTED_MINUTES": 2,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_UNVERIFIED": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2596112",
+        "name": "Javonte Green",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "2990962",
+        "name": "Taurean Prince",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "2991350",
+        "name": "Alex Caruso",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3133626",
+        "name": "Kenrich Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4278562",
+        "name": "Paul Reed",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4395702",
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4397449",
+        "name": "Elijah Harkless",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397882",
+        "name": "Tolu Smith",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432166",
+        "name": "Cade Cunningham",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432185",
+        "name": "Micah Peavy",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432823",
+        "name": "Jaylin Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4433255",
+        "name": "Chet Holmgren",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433621",
+        "name": "Jalen Duren",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4593803",
+        "name": "Jalen Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683692",
+        "name": "Cason Wallace",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683771",
+        "name": "Ronald Holland II",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4684208",
+        "name": "Brooks Barnhizer",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700852",
+        "name": "Chaz Lanier",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702384",
+        "name": "Nique Clifford",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4900671",
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5037878",
+        "name": "Ugonna Onyenso",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5061603",
+        "name": "Thomas Sorber",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105800",
+        "name": "Josh Dix",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5107818",
+        "name": "Isaac Jones",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5159925",
+        "name": "Nikola Topic",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5241364",
+        "name": "Bennett Stirtz",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5258459",
+        "name": "Ebuka Okorie",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|4278073",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Shai Gilgeous-Alexander",
+        "providerAthleteId": "4278073"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.31
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 8,
+        "p90": 10
+       },
+       "playRate": 0.9741,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.77,
+       "minutesSd": 6.93,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.31,
+        "expectedMinutes": 38.77,
+        "p90": 10
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|5107199",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniss Jenkins",
+        "providerAthleteId": "5107199"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.87
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9692,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.02,
+       "minutesSd": 8.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.87,
+        "expectedMinutes": 32.02,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|4684742",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ausar Thompson",
+        "providerAthleteId": "4684742"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.39
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 7
+       },
+       "playRate": 0.9762,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.83,
+       "minutesSd": 7.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.39,
+        "expectedMinutes": 29.83,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|4222252",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Isaiah Hartenstein",
+        "providerAthleteId": "4222252"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 3.81
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.81,
+        "expectedMinutes": 29.18,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|4066372",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kevin Huerter",
+        "providerAthleteId": "4066372"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.04
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.963,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.37,
+       "minutesSd": 7.76,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.04,
+        "expectedMinutes": 26.37,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|3157465",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Duncan Robinson",
+        "providerAthleteId": "3157465"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.27
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.04,
+       "minutesSd": 7.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.27,
+        "expectedMinutes": 29.04,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|5174983",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aday Mara",
+        "providerAthleteId": "5174983"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.17
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9666,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.95,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.17,
+        "expectedMinutes": 26.95,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|4683778",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jared McCain",
+        "providerAthleteId": "4683778"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.94
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.14,
+       "minutesSd": 8.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.94,
+        "expectedMinutes": 30.14,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-22|v1|e2|assists|401910170|3908845",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "John Collins",
+        "providerAthleteId": "3908845"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.12
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.61,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.12,
+        "expectedMinutes": 25.61,
+        "p90": 3
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "LOW_EXPECTED_MINUTES": 2,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_UNVERIFIED": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2596112",
+        "name": "Javonte Green",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "2990962",
+        "name": "Taurean Prince",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "2991350",
+        "name": "Alex Caruso",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3133626",
+        "name": "Kenrich Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4278562",
+        "name": "Paul Reed",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4395702",
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4397449",
+        "name": "Elijah Harkless",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397882",
+        "name": "Tolu Smith",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432166",
+        "name": "Cade Cunningham",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432185",
+        "name": "Micah Peavy",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432823",
+        "name": "Jaylin Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4433255",
+        "name": "Chet Holmgren",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433621",
+        "name": "Jalen Duren",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4593803",
+        "name": "Jalen Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683692",
+        "name": "Cason Wallace",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683771",
+        "name": "Ronald Holland II",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4684208",
+        "name": "Brooks Barnhizer",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700852",
+        "name": "Chaz Lanier",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702384",
+        "name": "Nique Clifford",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4900671",
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5037878",
+        "name": "Ugonna Onyenso",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5061603",
+        "name": "Thomas Sorber",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105800",
+        "name": "Josh Dix",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5107818",
+        "name": "Isaac Jones",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5159925",
+        "name": "Nikola Topic",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5241364",
+        "name": "Bennett Stirtz",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5258459",
+        "name": "Ebuka Okorie",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|3157465",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Duncan Robinson",
+        "providerAthleteId": "3157465"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.91
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.04,
+       "minutesSd": 7.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.91,
+        "expectedMinutes": 29.04,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|4683778",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jared McCain",
+        "providerAthleteId": "4683778"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.53
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.14,
+       "minutesSd": 8.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.53,
+        "expectedMinutes": 30.14,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|4278073",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Shai Gilgeous-Alexander",
+        "providerAthleteId": "4278073"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.13
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9741,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.77,
+       "minutesSd": 6.93,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.13,
+        "expectedMinutes": 38.77,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|5107199",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniss Jenkins",
+        "providerAthleteId": "5107199"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.98
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9692,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.02,
+       "minutesSd": 8.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.98,
+        "expectedMinutes": 32.02,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|4066372",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kevin Huerter",
+        "providerAthleteId": "4066372"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.59
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.963,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.37,
+       "minutesSd": 7.76,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.59,
+        "expectedMinutes": 26.37,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|3908845",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "John Collins",
+        "providerAthleteId": "3908845"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.36
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.61,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.36,
+        "expectedMinutes": 25.61,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|5174983",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aday Mara",
+        "providerAthleteId": "5174983"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 0,
+        "mean": 0.28
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "playRate": 0.9666,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.95,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.28,
+        "expectedMinutes": 26.95,
+        "p90": 1
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|4222252",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Isaiah Hartenstein",
+        "providerAthleteId": "4222252"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 0,
+        "mean": 0.21
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.21,
+        "expectedMinutes": 29.18,
+        "p90": 1
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-22|v1|e2|threes|401910170|4684742",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ausar Thompson",
+        "providerAthleteId": "4684742"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 0,
+        "mean": 0.19
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "playRate": 0.9762,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.83,
+       "minutesSd": 7.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.19,
+        "expectedMinutes": 29.83,
+        "p90": 1
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "LOW_EXPECTED_MINUTES": 2,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_UNVERIFIED": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2596112",
+        "name": "Javonte Green",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "2990962",
+        "name": "Taurean Prince",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "2991350",
+        "name": "Alex Caruso",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3133626",
+        "name": "Kenrich Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4278562",
+        "name": "Paul Reed",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4395702",
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4397449",
+        "name": "Elijah Harkless",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397882",
+        "name": "Tolu Smith",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432166",
+        "name": "Cade Cunningham",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432185",
+        "name": "Micah Peavy",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432823",
+        "name": "Jaylin Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4433255",
+        "name": "Chet Holmgren",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433621",
+        "name": "Jalen Duren",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4593803",
+        "name": "Jalen Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683692",
+        "name": "Cason Wallace",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683771",
+        "name": "Ronald Holland II",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4684208",
+        "name": "Brooks Barnhizer",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700852",
+        "name": "Chaz Lanier",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702384",
+        "name": "Nique Clifford",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4900671",
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5037878",
+        "name": "Ugonna Onyenso",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5061603",
+        "name": "Thomas Sorber",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105800",
+        "name": "Josh Dix",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5107818",
+        "name": "Isaac Jones",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5159925",
+        "name": "Nikola Topic",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5241364",
+        "name": "Bennett Stirtz",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5258459",
+        "name": "Ebuka Okorie",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|4278073",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Shai Gilgeous-Alexander",
+        "providerAthleteId": "4278073"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 43,
+        "mean": 42.83
+       },
+       "range": {
+        "p10": 29,
+        "p25": 35,
+        "p75": 50,
+        "p90": 57
+       },
+       "playRate": 0.9741,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.77,
+       "minutesSd": 6.93,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 42.83,
+        "expectedMinutes": 38.77,
+        "p90": 57
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|4222252",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Isaiah Hartenstein",
+        "providerAthleteId": "4222252"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 23,
+        "mean": 24.02
+       },
+       "range": {
+        "p10": 13,
+        "p25": 18,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 24.02,
+        "expectedMinutes": 29.18,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|5107199",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniss Jenkins",
+        "providerAthleteId": "5107199"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.76
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 28,
+        "p90": 34
+       },
+       "playRate": 0.9692,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.02,
+       "minutesSd": 8.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.76,
+        "expectedMinutes": 32.02,
+        "p90": 34
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|4684742",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ausar Thompson",
+        "providerAthleteId": "4684742"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.29
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 28,
+        "p90": 33
+       },
+       "playRate": 0.9762,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.83,
+       "minutesSd": 7.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.29,
+        "expectedMinutes": 29.83,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|5174983",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aday Mara",
+        "providerAthleteId": "5174983"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.61
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 27,
+        "p90": 33
+       },
+       "playRate": 0.9666,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.95,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.61,
+        "expectedMinutes": 26.95,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|4683778",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jared McCain",
+        "providerAthleteId": "4683778"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 20.18
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 26,
+        "p90": 31
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.14,
+       "minutesSd": 8.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.18,
+        "expectedMinutes": 30.14,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|3908845",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "John Collins",
+        "providerAthleteId": "3908845"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.18
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.61,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.18,
+        "expectedMinutes": 25.61,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|3157465",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Duncan Robinson",
+        "providerAthleteId": "3157465"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 18.16
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.04,
+       "minutesSd": 7.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.16,
+        "expectedMinutes": 29.04,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-22|v1|e2|pra|401910170|4066372",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kevin Huerter",
+        "providerAthleteId": "4066372"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.26
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 22,
+        "p90": 28
+       },
+       "playRate": 0.963,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.37,
+       "minutesSd": 7.76,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.26,
+        "expectedMinutes": 26.37,
+        "p90": 28
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "LOW_EXPECTED_MINUTES": 2,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_UNVERIFIED": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2596112",
+        "name": "Javonte Green",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "2990962",
+        "name": "Taurean Prince",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "2991350",
+        "name": "Alex Caruso",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3133626",
+        "name": "Kenrich Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4278562",
+        "name": "Paul Reed",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4395702",
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4397449",
+        "name": "Elijah Harkless",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397882",
+        "name": "Tolu Smith",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432166",
+        "name": "Cade Cunningham",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432185",
+        "name": "Micah Peavy",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432823",
+        "name": "Jaylin Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4433255",
+        "name": "Chet Holmgren",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433621",
+        "name": "Jalen Duren",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4593803",
+        "name": "Jalen Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683692",
+        "name": "Cason Wallace",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683771",
+        "name": "Ronald Holland II",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4684208",
+        "name": "Brooks Barnhizer",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700852",
+        "name": "Chaz Lanier",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702384",
+        "name": "Nique Clifford",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4900671",
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5037878",
+        "name": "Ugonna Onyenso",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5061603",
+        "name": "Thomas Sorber",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105800",
+        "name": "Josh Dix",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5107818",
+        "name": "Isaac Jones",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5159925",
+        "name": "Nikola Topic",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5241364",
+        "name": "Bennett Stirtz",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5258459",
+        "name": "Ebuka Okorie",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|4278073",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Shai Gilgeous-Alexander",
+        "providerAthleteId": "4278073"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 36,
+        "mean": 36.52
+       },
+       "range": {
+        "p10": 24,
+        "p25": 29,
+        "p75": 43,
+        "p90": 50
+       },
+       "playRate": 0.9741,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.77,
+       "minutesSd": 6.93,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 36.52,
+        "expectedMinutes": 38.77,
+        "p90": 50
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|4222252",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Isaiah Hartenstein",
+        "providerAthleteId": "4222252"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 20.21
+       },
+       "range": {
+        "p10": 11,
+        "p25": 14,
+        "p75": 25,
+        "p90": 31
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.21,
+        "expectedMinutes": 29.18,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|5174983",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aday Mara",
+        "providerAthleteId": "5174983"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.44
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 24,
+        "p90": 30
+       },
+       "playRate": 0.9666,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.95,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.44,
+        "expectedMinutes": 26.95,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|4683778",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jared McCain",
+        "providerAthleteId": "4683778"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.24
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 29
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.14,
+       "minutesSd": 8.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.24,
+        "expectedMinutes": 30.14,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|4684742",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ausar Thompson",
+        "providerAthleteId": "4684742"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.89
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 22,
+        "p90": 28
+       },
+       "playRate": 0.9762,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.83,
+       "minutesSd": 7.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.89,
+        "expectedMinutes": 29.83,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|5107199",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniss Jenkins",
+        "providerAthleteId": "5107199"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.89
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9692,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.02,
+       "minutesSd": 8.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.89,
+        "expectedMinutes": 32.02,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|3908845",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "John Collins",
+        "providerAthleteId": "3908845"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 17.06
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 21,
+        "p90": 27
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.61,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.06,
+        "expectedMinutes": 25.61,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|3157465",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Duncan Robinson",
+        "providerAthleteId": "3157465"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.89
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.04,
+       "minutesSd": 7.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.89,
+        "expectedMinutes": 29.04,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-22|v1|e2|ptsReb|401910170|4066372",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kevin Huerter",
+        "providerAthleteId": "4066372"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 14.23
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 23
+       },
+       "playRate": 0.963,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.37,
+       "minutesSd": 7.76,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.23,
+        "expectedMinutes": 26.37,
+        "p90": 23
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "LOW_EXPECTED_MINUTES": 2,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_UNVERIFIED": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2596112",
+        "name": "Javonte Green",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "2990962",
+        "name": "Taurean Prince",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "2991350",
+        "name": "Alex Caruso",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3133626",
+        "name": "Kenrich Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4278562",
+        "name": "Paul Reed",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4395702",
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4397449",
+        "name": "Elijah Harkless",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397882",
+        "name": "Tolu Smith",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432166",
+        "name": "Cade Cunningham",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432185",
+        "name": "Micah Peavy",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432823",
+        "name": "Jaylin Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4433255",
+        "name": "Chet Holmgren",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433621",
+        "name": "Jalen Duren",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4593803",
+        "name": "Jalen Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683692",
+        "name": "Cason Wallace",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683771",
+        "name": "Ronald Holland II",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4684208",
+        "name": "Brooks Barnhizer",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700852",
+        "name": "Chaz Lanier",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702384",
+        "name": "Nique Clifford",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4900671",
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5037878",
+        "name": "Ugonna Onyenso",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5061603",
+        "name": "Thomas Sorber",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105800",
+        "name": "Josh Dix",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5107818",
+        "name": "Isaac Jones",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5159925",
+        "name": "Nikola Topic",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5241364",
+        "name": "Bennett Stirtz",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5258459",
+        "name": "Ebuka Okorie",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|4278073",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Shai Gilgeous-Alexander",
+        "providerAthleteId": "4278073"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 38,
+        "mean": 38.08
+       },
+       "range": {
+        "p10": 25,
+        "p25": 31,
+        "p75": 45,
+        "p90": 51
+       },
+       "playRate": 0.9741,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.77,
+       "minutesSd": 6.93,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 38.08,
+        "expectedMinutes": 38.77,
+        "p90": 51
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|5107199",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Daniss Jenkins",
+        "providerAthleteId": "5107199"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.26
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 24,
+        "p90": 30
+       },
+       "playRate": 0.9692,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.02,
+       "minutesSd": 8.26,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.26,
+        "expectedMinutes": 32.02,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|4683778",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jared McCain",
+        "providerAthleteId": "4683778"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 17
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9729,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.14,
+       "minutesSd": 8.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17,
+        "expectedMinutes": 30.14,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|3157465",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Duncan Robinson",
+        "providerAthleteId": "3157465"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.59
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.04,
+       "minutesSd": 7.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.59,
+        "expectedMinutes": 29.04,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|4684742",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ausar Thompson",
+        "providerAthleteId": "4684742"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.2
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 24
+       },
+       "playRate": 0.9762,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.83,
+       "minutesSd": 7.27,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.2,
+        "expectedMinutes": 29.83,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|4066372",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kevin Huerter",
+        "providerAthleteId": "4066372"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.77
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 23
+       },
+       "playRate": 0.963,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.37,
+       "minutesSd": 7.76,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.77,
+        "expectedMinutes": 26.37,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|5174983",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Aday Mara",
+        "providerAthleteId": "5174983"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.77
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9666,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.95,
+       "minutesSd": 7.49,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.77,
+        "expectedMinutes": 26.95,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|4222252",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Isaiah Hartenstein",
+        "providerAthleteId": "4222252"
+       },
+       "team": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "opponent": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "homeAway": "home",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.22
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 17,
+        "p90": 21
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.54,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.22,
+        "expectedMinutes": 29.18,
+        "p90": 21
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-22|v1|e2|ptsAst|401910170|3908845",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "John Collins",
+        "providerAthleteId": "3908845"
+       },
+       "team": {
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "espnAbbr": "DET",
+        "providerTeamId": "8"
+       },
+       "opponent": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC",
+        "espnAbbr": "OKC",
+        "providerTeamId": "25"
+       },
+       "homeAway": "away",
+       "eventId": "401910170",
+       "tipoffUtc": "2026-12-23T01:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 13.05
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 17,
+        "p90": 21
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.61,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-22T17:26:44Z",
+        "generatedAt": "2026-12-22T17:26:44Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "74b1a957eff40bda170340d3d30b37b9426efaaf3d911dd73728e5c8c59fd67b",
+        "gamePayloadSha256": "98b2147c660380c64e2ea2a397fd8dc4bc661d8fc28e15ab275b4d767680085b"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.05,
+        "expectedMinutes": 25.61,
+        "p90": 21
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 3,
+       "INJURY_DESIGNATION": 1,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "LOW_EXPECTED_MINUTES": 2,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 16,
+       "INJURY_DESIGNATION": 10,
+       "LOW_EXPECTED_MINUTES": 13,
+       "LOW_PLAY_RATE": 11,
+       "AVAILABILITY_OUT": 9,
+       "NULL_MINUTES": 10,
+       "TEAM_POOL_FALLBACK_RATES": 10,
+       "MISSING_DISTRIBUTION": 10,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_UNVERIFIED": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2596112",
+        "name": "Javonte Green",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "2990962",
+        "name": "Taurean Prince",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "2991350",
+        "name": "Alex Caruso",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3133626",
+        "name": "Kenrich Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4278562",
+        "name": "Paul Reed",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4395702",
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "4397449",
+        "name": "Elijah Harkless",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4397882",
+        "name": "Tolu Smith",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432166",
+        "name": "Cade Cunningham",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432185",
+        "name": "Micah Peavy",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432823",
+        "name": "Jaylin Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4433255",
+        "name": "Chet Holmgren",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4433621",
+        "name": "Jalen Duren",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4593803",
+        "name": "Jalen Williams",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683692",
+        "name": "Cason Wallace",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683771",
+        "name": "Ronald Holland II",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4684208",
+        "name": "Brooks Barnhizer",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700852",
+        "name": "Chaz Lanier",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702384",
+        "name": "Nique Clifford",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4900671",
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5037878",
+        "name": "Ugonna Onyenso",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5061603",
+        "name": "Thomas Sorber",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "5105800",
+        "name": "Josh Dix",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5107818",
+        "name": "Isaac Jones",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5159925",
+        "name": "Nikola Topic",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5241364",
+        "name": "Bennett Stirtz",
+        "team": "OKC",
+        "eventId": "401910170",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "5258459",
+        "name": "Ebuka Okorie",
+        "team": "DET",
+        "eventId": "401910170",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
   }
  ]
 }
