@@ -10,7 +10,7 @@
   "project": "https://github.com/nflverse/nflverse-data",
   "upstream": "snap counts are sourced by nflverse from Pro-Football-Reference"
  },
- "capturedAt": "2026-12-16T05:09:52Z",
+ "capturedAt": "2026-12-22T18:08:07Z",
  "script": "app/scripts/nfl/capture-nfl-snap-counts.mjs",
  "consumers": "research only — no model, board, promotion or public page reads these files",
  "seasons": {
@@ -65,14 +65,14 @@
   "2026": {
    "file": "snap-counts-2026.json",
    "published": true,
-   "rowCount": 19416,
-   "offenseRows": 7697,
-   "teamGames": 416,
+   "rowCount": 20917,
+   "offenseRows": 8304,
+   "teamGames": 448,
    "weekRange": [
     1,
-    14
+    15
    ],
-   "contentSha256": "f4e468e5ebb4d0561757d47547878cf77e88ae197b30b594550286eb8c112e82"
+   "contentSha256": "741d47a11f0b8b70f390e785fb739e555b40d6ad362fd09175e7e6a2d9f64621"
   }
  },
  "tablesOnDisk": [
@@ -84,10 +84,10 @@
  ],
  "bridge": {
   "file": "id-bridge-v1.json",
-  "pfrIdsInTables": 3857,
-  "inPlayersFile": 3856,
-  "withGsisId": 3856,
-  "withEspnId": 3844,
+  "pfrIdsInTables": 3866,
+  "inPlayersFile": 3865,
+  "withGsisId": 3865,
+  "withEspnId": 3853,
   "espnCollisions": 0
  },
  "joinAudit": {
@@ -334,22 +334,22 @@
    "season": 2026,
    "method": "id join pfr_player_id → nflverse players.csv (pfr_id → espn_id); names are audited, never used to join",
    "forward": {
-    "offenseRows": 7697,
-    "withEspnId": 7695,
-    "rate": 0.9997,
-    "skillOffenseRows": 5072,
-    "skillWithEspnId": 5070,
+    "offenseRows": 8304,
+    "withEspnId": 8302,
+    "rate": 0.9998,
+    "skillOffenseRows": 5467,
+    "skillWithEspnId": 5465,
     "skillRate": 0.9996,
     "rowsWithoutPfrId": 0
    },
    "reverse": {
-    "playerGames": 4079,
-    "matched": 4077,
+    "playerGames": 4393,
+    "matched": 4391,
     "unbridged": 2,
     "ambiguous": 0,
     "noSnapRow": 0,
-    "teamAgree": 4077,
-    "nameAgree": 4035,
+    "teamAgree": 4391,
+    "nameAgree": 4347,
     "examplesUnmatched": [
      {
       "playerId": "nfl-athlete-4691889",
@@ -416,7 +416,7 @@
     ],
     "rate": 0.9995,
     "teamAgreeRate": 1,
-    "nameAgreeRate": 0.9897
+    "nameAgreeRate": 0.99
    }
   }
  }
