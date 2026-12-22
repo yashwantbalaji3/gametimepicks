@@ -3,14 +3,14 @@
  "artifact": "nfl-end-zone-vault",
  "dataClass": "PUBLIC_DERIVED",
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T02:35:23Z",
+ "generatedAt": "2026-12-22T16:45:46Z",
  "product": {
   "id": "end-zone-vault",
   "version": 2,
   "objective": "Surface the players our model thinks are most likely to score a touchdown, with honest uncertainty."
  },
  "state": "WATCHLIST_ONLY",
- "reason": "132 model candidates · no current comparable touchdown price is available",
+ "reason": "135 model candidates · no current comparable touchdown price is available",
  "isCard": false,
  "selections": [],
  "watchlist": [
@@ -45,6 +45,27 @@
    "providerEventId": "401873149",
    "kickoffUtc": "2026-12-27T18:00Z",
    "tdProbability": 0.59026,
+   "probabilitySource": "the game's player board — the published anytime-touchdown family",
+   "probabilityRange": {
+    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
+   },
+   "roleState": "ACTIVE_EXPECTED",
+   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+   "marketPrice": null,
+   "pricingState": "NOT_PROBED",
+   "shareBasis": "the game's player board (published anytime-touchdown family)",
+   "modelVersion": null
+  },
+  {
+   "playerId": "nfl-athlete-4567048",
+   "name": "Kenneth Walker III",
+   "position": "RB",
+   "team": "KC",
+   "opponent": "SF",
+   "event": "SF @ KC",
+   "providerEventId": "401873153",
+   "kickoffUtc": "2026-12-27T21:25Z",
+   "tdProbability": 0.576799,
    "probabilitySource": "the game's player board — the published anytime-touchdown family",
    "probabilityRange": {
     "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
@@ -244,31 +265,22 @@
    "pricingState": "NOT_PROBED",
    "shareBasis": "the game's player board (published anytime-touchdown family)",
    "modelVersion": null
-  },
-  {
-   "playerId": "nfl-athlete-2577417",
-   "name": "Dak Prescott",
-   "position": "QB",
-   "team": "DAL",
-   "opponent": "JAX",
-   "event": "JAX @ DAL",
-   "providerEventId": "401873154",
-   "kickoffUtc": "2026-12-28T01:20Z",
-   "tdProbability": 0.394716,
-   "probabilitySource": "the game's player board — the published anytime-touchdown family",
-   "probabilityRange": {
-    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
-   },
-   "roleState": "ACTIVE_EXPECTED",
-   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
-   "marketPrice": null,
-   "pricingState": "NOT_PROBED",
-   "shareBasis": "the game's player board (published anytime-touchdown family)",
-   "modelVersion": null
   }
  ],
- "candidateCount": 132,
+ "candidateCount": 135,
  "withheld": [
+  {
+   "event": "GB @ CHI",
+   "team": "CHI",
+   "player": "Colston Loveland",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "BUF @ DEN",
+   "team": "BUF",
+   "player": "Keleki Latu",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
   {
    "event": "LAR @ SEA",
    "team": "SEA",
@@ -300,6 +312,36 @@
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
+   "event": "LAC @ MIA",
+   "team": "MIA",
+   "player": "Ollie Gordon II",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "LAC @ MIA",
+   "team": "LAC",
+   "player": "Kimani Vidal",
+   "reason": "designated Doubtful — only players with no designation are listed"
+  },
+  {
+   "event": "ARI @ NO",
+   "team": "ARI",
+   "player": "Teagan Quitoriano",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "CLE @ BAL",
+   "team": "CLE",
+   "player": "Quinshon Judkins",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "TEN @ LV",
+   "team": "LV",
+   "player": "Jack Bech",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
    "event": "TEN @ LV",
    "team": "TEN",
    "player": "Carnell Tate",
@@ -315,6 +357,18 @@
    "event": "SF @ KC",
    "team": "SF",
    "player": "Mike Evans",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "JAX @ DAL",
+   "team": "DAL",
+   "player": "Jake Ferguson",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "JAX @ DAL",
+   "team": "JAX",
+   "player": "Trevor Lawrence",
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
@@ -334,7 +388,7 @@
   ],
   "tdMarketOffered": true,
   "pricedCandidates": 0,
-  "roleReadyCandidates": 132,
+  "roleReadyCandidates": 135,
   "cardActivation": "FOUNDER_DECISION_PENDING"
  },
  "disclaimer": "Model touchdown probabilities. Educational."

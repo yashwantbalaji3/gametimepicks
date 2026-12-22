@@ -1,0 +1,2378 @@
+{
+ "schemaVersion": 1,
+ "artifact": "nfl-participation",
+ "dataClass": "PRIVATE_RESEARCH",
+ "providerEventId": "401873140",
+ "canonicalEventId": "nfl-401873140",
+ "matchup": "HOU @ PHI",
+ "kickoffUtc": "2026-12-25T01:15Z",
+ "generatedAt": "2026-12-22T02:35:23Z",
+ "sourceContract": {
+  "registered": [
+   "ESPN roster capture (identities only)",
+   "role-shares-v1 decayed-stint corpus (regular-season usage)"
+  ],
+  "absent": "authorized actives / inactives / depth chart / coach playing-time statements",
+  "whatAbsenceMeans": "without that source, CONFIRMED_OUT, EXPECTED_STARTER, EXPECTED_ROTATION, LIMITED are all UNREACHABLE. Every named player stays AVAILABLE_ROLE_UNCERTAIN.",
+  "basisWarning": "shares are MEASURED preseason shares by depth rank, from 292 preseason team-games. Regular-season usage is used only to ORDER players by depth and never to set a magnitude — carrying a regular-season share through unchanged would hand a projection a full-game workload and call it evidence, and scaling it by an invented factor (Program 182) was wrong by more than a factor of four in the other direction."
+ },
+ "rankShares": {
+  "passAttempts": [
+   {
+    "p10": 0.405,
+    "p50": 0.567,
+    "p90": 0.875
+   },
+   {
+    "p10": 0.188,
+    "p50": 0.312,
+    "p90": 0.444
+   },
+   {
+    "p10": 0.095,
+    "p50": 0.189,
+    "p90": 0.258
+   },
+   {
+    "p10": 0.031,
+    "p50": 0.121,
+    "p90": 0.171
+   }
+  ],
+  "rushAttempts": [
+   {
+    "p10": 0.237,
+    "p50": 0.333,
+    "p90": 0.5
+   },
+   {
+    "p10": 0.175,
+    "p50": 0.235,
+    "p90": 0.316
+   },
+   {
+    "p10": 0.111,
+    "p50": 0.161,
+    "p90": 0.222
+   },
+   {
+    "p10": 0.059,
+    "p50": 0.114,
+    "p90": 0.16
+   },
+   {
+    "p10": 0.038,
+    "p50": 0.077,
+    "p90": 0.12
+   },
+   {
+    "p10": 0.032,
+    "p50": 0.051,
+    "p90": 0.095
+   }
+  ],
+  "targets": [
+   {
+    "p10": 0.132,
+    "p50": 0.179,
+    "p90": 0.267
+   },
+   {
+    "p10": 0.105,
+    "p50": 0.138,
+    "p90": 0.188
+   },
+   {
+    "p10": 0.091,
+    "p50": 0.111,
+    "p90": 0.147
+   },
+   {
+    "p10": 0.071,
+    "p50": 0.095,
+    "p90": 0.12
+   },
+   {
+    "p10": 0.065,
+    "p50": 0.083,
+    "p90": 0.105
+   },
+   {
+    "p10": 0.053,
+    "p50": 0.074,
+    "p90": 0.095
+   }
+  ]
+ },
+ "rankSharesSource": "292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json",
+ "shareModelVersion": "v2-measured-rank+tail-distribution",
+ "teams": {
+  "PHI": {
+   "markets": {
+    "passAttempts": {
+     "players": [
+      {
+       "playerId": "nfl-athlete-4360698",
+       "name": "Joe Milton III",
+       "position": "QB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Doubtful",
+          "statedAt": "2026-12-21T23:39Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 1,
+       "regularSeasonShare": 0.3575,
+       "preseasonShare": {
+        "p10": 0.405,
+        "p50": 0.567,
+        "p90": 0.875
+       },
+       "shareBasis": "measured preseason share for depth rank 1 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.063,
+        "games": 6,
+        "basis": "corpus-role 2023-26 stint (nEff 4.06, g 6, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4685201",
+       "name": "Tanner McKee",
+       "position": "QB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-20T18:14Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 2,
+       "regularSeasonShare": 0.2409,
+       "preseasonShare": {
+        "p10": 0.188,
+        "p50": 0.312,
+        "p90": 0.444
+       },
+       "shareBasis": "measured preseason share for depth rank 2 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 3.997,
+        "games": 11,
+        "basis": "corpus-role 2023-26 stint (nEff 4.00, g 11, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      }
+     ],
+     "namedMassP50": 0.879,
+     "unallocatedMass": 0.121,
+     "reconciles": true,
+     "note": "shares are PRESEASON opportunity distributions derived from a regular-season basis and widened by a documented rotation factor. The unallocated mass is backups, unlisted players, and the share of the game the listed players do not take."
+    },
+    "rushAttempts": {
+     "players": [
+      {
+       "playerId": "nfl-athlete-3929630",
+       "name": "Saquon Barkley",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T00:17Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 1,
+       "regularSeasonShare": 0.367,
+       "preseasonShare": {
+        "p10": 0.2174,
+        "p50": 0.3055,
+        "p90": 0.4587
+       },
+       "shareBasis": "measured preseason share for depth rank 1 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.688,
+        "games": 49,
+        "basis": "corpus-role 2023-26 stint (nEff 5.69, g 49, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.237,
+        "p50": 0.333,
+        "p90": 0.5
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4429013",
+       "name": "Tank Bigsby",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-20T02:45Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 2,
+       "regularSeasonShare": 0.1577,
+       "preseasonShare": {
+        "p10": 0.1606,
+        "p50": 0.2156,
+        "p90": 0.2899
+       },
+       "shareBasis": "measured preseason share for depth rank 2 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.577,
+        "games": 21,
+        "basis": "corpus-role 2023-26 stint (nEff 4.58, g 21, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.175,
+        "p50": 0.235,
+        "p90": 0.316
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4431545",
+       "name": "Will Shipley",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T00:36Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 3,
+       "regularSeasonShare": 0.1468,
+       "preseasonShare": {
+        "p10": 0.1018,
+        "p50": 0.1477,
+        "p90": 0.2037
+       },
+       "shareBasis": "measured preseason share for depth rank 3 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.436,
+        "games": 41,
+        "basis": "corpus-role 2023-26 stint (nEff 5.44, g 41, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.111,
+        "p50": 0.161,
+        "p90": 0.222
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4360698",
+       "name": "Joe Milton III",
+       "position": "QB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Doubtful",
+          "statedAt": "2026-12-21T23:39Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 4,
+       "regularSeasonShare": 0.1311,
+       "preseasonShare": {
+        "p10": 0.0541,
+        "p50": 0.1046,
+        "p90": 0.1468
+       },
+       "shareBasis": "measured preseason share for depth rank 4 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.063,
+        "games": 6,
+        "basis": "corpus-role 2023-26 stint (nEff 4.06, g 6, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.059,
+        "p50": 0.114,
+        "p90": 0.16
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4685201",
+       "name": "Tanner McKee",
+       "position": "QB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-20T18:14Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 5,
+       "regularSeasonShare": 0.0484,
+       "preseasonShare": {
+        "p10": 0.0349,
+        "p50": 0.0706,
+        "p90": 0.1101
+       },
+       "shareBasis": "measured preseason share for depth rank 5 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 3.997,
+        "games": 11,
+        "basis": "corpus-role 2023-26 stint (nEff 4.00, g 11, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.038,
+        "p50": 0.077,
+        "p90": 0.12
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4372414",
+       "name": "Elijah Moore",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 6,
+       "regularSeasonShare": 0.0102,
+       "preseasonShare": {
+        "p10": 0.0294,
+        "p50": 0.0468,
+        "p90": 0.0872
+       },
+       "shareBasis": "measured preseason share for depth rank 6 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.063,
+        "games": 6,
+        "basis": "corpus-role 2023-26 stint (nEff 4.06, g 6, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.032,
+        "p50": 0.051,
+        "p90": 0.095
+       }
+      },
+      {
+       "playerId": "nfl-athlete-3926231",
+       "name": "Britain Covey",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 7,
+       "regularSeasonShare": 0.0052,
+       "preseasonShare": {
+        "p10": 0.0037,
+        "p50": 0.0092,
+        "p90": 0.0229
+       },
+       "shareBasis": "measured preseason share for depth rank 7 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.638,
+        "games": 19,
+        "basis": "corpus-role 2023-26 stint (nEff 5.64, g 19, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.004,
+        "p50": 0.01,
+        "p90": 0.025
+       }
+      }
+     ],
+     "namedMassP50": 0.9,
+     "unallocatedMass": 0.1,
+     "reconciles": true,
+     "note": "shares are PRESEASON opportunity distributions derived from a regular-season basis and widened by a documented rotation factor. The unallocated mass is backups, unlisted players, and the share of the game the listed players do not take."
+    },
+    "targets": {
+     "players": [
+      {
+       "playerId": "nfl-athlete-4241478",
+       "name": "DeVonta Smith",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T00:20Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 1,
+       "regularSeasonShare": 0.2026,
+       "preseasonShare": {
+        "p10": 0.132,
+        "p50": 0.179,
+        "p90": 0.267
+       },
+       "shareBasis": "measured preseason share for depth rank 1 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.283,
+        "games": 61,
+        "basis": "corpus-role 2023-26 stint (nEff 5.28, g 61, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4870795",
+       "name": "Makai Lemon",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-20T02:48Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 2,
+       "regularSeasonShare": 0.1233,
+       "preseasonShare": {
+        "p10": 0.105,
+        "p50": 0.138,
+        "p90": 0.188
+       },
+       "shareBasis": "measured preseason share for depth rank 2 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.73,
+        "games": 14,
+        "basis": "corpus-role 2023-26 stint (nEff 5.73, g 14, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-15835",
+       "name": "Zach Ertz",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 3,
+       "regularSeasonShare": 0.0747,
+       "preseasonShare": {
+        "p10": 0.091,
+        "p50": 0.111,
+        "p90": 0.147
+       },
+       "shareBasis": "measured preseason share for depth rank 3 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 3.643,
+        "games": 5,
+        "basis": "corpus-role 2023-26 stint (nEff 3.64, g 5, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4431574",
+       "name": "Eli Stowers",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T00:58Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 4,
+       "regularSeasonShare": 0.0677,
+       "preseasonShare": {
+        "p10": 0.071,
+        "p50": 0.095,
+        "p90": 0.12
+       },
+       "shareBasis": "measured preseason share for depth rank 4 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.063,
+        "games": 6,
+        "basis": "corpus-role 2023-26 stint (nEff 4.06, g 6, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4372414",
+       "name": "Elijah Moore",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 5,
+       "regularSeasonShare": 0.0428,
+       "preseasonShare": {
+        "p10": 0.065,
+        "p50": 0.083,
+        "p90": 0.105
+       },
+       "shareBasis": "measured preseason share for depth rank 5 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.063,
+        "games": 6,
+        "basis": "corpus-role 2023-26 stint (nEff 4.06, g 6, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4239934",
+       "name": "AJ Dillon",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 6,
+       "regularSeasonShare": 0.0357,
+       "preseasonShare": {
+        "p10": 0.053,
+        "p50": 0.074,
+        "p90": 0.095
+       },
+       "shareBasis": "measured preseason share for depth rank 6 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 1,
+        "games": 1,
+        "basis": "corpus-role 2023-26 stint (nEff 1.00, g 1, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-3052096",
+       "name": "Johnny Mundt",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 7,
+       "regularSeasonShare": 0.0306,
+       "preseasonShare": {
+        "p10": 0.004,
+        "p50": 0.01,
+        "p90": 0.025
+       },
+       "shareBasis": "measured preseason share for depth rank 7 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 3.643,
+        "games": 5,
+        "basis": "corpus-role 2023-26 stint (nEff 3.64, g 5, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-3929630",
+       "name": "Saquon Barkley",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T00:17Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 8,
+       "regularSeasonShare": 0.0281,
+       "preseasonShare": {
+        "p10": 0.0027,
+        "p50": 0.0067,
+        "p90": 0.0167
+       },
+       "shareBasis": "measured preseason share for depth rank 8 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.688,
+        "games": 49,
+        "basis": "corpus-role 2023-26 stint (nEff 5.69, g 49, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4431545",
+       "name": "Will Shipley",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T00:36Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 9,
+       "regularSeasonShare": 0.0254,
+       "preseasonShare": {
+        "p10": 0.002,
+        "p50": 0.005,
+        "p90": 0.0125
+       },
+       "shareBasis": "measured preseason share for depth rank 9 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.436,
+        "games": 41,
+        "basis": "corpus-role 2023-26 stint (nEff 5.44, g 41, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4241374",
+       "name": "Grant Calcaterra",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 10,
+       "regularSeasonShare": 0.0192,
+       "preseasonShare": {
+        "p10": 0.0016,
+        "p50": 0.004,
+        "p90": 0.01
+       },
+       "shareBasis": "measured preseason share for depth rank 10 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 3.332,
+        "games": 30,
+        "basis": "corpus-role 2023-26 stint (nEff 3.33, g 30, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4429013",
+       "name": "Tank Bigsby",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-20T02:45Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 11,
+       "regularSeasonShare": 0.0175,
+       "preseasonShare": {
+        "p10": 0.0013,
+        "p50": 0.0033,
+        "p90": 0.0083
+       },
+       "shareBasis": "measured preseason share for depth rank 11 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.577,
+        "games": 21,
+        "basis": "corpus-role 2023-26 stint (nEff 4.58, g 21, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-3926231",
+       "name": "Britain Covey",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 12,
+       "regularSeasonShare": 0.0108,
+       "preseasonShare": {
+        "p10": 0.0011,
+        "p50": 0.0029,
+        "p90": 0.0071
+       },
+       "shareBasis": "measured preseason share for depth rank 12 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.638,
+        "games": 19,
+        "basis": "corpus-role 2023-26 stint (nEff 5.64, g 19, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      }
+     ],
+     "namedMassP50": 0.7119,
+     "unallocatedMass": 0.2881,
+     "reconciles": true,
+     "note": "shares are PRESEASON opportunity distributions derived from a regular-season basis and widened by a documented rotation factor. The unallocated mass is backups, unlisted players, and the share of the game the listed players do not take."
+    }
+   },
+   "rosterAsOf": "2026-12-22T02:35:23Z"
+  },
+  "HOU": {
+   "markets": {
+    "passAttempts": {
+     "players": [
+      {
+       "playerId": "nfl-athlete-4432577",
+       "name": "C.J. Stroud",
+       "position": "QB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-21T02:04Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 1,
+       "regularSeasonShare": 0.7666,
+       "preseasonShare": {
+        "p10": 0.405,
+        "p50": 0.567,
+        "p90": 0.875
+       },
+       "shareBasis": "measured preseason share for depth rank 1 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.862,
+        "games": 66,
+        "basis": "corpus-role 2023-26 stint (nEff 5.86, g 66, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4242546",
+       "name": "Davis Mills",
+       "position": "QB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 2,
+       "regularSeasonShare": 0.2334,
+       "preseasonShare": {
+        "p10": 0.188,
+        "p50": 0.312,
+        "p90": 0.444
+       },
+       "shareBasis": "measured preseason share for depth rank 2 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 1.922,
+        "games": 17,
+        "basis": "corpus-role 2023-26 stint (nEff 1.92, g 17, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      }
+     ],
+     "namedMassP50": 0.879,
+     "unallocatedMass": 0.121,
+     "reconciles": true,
+     "note": "shares are PRESEASON opportunity distributions derived from a regular-season basis and widened by a documented rotation factor. The unallocated mass is backups, unlisted players, and the share of the game the listed players do not take."
+    },
+    "rushAttempts": {
+     "players": [
+      {
+       "playerId": "nfl-athlete-4429059",
+       "name": "Woody Marks",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-21T02:07Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 1,
+       "regularSeasonShare": 0.2749,
+       "preseasonShare": {
+        "p10": 0.216,
+        "p50": 0.3034,
+        "p90": 0.4556
+       },
+       "shareBasis": "measured preseason share for depth rank 1 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.782,
+        "games": 31,
+        "basis": "corpus-role 2023-26 stint (nEff 5.78, g 31, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.237,
+        "p50": 0.333,
+        "p90": 0.5
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4432577",
+       "name": "C.J. Stroud",
+       "position": "QB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-21T02:04Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 2,
+       "regularSeasonShare": 0.0827,
+       "preseasonShare": {
+        "p10": 0.1595,
+        "p50": 0.2141,
+        "p90": 0.2879
+       },
+       "shareBasis": "measured preseason share for depth rank 2 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.862,
+        "games": 66,
+        "basis": "corpus-role 2023-26 stint (nEff 5.86, g 66, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.175,
+        "p50": 0.235,
+        "p90": 0.316
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4362478",
+       "name": "Emari Demercado",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 3,
+       "regularSeasonShare": 0.0794,
+       "preseasonShare": {
+        "p10": 0.1011,
+        "p50": 0.1467,
+        "p90": 0.2023
+       },
+       "shareBasis": "measured preseason share for depth rank 3 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 3.143,
+        "games": 4,
+        "basis": "corpus-role 2023-26 stint (nEff 3.14, g 4, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.111,
+        "p50": 0.161,
+        "p90": 0.222
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4242546",
+       "name": "Davis Mills",
+       "position": "QB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 4,
+       "regularSeasonShare": 0.0373,
+       "preseasonShare": {
+        "p10": 0.0538,
+        "p50": 0.1039,
+        "p90": 0.1458
+       },
+       "shareBasis": "measured preseason share for depth rank 4 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 1.922,
+        "games": 17,
+        "basis": "corpus-role 2023-26 stint (nEff 1.92, g 17, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.059,
+        "p50": 0.114,
+        "p90": 0.16
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4586312",
+       "name": "Jaylin Noel",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 5,
+       "regularSeasonShare": 0.0131,
+       "preseasonShare": {
+        "p10": 0.0346,
+        "p50": 0.0702,
+        "p90": 0.1093
+       },
+       "shareBasis": "measured preseason share for depth rank 5 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.866,
+        "games": 26,
+        "basis": "corpus-role 2023-26 stint (nEff 4.87, g 26, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.038,
+        "p50": 0.077,
+        "p90": 0.12
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4366031",
+       "name": "Tank Dell",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T01:05Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 6,
+       "regularSeasonShare": 0.0066,
+       "preseasonShare": {
+        "p10": 0.0292,
+        "p50": 0.0465,
+        "p90": 0.0866
+       },
+       "shareBasis": "measured preseason share for depth rank 6 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.805,
+        "games": 32,
+        "basis": "corpus-role 2023-26 stint (nEff 4.81, g 32, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.032,
+        "p50": 0.051,
+        "p90": 0.095
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4426496",
+       "name": "Cade Stover",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 7,
+       "regularSeasonShare": 0.0058,
+       "preseasonShare": {
+        "p10": 0.0036,
+        "p50": 0.0091,
+        "p90": 0.0228
+       },
+       "shareBasis": "measured preseason share for depth rank 7 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.398,
+        "games": 32,
+        "basis": "corpus-role 2023-26 stint (nEff 5.40, g 32, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.004,
+        "p50": 0.01,
+        "p90": 0.025
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4686422",
+       "name": "Xavier Hutchinson",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T01:11Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 8,
+       "regularSeasonShare": 0.0039,
+       "preseasonShare": {
+        "p10": 0.0025,
+        "p50": 0.0061,
+        "p90": 0.0152
+       },
+       "shareBasis": "measured preseason share for depth rank 8 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.864,
+        "games": 62,
+        "basis": "corpus-role 2023-26 stint (nEff 5.86, g 62, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       },
+       "normalizedFrom": {
+        "p10": 0.0027,
+        "p50": 0.0067,
+        "p90": 0.0167
+       }
+      }
+     ],
+     "namedMassP50": 0.9,
+     "unallocatedMass": 0.1,
+     "reconciles": true,
+     "note": "shares are PRESEASON opportunity distributions derived from a regular-season basis and widened by a documented rotation factor. The unallocated mass is backups, unlisted players, and the share of the game the listed players do not take."
+    },
+    "targets": {
+     "players": [
+      {
+       "playerId": "nfl-athlete-4258173",
+       "name": "Nico Collins",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-21T01:57Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 1,
+       "regularSeasonShare": 0.1362,
+       "preseasonShare": {
+        "p10": 0.132,
+        "p50": 0.179,
+        "p90": 0.267
+       },
+       "shareBasis": "measured preseason share for depth rank 1 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.687,
+        "games": 59,
+        "basis": "corpus-role 2023-26 stint (nEff 5.69, g 59, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4686422",
+       "name": "Xavier Hutchinson",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T01:11Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 2,
+       "regularSeasonShare": 0.1076,
+       "preseasonShare": {
+        "p10": 0.105,
+        "p50": 0.138,
+        "p90": 0.188
+       },
+       "shareBasis": "measured preseason share for depth rank 2 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.864,
+        "games": 62,
+        "basis": "corpus-role 2023-26 stint (nEff 5.86, g 62, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4366031",
+       "name": "Tank Dell",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "flags": [
+         "QUESTIONABLE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Questionable",
+          "statedAt": "2026-12-22T01:05Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 3,
+       "regularSeasonShare": 0.0875,
+       "preseasonShare": {
+        "p10": 0.091,
+        "p50": 0.111,
+        "p90": 0.147
+       },
+       "shareBasis": "measured preseason share for depth rank 3 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.805,
+        "games": 32,
+        "basis": "corpus-role 2023-26 stint (nEff 4.81, g 32, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-3117256",
+       "name": "Dalton Schultz",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-21T05:42Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 4,
+       "regularSeasonShare": 0.0856,
+       "preseasonShare": {
+        "p10": 0.071,
+        "p50": 0.095,
+        "p90": 0.12
+       },
+       "shareBasis": "measured preseason share for depth rank 4 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.865,
+        "games": 69,
+        "basis": "corpus-role 2023-26 stint (nEff 5.86, g 69, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4432708",
+       "name": "Marvin Harrison Jr.",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-21T02:13Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 5,
+       "regularSeasonShare": 0.0845,
+       "preseasonShare": {
+        "p10": 0.065,
+        "p50": 0.083,
+        "p90": 0.105
+       },
+       "shareBasis": "measured preseason share for depth rank 5 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.417,
+        "games": 7,
+        "basis": "corpus-role 2023-26 stint (nEff 4.42, g 7, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4586312",
+       "name": "Jaylin Noel",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 6,
+       "regularSeasonShare": 0.0632,
+       "preseasonShare": {
+        "p10": 0.053,
+        "p50": 0.074,
+        "p90": 0.095
+       },
+       "shareBasis": "measured preseason share for depth rank 6 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.866,
+        "games": 26,
+        "basis": "corpus-role 2023-26 stint (nEff 4.87, g 26, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4429059",
+       "name": "Woody Marks",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-21T02:07Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 7,
+       "regularSeasonShare": 0.0629,
+       "preseasonShare": {
+        "p10": 0.004,
+        "p50": 0.01,
+        "p90": 0.025
+       },
+       "shareBasis": "measured preseason share for depth rank 7 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.782,
+        "games": 31,
+        "basis": "corpus-role 2023-26 stint (nEff 5.78, g 31, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4429022",
+       "name": "Kayshon Boutte",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": "Active",
+          "statedAt": "2026-12-21T17:17Z",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 8,
+       "regularSeasonShare": 0.0583,
+       "preseasonShare": {
+        "p10": 0.0027,
+        "p50": 0.0067,
+        "p90": 0.0167
+       },
+       "shareBasis": "measured preseason share for depth rank 8 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.174,
+        "games": 10,
+        "basis": "corpus-role 2023-26 stint (nEff 5.17, g 10, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-3843945",
+       "name": "Foster Moreau",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 9,
+       "regularSeasonShare": 0.0427,
+       "preseasonShare": {
+        "p10": 0.002,
+        "p50": 0.005,
+        "p90": 0.0125
+       },
+       "shareBasis": "measured preseason share for depth rank 9 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.417,
+        "games": 7,
+        "basis": "corpus-role 2023-26 stint (nEff 4.42, g 7, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4362478",
+       "name": "Emari Demercado",
+       "position": "RB",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 10,
+       "regularSeasonShare": 0.0267,
+       "preseasonShare": {
+        "p10": 0.0016,
+        "p50": 0.004,
+        "p90": 0.01
+       },
+       "shareBasis": "measured preseason share for depth rank 10 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 3.143,
+        "games": 4,
+        "basis": "corpus-role 2023-26 stint (nEff 3.14, g 4, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4683159",
+       "name": "Lewis Bond",
+       "position": "WR",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 11,
+       "regularSeasonShare": 0.019,
+       "preseasonShare": {
+        "p10": 0.0013,
+        "p50": 0.0033,
+        "p90": 0.0083
+       },
+       "shareBasis": "measured preseason share for depth rank 11 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 1,
+        "games": 1,
+        "basis": "corpus-role 2023-26 stint (nEff 1.00, g 1, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4362504",
+       "name": "Brevin Jordan",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 12,
+       "regularSeasonShare": 0.0097,
+       "preseasonShare": {
+        "p10": 0.0011,
+        "p50": 0.0029,
+        "p90": 0.0071
+       },
+       "shareBasis": "measured preseason share for depth rank 12 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 4.125,
+        "games": 20,
+        "basis": "corpus-role 2023-26 stint (nEff 4.13, g 20, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4426496",
+       "name": "Cade Stover",
+       "position": "TE",
+       "state": "AVAILABLE_ROLE_UNCERTAIN",
+       "stateReason": "no registered actives, inactives, depth-chart or coach-statement source covers this window, so participation cannot be confirmed — this is a refusal with a named cause, not an estimate",
+       "eligibility": {
+        "state": "ELIGIBLE",
+        "reasons": [
+         "ROSTER_ACTIVE"
+        ],
+        "contractVersion": "eligibility@1",
+        "sources": {
+         "injuries": {
+          "status": null,
+          "statedAt": null,
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         },
+         "roster": {
+          "status": "active",
+          "fetchedAt": "2026-12-22T02:35:23Z"
+         }
+        }
+       },
+       "depthRank": 13,
+       "regularSeasonShare": 0.0058,
+       "preseasonShare": {
+        "p10": 0.001,
+        "p50": 0.0025,
+        "p90": 0.0063
+       },
+       "shareBasis": "measured preseason share for depth rank 13 (292 preseason team-games, data/internal/research/nfl/player-events-v1/{2023,2024,2025}.json) — the regular-season number orders players and never sets the magnitude",
+       "evidence": {
+        "nEff": 5.398,
+        "games": 32,
+        "basis": "corpus-role 2023-26 stint (nEff 5.40, g 32, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+        "sourceAsOf": "2026-12-22T02:35:23Z"
+       }
+      }
+     ],
+     "namedMassP50": 0.7144,
+     "unallocatedMass": 0.2856,
+     "reconciles": true,
+     "note": "shares are PRESEASON opportunity distributions derived from a regular-season basis and widened by a documented rotation factor. The unallocated mass is backups, unlisted players, and the share of the game the listed players do not take."
+    }
+   },
+   "rosterAsOf": "2026-12-22T02:35:23Z"
+  }
+ },
+ "excludedIneligible": [
+  {
+   "playerId": "nfl-athlete-4040715",
+   "name": "Jalen Hurts",
+   "team": "PHI",
+   "market": "passAttempts",
+   "status": "Injured Reserve",
+   "statedAt": "2026-12-07T22:11Z",
+   "state": "INELIGIBLE",
+   "eligibility": {
+    "state": "INELIGIBLE",
+    "reasons": [
+     "LONG_TERM_DESIGNATION"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Injured Reserve",
+      "statedAt": "2026-12-07T22:11Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "day-to-day",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "not eligible to play: on injured reserve or suspended, with no activation since — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4040715",
+   "name": "Jalen Hurts",
+   "team": "PHI",
+   "market": "rushAttempts",
+   "status": "Injured Reserve",
+   "statedAt": "2026-12-07T22:11Z",
+   "state": "INELIGIBLE",
+   "eligibility": {
+    "state": "INELIGIBLE",
+    "reasons": [
+     "LONG_TERM_DESIGNATION"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Injured Reserve",
+      "statedAt": "2026-12-07T22:11Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "day-to-day",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "not eligible to play: on injured reserve or suspended, with no activation since — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4428850",
+   "name": "Dontayvion Wicks",
+   "team": "PHI",
+   "market": "targets",
+   "status": "Injured Reserve",
+   "statedAt": "2026-11-21T21:09Z",
+   "state": "INELIGIBLE",
+   "eligibility": {
+    "state": "INELIGIBLE",
+    "reasons": [
+     "LONG_TERM_DESIGNATION"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Injured Reserve",
+      "statedAt": "2026-11-21T21:09Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "day-to-day",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "not eligible to play: on injured reserve or suspended, with no activation since — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4715355",
+   "name": "Darius Cooper",
+   "team": "PHI",
+   "market": "targets",
+   "status": "Out",
+   "statedAt": "2026-12-22T01:00Z",
+   "state": "INELIGIBLE",
+   "eligibility": {
+    "state": "INELIGIBLE",
+    "reasons": [
+     "BLOCKING_DESIGNATION"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Out",
+      "statedAt": "2026-12-22T01:00Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "not eligible to play: ruled out on the injury report — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-3121023",
+   "name": "Dallas Goedert",
+   "team": "PHI",
+   "market": "targets",
+   "status": "Out",
+   "statedAt": "2026-12-22T00:15Z",
+   "state": "INELIGIBLE",
+   "eligibility": {
+    "state": "INELIGIBLE",
+    "reasons": [
+     "BLOCKING_DESIGNATION"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Out",
+      "statedAt": "2026-12-22T00:15Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "not eligible to play: ruled out on the injury report — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4714365",
+   "name": "Carson Steele",
+   "team": "PHI",
+   "market": "targets",
+   "status": "roster practice-squad",
+   "statedAt": "2026-12-22T02:35:23Z",
+   "state": "UNKNOWN",
+   "eligibility": {
+    "state": "UNKNOWN",
+    "reasons": [
+     "ROSTER_NOT_ACTIVE"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "practice-squad",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "availability not confirmed: not on the active roster (practice squad or injury list) — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4686104",
+   "name": "Johnny Wilson",
+   "team": "PHI",
+   "market": "targets",
+   "status": "roster day-to-day",
+   "statedAt": "2026-12-22T02:35:23Z",
+   "state": "UNKNOWN",
+   "eligibility": {
+    "state": "UNKNOWN",
+    "reasons": [
+     "ROSTER_NOT_ACTIVE"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "day-to-day",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "availability not confirmed: not on the active roster (practice squad or injury list) — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4035538",
+   "name": "David Montgomery",
+   "team": "HOU",
+   "market": "rushAttempts",
+   "status": "Injured Reserve",
+   "statedAt": "2026-12-09T16:55Z",
+   "state": "INELIGIBLE",
+   "eligibility": {
+    "state": "INELIGIBLE",
+    "reasons": [
+     "LONG_TERM_DESIGNATION"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Injured Reserve",
+      "statedAt": "2026-12-09T16:55Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "day-to-day",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "not eligible to play: on injured reserve or suspended, with no activation since — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4429939",
+   "name": "Jawhar Jordan",
+   "team": "HOU",
+   "market": "rushAttempts",
+   "status": "Active",
+   "statedAt": "2026-12-20T02:14Z",
+   "state": "UNKNOWN",
+   "eligibility": {
+    "state": "UNKNOWN",
+    "reasons": [
+     "SOURCES_DISAGREE"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-20T02:14Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "practice-squad",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "availability not confirmed: the injury report and the roster disagree — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4373273",
+   "name": "British Brooks",
+   "team": "HOU",
+   "market": "rushAttempts",
+   "status": "roster day-to-day",
+   "statedAt": "2026-12-22T02:35:23Z",
+   "state": "UNKNOWN",
+   "eligibility": {
+    "state": "UNKNOWN",
+    "reasons": [
+     "ROSTER_NOT_ACTIVE"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "day-to-day",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "availability not confirmed: not on the active roster (practice squad or injury list) — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4877706",
+   "name": "Jayden Higgins",
+   "team": "HOU",
+   "market": "targets",
+   "status": "roster day-to-day",
+   "statedAt": "2026-12-22T02:35:23Z",
+   "state": "UNKNOWN",
+   "eligibility": {
+    "state": "UNKNOWN",
+    "reasons": [
+     "ROSTER_NOT_ACTIVE"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "day-to-day",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "availability not confirmed: not on the active roster (practice squad or injury list) — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4035538",
+   "name": "David Montgomery",
+   "team": "HOU",
+   "market": "targets",
+   "status": "Injured Reserve",
+   "statedAt": "2026-12-09T16:55Z",
+   "state": "INELIGIBLE",
+   "eligibility": {
+    "state": "INELIGIBLE",
+    "reasons": [
+     "LONG_TERM_DESIGNATION"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Injured Reserve",
+      "statedAt": "2026-12-09T16:55Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "day-to-day",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "not eligible to play: on injured reserve or suspended, with no activation since — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4695705",
+   "name": "Marlin Klein",
+   "team": "HOU",
+   "market": "targets",
+   "status": "Out",
+   "statedAt": "2026-12-22T01:04Z",
+   "state": "INELIGIBLE",
+   "eligibility": {
+    "state": "INELIGIBLE",
+    "reasons": [
+     "BLOCKING_DESIGNATION"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Out",
+      "statedAt": "2026-12-22T01:04Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "active",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "not eligible to play: ruled out on the injury report — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4429939",
+   "name": "Jawhar Jordan",
+   "team": "HOU",
+   "market": "targets",
+   "status": "Active",
+   "statedAt": "2026-12-20T02:14Z",
+   "state": "UNKNOWN",
+   "eligibility": {
+    "state": "UNKNOWN",
+    "reasons": [
+     "SOURCES_DISAGREE"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": "Active",
+      "statedAt": "2026-12-20T02:14Z",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "practice-squad",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "availability not confirmed: the injury report and the roster disagree — only a player cleared to play carries an opportunity share"
+  },
+  {
+   "playerId": "nfl-athlete-4575558",
+   "name": "Josh Kelly",
+   "team": "HOU",
+   "market": "targets",
+   "status": "roster practice-squad",
+   "statedAt": "2026-12-22T02:35:23Z",
+   "state": "UNKNOWN",
+   "eligibility": {
+    "state": "UNKNOWN",
+    "reasons": [
+     "ROSTER_NOT_ACTIVE"
+    ],
+    "contractVersion": "eligibility@1",
+    "sources": {
+     "injuries": {
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     },
+     "roster": {
+      "status": "practice-squad",
+      "fetchedAt": "2026-12-22T02:35:23Z"
+     }
+    }
+   },
+   "reason": "availability not confirmed: not on the active roster (practice squad or injury list) — only a player cleared to play carries an opportunity share"
+  }
+ ],
+ "injuriesAsOf": "2026-12-22T02:35:23Z",
+ "inputStamps": {
+  "injuries": "2026-12-22T02:35:44Z",
+  "rosters": "2026-12-22T02:35:23Z"
+ },
+ "cutoffSafe": true,
+ "eligibilityHash": "9638aa5b60b897f2",
+ "inputHash": "b5a0d6f6687893a0",
+ "supersedes": "2fa276d3cf19bd2d",
+ "correction": "Program 182 derived preseason shares by multiplying a regular-season share by an invented rotation factor. The corpus says the leading preseason passer takes 56.7% of team attempts, not the 12.8% that produced. Shares are now MEASURED by depth rank."
+}
