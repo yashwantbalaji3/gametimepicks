@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "artifact": "nfl-weekly-boards",
   "dataClass": "PUBLIC",
-  "generatedAt": "2026-12-21T23:49:31Z",
+  "generatedAt": "2026-12-22T00:00:37Z",
   "period": {
     "seasonType": 2,
     "week": 15
@@ -89,22 +89,7 @@
           "pricingState": "NOT_PROBED"
         }
       ],
-      "excludedForAvailability": [
-        {
-          "playerId": "nfl-athlete-4427095",
-          "name": "DeMario Douglas",
-          "team": "NE",
-          "providerEventId": "401873139",
-          "reason": "QUESTIONABLE"
-        },
-        {
-          "playerId": "nfl-athlete-4240391",
-          "name": "Tommy DeVito",
-          "team": "NE",
-          "providerEventId": "401873139",
-          "reason": "QUESTIONABLE"
-        }
-      ]
+      "excludedForAvailability": []
     },
     {
       "id": "top_receptions",
@@ -116,12 +101,17 @@
       "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
       "conservation": {
         "version": "nfl-share-conservation-v1",
-        "teamsReconciled": 1,
+        "teamsReconciled": 2,
         "teams": [
           {
             "team": "KC",
             "factor": 0.9601,
             "originalSum": 1.0416
+          },
+          {
+            "team": "NE",
+            "factor": 0.9834,
+            "originalSum": 1.0169
           }
         ]
       },
@@ -162,10 +152,24 @@
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 3,
+          "value": 2.9501,
           "p10": 1,
           "median": 3,
           "p90": 8,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4427095",
+          "name": "DeMario Douglas",
+          "team": "NE",
+          "opponent": "KC",
+          "providerEventId": "401873139",
+          "kickoffUtc": "2026-12-22T01:15Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 2.9501,
+          "p10": 1,
+          "median": 3,
+          "p90": 7,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -176,7 +180,7 @@
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 3,
+          "value": 2.9501,
           "p10": 1,
           "median": 3,
           "p90": 7,
@@ -190,7 +194,7 @@
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 3,
+          "value": 2.9501,
           "p10": 1,
           "median": 3,
           "p90": 6,
@@ -232,7 +236,7 @@
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 2,
+          "value": 1.9668,
           "p10": 0,
           "median": 2,
           "p90": 5,
@@ -246,36 +250,14 @@
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 2,
+          "value": 1.9668,
           "p10": 0,
           "median": 2,
           "p90": 4,
           "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4683062",
-          "name": "Xavier Worthy",
-          "team": "KC",
-          "opponent": "NE",
-          "providerEventId": "401873139",
-          "kickoffUtc": "2026-12-22T01:15Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 1.9201,
-          "p10": 0,
-          "median": 2,
-          "p90": 5,
-          "pricingState": "NOT_PROBED"
         }
       ],
-      "excludedForAvailability": [
-        {
-          "playerId": "nfl-athlete-4427095",
-          "name": "DeMario Douglas",
-          "team": "NE",
-          "providerEventId": "401873139",
-          "reason": "QUESTIONABLE"
-        }
-      ]
+      "excludedForAvailability": []
     },
     {
       "id": "top_rush_yds",
@@ -354,6 +336,20 @@
           "pricingState": "NOT_PROBED"
         },
         {
+          "playerId": "nfl-athlete-4240391",
+          "name": "Tommy DeVito",
+          "team": "NE",
+          "opponent": "KC",
+          "providerEventId": "401873139",
+          "kickoffUtc": "2026-12-22T01:15Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 5.3054,
+          "p10": 0,
+          "median": 5,
+          "p90": 38,
+          "pricingState": "NOT_PROBED"
+        },
+        {
           "playerId": "nfl-athlete-3139477",
           "name": "Patrick Mahomes",
           "team": "KC",
@@ -382,15 +378,7 @@
           "pricingState": "NOT_PROBED"
         }
       ],
-      "excludedForAvailability": [
-        {
-          "playerId": "nfl-athlete-4240391",
-          "name": "Tommy DeVito",
-          "team": "NE",
-          "providerEventId": "401873139",
-          "reason": "QUESTIONABLE"
-        }
-      ]
+      "excludedForAvailability": []
     },
     {
       "id": "top_reception_yds",
@@ -402,12 +390,17 @@
       "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
       "conservation": {
         "version": "nfl-share-conservation-v1",
-        "teamsReconciled": 1,
+        "teamsReconciled": 2,
         "teams": [
           {
             "team": "KC",
             "factor": 0.9601,
             "originalSum": 1.0416
+          },
+          {
+            "team": "NE",
+            "factor": 0.9834,
+            "originalSum": 1.0169
           }
         ]
       },
@@ -427,20 +420,6 @@
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-2991662",
-          "name": "Mack Hollins",
-          "team": "NE",
-          "opponent": "KC",
-          "providerEventId": "401873139",
-          "kickoffUtc": "2026-12-22T01:15Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 37.0604,
-          "p10": 11,
-          "median": 37,
-          "p90": 85,
-          "pricingState": "NOT_PROBED"
-        },
-        {
           "playerId": "nfl-athlete-4428331",
           "name": "Rashee Rice",
           "team": "KC",
@@ -455,17 +434,31 @@
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-3046439",
-          "name": "Hunter Henry",
+          "playerId": "nfl-athlete-2991662",
+          "name": "Mack Hollins",
           "team": "NE",
           "opponent": "KC",
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 31.9362,
-          "p10": 8,
-          "median": 32,
-          "p90": 76,
+          "value": 36.4445,
+          "p10": 10,
+          "median": 36,
+          "p90": 83,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4427095",
+          "name": "DeMario Douglas",
+          "team": "NE",
+          "opponent": "KC",
+          "providerEventId": "401873139",
+          "kickoffUtc": "2026-12-22T01:15Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 36.1389,
+          "p10": 9,
+          "median": 36,
+          "p90": 86,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -483,6 +476,20 @@
           "pricingState": "NOT_PROBED"
         },
         {
+          "playerId": "nfl-athlete-3046439",
+          "name": "Hunter Henry",
+          "team": "NE",
+          "opponent": "KC",
+          "providerEventId": "401873139",
+          "kickoffUtc": "2026-12-22T01:15Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 31.4054,
+          "p10": 7,
+          "median": 31,
+          "p90": 75,
+          "pricingState": "NOT_PROBED"
+        },
+        {
           "playerId": "nfl-athlete-4361432",
           "name": "Romeo Doubs",
           "team": "NE",
@@ -490,10 +497,10 @@
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 27.7367,
-          "p10": 2,
-          "median": 28,
-          "p90": 74,
+          "value": 27.2757,
+          "p10": 1,
+          "median": 27,
+          "p90": 73,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -504,10 +511,10 @@
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 24.9902,
+          "value": 24.5749,
           "p10": 5,
           "median": 25,
-          "p90": 61,
+          "p90": 60,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -537,31 +544,9 @@
           "median": 21,
           "p90": 57,
           "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4831959",
-          "name": "Eli Raridon",
-          "team": "NE",
-          "opponent": "KC",
-          "providerEventId": "401873139",
-          "kickoffUtc": "2026-12-22T01:15Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 19.735,
-          "p10": 0,
-          "median": 20,
-          "p90": 60,
-          "pricingState": "NOT_PROBED"
         }
       ],
-      "excludedForAvailability": [
-        {
-          "playerId": "nfl-athlete-4427095",
-          "name": "DeMario Douglas",
-          "team": "NE",
-          "providerEventId": "401873139",
-          "reason": "QUESTIONABLE"
-        }
-      ]
+      "excludedForAvailability": []
     },
     {
       "id": "top_pass_yds",
@@ -581,22 +566,28 @@
           "providerEventId": "401873139",
           "kickoffUtc": "2026-12-22T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 226.73,
-          "p10": 119,
-          "median": 227,
-          "p90": 342,
+          "value": 225.96,
+          "p10": 121,
+          "median": 226,
+          "p90": 343,
           "pricingState": "NOT_PROBED"
-        }
-      ],
-      "excludedForAvailability": [
+        },
         {
           "playerId": "nfl-athlete-4240391",
           "name": "Tommy DeVito",
           "team": "NE",
+          "opponent": "KC",
           "providerEventId": "401873139",
-          "reason": "QUESTIONABLE"
+          "kickoffUtc": "2026-12-22T01:15Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 95.01,
+          "p10": 8,
+          "median": 95,
+          "p90": 222,
+          "pricingState": "NOT_PROBED"
         }
-      ]
+      ],
+      "excludedForAvailability": []
     }
   ],
   "disclaimer": "Model projections. Educational.",
@@ -640,12 +631,26 @@
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 226.73,
-              "p10": 119.33,
-              "p90": 342.46
+              "value": 225.96,
+              "p10": 121.03,
+              "p90": 343.34
+            },
+            {
+              "rank": 2,
+              "playerId": "nfl-athlete-4240391",
+              "name": "Tommy DeVito",
+              "team": "NE",
+              "opponent": "KC",
+              "providerEventId": "401873139",
+              "kickoffUtc": "2026-12-22T01:15Z",
+              "etDate": "2026-12-21",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 95.01,
+              "p10": 8,
+              "p90": 222.33
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 0
         },
         {
           "id": "top5_rush_yds",
@@ -720,21 +725,21 @@
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-3139477",
-              "name": "Patrick Mahomes",
-              "team": "KC",
-              "opponent": "NE",
+              "playerId": "nfl-athlete-4240391",
+              "name": "Tommy DeVito",
+              "team": "NE",
+              "opponent": "KC",
               "providerEventId": "401873139",
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 4.4397,
-              "p10": 0.0246,
-              "p90": 32.7549,
+              "value": 5.3054,
+              "p10": 0.0376,
+              "p90": 37.9814,
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 0
         },
         {
           "id": "top5_reception_yds",
@@ -764,21 +769,6 @@
             },
             {
               "rank": 2,
-              "playerId": "nfl-athlete-2991662",
-              "name": "Mack Hollins",
-              "team": "NE",
-              "opponent": "KC",
-              "providerEventId": "401873139",
-              "kickoffUtc": "2026-12-22T01:15Z",
-              "etDate": "2026-12-21",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 37.0604,
-              "p10": 10.5531,
-              "p90": 84.888,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 3,
               "playerId": "nfl-athlete-4428331",
               "name": "Rashee Rice",
               "team": "KC",
@@ -793,18 +783,33 @@
               "pricingState": "NOT_PROBED"
             },
             {
-              "rank": 4,
-              "playerId": "nfl-athlete-3046439",
-              "name": "Hunter Henry",
+              "rank": 3,
+              "playerId": "nfl-athlete-2991662",
+              "name": "Mack Hollins",
               "team": "NE",
               "opponent": "KC",
               "providerEventId": "401873139",
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 31.9362,
-              "p10": 7.5356,
-              "p90": 76.4423,
+              "value": 36.4445,
+              "p10": 10.3777,
+              "p90": 83.4772,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 4,
+              "playerId": "nfl-athlete-4427095",
+              "name": "DeMario Douglas",
+              "team": "NE",
+              "opponent": "KC",
+              "providerEventId": "401873139",
+              "kickoffUtc": "2026-12-22T01:15Z",
+              "etDate": "2026-12-21",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 36.1389,
+              "p10": 8.6474,
+              "p90": 86.2615,
               "pricingState": "NOT_PROBED"
             },
             {
@@ -823,7 +828,7 @@
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 0
         },
         {
           "id": "top5_receptions",
@@ -876,13 +881,28 @@
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 3,
-              "p10": 1,
-              "p90": 8,
+              "value": 2.9501,
+              "p10": 0.9834,
+              "p90": 7.867,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 4,
+              "playerId": "nfl-athlete-4427095",
+              "name": "DeMario Douglas",
+              "team": "NE",
+              "opponent": "KC",
+              "providerEventId": "401873139",
+              "kickoffUtc": "2026-12-22T01:15Z",
+              "etDate": "2026-12-21",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 2.9501,
+              "p10": 0.9834,
+              "p90": 6.8837,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 5,
               "playerId": "nfl-athlete-3046439",
               "name": "Hunter Henry",
               "team": "NE",
@@ -891,28 +911,13 @@
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 3,
-              "p10": 1,
-              "p90": 7,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 5,
-              "playerId": "nfl-athlete-4569173",
-              "name": "Rhamondre Stevenson",
-              "team": "NE",
-              "opponent": "KC",
-              "providerEventId": "401873139",
-              "kickoffUtc": "2026-12-22T01:15Z",
-              "etDate": "2026-12-21",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 3,
-              "p10": 1,
-              "p90": 6,
+              "value": 2.9501,
+              "p10": 0.9834,
+              "p90": 6.8837,
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 0
         },
         {
           "id": "top5_anytime_td",
@@ -991,7 +996,7 @@
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 2
+          "availabilityExcluded": 0
         }
       ]
     },
@@ -1032,12 +1037,26 @@
                 "kickoffUtc": "2026-12-22T01:15Z",
                 "etDate": "2026-12-21",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 226.73,
-                "p10": 119.33,
-                "p90": 342.46
+                "value": 225.96,
+                "p10": 121.03,
+                "p90": 343.34
+              },
+              {
+                "rank": 2,
+                "playerId": "nfl-athlete-4240391",
+                "name": "Tommy DeVito",
+                "team": "NE",
+                "opponent": "KC",
+                "providerEventId": "401873139",
+                "kickoffUtc": "2026-12-22T01:15Z",
+                "etDate": "2026-12-21",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 95.01,
+                "p10": 8,
+                "p90": 222.33
               }
             ],
-            "availabilityExcluded": 1
+            "availabilityExcluded": 0
           },
           {
             "id": "top5_rush_yds",
@@ -1112,21 +1131,21 @@
               },
               {
                 "rank": 5,
-                "playerId": "nfl-athlete-3139477",
-                "name": "Patrick Mahomes",
-                "team": "KC",
-                "opponent": "NE",
+                "playerId": "nfl-athlete-4240391",
+                "name": "Tommy DeVito",
+                "team": "NE",
+                "opponent": "KC",
                 "providerEventId": "401873139",
                 "kickoffUtc": "2026-12-22T01:15Z",
                 "etDate": "2026-12-21",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4.4397,
-                "p10": 0.0246,
-                "p90": 32.7549,
+                "value": 5.3054,
+                "p10": 0.0376,
+                "p90": 37.9814,
                 "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 1
+            "availabilityExcluded": 0
           },
           {
             "id": "top5_reception_yds",
@@ -1156,21 +1175,6 @@
               },
               {
                 "rank": 2,
-                "playerId": "nfl-athlete-2991662",
-                "name": "Mack Hollins",
-                "team": "NE",
-                "opponent": "KC",
-                "providerEventId": "401873139",
-                "kickoffUtc": "2026-12-22T01:15Z",
-                "etDate": "2026-12-21",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 37.0604,
-                "p10": 10.5531,
-                "p90": 84.888,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
                 "playerId": "nfl-athlete-4428331",
                 "name": "Rashee Rice",
                 "team": "KC",
@@ -1185,18 +1189,33 @@
                 "pricingState": "NOT_PROBED"
               },
               {
-                "rank": 4,
-                "playerId": "nfl-athlete-3046439",
-                "name": "Hunter Henry",
+                "rank": 3,
+                "playerId": "nfl-athlete-2991662",
+                "name": "Mack Hollins",
                 "team": "NE",
                 "opponent": "KC",
                 "providerEventId": "401873139",
                 "kickoffUtc": "2026-12-22T01:15Z",
                 "etDate": "2026-12-21",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 31.9362,
-                "p10": 7.5356,
-                "p90": 76.4423,
+                "value": 36.4445,
+                "p10": 10.3777,
+                "p90": 83.4772,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
+                "playerId": "nfl-athlete-4427095",
+                "name": "DeMario Douglas",
+                "team": "NE",
+                "opponent": "KC",
+                "providerEventId": "401873139",
+                "kickoffUtc": "2026-12-22T01:15Z",
+                "etDate": "2026-12-21",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 36.1389,
+                "p10": 8.6474,
+                "p90": 86.2615,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -1215,7 +1234,7 @@
                 "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 1
+            "availabilityExcluded": 0
           },
           {
             "id": "top5_receptions",
@@ -1268,13 +1287,28 @@
                 "kickoffUtc": "2026-12-22T01:15Z",
                 "etDate": "2026-12-21",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3,
-                "p10": 1,
-                "p90": 8,
+                "value": 2.9501,
+                "p10": 0.9834,
+                "p90": 7.867,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 4,
+                "playerId": "nfl-athlete-4427095",
+                "name": "DeMario Douglas",
+                "team": "NE",
+                "opponent": "KC",
+                "providerEventId": "401873139",
+                "kickoffUtc": "2026-12-22T01:15Z",
+                "etDate": "2026-12-21",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 2.9501,
+                "p10": 0.9834,
+                "p90": 6.8837,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
                 "playerId": "nfl-athlete-3046439",
                 "name": "Hunter Henry",
                 "team": "NE",
@@ -1283,28 +1317,13 @@
                 "kickoffUtc": "2026-12-22T01:15Z",
                 "etDate": "2026-12-21",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3,
-                "p10": 1,
-                "p90": 7,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-4569173",
-                "name": "Rhamondre Stevenson",
-                "team": "NE",
-                "opponent": "KC",
-                "providerEventId": "401873139",
-                "kickoffUtc": "2026-12-22T01:15Z",
-                "etDate": "2026-12-21",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3,
-                "p10": 1,
-                "p90": 6,
+                "value": 2.9501,
+                "p10": 0.9834,
+                "p90": 6.8837,
                 "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 1
+            "availabilityExcluded": 0
           },
           {
             "id": "top5_anytime_td",
@@ -1383,7 +1402,7 @@
                 "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 2
+            "availabilityExcluded": 0
           }
         ]
       }
@@ -1424,12 +1443,26 @@
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 226.73,
-              "p10": 119.33,
-              "p90": 342.46
+              "value": 225.96,
+              "p10": 121.03,
+              "p90": 343.34
+            },
+            {
+              "rank": 2,
+              "playerId": "nfl-athlete-4240391",
+              "name": "Tommy DeVito",
+              "team": "NE",
+              "opponent": "KC",
+              "providerEventId": "401873139",
+              "kickoffUtc": "2026-12-22T01:15Z",
+              "etDate": "2026-12-21",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 95.01,
+              "p10": 8,
+              "p90": 222.33
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 0
         },
         {
           "id": "top5_rush_yds",
@@ -1504,21 +1537,21 @@
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-3139477",
-              "name": "Patrick Mahomes",
-              "team": "KC",
-              "opponent": "NE",
+              "playerId": "nfl-athlete-4240391",
+              "name": "Tommy DeVito",
+              "team": "NE",
+              "opponent": "KC",
               "providerEventId": "401873139",
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 4.4397,
-              "p10": 0.0246,
-              "p90": 32.7549,
+              "value": 5.3054,
+              "p10": 0.0376,
+              "p90": 37.9814,
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 0
         },
         {
           "id": "top5_reception_yds",
@@ -1548,21 +1581,6 @@
             },
             {
               "rank": 2,
-              "playerId": "nfl-athlete-2991662",
-              "name": "Mack Hollins",
-              "team": "NE",
-              "opponent": "KC",
-              "providerEventId": "401873139",
-              "kickoffUtc": "2026-12-22T01:15Z",
-              "etDate": "2026-12-21",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 37.0604,
-              "p10": 10.5531,
-              "p90": 84.888,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 3,
               "playerId": "nfl-athlete-4428331",
               "name": "Rashee Rice",
               "team": "KC",
@@ -1577,18 +1595,33 @@
               "pricingState": "NOT_PROBED"
             },
             {
-              "rank": 4,
-              "playerId": "nfl-athlete-3046439",
-              "name": "Hunter Henry",
+              "rank": 3,
+              "playerId": "nfl-athlete-2991662",
+              "name": "Mack Hollins",
               "team": "NE",
               "opponent": "KC",
               "providerEventId": "401873139",
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 31.9362,
-              "p10": 7.5356,
-              "p90": 76.4423,
+              "value": 36.4445,
+              "p10": 10.3777,
+              "p90": 83.4772,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 4,
+              "playerId": "nfl-athlete-4427095",
+              "name": "DeMario Douglas",
+              "team": "NE",
+              "opponent": "KC",
+              "providerEventId": "401873139",
+              "kickoffUtc": "2026-12-22T01:15Z",
+              "etDate": "2026-12-21",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 36.1389,
+              "p10": 8.6474,
+              "p90": 86.2615,
               "pricingState": "NOT_PROBED"
             },
             {
@@ -1607,7 +1640,7 @@
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 0
         },
         {
           "id": "top5_receptions",
@@ -1660,13 +1693,28 @@
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 3,
-              "p10": 1,
-              "p90": 8,
+              "value": 2.9501,
+              "p10": 0.9834,
+              "p90": 7.867,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 4,
+              "playerId": "nfl-athlete-4427095",
+              "name": "DeMario Douglas",
+              "team": "NE",
+              "opponent": "KC",
+              "providerEventId": "401873139",
+              "kickoffUtc": "2026-12-22T01:15Z",
+              "etDate": "2026-12-21",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 2.9501,
+              "p10": 0.9834,
+              "p90": 6.8837,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 5,
               "playerId": "nfl-athlete-3046439",
               "name": "Hunter Henry",
               "team": "NE",
@@ -1675,28 +1723,13 @@
               "kickoffUtc": "2026-12-22T01:15Z",
               "etDate": "2026-12-21",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 3,
-              "p10": 1,
-              "p90": 7,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 5,
-              "playerId": "nfl-athlete-4569173",
-              "name": "Rhamondre Stevenson",
-              "team": "NE",
-              "opponent": "KC",
-              "providerEventId": "401873139",
-              "kickoffUtc": "2026-12-22T01:15Z",
-              "etDate": "2026-12-21",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 3,
-              "p10": 1,
-              "p90": 6,
+              "value": 2.9501,
+              "p10": 0.9834,
+              "p90": 6.8837,
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 1
+          "availabilityExcluded": 0
         },
         {
           "id": "top5_anytime_td",
@@ -1775,7 +1808,7 @@
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 2
+          "availabilityExcluded": 0
         }
       ]
     }
