@@ -1,0 +1,492 @@
+{
+ "schemaVersion": 1,
+ "artifact": "props-v1-reception-yds-forward-week",
+ "dataClass": "PRIVATE_RESEARCH",
+ "ledgerRow": "N8",
+ "market": "player_reception_yds",
+ "season": 2026,
+ "week": 15,
+ "firstKickoffUtc": "2026-12-18T01:15Z",
+ "evidenceTier": "REGISTERED_FORWARD — counted toward the forward n: the week's first kickoff is after the protocol's registration commit, and every graded number is the last board revision committed and generated before its kickoff",
+ "protocol": {
+  "path": "data/internal/research/nfl/reports/player-props-v1-reception-yds-forward-protocol-s3.json",
+  "sha256": "a9f40b3a47d955762721ff1a6816bb039c566704cab1c929b4b20d3dea68ca8d"
+ },
+ "registration": {
+  "commit": "dd7c00ea75b150650de7934fe3c0ee0bc7f06dc1",
+  "committedAt": "2026-11-15T20:28:14-05:00"
+ },
+ "firstWeek": 11,
+ "series": {
+  "id": "s3",
+  "pipelineVersion": "pv1-1978f43c73082e52"
+ },
+ "builtFromCommit": "ab389b09000d2cc245c63a321b1723d9d2afd945",
+ "inputs": {
+  "scoringBridge": {
+   "path": "data/internal/research/nfl/reports/scoring-bridge-v1.json",
+   "sha256": "0cb6ef4ea068eba77a0b5873b6a444d7a4a582f3109d0f6f995988f751b73ec3"
+  },
+  "corpus2023": {
+   "path": "data/internal/research/nfl/player-events-v1/2023.json",
+   "sha256": "7de2468e841bcf0e3b1f50dd708bd9d22743bb371fa5b20c9d47ef477e567707"
+  },
+  "corpus2024": {
+   "path": "data/internal/research/nfl/player-events-v1/2024.json",
+   "sha256": "785fc592b63384cef40c7ae192169d80b6b851fad38bb252e71567ba1e1dae37"
+  },
+  "corpus2025": {
+   "path": "data/internal/research/nfl/player-events-v1/2025.json",
+   "sha256": "7aa9f35a104611967e934839302b9613bc2421552d79e2986a0b27d0a33bdd14"
+  },
+  "corpus2026": {
+   "path": "data/internal/research/nfl/player-events-v1/2026.json",
+   "sha256": "4061d7df6d080540f5796f8e5a1c437aa281b5c04026686e828bc7356ad7ac83"
+  },
+  "season2026": {
+   "path": "data/internal/research/nfl/replay/current-season.json",
+   "sha256": "550279875d81da4993db6fcc890da9787e1a9ac5d09c4849ddeac25c4256d677"
+  },
+  "participation2026": {
+   "path": "data/internal/research/nfl/nflverse/participation-2026.jsonl",
+   "sha256": "095afcca0147f6db59541464ab469838ed6a1033e039dc3715cd676989ad2c0a"
+  }
+ },
+ "engine": {
+  "id": "nfl-player-props-v1-opportunity-efficiency",
+  "servedModelId": "props-v1"
+ },
+ "pOverMethod": "quantile-interpolation-v1: piecewise-linear CDF through the five served quantiles (p10, p25, median, p75, p90), extended past the outer knots with the adjacent segment's slope, clamped to [0, 1] (props-v1-forward-receipt.mjs pOverFromQuantiles, exactly as PR 1363); step bounds recorded beside each value.",
+ "denominator": {
+  "scheduledEvents": 16,
+  "boardOnlyEvents": 0,
+  "events": 16,
+  "graded": 0,
+  "excluded": {
+   "SHARE_LEVEL_SERVED": 16
+  },
+  "servedRows": 0,
+  "rowStates": {
+   "SCORED": 0,
+   "VOID_ZERO_OPPORTUNITY": 0,
+   "VOID_NO_OFFENSE_SNAPS": 0,
+   "EXCLUDED_NO_SHEET": 0
+  },
+  "expectedFromSchedule": 16,
+  "missingFromLedger": [],
+  "notInSchedule": [],
+  "closes": true
+ },
+ "events": [
+  {
+   "eventId": "401873124",
+   "matchup": "SF @ LAC",
+   "kickoffUtc": "2026-12-18T01:15Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "5a9677cee0d3fb1e274e09a70e6577fbdc92ac78",
+    "committedAt": "2026-12-18T01:01:42Z",
+    "boardGeneratedAt": "2026-12-18T01:00:49Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873125",
+   "matchup": "SEA @ PHI",
+   "kickoffUtc": "2026-12-19T22:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "50bbc0c5f1032164d670030d2176e3fa1b3ff2f5",
+    "committedAt": "2026-12-19T21:55:04Z",
+    "boardGeneratedAt": "2026-12-19T21:53:58Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873126",
+   "matchup": "CHI @ BUF",
+   "kickoffUtc": "2026-12-20T01:20Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "48fe467be2bfe367afd6fa262e527ffa28e435cd",
+    "committedAt": "2026-12-20T00:35:19Z",
+    "boardGeneratedAt": "2026-12-20T00:34:17Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873127",
+   "matchup": "ATL @ WSH",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "b091f6d1c8455ec0a5c163b1d090f1d71c90543f",
+    "committedAt": "2026-12-20T17:39:10Z",
+    "boardGeneratedAt": "2026-12-20T17:38:26Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873128",
+   "matchup": "BAL @ PIT",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "b091f6d1c8455ec0a5c163b1d090f1d71c90543f",
+    "committedAt": "2026-12-20T17:39:10Z",
+    "boardGeneratedAt": "2026-12-20T17:38:26Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873129",
+   "matchup": "CIN @ CAR",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "b091f6d1c8455ec0a5c163b1d090f1d71c90543f",
+    "committedAt": "2026-12-20T17:39:10Z",
+    "boardGeneratedAt": "2026-12-20T17:38:26Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873130",
+   "matchup": "CLE @ NYG",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "b091f6d1c8455ec0a5c163b1d090f1d71c90543f",
+    "committedAt": "2026-12-20T17:39:10Z",
+    "boardGeneratedAt": "2026-12-20T17:38:26Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873131",
+   "matchup": "IND @ TEN",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "b091f6d1c8455ec0a5c163b1d090f1d71c90543f",
+    "committedAt": "2026-12-20T17:39:10Z",
+    "boardGeneratedAt": "2026-12-20T17:38:26Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873132",
+   "matchup": "JAX @ HOU",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "b091f6d1c8455ec0a5c163b1d090f1d71c90543f",
+    "committedAt": "2026-12-20T17:39:10Z",
+    "boardGeneratedAt": "2026-12-20T17:38:26Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873133",
+   "matchup": "MIA @ GB",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "b091f6d1c8455ec0a5c163b1d090f1d71c90543f",
+    "committedAt": "2026-12-20T17:39:10Z",
+    "boardGeneratedAt": "2026-12-20T17:38:26Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873134",
+   "matchup": "NO @ TB",
+   "kickoffUtc": "2026-12-20T18:00Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "b091f6d1c8455ec0a5c163b1d090f1d71c90543f",
+    "committedAt": "2026-12-20T17:39:10Z",
+    "boardGeneratedAt": "2026-12-20T17:38:26Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873135",
+   "matchup": "NYJ @ ARI",
+   "kickoffUtc": "2026-12-20T21:05Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "56d5038261611363dd7e777e6d9a6ac183b2a49c",
+    "committedAt": "2026-12-20T21:00:04Z",
+    "boardGeneratedAt": "2026-12-20T20:59:06Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873136",
+   "matchup": "DAL @ LAR",
+   "kickoffUtc": "2026-12-20T21:25Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "56d5038261611363dd7e777e6d9a6ac183b2a49c",
+    "committedAt": "2026-12-20T21:00:04Z",
+    "boardGeneratedAt": "2026-12-20T20:59:06Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873137",
+   "matchup": "DEN @ LV",
+   "kickoffUtc": "2026-12-20T21:25Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "56d5038261611363dd7e777e6d9a6ac183b2a49c",
+    "committedAt": "2026-12-20T21:00:04Z",
+    "boardGeneratedAt": "2026-12-20T20:59:06Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873138",
+   "matchup": "DET @ MIN",
+   "kickoffUtc": "2026-12-21T01:20Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "d0003335e7791f77fc128ffa4cc030803b0b4f51",
+    "committedAt": "2026-12-21T01:04:43Z",
+    "boardGeneratedAt": "2026-12-21T01:03:52Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  },
+  {
+   "eventId": "401873139",
+   "matchup": "NE @ KC",
+   "kickoffUtc": "2026-12-22T01:15Z",
+   "inSchedule": true,
+   "code": "SHARE_LEVEL_SERVED",
+   "reason": "the last pre-kickoff revision served the share-level model for this family, not props-v1",
+   "attribution": {
+    "boardRevision": "c9f1742c027ecd74120e79241719acef83ed7d0d",
+    "committedAt": "2026-12-22T00:22:53Z",
+    "boardGeneratedAt": "2026-12-22T00:21:54Z",
+    "familyState": "PUBLISHED",
+    "familyBasis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2435 graded player-games).",
+    "servedModel": "nfl-player-share-level-v1",
+    "engine": null,
+    "pipelineVersion": null,
+    "identityMismatches": [],
+    "roleSharesArtifactSha256": null,
+    "boardBuilderSha256": null,
+    "committedBeforeKickoff": true,
+    "generatedBeforeKickoff": true
+   },
+   "gameId": null
+  }
+ ],
+ "columns": [
+  "eventId",
+  "gameId",
+  "playerId",
+  "name",
+  "team",
+  "participation",
+  "mean",
+  "p10",
+  "p25",
+  "median",
+  "p75",
+  "p90",
+  "state",
+  "actual",
+  "rolling4",
+  "line",
+  "shareVol",
+  "pOver",
+  "pOverLo",
+  "pOverHi",
+  "baselineStateAtTeam",
+  "pipelineVersion"
+ ],
+ "rows": [],
+ "weekMetrics": null
+}
