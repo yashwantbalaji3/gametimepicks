@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "artifact": "nfl-weekly-boards",
   "dataClass": "PUBLIC",
-  "generatedAt": "2026-12-22T16:45:46Z",
+  "generatedAt": "2026-12-22T20:31:38Z",
   "period": {
     "seasonType": 2,
     "week": 16
@@ -26,7 +26,7 @@
       "topN": 5,
       "title": "Top 5 · Anytime touchdown",
       "state": "PUBLISHED",
-      "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing",
+      "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
       "rows": [
         {
           "playerId": "nfl-athlete-4429795",
@@ -35,73 +35,136 @@
           "opponent": "NYG",
           "providerEventId": "401873155",
           "kickoffUtc": "2026-12-29T01:15Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 0.791884,
-          "probability": 0.791884,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 0.8859,
+          "probability": 0.8859,
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-3043078",
-          "name": "Derrick Henry",
-          "team": "BAL",
-          "opponent": "CLE",
-          "providerEventId": "401873149",
+          "playerId": "nfl-athlete-4241416",
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "opponent": "PIT",
+          "providerEventId": "401873144",
           "kickoffUtc": "2026-12-27T18:00Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 0.59026,
-          "probability": 0.59026,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 0.8608,
+          "probability": 0.8608,
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-4567048",
-          "name": "Kenneth Walker III",
-          "team": "KC",
-          "opponent": "SF",
-          "providerEventId": "401873153",
-          "kickoffUtc": "2026-12-27T21:25Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 0.576799,
-          "probability": 0.576799,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4430878",
-          "name": "Jaxon Smith-Njigba",
-          "team": "SEA",
-          "opponent": "LAR",
-          "providerEventId": "401873143",
-          "kickoffUtc": "2026-12-26T01:15Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 0.514148,
-          "probability": 0.514148,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4882093",
-          "name": "Bhayshul Tuten",
-          "team": "JAX",
-          "opponent": "DAL",
+          "playerId": "nfl-athlete-4361579",
+          "name": "Javonte Williams",
+          "team": "DAL",
+          "opponent": "JAX",
           "providerEventId": "401873154",
           "kickoffUtc": "2026-12-28T01:20Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 0.489757,
-          "probability": 0.489757,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 0.7204,
+          "probability": 0.7204,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4379399",
+          "name": "James Cook",
+          "team": "BUF",
+          "opponent": "DEN",
+          "providerEventId": "401873142",
+          "kickoffUtc": "2026-12-25T21:30Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 0.7148,
+          "probability": 0.7148,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-3117251",
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "opponent": "KC",
+          "providerEventId": "401873153",
+          "kickoffUtc": "2026-12-27T21:25Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 0.7071,
+          "probability": 0.7071,
           "pricingState": "NOT_PROBED"
         }
       ],
       "excludedForAvailability": [
         {
-          "playerId": "nfl-athlete-4723086",
-          "name": "Colston Loveland",
-          "team": "CHI",
+          "playerId": "nfl-athlete-3929630",
+          "name": "Saquon Barkley",
+          "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4241478",
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4686422",
+          "name": "Xavier Hutchinson",
+          "team": "HOU",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4360698",
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4366031",
+          "name": "Tank Dell",
+          "team": "HOU",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4431545",
+          "name": "Will Shipley",
+          "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4715355",
+          "name": "Darius Cooper",
+          "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-3121023",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4431574",
+          "name": "Eli Stowers",
+          "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4047365",
+          "name": "Josh Jacobs",
+          "team": "GB",
           "providerEventId": "401873141",
           "reason": "QUESTIONABLE"
         },
         {
-          "playerId": "nfl-athlete-4688552",
-          "name": "Keleki Latu",
-          "team": "BUF",
-          "providerEventId": "401873142",
+          "playerId": "nfl-athlete-4723086",
+          "name": "Colston Loveland",
+          "team": "CHI",
+          "providerEventId": "401873141",
           "reason": "QUESTIONABLE"
         },
         {
@@ -112,10 +175,31 @@
           "reason": "QUESTIONABLE"
         },
         {
+          "playerId": "nfl-athlete-2576925",
+          "name": "Darren Waller",
+          "team": "CAR",
+          "providerEventId": "401873144",
+          "reason": "QUESTIONABLE"
+        },
+        {
           "playerId": "nfl-athlete-4362238",
           "name": "Chase Brown",
           "team": "CIN",
           "providerEventId": "401873145",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-3915511",
+          "name": "Joe Burrow",
+          "team": "CIN",
+          "providerEventId": "401873145",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4596448",
+          "name": "Bucky Irving",
+          "team": "TB",
+          "providerEventId": "401873146",
           "reason": "QUESTIONABLE"
         },
         {
@@ -140,8 +224,15 @@
           "reason": "QUESTIONABLE"
         },
         {
-          "playerId": "nfl-athlete-4374045",
-          "name": "Teagan Quitoriano",
+          "playerId": "nfl-athlete-2573079",
+          "name": "Carson Wentz",
+          "team": "MIN",
+          "providerEventId": "401873147",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4428512",
+          "name": "Kedon Slovis",
           "team": "ARI",
           "providerEventId": "401873148",
           "reason": "QUESTIONABLE"
@@ -163,6 +254,20 @@
         {
           "playerId": "nfl-athlete-4430968",
           "name": "Kimani Vidal",
+          "team": "LAC",
+          "providerEventId": "401873150",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4682745",
+          "name": "Jaylen Wright",
+          "team": "MIA",
+          "providerEventId": "401873150",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4686612",
+          "name": "Tre Harris",
           "team": "LAC",
           "providerEventId": "401873150",
           "reason": "QUESTIONABLE"
@@ -210,9 +315,23 @@
           "reason": "QUESTIONABLE"
         },
         {
+          "playerId": "nfl-athlete-4361529",
+          "name": "Isiah Pacheco",
+          "team": "DET",
+          "providerEventId": "401873155",
+          "reason": "QUESTIONABLE"
+        },
+        {
           "playerId": "nfl-athlete-4374302",
           "name": "Amon-Ra St. Brown",
           "team": "DET",
+          "providerEventId": "401873155",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4040655",
+          "name": "Darnell Mooney",
+          "team": "NYG",
           "providerEventId": "401873155",
           "reason": "QUESTIONABLE"
         }
@@ -225,8 +344,53 @@
       "topN": 10,
       "title": "Top 10 · Receptions",
       "state": "PUBLISHED",
-      "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+      "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
+      "conservation": {
+        "version": "nfl-share-conservation-v1",
+        "teamsReconciled": 5,
+        "teams": [
+          {
+            "team": "DEN",
+            "factor": 0.9748,
+            "originalSum": 1.0258
+          },
+          {
+            "team": "PIT",
+            "factor": 0.95,
+            "originalSum": 1.0526
+          },
+          {
+            "team": "NYJ",
+            "factor": 0.8864,
+            "originalSum": 1.1281
+          },
+          {
+            "team": "NE",
+            "factor": 0.987,
+            "originalSum": 1.0132
+          },
+          {
+            "team": "KC",
+            "factor": 0.9733,
+            "originalSum": 1.0274
+          }
+        ]
+      },
       "rows": [
+        {
+          "playerId": "nfl-athlete-4362628",
+          "name": "Ja'Marr Chase",
+          "team": "CIN",
+          "opponent": "IND",
+          "providerEventId": "401873145",
+          "kickoffUtc": "2026-12-26T21:30Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 7,
+          "p10": 3,
+          "median": 7,
+          "p90": 13,
+          "pricingState": "NOT_PROBED"
+        },
         {
           "playerId": "nfl-athlete-4430878",
           "name": "Jaxon Smith-Njigba",
@@ -234,11 +398,53 @@
           "opponent": "LAR",
           "providerEventId": "401873143",
           "kickoffUtc": "2026-12-26T01:15Z",
-          "participation": "ACTIVE_PROJECTED",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
           "value": 6,
-          "p10": 3,
+          "p10": 2,
           "median": 6,
-          "p90": 11,
+          "p90": 14,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4262921",
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "opponent": "WSH",
+          "providerEventId": "401873147",
+          "kickoffUtc": "2026-12-27T01:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 6,
+          "p10": 2,
+          "median": 6,
+          "p90": 13,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4241389",
+          "name": "CeeDee Lamb",
+          "team": "DAL",
+          "opponent": "JAX",
+          "providerEventId": "401873154",
+          "kickoffUtc": "2026-12-28T01:20Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 6,
+          "p10": 2,
+          "median": 6,
+          "p90": 12,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4361307",
+          "name": "Trey McBride",
+          "team": "ARI",
+          "opponent": "NO",
+          "providerEventId": "401873148",
+          "kickoffUtc": "2026-12-27T18:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 6,
+          "p10": 2,
+          "median": 6,
+          "p90": 12,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -249,80 +455,10 @@
           "providerEventId": "401873155",
           "kickoffUtc": "2026-12-29T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 5,
+          "value": 6,
           "p10": 2,
-          "median": 5,
-          "p90": 9,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4362628",
-          "name": "Ja'Marr Chase",
-          "team": "CIN",
-          "opponent": "IND",
-          "providerEventId": "401873145",
-          "kickoffUtc": "2026-12-26T21:30Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 5,
-          "p10": 2,
-          "median": 5,
-          "p90": 9,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4262921",
-          "name": "Justin Jefferson",
-          "team": "MIN",
-          "opponent": "WSH",
-          "providerEventId": "401873147",
-          "kickoffUtc": "2026-12-27T01:00Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 5,
-          "p10": 2,
-          "median": 5,
-          "p90": 9,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-5083076",
-          "name": "Harold Fannin Jr.",
-          "team": "CLE",
-          "opponent": "BAL",
-          "providerEventId": "401873149",
-          "kickoffUtc": "2026-12-27T18:00Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 5,
-          "p10": 2,
-          "median": 5,
-          "p90": 9,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4241389",
-          "name": "CeeDee Lamb",
-          "team": "DAL",
-          "opponent": "JAX",
-          "providerEventId": "401873154",
-          "kickoffUtc": "2026-12-28T01:20Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 5,
-          "p10": 2,
-          "median": 5,
-          "p90": 9,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4429615",
-          "name": "Zay Flowers",
-          "team": "BAL",
-          "opponent": "CLE",
-          "providerEventId": "401873149",
-          "kickoffUtc": "2026-12-27T18:00Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 5,
-          "p10": 2,
-          "median": 5,
-          "p90": 9,
+          "median": 6,
+          "p90": 11,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -332,25 +468,11 @@
           "opponent": "TEN",
           "providerEventId": "401873152",
           "kickoffUtc": "2026-12-27T21:05Z",
-          "participation": "ACTIVE_PROJECTED",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
           "value": 5,
           "p10": 2,
           "median": 5,
-          "p90": 9,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4361050",
-          "name": "Isaiah Likely",
-          "team": "NYG",
-          "opponent": "DET",
-          "providerEventId": "401873155",
-          "kickoffUtc": "2026-12-29T01:15Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 4,
-          "p10": 2,
-          "median": 4,
-          "p90": 8,
+          "p90": 11,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -360,11 +482,39 @@
           "opponent": "JAX",
           "providerEventId": "401873154",
           "kickoffUtc": "2026-12-28T01:20Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 4,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 5,
           "p10": 2,
-          "median": 4,
-          "p90": 8,
+          "median": 5,
+          "p90": 11,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4429615",
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "opponent": "CLE",
+          "providerEventId": "401873149",
+          "kickoffUtc": "2026-12-27T18:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 5,
+          "p10": 2,
+          "median": 5,
+          "p90": 11,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4361370",
+          "name": "Chris Olave",
+          "team": "NO",
+          "opponent": "ARI",
+          "providerEventId": "401873148",
+          "kickoffUtc": "2026-12-27T18:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 5,
+          "p10": 2,
+          "median": 5,
+          "p90": 11,
           "pricingState": "NOT_PROBED"
         }
       ],
@@ -373,6 +523,20 @@
           "playerId": "nfl-athlete-4241478",
           "name": "DeVonta Smith",
           "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4686422",
+          "name": "Xavier Hutchinson",
+          "team": "HOU",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4366031",
+          "name": "Tank Dell",
+          "team": "HOU",
           "providerEventId": "401873140",
           "reason": "QUESTIONABLE"
         },
@@ -398,30 +562,16 @@
           "reason": "QUESTIONABLE"
         },
         {
-          "playerId": "nfl-athlete-4686422",
-          "name": "Xavier Hutchinson",
-          "team": "HOU",
-          "providerEventId": "401873140",
-          "reason": "QUESTIONABLE"
-        },
-        {
-          "playerId": "nfl-athlete-4366031",
-          "name": "Tank Dell",
-          "team": "HOU",
-          "providerEventId": "401873140",
+          "playerId": "nfl-athlete-4047365",
+          "name": "Josh Jacobs",
+          "team": "GB",
+          "providerEventId": "401873141",
           "reason": "QUESTIONABLE"
         },
         {
           "playerId": "nfl-athlete-4723086",
           "name": "Colston Loveland",
           "team": "CHI",
-          "providerEventId": "401873141",
-          "reason": "QUESTIONABLE"
-        },
-        {
-          "playerId": "nfl-athlete-4047365",
-          "name": "Josh Jacobs",
-          "team": "GB",
           "providerEventId": "401873141",
           "reason": "QUESTIONABLE"
         },
@@ -447,6 +597,13 @@
           "reason": "QUESTIONABLE"
         },
         {
+          "playerId": "nfl-athlete-4596448",
+          "name": "Bucky Irving",
+          "team": "TB",
+          "providerEventId": "401873146",
+          "reason": "QUESTIONABLE"
+        },
+        {
           "playerId": "nfl-athlete-4430807",
           "name": "Bijan Robinson",
           "team": "ATL",
@@ -457,13 +614,6 @@
           "playerId": "nfl-athlete-4426502",
           "name": "Drake London",
           "team": "ATL",
-          "providerEventId": "401873146",
-          "reason": "QUESTIONABLE"
-        },
-        {
-          "playerId": "nfl-athlete-4596448",
-          "name": "Bucky Irving",
-          "team": "TB",
           "providerEventId": "401873146",
           "reason": "QUESTIONABLE"
         },
@@ -497,7 +647,7 @@
         },
         {
           "playerId": "nfl-athlete-4686612",
-          "name": "Tre' Harris",
+          "name": "Tre Harris",
           "team": "LAC",
           "providerEventId": "401873150",
           "reason": "QUESTIONABLE"
@@ -559,10 +709,108 @@
       "metric": "median",
       "topN": 10,
       "title": "Top 10 · Rushing yards",
-      "state": "ESTIMATE",
-      "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-      "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable.",
+      "state": "PUBLISHED",
+      "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
+      "conservation": {
+        "version": "nfl-share-conservation-v1",
+        "teamsReconciled": 13,
+        "teams": [
+          {
+            "team": "CHI",
+            "factor": 0.7753,
+            "originalSum": 1.2899
+          },
+          {
+            "team": "CAR",
+            "factor": 0.9312,
+            "originalSum": 1.0739
+          },
+          {
+            "team": "IND",
+            "factor": 0.9168,
+            "originalSum": 1.0908
+          },
+          {
+            "team": "WSH",
+            "factor": 0.7442,
+            "originalSum": 1.3437
+          },
+          {
+            "team": "MIN",
+            "factor": 0.8549,
+            "originalSum": 1.1697
+          },
+          {
+            "team": "NO",
+            "factor": 0.9846,
+            "originalSum": 1.0156
+          },
+          {
+            "team": "BAL",
+            "factor": 0.9445,
+            "originalSum": 1.0588
+          },
+          {
+            "team": "NYJ",
+            "factor": 0.8998,
+            "originalSum": 1.1113
+          },
+          {
+            "team": "KC",
+            "factor": 0.8743,
+            "originalSum": 1.1438
+          },
+          {
+            "team": "JAX",
+            "factor": 0.8127,
+            "originalSum": 1.2304
+          },
+          {
+            "team": "DAL",
+            "factor": 0.9545,
+            "originalSum": 1.0477
+          },
+          {
+            "team": "NYG",
+            "factor": 0.7353,
+            "originalSum": 1.3599
+          },
+          {
+            "team": "DET",
+            "factor": 0.9025,
+            "originalSum": 1.108
+          }
+        ]
+      },
       "rows": [
+        {
+          "playerId": "nfl-athlete-4429795",
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "opponent": "NYG",
+          "providerEventId": "401873155",
+          "kickoffUtc": "2026-12-29T01:15Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 83.6688,
+          "p10": 29,
+          "median": 84,
+          "p90": 185,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4379399",
+          "name": "James Cook",
+          "team": "BUF",
+          "opponent": "DEN",
+          "providerEventId": "401873142",
+          "kickoffUtc": "2026-12-25T21:30Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 81.8159,
+          "p10": 28,
+          "median": 82,
+          "p90": 183,
+          "pricingState": "NOT_PROBED"
+        },
         {
           "playerId": "nfl-athlete-4241416",
           "name": "Chuba Hubbard",
@@ -571,66 +819,10 @@
           "providerEventId": "401873144",
           "kickoffUtc": "2026-12-27T18:00Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 78.11,
-          "p10": 34,
+          "value": 78.4375,
+          "p10": 26,
           "median": 78,
-          "p90": 138,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4429795",
-          "name": "Jahmyr Gibbs",
-          "team": "DET",
-          "opponent": "NYG",
-          "providerEventId": "401873155",
-          "kickoffUtc": "2026-12-29T01:15Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 70.37,
-          "p10": 29,
-          "median": 70,
-          "p90": 130,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4379399",
-          "name": "James Cook III",
-          "team": "BUF",
-          "opponent": "DEN",
-          "providerEventId": "401873142",
-          "kickoffUtc": "2026-12-25T21:30Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 69.98,
-          "p10": 30,
-          "median": 70,
-          "p90": 126,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4567048",
-          "name": "Kenneth Walker III",
-          "team": "KC",
-          "opponent": "SF",
-          "providerEventId": "401873153",
-          "kickoffUtc": "2026-12-27T21:25Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 67.63,
-          "p10": 29,
-          "median": 68,
-          "p90": 123,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4429096",
-          "name": "Blake Corum",
-          "team": "LAR",
-          "opponent": "SEA",
-          "providerEventId": "401873143",
-          "kickoffUtc": "2026-12-26T01:15Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 63.55,
-          "p10": 24,
-          "median": 64,
-          "p90": 121,
+          "p90": 179,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -640,25 +832,67 @@
           "opponent": "LV",
           "providerEventId": "401873152",
           "kickoffUtc": "2026-12-27T21:05Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 61.16,
-          "p10": 25,
-          "median": 61,
-          "p90": 112,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 72.482,
+          "p10": 23,
+          "median": 72,
+          "p90": 166,
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-4569987",
-          "name": "Jaylen Warren",
-          "team": "PIT",
-          "opponent": "CAR",
-          "providerEventId": "401873144",
+          "playerId": "nfl-athlete-4429096",
+          "name": "Blake Corum",
+          "team": "LAR",
+          "opponent": "SEA",
+          "providerEventId": "401873143",
+          "kickoffUtc": "2026-12-26T01:15Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 71.6188,
+          "p10": 21,
+          "median": 72,
+          "p90": 174,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4567048",
+          "name": "Kenneth Walker III",
+          "team": "KC",
+          "opponent": "SF",
+          "providerEventId": "401873153",
+          "kickoffUtc": "2026-12-27T21:25Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 69.4075,
+          "p10": 23,
+          "median": 69,
+          "p90": 159,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4361579",
+          "name": "Javonte Williams",
+          "team": "DAL",
+          "opponent": "JAX",
+          "providerEventId": "401873154",
+          "kickoffUtc": "2026-12-28T01:20Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 55.9078,
+          "p10": 17,
+          "median": 56,
+          "p90": 132,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4685382",
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "opponent": "MIA",
+          "providerEventId": "401873150",
           "kickoffUtc": "2026-12-27T18:00Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 57.14,
-          "p10": 23,
-          "median": 57,
-          "p90": 106,
+          "value": 52.2855,
+          "p10": 15,
+          "median": 52,
+          "p90": 129,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -668,11 +902,11 @@
           "opponent": "CIN",
           "providerEventId": "401873145",
           "kickoffUtc": "2026-12-26T21:30Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 53.31,
-          "p10": 21,
-          "median": 53,
-          "p90": 99,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 51.4221,
+          "p10": 15,
+          "median": 51,
+          "p90": 123,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -682,25 +916,11 @@
           "opponent": "CLE",
           "providerEventId": "401873149",
           "kickoffUtc": "2026-12-27T18:00Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 49.35,
-          "p10": 20,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 49.1626,
+          "p10": 14,
           "median": 49,
-          "p90": 93,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4702555",
-          "name": "Jonah Coleman",
-          "team": "DEN",
-          "opponent": "BUF",
-          "providerEventId": "401873142",
-          "kickoffUtc": "2026-12-25T21:30Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 48.42,
-          "p10": 18,
-          "median": 48,
-          "p90": 93,
+          "p90": 121,
           "pricingState": "NOT_PROBED"
         }
       ],
@@ -748,10 +968,10 @@
           "reason": "QUESTIONABLE"
         },
         {
-          "playerId": "nfl-athlete-4430807",
-          "name": "Bijan Robinson",
-          "team": "ATL",
-          "providerEventId": "401873146",
+          "playerId": "nfl-athlete-3915511",
+          "name": "Joe Burrow",
+          "team": "CIN",
+          "providerEventId": "401873145",
           "reason": "QUESTIONABLE"
         },
         {
@@ -762,10 +982,24 @@
           "reason": "QUESTIONABLE"
         },
         {
+          "playerId": "nfl-athlete-4430807",
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "providerEventId": "401873146",
+          "reason": "QUESTIONABLE"
+        },
+        {
           "playerId": "nfl-athlete-2573079",
           "name": "Carson Wentz",
           "team": "MIN",
           "providerEventId": "401873147",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4428512",
+          "name": "Kedon Slovis",
+          "team": "ARI",
+          "providerEventId": "401873148",
           "reason": "QUESTIONABLE"
         },
         {
@@ -826,7 +1060,38 @@
       "topN": 10,
       "title": "Top 10 · Receiving yards",
       "state": "PUBLISHED",
-      "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+      "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
+      "conservation": {
+        "version": "nfl-share-conservation-v1",
+        "teamsReconciled": 5,
+        "teams": [
+          {
+            "team": "DEN",
+            "factor": 0.9748,
+            "originalSum": 1.0258
+          },
+          {
+            "team": "PIT",
+            "factor": 0.95,
+            "originalSum": 1.0526
+          },
+          {
+            "team": "NYJ",
+            "factor": 0.8864,
+            "originalSum": 1.1281
+          },
+          {
+            "team": "NE",
+            "factor": 0.987,
+            "originalSum": 1.0132
+          },
+          {
+            "team": "KC",
+            "factor": 0.9733,
+            "originalSum": 1.0274
+          }
+        ]
+      },
       "rows": [
         {
           "playerId": "nfl-athlete-4430878",
@@ -835,25 +1100,11 @@
           "opponent": "LAR",
           "providerEventId": "401873143",
           "kickoffUtc": "2026-12-26T01:15Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 90.23,
-          "p10": 32,
-          "median": 90,
-          "p90": 173,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4241389",
-          "name": "CeeDee Lamb",
-          "team": "DAL",
-          "opponent": "JAX",
-          "providerEventId": "401873154",
-          "kickoffUtc": "2026-12-28T01:20Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 62.8,
-          "p10": 19,
-          "median": 63,
-          "p90": 127,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 95.7133,
+          "p10": 41,
+          "median": 96,
+          "p90": 186,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -863,11 +1114,109 @@
           "opponent": "IND",
           "providerEventId": "401873145",
           "kickoffUtc": "2026-12-26T21:30Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 62.79,
-          "p10": 19,
-          "median": 63,
-          "p90": 129,
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 88.3513,
+          "p10": 40,
+          "median": 88,
+          "p90": 164,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4241389",
+          "name": "CeeDee Lamb",
+          "team": "DAL",
+          "opponent": "JAX",
+          "providerEventId": "401873154",
+          "kickoffUtc": "2026-12-28T01:20Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 80.3484,
+          "p10": 35,
+          "median": 80,
+          "p90": 154,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4262921",
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "opponent": "WSH",
+          "providerEventId": "401873147",
+          "kickoffUtc": "2026-12-27T01:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 74.1503,
+          "p10": 33,
+          "median": 74,
+          "p90": 142,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4361370",
+          "name": "Chris Olave",
+          "team": "NO",
+          "opponent": "ARI",
+          "providerEventId": "401873148",
+          "kickoffUtc": "2026-12-27T18:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 71.8287,
+          "p10": 29,
+          "median": 72,
+          "p90": 144,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4426354",
+          "name": "George Pickens",
+          "team": "DAL",
+          "opponent": "JAX",
+          "providerEventId": "401873154",
+          "kickoffUtc": "2026-12-28T01:20Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 68.4599,
+          "p10": 28,
+          "median": 68,
+          "p90": 137,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4429615",
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "opponent": "CLE",
+          "providerEventId": "401873149",
+          "kickoffUtc": "2026-12-27T18:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 67.7729,
+          "p10": 27,
+          "median": 68,
+          "p90": 137,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4248528",
+          "name": "Christian Watson",
+          "team": "GB",
+          "opponent": "CHI",
+          "providerEventId": "401873141",
+          "kickoffUtc": "2026-12-25T18:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 66.8889,
+          "p10": 26,
+          "median": 67,
+          "p90": 137,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4432665",
+          "name": "Brock Bowers",
+          "team": "LV",
+          "opponent": "TEN",
+          "providerEventId": "401873152",
+          "kickoffUtc": "2026-12-27T21:05Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 66.3065,
+          "p10": 27,
+          "median": 66,
+          "p90": 133,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -878,94 +1227,10 @@
           "providerEventId": "401873155",
           "kickoffUtc": "2026-12-29T01:15Z",
           "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 59.86,
-          "p10": 18,
-          "median": 60,
-          "p90": 121,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4429615",
-          "name": "Zay Flowers",
-          "team": "BAL",
-          "opponent": "CLE",
-          "providerEventId": "401873149",
-          "kickoffUtc": "2026-12-27T18:00Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 59.39,
-          "p10": 16,
-          "median": 59,
-          "p90": 125,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-5083076",
-          "name": "Harold Fannin Jr.",
-          "team": "CLE",
-          "opponent": "BAL",
-          "providerEventId": "401873149",
-          "kickoffUtc": "2026-12-27T18:00Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 57.5,
-          "p10": 18,
-          "median": 58,
-          "p90": 119,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4262921",
-          "name": "Justin Jefferson",
-          "team": "MIN",
-          "opponent": "WSH",
-          "providerEventId": "401873147",
-          "kickoffUtc": "2026-12-27T01:00Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 57.23,
-          "p10": 18,
-          "median": 57,
-          "p90": 116,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4685472",
-          "name": "Tetairoa McMillan",
-          "team": "CAR",
-          "opponent": "PIT",
-          "providerEventId": "401873144",
-          "kickoffUtc": "2026-12-27T18:00Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 56.14,
-          "p10": 14,
-          "median": 56,
-          "p90": 122,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-4432665",
-          "name": "Brock Bowers",
-          "team": "LV",
-          "opponent": "TEN",
-          "providerEventId": "401873152",
-          "kickoffUtc": "2026-12-27T21:05Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 54.48,
-          "p10": 15,
-          "median": 54,
-          "p90": 117,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-3915416",
-          "name": "DJ Moore",
-          "team": "BUF",
-          "opponent": "DEN",
-          "providerEventId": "401873142",
-          "kickoffUtc": "2026-12-25T21:30Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 52.44,
-          "p10": 13,
-          "median": 52,
-          "p90": 115,
+          "value": 65.7748,
+          "p10": 27,
+          "median": 66,
+          "p90": 131,
           "pricingState": "NOT_PROBED"
         }
       ],
@@ -974,6 +1239,20 @@
           "playerId": "nfl-athlete-4241478",
           "name": "DeVonta Smith",
           "team": "PHI",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4686422",
+          "name": "Xavier Hutchinson",
+          "team": "HOU",
+          "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-4366031",
+          "name": "Tank Dell",
+          "team": "HOU",
           "providerEventId": "401873140",
           "reason": "QUESTIONABLE"
         },
@@ -999,30 +1278,16 @@
           "reason": "QUESTIONABLE"
         },
         {
-          "playerId": "nfl-athlete-4686422",
-          "name": "Xavier Hutchinson",
-          "team": "HOU",
-          "providerEventId": "401873140",
-          "reason": "QUESTIONABLE"
-        },
-        {
-          "playerId": "nfl-athlete-4366031",
-          "name": "Tank Dell",
-          "team": "HOU",
-          "providerEventId": "401873140",
+          "playerId": "nfl-athlete-4047365",
+          "name": "Josh Jacobs",
+          "team": "GB",
+          "providerEventId": "401873141",
           "reason": "QUESTIONABLE"
         },
         {
           "playerId": "nfl-athlete-4723086",
           "name": "Colston Loveland",
           "team": "CHI",
-          "providerEventId": "401873141",
-          "reason": "QUESTIONABLE"
-        },
-        {
-          "playerId": "nfl-athlete-4047365",
-          "name": "Josh Jacobs",
-          "team": "GB",
           "providerEventId": "401873141",
           "reason": "QUESTIONABLE"
         },
@@ -1048,6 +1313,13 @@
           "reason": "QUESTIONABLE"
         },
         {
+          "playerId": "nfl-athlete-4596448",
+          "name": "Bucky Irving",
+          "team": "TB",
+          "providerEventId": "401873146",
+          "reason": "QUESTIONABLE"
+        },
+        {
           "playerId": "nfl-athlete-4430807",
           "name": "Bijan Robinson",
           "team": "ATL",
@@ -1058,13 +1330,6 @@
           "playerId": "nfl-athlete-4426502",
           "name": "Drake London",
           "team": "ATL",
-          "providerEventId": "401873146",
-          "reason": "QUESTIONABLE"
-        },
-        {
-          "playerId": "nfl-athlete-4596448",
-          "name": "Bucky Irving",
-          "team": "TB",
           "providerEventId": "401873146",
           "reason": "QUESTIONABLE"
         },
@@ -1098,7 +1363,7 @@
         },
         {
           "playerId": "nfl-athlete-4686612",
-          "name": "Tre' Harris",
+          "name": "Tre Harris",
           "team": "LAC",
           "providerEventId": "401873150",
           "reason": "QUESTIONABLE"
@@ -1185,7 +1450,7 @@
           "opponent": "DEN",
           "providerEventId": "401873142",
           "kickoffUtc": "2026-12-25T21:30Z",
-          "participation": "ACTIVE_PROJECTED",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
           "value": 241.24,
           "p10": 127,
           "median": 241,
@@ -1227,7 +1492,7 @@
           "opponent": "NYG",
           "providerEventId": "401873155",
           "kickoffUtc": "2026-12-29T01:15Z",
-          "participation": "ACTIVE_PROJECTED",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
           "value": 231.55,
           "p10": 120,
           "median": 232,
@@ -1241,7 +1506,7 @@
           "opponent": "JAX",
           "providerEventId": "401873154",
           "kickoffUtc": "2026-12-28T01:20Z",
-          "participation": "ACTIVE_PROJECTED",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
           "value": 225.77,
           "p10": 116,
           "median": 226,
@@ -1260,20 +1525,6 @@
           "p10": 116,
           "median": 219,
           "p90": 333,
-          "pricingState": "NOT_PROBED"
-        },
-        {
-          "playerId": "nfl-athlete-3915511",
-          "name": "Joe Burrow",
-          "team": "CIN",
-          "opponent": "IND",
-          "providerEventId": "401873145",
-          "kickoffUtc": "2026-12-26T21:30Z",
-          "participation": "ACTIVE_PROJECTED",
-          "value": 216.94,
-          "p10": 100,
-          "median": 217,
-          "p90": 334,
           "pricingState": "NOT_PROBED"
         },
         {
@@ -1297,11 +1548,25 @@
           "opponent": "LV",
           "providerEventId": "401873152",
           "kickoffUtc": "2026-12-27T21:05Z",
-          "participation": "ACTIVE_PROJECTED",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
           "value": 209.69,
           "p10": 112,
           "median": 210,
           "p90": 316,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-15864",
+          "name": "Geno Smith",
+          "team": "NYJ",
+          "opponent": "NE",
+          "providerEventId": "401873151",
+          "kickoffUtc": "2026-12-27T18:00Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 207.64,
+          "p10": 90,
+          "median": 208,
+          "p90": 333,
           "pricingState": "NOT_PROBED"
         }
       ],
@@ -1311,6 +1576,13 @@
           "name": "Joe Milton III",
           "team": "PHI",
           "providerEventId": "401873140",
+          "reason": "QUESTIONABLE"
+        },
+        {
+          "playerId": "nfl-athlete-3915511",
+          "name": "Joe Burrow",
+          "team": "CIN",
+          "providerEventId": "401873145",
           "reason": "QUESTIONABLE"
         },
         {
@@ -1392,7 +1664,7 @@
               "providerEventId": "401873142",
               "kickoffUtc": "2026-12-25T21:30Z",
               "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
               "value": 241.24,
               "p10": 127.15,
               "p90": 365.44
@@ -1434,13 +1706,13 @@
               "providerEventId": "401873155",
               "kickoffUtc": "2026-12-29T01:15Z",
               "etDate": "2026-12-28",
-              "participation": "ACTIVE_PROJECTED",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
               "value": 231.55,
               "p10": 120.04,
               "p90": 354.42
             }
           ],
-          "availabilityExcluded": 2
+          "availabilityExcluded": 3
         },
         {
           "id": "top5_rush_yds",
@@ -1450,15 +1722,41 @@
           "label": "Rushing yards",
           "source": "OFFICIAL_PLAYER_BOARD",
           "topN": 5,
-          "state": "ESTIMATE",
-          "estimate": {
-            "label": "Estimate · calibration standard not yet met",
-            "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-            "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable."
-          },
+          "state": "PUBLISHED",
+          "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
           "rows": [
             {
               "rank": 1,
+              "playerId": "nfl-athlete-4429795",
+              "name": "Jahmyr Gibbs",
+              "team": "DET",
+              "opponent": "NYG",
+              "providerEventId": "401873155",
+              "kickoffUtc": "2026-12-29T01:15Z",
+              "etDate": "2026-12-28",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 83.6688,
+              "p10": 28.7654,
+              "p90": 185.2773,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 2,
+              "playerId": "nfl-athlete-4379399",
+              "name": "James Cook",
+              "team": "BUF",
+              "opponent": "DEN",
+              "providerEventId": "401873142",
+              "kickoffUtc": "2026-12-25T21:30Z",
+              "etDate": "2026-12-25",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 81.8159,
+              "p10": 27.6117,
+              "p90": 183.082,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 3,
               "playerId": "nfl-athlete-4241416",
               "name": "Chuba Hubbard",
               "team": "CAR",
@@ -1467,51 +1765,25 @@
               "kickoffUtc": "2026-12-27T18:00Z",
               "etDate": "2026-12-27",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 78.11,
-              "p10": 34.01,
-              "p90": 137.66
-            },
-            {
-              "rank": 2,
-              "playerId": "nfl-athlete-4429795",
-              "name": "Jahmyr Gibbs",
-              "team": "DET",
-              "opponent": "NYG",
-              "providerEventId": "401873155",
-              "kickoffUtc": "2026-12-29T01:15Z",
-              "etDate": "2026-12-28",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 70.37,
-              "p10": 28.94,
-              "p90": 130.36
-            },
-            {
-              "rank": 3,
-              "playerId": "nfl-athlete-4379399",
-              "name": "James Cook III",
-              "team": "BUF",
-              "opponent": "DEN",
-              "providerEventId": "401873142",
-              "kickoffUtc": "2026-12-25T21:30Z",
-              "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 69.98,
-              "p10": 30.23,
-              "p90": 125.75
+              "value": 78.4375,
+              "p10": 25.5776,
+              "p90": 178.9263,
+              "pricingState": "NOT_PROBED"
             },
             {
               "rank": 4,
-              "playerId": "nfl-athlete-4567048",
-              "name": "Kenneth Walker III",
-              "team": "KC",
-              "opponent": "SF",
-              "providerEventId": "401873153",
-              "kickoffUtc": "2026-12-27T21:25Z",
+              "playerId": "nfl-athlete-3916148",
+              "name": "Tony Pollard",
+              "team": "TEN",
+              "opponent": "LV",
+              "providerEventId": "401873152",
+              "kickoffUtc": "2026-12-27T21:05Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 67.63,
-              "p10": 28.79,
-              "p90": 122.62
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 72.482,
+              "p10": 23.3538,
+              "p90": 166.4438,
+              "pricingState": "NOT_PROBED"
             },
             {
               "rank": 5,
@@ -1522,13 +1794,14 @@
               "providerEventId": "401873143",
               "kickoffUtc": "2026-12-26T01:15Z",
               "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 63.55,
-              "p10": 24.43,
-              "p90": 120.81
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 71.6188,
+              "p10": 20.8847,
+              "p90": 173.6151,
+              "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 16
+          "availabilityExcluded": 18
         },
         {
           "id": "top5_reception_yds",
@@ -1539,7 +1812,7 @@
           "source": "OFFICIAL_PLAYER_BOARD",
           "topN": 5,
           "state": "PUBLISHED",
-          "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+          "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
           "rows": [
             {
               "rank": 1,
@@ -1550,29 +1823,14 @@
               "providerEventId": "401873143",
               "kickoffUtc": "2026-12-26T01:15Z",
               "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 90.23,
-              "p10": 32.28,
-              "p90": 172.84,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 95.7133,
+              "p10": 40.6333,
+              "p90": 186.1862,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 2,
-              "playerId": "nfl-athlete-4241389",
-              "name": "CeeDee Lamb",
-              "team": "DAL",
-              "opponent": "JAX",
-              "providerEventId": "401873154",
-              "kickoffUtc": "2026-12-28T01:20Z",
-              "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 62.8,
-              "p10": 19.47,
-              "p90": 126.77,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 3,
               "playerId": "nfl-athlete-4362628",
               "name": "Ja'Marr Chase",
               "team": "CIN",
@@ -1580,40 +1838,55 @@
               "providerEventId": "401873145",
               "kickoffUtc": "2026-12-26T21:30Z",
               "etDate": "2026-12-26",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 62.79,
-              "p10": 19.17,
-              "p90": 129.42,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 88.3513,
+              "p10": 40.3843,
+              "p90": 164.4926,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 3,
+              "playerId": "nfl-athlete-4241389",
+              "name": "CeeDee Lamb",
+              "team": "DAL",
+              "opponent": "JAX",
+              "providerEventId": "401873154",
+              "kickoffUtc": "2026-12-28T01:20Z",
+              "etDate": "2026-12-27",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 80.3484,
+              "p10": 34.927,
+              "p90": 154.1308,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 4,
-              "playerId": "nfl-athlete-4595348",
-              "name": "Malik Nabers",
-              "team": "NYG",
-              "opponent": "DET",
-              "providerEventId": "401873155",
-              "kickoffUtc": "2026-12-29T01:15Z",
-              "etDate": "2026-12-28",
+              "playerId": "nfl-athlete-4262921",
+              "name": "Justin Jefferson",
+              "team": "MIN",
+              "opponent": "WSH",
+              "providerEventId": "401873147",
+              "kickoffUtc": "2026-12-27T01:00Z",
+              "etDate": "2026-12-26",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 59.86,
-              "p10": 18.25,
-              "p90": 120.54,
+              "value": 74.1503,
+              "p10": 32.5218,
+              "p90": 141.5162,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-4429615",
-              "name": "Zay Flowers",
-              "team": "BAL",
-              "opponent": "CLE",
-              "providerEventId": "401873149",
+              "playerId": "nfl-athlete-4361370",
+              "name": "Chris Olave",
+              "team": "NO",
+              "opponent": "ARI",
+              "providerEventId": "401873148",
               "kickoffUtc": "2026-12-27T18:00Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 59.39,
-              "p10": 16.43,
-              "p90": 124.93,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 71.8287,
+              "p10": 28.7884,
+              "p90": 144.0303,
               "pricingState": "NOT_PROBED"
             }
           ],
@@ -1628,40 +1901,10 @@
           "source": "OFFICIAL_PLAYER_BOARD",
           "topN": 5,
           "state": "PUBLISHED",
-          "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+          "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
           "rows": [
             {
               "rank": 1,
-              "playerId": "nfl-athlete-4430878",
-              "name": "Jaxon Smith-Njigba",
-              "team": "SEA",
-              "opponent": "LAR",
-              "providerEventId": "401873143",
-              "kickoffUtc": "2026-12-26T01:15Z",
-              "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 6,
-              "p10": 3,
-              "p90": 11,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 2,
-              "playerId": "nfl-athlete-4595348",
-              "name": "Malik Nabers",
-              "team": "NYG",
-              "opponent": "DET",
-              "providerEventId": "401873155",
-              "kickoffUtc": "2026-12-29T01:15Z",
-              "etDate": "2026-12-28",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 5,
-              "p10": 2,
-              "p90": 9,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 3,
               "playerId": "nfl-athlete-4362628",
               "name": "Ja'Marr Chase",
               "team": "CIN",
@@ -1669,14 +1912,29 @@
               "providerEventId": "401873145",
               "kickoffUtc": "2026-12-26T21:30Z",
               "etDate": "2026-12-26",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 5,
-              "p10": 2,
-              "p90": 9,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 7,
+              "p10": 3,
+              "p90": 13,
               "pricingState": "NOT_PROBED"
             },
             {
-              "rank": 4,
+              "rank": 2,
+              "playerId": "nfl-athlete-4430878",
+              "name": "Jaxon Smith-Njigba",
+              "team": "SEA",
+              "opponent": "LAR",
+              "providerEventId": "401873143",
+              "kickoffUtc": "2026-12-26T01:15Z",
+              "etDate": "2026-12-25",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 6,
+              "p10": 2,
+              "p90": 14,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 3,
               "playerId": "nfl-athlete-4262921",
               "name": "Justin Jefferson",
               "team": "MIN",
@@ -1684,25 +1942,40 @@
               "providerEventId": "401873147",
               "kickoffUtc": "2026-12-27T01:00Z",
               "etDate": "2026-12-26",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 5,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 6,
               "p10": 2,
-              "p90": 9,
+              "p90": 13,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 4,
+              "playerId": "nfl-athlete-4241389",
+              "name": "CeeDee Lamb",
+              "team": "DAL",
+              "opponent": "JAX",
+              "providerEventId": "401873154",
+              "kickoffUtc": "2026-12-28T01:20Z",
+              "etDate": "2026-12-27",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 6,
+              "p10": 2,
+              "p90": 12,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-5083076",
-              "name": "Harold Fannin Jr.",
-              "team": "CLE",
-              "opponent": "BAL",
-              "providerEventId": "401873149",
+              "playerId": "nfl-athlete-4361307",
+              "name": "Trey McBride",
+              "team": "ARI",
+              "opponent": "NO",
+              "providerEventId": "401873148",
               "kickoffUtc": "2026-12-27T18:00Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 5,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 6,
               "p10": 2,
-              "p90": 9,
+              "p90": 12,
               "pricingState": "NOT_PROBED"
             }
           ],
@@ -1717,7 +1990,7 @@
           "source": "OFFICIAL_PLAYER_BOARD",
           "topN": 5,
           "state": "PUBLISHED",
-          "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing",
+          "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
           "rows": [
             {
               "rank": 1,
@@ -1728,64 +2001,64 @@
               "providerEventId": "401873155",
               "kickoffUtc": "2026-12-29T01:15Z",
               "etDate": "2026-12-28",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.791884,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.8859,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 2,
-              "playerId": "nfl-athlete-3043078",
-              "name": "Derrick Henry",
-              "team": "BAL",
-              "opponent": "CLE",
-              "providerEventId": "401873149",
+              "playerId": "nfl-athlete-4241416",
+              "name": "Chuba Hubbard",
+              "team": "CAR",
+              "opponent": "PIT",
+              "providerEventId": "401873144",
               "kickoffUtc": "2026-12-27T18:00Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.59026,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.8608,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 3,
-              "playerId": "nfl-athlete-4567048",
-              "name": "Kenneth Walker III",
-              "team": "KC",
-              "opponent": "SF",
-              "providerEventId": "401873153",
-              "kickoffUtc": "2026-12-27T21:25Z",
+              "playerId": "nfl-athlete-4361579",
+              "name": "Javonte Williams",
+              "team": "DAL",
+              "opponent": "JAX",
+              "providerEventId": "401873154",
+              "kickoffUtc": "2026-12-28T01:20Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.576799,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.7204,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 4,
-              "playerId": "nfl-athlete-4430878",
-              "name": "Jaxon Smith-Njigba",
-              "team": "SEA",
-              "opponent": "LAR",
-              "providerEventId": "401873143",
-              "kickoffUtc": "2026-12-26T01:15Z",
+              "playerId": "nfl-athlete-4379399",
+              "name": "James Cook",
+              "team": "BUF",
+              "opponent": "DEN",
+              "providerEventId": "401873142",
+              "kickoffUtc": "2026-12-25T21:30Z",
               "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.514148,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.7148,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-4882093",
-              "name": "Bhayshul Tuten",
-              "team": "JAX",
-              "opponent": "DAL",
-              "providerEventId": "401873154",
-              "kickoffUtc": "2026-12-28T01:20Z",
+              "playerId": "nfl-athlete-3117251",
+              "name": "Christian McCaffrey",
+              "team": "SF",
+              "opponent": "KC",
+              "providerEventId": "401873153",
+              "kickoffUtc": "2026-12-27T21:25Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.489757,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.7071,
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 18
+          "availabilityExcluded": 35
         }
       ]
     },
@@ -1841,12 +2114,8 @@
             "label": "Rushing yards",
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
-            "state": "ESTIMATE",
-            "estimate": {
-              "label": "Estimate · calibration standard not yet met",
-              "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-              "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable."
-            },
+            "state": "PUBLISHED",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -1858,9 +2127,10 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 21.97,
-                "p10": 4.44,
-                "p90": 52
+                "value": 32.071,
+                "p10": 6.819,
+                "p90": 91.2001,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
@@ -1872,9 +2142,10 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 12.52,
-                "p10": 0.39,
-                "p90": 39.78
+                "value": 11.0744,
+                "p10": 0.6708,
+                "p90": 51.102,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 3,
@@ -1886,9 +2157,10 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4.5,
-                "p10": 0,
-                "p90": 27.43
+                "value": 6.6051,
+                "p10": 0.0807,
+                "p90": 43.5281,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 4,
@@ -1900,9 +2172,25 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3.58,
+                "value": 3.2699,
+                "p10": 0.0001,
+                "p90": 32.2023,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4242546",
+                "name": "Davis Mills",
+                "team": "HOU",
+                "opponent": "PHI",
+                "providerEventId": "401873140",
+                "kickoffUtc": "2026-12-25T01:15Z",
+                "etDate": "2026-12-24",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 1.0727,
                 "p10": 0,
-                "p90": 24.17
+                "p90": 22.1699,
+                "pricingState": "NOT_PROBED"
               }
             ],
             "availabilityExcluded": 3
@@ -1916,7 +2204,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -1928,9 +2216,9 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 30.32,
-                "p10": 2.47,
-                "p90": 77.72,
+                "value": 51.1023,
+                "p10": 18.5172,
+                "p90": 107.4619,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -1943,9 +2231,9 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 24.34,
-                "p10": 1.01,
-                "p90": 65,
+                "value": 35.7777,
+                "p10": 10.7408,
+                "p90": 80.6802,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -1958,28 +2246,13 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 15.6,
-                "p10": 0,
-                "p90": 52.49,
+                "value": 28.9537,
+                "p10": 5.5788,
+                "p90": 71.5222,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 4,
-                "playerId": "nfl-athlete-3117256",
-                "name": "Dalton Schultz",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 14.52,
-                "p10": 0,
-                "p90": 47.56,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
                 "playerId": "nfl-athlete-4586312",
                 "name": "Jaylin Noel",
                 "team": "HOU",
@@ -1988,9 +2261,24 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 13.65,
-                "p10": 0,
-                "p90": 52.83,
+                "value": 27.5375,
+                "p10": 2.6567,
+                "p90": 71.9565,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-3117256",
+                "name": "Dalton Schultz",
+                "team": "HOU",
+                "opponent": "PHI",
+                "providerEventId": "401873140",
+                "kickoffUtc": "2026-12-25T01:15Z",
+                "etDate": "2026-12-24",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 26.0014,
+                "p10": 5.3251,
+                "p90": 63.6662,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -2005,7 +2293,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -2017,9 +2305,9 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3,
+                "value": 4,
                 "p10": 1,
-                "p90": 6,
+                "p90": 9,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -2032,28 +2320,13 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 2,
+                "value": 4,
                 "p10": 1,
-                "p90": 6,
+                "p90": 8,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 3,
-                "playerId": "nfl-athlete-4432708",
-                "name": "Marvin Harrison Jr.",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 2,
-                "p10": 0,
-                "p90": 4,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
                 "playerId": "nfl-athlete-3117256",
                 "name": "Dalton Schultz",
                 "team": "HOU",
@@ -2062,24 +2335,39 @@
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 2,
-                "p10": 0,
-                "p90": 4,
+                "value": 3,
+                "p10": 1,
+                "p90": 6,
                 "pricingState": "NOT_PROBED"
               },
               {
-                "rank": 5,
-                "playerId": "nfl-athlete-15835",
-                "name": "Zach Ertz",
-                "team": "PHI",
-                "opponent": "HOU",
+                "rank": 4,
+                "playerId": "nfl-athlete-4432708",
+                "name": "Marvin Harrison Jr.",
+                "team": "HOU",
+                "opponent": "PHI",
                 "providerEventId": "401873140",
                 "kickoffUtc": "2026-12-25T01:15Z",
                 "etDate": "2026-12-24",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 1,
+                "value": 3,
+                "p10": 1,
+                "p90": 6,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4586312",
+                "name": "Jaylin Noel",
+                "team": "HOU",
+                "opponent": "PHI",
+                "providerEventId": "401873140",
+                "kickoffUtc": "2026-12-25T01:15Z",
+                "etDate": "2026-12-24",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 2,
                 "p10": 0,
-                "p90": 4,
+                "p90": 5,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -2094,9 +2382,75 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing",
-            "rows": [],
-            "availabilityExcluded": 0
+            "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
+            "rows": [
+              {
+                "rank": 1,
+                "playerId": "nfl-athlete-4258173",
+                "name": "Nico Collins",
+                "team": "HOU",
+                "opponent": "PHI",
+                "providerEventId": "401873140",
+                "kickoffUtc": "2026-12-25T01:15Z",
+                "etDate": "2026-12-24",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.332,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 2,
+                "playerId": "nfl-athlete-4432708",
+                "name": "Marvin Harrison Jr.",
+                "team": "HOU",
+                "opponent": "PHI",
+                "providerEventId": "401873140",
+                "kickoffUtc": "2026-12-25T01:15Z",
+                "etDate": "2026-12-24",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.2559,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 3,
+                "playerId": "nfl-athlete-4429059",
+                "name": "Woody Marks",
+                "team": "HOU",
+                "opponent": "PHI",
+                "providerEventId": "401873140",
+                "kickoffUtc": "2026-12-25T01:15Z",
+                "etDate": "2026-12-24",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.2368,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
+                "playerId": "nfl-athlete-4429013",
+                "name": "Tank Bigsby",
+                "team": "PHI",
+                "opponent": "HOU",
+                "providerEventId": "401873140",
+                "kickoffUtc": "2026-12-25T01:15Z",
+                "etDate": "2026-12-24",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.2045,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4586312",
+                "name": "Jaylin Noel",
+                "team": "HOU",
+                "opponent": "PHI",
+                "providerEventId": "401873140",
+                "kickoffUtc": "2026-12-25T01:15Z",
+                "etDate": "2026-12-24",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.1974,
+                "pricingState": "NOT_PROBED"
+              }
+            ],
+            "availabilityExcluded": 9
           }
         ]
       },
@@ -2137,7 +2491,7 @@
                 "providerEventId": "401873142",
                 "kickoffUtc": "2026-12-25T21:30Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
                 "value": 241.24,
                 "p10": 127.15,
                 "p90": 365.44
@@ -2209,26 +2563,23 @@
             "label": "Rushing yards",
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
-            "state": "ESTIMATE",
-            "estimate": {
-              "label": "Estimate · calibration standard not yet met",
-              "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-              "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable."
-            },
+            "state": "PUBLISHED",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
             "rows": [
               {
                 "rank": 1,
                 "playerId": "nfl-athlete-4379399",
-                "name": "James Cook III",
+                "name": "James Cook",
                 "team": "BUF",
                 "opponent": "DEN",
                 "providerEventId": "401873142",
                 "kickoffUtc": "2026-12-25T21:30Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 69.98,
-                "p10": 30.23,
-                "p90": 125.75
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 81.8159,
+                "p10": 27.6117,
+                "p90": 183.082,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
@@ -2239,13 +2590,29 @@
                 "providerEventId": "401873143",
                 "kickoffUtc": "2026-12-26T01:15Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 63.55,
-                "p10": 24.43,
-                "p90": 120.81
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 71.6188,
+                "p10": 20.8847,
+                "p90": 173.6151,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 3,
+                "playerId": "nfl-athlete-4887558",
+                "name": "Emanuel Wilson",
+                "team": "SEA",
+                "opponent": "LAR",
+                "providerEventId": "401873143",
+                "kickoffUtc": "2026-12-26T01:15Z",
+                "etDate": "2026-12-25",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 45.9423,
+                "p10": 11.705,
+                "p90": 119.4851,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
                 "playerId": "nfl-athlete-4702555",
                 "name": "Jonah Coleman",
                 "team": "DEN",
@@ -2253,24 +2620,11 @@
                 "providerEventId": "401873142",
                 "kickoffUtc": "2026-12-25T21:30Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 48.42,
-                "p10": 18.28,
-                "p90": 93.33
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4259545",
-                "name": "D'Andre Swift",
-                "team": "CHI",
-                "opponent": "GB",
-                "providerEventId": "401873141",
-                "kickoffUtc": "2026-12-25T18:00Z",
-                "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 30.63,
-                "p10": 7.91,
-                "p90": 66.92
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 43.7211,
+                "p10": 11.0776,
+                "p90": 114.0277,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 5,
@@ -2281,10 +2635,11 @@
                 "providerEventId": "401873143",
                 "kickoffUtc": "2026-12-26T01:15Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 30.43,
-                "p10": 7.04,
-                "p90": 69.23
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 33.6344,
+                "p10": 6.8856,
+                "p90": 97.3914,
+                "pricingState": "NOT_PROBED"
               }
             ],
             "availabilityExcluded": 2
@@ -2298,7 +2653,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -2309,44 +2664,14 @@
                 "providerEventId": "401873143",
                 "kickoffUtc": "2026-12-26T01:15Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 90.23,
-                "p10": 32.28,
-                "p90": 172.84,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 95.7133,
+                "p10": 40.6333,
+                "p90": 186.1862,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
-                "playerId": "nfl-athlete-3915416",
-                "name": "DJ Moore",
-                "team": "BUF",
-                "opponent": "DEN",
-                "providerEventId": "401873142",
-                "kickoffUtc": "2026-12-25T21:30Z",
-                "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 52.44,
-                "p10": 13.45,
-                "p90": 114.57,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4373678",
-                "name": "Khalil Shakir",
-                "team": "BUF",
-                "opponent": "DEN",
-                "providerEventId": "401873142",
-                "kickoffUtc": "2026-12-25T21:30Z",
-                "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 51.34,
-                "p10": 12.18,
-                "p90": 110.79,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
                 "playerId": "nfl-athlete-4248528",
                 "name": "Christian Watson",
                 "team": "GB",
@@ -2355,13 +2680,28 @@
                 "kickoffUtc": "2026-12-25T18:00Z",
                 "etDate": "2026-12-25",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 44.1,
-                "p10": 7.57,
-                "p90": 105.9,
+                "value": 66.8889,
+                "p10": 25.5289,
+                "p90": 137.4188,
                 "pricingState": "NOT_PROBED"
               },
               {
-                "rank": 5,
+                "rank": 3,
+                "playerId": "nfl-athlete-4701936",
+                "name": "Matthew Golden",
+                "team": "GB",
+                "opponent": "CHI",
+                "providerEventId": "401873141",
+                "kickoffUtc": "2026-12-25T18:00Z",
+                "etDate": "2026-12-25",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 62.048,
+                "p10": 22.5237,
+                "p90": 130.4124,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
                 "playerId": "nfl-athlete-4431299",
                 "name": "Rome Odunze",
                 "team": "CHI",
@@ -2369,10 +2709,25 @@
                 "providerEventId": "401873141",
                 "kickoffUtc": "2026-12-25T18:00Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 42.12,
-                "p10": 6.2,
-                "p90": 104,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 55.7478,
+                "p10": 18.2322,
+                "p90": 122.1364,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-3915416",
+                "name": "DJ Moore",
+                "team": "BUF",
+                "opponent": "DEN",
+                "providerEventId": "401873142",
+                "kickoffUtc": "2026-12-25T21:30Z",
+                "etDate": "2026-12-25",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 53.7132,
+                "p10": 18.5374,
+                "p90": 115.3602,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -2387,7 +2742,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -2398,59 +2753,14 @@
                 "providerEventId": "401873143",
                 "kickoffUtc": "2026-12-26T01:15Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
                 "value": 6,
-                "p10": 3,
-                "p90": 11,
+                "p10": 2,
+                "p90": 14,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
-                "playerId": "nfl-athlete-3915416",
-                "name": "DJ Moore",
-                "team": "BUF",
-                "opponent": "DEN",
-                "providerEventId": "401873142",
-                "kickoffUtc": "2026-12-25T21:30Z",
-                "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 4,
-                "p10": 2,
-                "p90": 8,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4373678",
-                "name": "Khalil Shakir",
-                "team": "BUF",
-                "opponent": "DEN",
-                "providerEventId": "401873142",
-                "kickoffUtc": "2026-12-25T21:30Z",
-                "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 4,
-                "p10": 1,
-                "p90": 8,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4685278",
-                "name": "Luther Burden III",
-                "team": "CHI",
-                "opponent": "GB",
-                "providerEventId": "401873141",
-                "kickoffUtc": "2026-12-25T18:00Z",
-                "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 3,
-                "p10": 1,
-                "p90": 7,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
                 "playerId": "nfl-athlete-4248528",
                 "name": "Christian Watson",
                 "team": "GB",
@@ -2459,9 +2769,54 @@
                 "kickoffUtc": "2026-12-25T18:00Z",
                 "etDate": "2026-12-25",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3,
+                "value": 5,
+                "p10": 2,
+                "p90": 10,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 3,
+                "playerId": "nfl-athlete-4701936",
+                "name": "Matthew Golden",
+                "team": "GB",
+                "opponent": "CHI",
+                "providerEventId": "401873141",
+                "kickoffUtc": "2026-12-25T18:00Z",
+                "etDate": "2026-12-25",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 4,
                 "p10": 1,
-                "p90": 7,
+                "p90": 9,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
+                "playerId": "nfl-athlete-3915416",
+                "name": "DJ Moore",
+                "team": "BUF",
+                "opponent": "DEN",
+                "providerEventId": "401873142",
+                "kickoffUtc": "2026-12-25T21:30Z",
+                "etDate": "2026-12-25",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 4,
+                "p10": 1,
+                "p90": 9,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4373678",
+                "name": "Khalil Shakir",
+                "team": "BUF",
+                "opponent": "DEN",
+                "providerEventId": "401873142",
+                "kickoffUtc": "2026-12-25T21:30Z",
+                "etDate": "2026-12-25",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 4,
+                "p10": 1,
+                "p90": 9,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -2476,49 +2831,23 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing",
+            "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
             "rows": [
               {
                 "rank": 1,
-                "playerId": "nfl-athlete-4430878",
-                "name": "Jaxon Smith-Njigba",
-                "team": "SEA",
-                "opponent": "LAR",
-                "providerEventId": "401873143",
-                "kickoffUtc": "2026-12-26T01:15Z",
-                "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.514148,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
                 "playerId": "nfl-athlete-4379399",
-                "name": "James Cook III",
+                "name": "James Cook",
                 "team": "BUF",
                 "opponent": "DEN",
                 "providerEventId": "401873142",
                 "kickoffUtc": "2026-12-25T21:30Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.46053,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.7148,
                 "pricingState": "NOT_PROBED"
               },
               {
-                "rank": 3,
-                "playerId": "nfl-athlete-4702555",
-                "name": "Jonah Coleman",
-                "team": "DEN",
-                "opponent": "BUF",
-                "providerEventId": "401873142",
-                "kickoffUtc": "2026-12-25T21:30Z",
-                "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.445823,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
+                "rank": 2,
                 "playerId": "nfl-athlete-4259545",
                 "name": "D'Andre Swift",
                 "team": "CHI",
@@ -2526,21 +2855,47 @@
                 "providerEventId": "401873141",
                 "kickoffUtc": "2026-12-25T18:00Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.375827,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.6833,
                 "pricingState": "NOT_PROBED"
               },
               {
-                "rank": 5,
-                "playerId": "nfl-athlete-2977187",
-                "name": "Cooper Kupp",
+                "rank": 3,
+                "playerId": "nfl-athlete-4430878",
+                "name": "Jaxon Smith-Njigba",
                 "team": "SEA",
                 "opponent": "LAR",
                 "providerEventId": "401873143",
                 "kickoffUtc": "2026-12-26T01:15Z",
                 "etDate": "2026-12-25",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.375579,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.6649,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
+                "playerId": "nfl-athlete-4702555",
+                "name": "Jonah Coleman",
+                "team": "DEN",
+                "opponent": "BUF",
+                "providerEventId": "401873142",
+                "kickoffUtc": "2026-12-25T21:30Z",
+                "etDate": "2026-12-25",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.6556,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4608686",
+                "name": "Kyle Monangai",
+                "team": "CHI",
+                "opponent": "GB",
+                "providerEventId": "401873141",
+                "kickoffUtc": "2026-12-25T18:00Z",
+                "etDate": "2026-12-25",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.5947,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -2577,34 +2932,6 @@
             "rows": [
               {
                 "rank": 1,
-                "playerId": "nfl-athlete-3915511",
-                "name": "Joe Burrow",
-                "team": "CIN",
-                "opponent": "IND",
-                "providerEventId": "401873145",
-                "kickoffUtc": "2026-12-26T21:30Z",
-                "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 216.94,
-                "p10": 99.81,
-                "p90": 333.78
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4429084",
-                "name": "Anthony Richardson Sr.",
-                "team": "IND",
-                "opponent": "CIN",
-                "providerEventId": "401873145",
-                "kickoffUtc": "2026-12-26T21:30Z",
-                "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 122.34,
-                "p10": 26.66,
-                "p90": 234.49
-              },
-              {
-                "rank": 3,
                 "playerId": "nfl-athlete-4426348",
                 "name": "Jayden Daniels",
                 "team": "WSH",
@@ -2618,7 +2945,7 @@
                 "p90": 222.3
               },
               {
-                "rank": 4,
+                "rank": 2,
                 "playerId": "nfl-athlete-14880",
                 "name": "Kirk Cousins",
                 "team": "MIN",
@@ -2632,7 +2959,7 @@
                 "p90": 185.56
               }
             ],
-            "availabilityExcluded": 0
+            "availabilityExcluded": 1
           },
           {
             "id": "top5_rush_yds",
@@ -2642,12 +2969,8 @@
             "label": "Rushing yards",
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
-            "state": "ESTIMATE",
-            "estimate": {
-              "label": "Estimate · calibration standard not yet met",
-              "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-              "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable."
-            },
+            "state": "PUBLISHED",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -2658,10 +2981,11 @@
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 53.31,
-                "p10": 21.39,
-                "p90": 99.22
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 51.4221,
+                "p10": 15.2951,
+                "p90": 123.3409,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
@@ -2672,27 +2996,14 @@
                 "providerEventId": "401873147",
                 "kickoffUtc": "2026-12-27T01:00Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 36.1,
-                "p10": 10.67,
-                "p90": 74.45
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 31.6727,
+                "p10": 7.059,
+                "p90": 88.043,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 3,
-                "playerId": "nfl-athlete-3042519",
-                "name": "Aaron Jones Sr.",
-                "team": "MIN",
-                "opponent": "WSH",
-                "providerEventId": "401873147",
-                "kickoffUtc": "2026-12-27T01:00Z",
-                "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 32.13,
-                "p10": 8.61,
-                "p90": 72.15
-              },
-              {
-                "rank": 4,
                 "playerId": "nfl-athlete-4575131",
                 "name": "Jacory Croskey-Merritt",
                 "team": "WSH",
@@ -2700,27 +3011,44 @@
                 "providerEventId": "401873147",
                 "kickoffUtc": "2026-12-27T01:00Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 30.04,
-                "p10": 7.05,
-                "p90": 67.44
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 31.3898,
+                "p10": 7.7368,
+                "p90": 83.0173,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
+                "playerId": "nfl-athlete-3042519",
+                "name": "Aaron Jones",
+                "team": "MIN",
+                "opponent": "WSH",
+                "providerEventId": "401873147",
+                "kickoffUtc": "2026-12-27T01:00Z",
+                "etDate": "2026-12-26",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 28.5585,
+                "p10": 5.7614,
+                "p90": 83.2649,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 5,
-                "playerId": "nfl-athlete-3116389",
-                "name": "Samaje Perine",
-                "team": "CIN",
-                "opponent": "IND",
+                "playerId": "nfl-athlete-4686468",
+                "name": "Seth McGowan",
+                "team": "IND",
+                "opponent": "CIN",
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 21.78,
-                "p10": 3.98,
-                "p90": 53.15
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 18.2403,
+                "p10": 1.7542,
+                "p90": 72.3632,
+                "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 2
+            "availabilityExcluded": 3
           },
           {
             "id": "top5_reception_yds",
@@ -2731,7 +3059,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -2742,10 +3070,10 @@
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 62.79,
-                "p10": 19.17,
-                "p90": 129.42,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 88.3513,
+                "p10": 40.3843,
+                "p90": 164.4926,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -2757,10 +3085,10 @@
                 "providerEventId": "401873147",
                 "kickoffUtc": "2026-12-27T01:00Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 57.23,
-                "p10": 18.06,
-                "p90": 115.82,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 74.1503,
+                "p10": 32.5218,
+                "p90": 141.5162,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -2772,10 +3100,10 @@
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 39.84,
-                "p10": 5.56,
-                "p90": 98.51,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 57.3474,
+                "p10": 20.3947,
+                "p90": 121.5617,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -2787,10 +3115,10 @@
                 "providerEventId": "401873147",
                 "kickoffUtc": "2026-12-27T01:00Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 34.93,
-                "p10": 6.19,
-                "p90": 83.4,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 46.5176,
+                "p10": 16.0231,
+                "p90": 99.9952,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -2802,10 +3130,10 @@
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 34.77,
-                "p10": 7.76,
-                "p90": 77.51,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 41.7108,
+                "p10": 15.036,
+                "p90": 87.9732,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -2820,7 +3148,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -2831,10 +3159,10 @@
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 5,
-                "p10": 2,
-                "p90": 9,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 7,
+                "p10": 3,
+                "p90": 13,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -2846,10 +3174,10 @@
                 "providerEventId": "401873147",
                 "kickoffUtc": "2026-12-27T01:00Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 5,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 6,
                 "p10": 2,
-                "p90": 9,
+                "p90": 13,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -2861,10 +3189,10 @@
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
                 "value": 4,
                 "p10": 1,
-                "p90": 7,
+                "p90": 10,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -2876,25 +3204,25 @@
                 "providerEventId": "401873147",
                 "kickoffUtc": "2026-12-27T01:00Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 3,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 4,
                 "p10": 1,
-                "p90": 7,
+                "p90": 9,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 5,
-                "playerId": "nfl-athlete-4036133",
-                "name": "T.J. Hockenson",
-                "team": "MIN",
-                "opponent": "WSH",
-                "providerEventId": "401873147",
-                "kickoffUtc": "2026-12-27T01:00Z",
+                "playerId": "nfl-athlete-4239993",
+                "name": "Tee Higgins",
+                "team": "CIN",
+                "opponent": "IND",
+                "providerEventId": "401873145",
+                "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 3,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 4,
                 "p10": 1,
-                "p90": 7,
+                "p90": 9,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -2909,36 +3237,10 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing",
+            "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
             "rows": [
               {
                 "rank": 1,
-                "playerId": "nfl-athlete-4360569",
-                "name": "Jordan Mason",
-                "team": "MIN",
-                "opponent": "WSH",
-                "providerEventId": "401873147",
-                "kickoffUtc": "2026-12-27T01:00Z",
-                "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.430793,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-3042519",
-                "name": "Aaron Jones Sr.",
-                "team": "MIN",
-                "opponent": "WSH",
-                "providerEventId": "401873147",
-                "kickoffUtc": "2026-12-27T01:00Z",
-                "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.397992,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
                 "playerId": "nfl-athlete-4242335",
                 "name": "Jonathan Taylor",
                 "team": "IND",
@@ -2946,25 +3248,38 @@
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.393071,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.5693,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 2,
+                "playerId": "nfl-athlete-4362628",
+                "name": "Ja'Marr Chase",
+                "team": "CIN",
+                "opponent": "IND",
+                "providerEventId": "401873145",
+                "kickoffUtc": "2026-12-26T21:30Z",
+                "etDate": "2026-12-26",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.4799,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 3,
+                "playerId": "nfl-athlete-4575131",
+                "name": "Jacory Croskey-Merritt",
+                "team": "WSH",
+                "opponent": "MIN",
+                "providerEventId": "401873147",
+                "kickoffUtc": "2026-12-27T01:00Z",
+                "etDate": "2026-12-26",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.4405,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 4,
-                "playerId": "nfl-athlete-4036133",
-                "name": "T.J. Hockenson",
-                "team": "MIN",
-                "opponent": "WSH",
-                "providerEventId": "401873147",
-                "kickoffUtc": "2026-12-27T01:00Z",
-                "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.380469,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
                 "playerId": "nfl-athlete-4239993",
                 "name": "Tee Higgins",
                 "team": "CIN",
@@ -2972,12 +3287,25 @@
                 "providerEventId": "401873145",
                 "kickoffUtc": "2026-12-26T21:30Z",
                 "etDate": "2026-12-26",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.364379,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.4313,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4360569",
+                "name": "Jordan Mason",
+                "team": "MIN",
+                "opponent": "WSH",
+                "providerEventId": "401873147",
+                "kickoffUtc": "2026-12-27T01:00Z",
+                "etDate": "2026-12-26",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.3418,
                 "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 2
+            "availabilityExcluded": 4
           }
         ]
       },
@@ -3052,7 +3380,7 @@
                 "providerEventId": "401873154",
                 "kickoffUtc": "2026-12-28T01:20Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
                 "value": 225.77,
                 "p10": 116.41,
                 "p90": 343.6
@@ -3080,7 +3408,7 @@
                 "providerEventId": "401873152",
                 "kickoffUtc": "2026-12-27T21:05Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
                 "value": 209.69,
                 "p10": 111.79,
                 "p90": 316.4
@@ -3096,12 +3424,8 @@
             "label": "Rushing yards",
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
-            "state": "ESTIMATE",
-            "estimate": {
-              "label": "Estimate · calibration standard not yet met",
-              "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-              "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable."
-            },
+            "state": "PUBLISHED",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -3113,26 +3437,13 @@
                 "kickoffUtc": "2026-12-27T18:00Z",
                 "etDate": "2026-12-27",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 78.11,
-                "p10": 34.01,
-                "p90": 137.66
+                "value": 78.4375,
+                "p10": 25.5776,
+                "p90": 178.9263,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
-                "playerId": "nfl-athlete-4567048",
-                "name": "Kenneth Walker III",
-                "team": "KC",
-                "opponent": "SF",
-                "providerEventId": "401873153",
-                "kickoffUtc": "2026-12-27T21:25Z",
-                "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 67.63,
-                "p10": 28.79,
-                "p90": 122.62
-              },
-              {
-                "rank": 3,
                 "playerId": "nfl-athlete-3916148",
                 "name": "Tony Pollard",
                 "team": "TEN",
@@ -3140,41 +3451,59 @@
                 "providerEventId": "401873152",
                 "kickoffUtc": "2026-12-27T21:05Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 61.16,
-                "p10": 25.38,
-                "p90": 112.04
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 72.482,
+                "p10": 23.3538,
+                "p90": 166.4438,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 3,
+                "playerId": "nfl-athlete-4567048",
+                "name": "Kenneth Walker III",
+                "team": "KC",
+                "opponent": "SF",
+                "providerEventId": "401873153",
+                "kickoffUtc": "2026-12-27T21:25Z",
+                "etDate": "2026-12-27",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 69.4075,
+                "p10": 22.5279,
+                "p90": 158.7375,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 4,
-                "playerId": "nfl-athlete-4569987",
-                "name": "Jaylen Warren",
-                "team": "PIT",
-                "opponent": "CAR",
-                "providerEventId": "401873144",
-                "kickoffUtc": "2026-12-27T18:00Z",
+                "playerId": "nfl-athlete-4361579",
+                "name": "Javonte Williams",
+                "team": "DAL",
+                "opponent": "JAX",
+                "providerEventId": "401873154",
+                "kickoffUtc": "2026-12-28T01:20Z",
                 "etDate": "2026-12-27",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 57.14,
-                "p10": 23.01,
-                "p90": 105.86
+                "value": 55.9078,
+                "p10": 17.0815,
+                "p90": 132.1731,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 5,
-                "playerId": "nfl-athlete-3043078",
-                "name": "Derrick Henry",
-                "team": "BAL",
-                "opponent": "CLE",
-                "providerEventId": "401873149",
+                "playerId": "nfl-athlete-4685382",
+                "name": "Omarion Hampton",
+                "team": "LAC",
+                "opponent": "MIA",
+                "providerEventId": "401873150",
                 "kickoffUtc": "2026-12-27T18:00Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 49.35,
-                "p10": 19.72,
-                "p90": 92.67
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 52.2855,
+                "p10": 14.7033,
+                "p90": 129.2091,
+                "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 8
+            "availabilityExcluded": 9
           },
           {
             "id": "top5_reception_yds",
@@ -3185,7 +3514,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -3196,14 +3525,44 @@
                 "providerEventId": "401873154",
                 "kickoffUtc": "2026-12-28T01:20Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 62.8,
-                "p10": 19.47,
-                "p90": 126.77,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 80.3484,
+                "p10": 34.927,
+                "p90": 154.1308,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
+                "playerId": "nfl-athlete-4361370",
+                "name": "Chris Olave",
+                "team": "NO",
+                "opponent": "ARI",
+                "providerEventId": "401873148",
+                "kickoffUtc": "2026-12-27T18:00Z",
+                "etDate": "2026-12-27",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 71.8287,
+                "p10": 28.7884,
+                "p90": 144.0303,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 3,
+                "playerId": "nfl-athlete-4426354",
+                "name": "George Pickens",
+                "team": "DAL",
+                "opponent": "JAX",
+                "providerEventId": "401873154",
+                "kickoffUtc": "2026-12-28T01:20Z",
+                "etDate": "2026-12-27",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 68.4599,
+                "p10": 27.6291,
+                "p90": 136.7862,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
                 "playerId": "nfl-athlete-4429615",
                 "name": "Zay Flowers",
                 "team": "BAL",
@@ -3211,40 +3570,10 @@
                 "providerEventId": "401873149",
                 "kickoffUtc": "2026-12-27T18:00Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 59.39,
-                "p10": 16.43,
-                "p90": 124.93,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-5083076",
-                "name": "Harold Fannin Jr.",
-                "team": "CLE",
-                "opponent": "BAL",
-                "providerEventId": "401873149",
-                "kickoffUtc": "2026-12-27T18:00Z",
-                "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 57.5,
-                "p10": 17.5,
-                "p90": 118.58,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4685472",
-                "name": "Tetairoa McMillan",
-                "team": "CAR",
-                "opponent": "PIT",
-                "providerEventId": "401873144",
-                "kickoffUtc": "2026-12-27T18:00Z",
-                "etDate": "2026-12-27",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 56.14,
-                "p10": 14.03,
-                "p90": 122.03,
+                "value": 67.7729,
+                "p10": 26.5794,
+                "p90": 137.4533,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -3256,10 +3585,10 @@
                 "providerEventId": "401873152",
                 "kickoffUtc": "2026-12-27T21:05Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 54.48,
-                "p10": 15.09,
-                "p90": 116.96,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 66.3065,
+                "p10": 26.6566,
+                "p90": 132.774,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -3274,25 +3603,10 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
-                "playerId": "nfl-athlete-5083076",
-                "name": "Harold Fannin Jr.",
-                "team": "CLE",
-                "opponent": "BAL",
-                "providerEventId": "401873149",
-                "kickoffUtc": "2026-12-27T18:00Z",
-                "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 5,
-                "p10": 2,
-                "p90": 9,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
                 "playerId": "nfl-athlete-4241389",
                 "name": "CeeDee Lamb",
                 "team": "DAL",
@@ -3300,29 +3614,29 @@
                 "providerEventId": "401873154",
                 "kickoffUtc": "2026-12-28T01:20Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 5,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 6,
                 "p10": 2,
-                "p90": 9,
+                "p90": 12,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 2,
+                "playerId": "nfl-athlete-4361307",
+                "name": "Trey McBride",
+                "team": "ARI",
+                "opponent": "NO",
+                "providerEventId": "401873148",
+                "kickoffUtc": "2026-12-27T18:00Z",
+                "etDate": "2026-12-27",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 6,
+                "p10": 2,
+                "p90": 12,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 3,
-                "playerId": "nfl-athlete-4429615",
-                "name": "Zay Flowers",
-                "team": "BAL",
-                "opponent": "CLE",
-                "providerEventId": "401873149",
-                "kickoffUtc": "2026-12-27T18:00Z",
-                "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 5,
-                "p10": 2,
-                "p90": 9,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
                 "playerId": "nfl-athlete-4432665",
                 "name": "Brock Bowers",
                 "team": "LV",
@@ -3330,14 +3644,14 @@
                 "providerEventId": "401873152",
                 "kickoffUtc": "2026-12-27T21:05Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
                 "value": 5,
                 "p10": 2,
-                "p90": 9,
+                "p90": 11,
                 "pricingState": "NOT_PROBED"
               },
               {
-                "rank": 5,
+                "rank": 4,
                 "playerId": "nfl-athlete-4426354",
                 "name": "George Pickens",
                 "team": "DAL",
@@ -3345,10 +3659,25 @@
                 "providerEventId": "401873154",
                 "kickoffUtc": "2026-12-28T01:20Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 4,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 5,
                 "p10": 2,
-                "p90": 8,
+                "p90": 11,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4429615",
+                "name": "Zay Flowers",
+                "team": "BAL",
+                "opponent": "CLE",
+                "providerEventId": "401873149",
+                "kickoffUtc": "2026-12-27T18:00Z",
+                "etDate": "2026-12-27",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 5,
+                "p10": 2,
+                "p90": 11,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -3363,23 +3692,49 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing",
+            "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
             "rows": [
               {
                 "rank": 1,
-                "playerId": "nfl-athlete-3043078",
-                "name": "Derrick Henry",
-                "team": "BAL",
-                "opponent": "CLE",
-                "providerEventId": "401873149",
+                "playerId": "nfl-athlete-4241416",
+                "name": "Chuba Hubbard",
+                "team": "CAR",
+                "opponent": "PIT",
+                "providerEventId": "401873144",
                 "kickoffUtc": "2026-12-27T18:00Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.59026,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.8608,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
+                "playerId": "nfl-athlete-4361579",
+                "name": "Javonte Williams",
+                "team": "DAL",
+                "opponent": "JAX",
+                "providerEventId": "401873154",
+                "kickoffUtc": "2026-12-28T01:20Z",
+                "etDate": "2026-12-27",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.7204,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 3,
+                "playerId": "nfl-athlete-3117251",
+                "name": "Christian McCaffrey",
+                "team": "SF",
+                "opponent": "KC",
+                "providerEventId": "401873153",
+                "kickoffUtc": "2026-12-27T21:25Z",
+                "etDate": "2026-12-27",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.7071,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
                 "playerId": "nfl-athlete-4567048",
                 "name": "Kenneth Walker III",
                 "team": "KC",
@@ -3387,51 +3742,25 @@
                 "providerEventId": "401873153",
                 "kickoffUtc": "2026-12-27T21:25Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.576799,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4882093",
-                "name": "Bhayshul Tuten",
-                "team": "JAX",
-                "opponent": "DAL",
-                "providerEventId": "401873154",
-                "kickoffUtc": "2026-12-28T01:20Z",
-                "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.489757,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4241389",
-                "name": "CeeDee Lamb",
-                "team": "DAL",
-                "opponent": "JAX",
-                "providerEventId": "401873154",
-                "kickoffUtc": "2026-12-28T01:20Z",
-                "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.405159,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.6944,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 5,
-                "playerId": "nfl-athlete-4428718",
-                "name": "Tre Tucker",
-                "team": "LV",
-                "opponent": "TEN",
-                "providerEventId": "401873152",
-                "kickoffUtc": "2026-12-27T21:05Z",
+                "playerId": "nfl-athlete-3043078",
+                "name": "Derrick Henry",
+                "team": "BAL",
+                "opponent": "CLE",
+                "providerEventId": "401873149",
+                "kickoffUtc": "2026-12-27T18:00Z",
                 "etDate": "2026-12-27",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.396409,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.661,
                 "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 12
+            "availabilityExcluded": 16
           }
         ]
       },
@@ -3470,7 +3799,7 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
                 "value": 231.55,
                 "p10": 120.04,
                 "p90": 354.42
@@ -3500,12 +3829,8 @@
             "label": "Rushing yards",
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
-            "state": "ESTIMATE",
-            "estimate": {
-              "label": "Estimate · calibration standard not yet met",
-              "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-              "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable."
-            },
+            "state": "PUBLISHED",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -3516,10 +3841,11 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 70.37,
-                "p10": 28.94,
-                "p90": 130.36
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 83.6688,
+                "p10": 28.7654,
+                "p90": 185.2773,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
@@ -3531,26 +3857,13 @@
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 31.47,
-                "p10": 7.18,
-                "p90": 72.16
+                "value": 35.1471,
+                "p10": 8.9589,
+                "p90": 91.387,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 3,
-                "playerId": "nfl-athlete-4912274",
-                "name": "Sione Vaki",
-                "team": "DET",
-                "opponent": "NYG",
-                "providerEventId": "401873155",
-                "kickoffUtc": "2026-12-29T01:15Z",
-                "etDate": "2026-12-28",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 9.33,
-                "p10": 0,
-                "p90": 37.24
-              },
-              {
-                "rank": 4,
                 "playerId": "nfl-athlete-4431562",
                 "name": "Phil Mafah",
                 "team": "NYG",
@@ -3559,9 +3872,25 @@
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 9.09,
-                "p10": 0,
-                "p90": 33.88
+                "value": 16.9156,
+                "p10": 2.557,
+                "p90": 56.1495,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
+                "playerId": "nfl-athlete-4912274",
+                "name": "Sione Vaki",
+                "team": "DET",
+                "opponent": "NYG",
+                "providerEventId": "401873155",
+                "kickoffUtc": "2026-12-29T01:15Z",
+                "etDate": "2026-12-28",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 10.9209,
+                "p10": 0.6587,
+                "p90": 50.5417,
+                "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 5,
@@ -3573,9 +3902,10 @@
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 7.04,
-                "p10": 0,
-                "p90": 29.88
+                "value": 8.6543,
+                "p10": 0.6334,
+                "p90": 37.6942,
+                "pricingState": "NOT_PROBED"
               }
             ],
             "availabilityExcluded": 1
@@ -3589,7 +3919,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -3601,9 +3931,9 @@
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 59.86,
-                "p10": 18.25,
-                "p90": 120.54,
+                "value": 65.7748,
+                "p10": 26.8709,
+                "p90": 130.6162,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -3615,10 +3945,10 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 48.95,
-                "p10": 9.91,
-                "p90": 112.37,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 55.773,
+                "p10": 18.4935,
+                "p90": 121.5835,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -3631,9 +3961,9 @@
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 44.35,
-                "p10": 11.54,
-                "p90": 97.17,
+                "value": 50.1605,
+                "p10": 18.514,
+                "p90": 104.688,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -3645,10 +3975,10 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 32.94,
-                "p10": 6.14,
-                "p90": 78.22,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 37.3148,
+                "p10": 11.5122,
+                "p90": 83.3907,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -3660,10 +3990,10 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 31.62,
-                "p10": 5.28,
-                "p90": 76.37,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 36.3689,
+                "p10": 11.221,
+                "p90": 81.2755,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -3678,7 +4008,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -3690,9 +4020,9 @@
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 5,
+                "value": 6,
                 "p10": 2,
-                "p90": 9,
+                "p90": 11,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -3705,9 +4035,9 @@
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
                 "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4,
-                "p10": 2,
-                "p90": 8,
+                "value": 5,
+                "p10": 1,
+                "p90": 10,
                 "pricingState": "NOT_PROBED"
               },
               {
@@ -3719,29 +4049,14 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
                 "value": 4,
                 "p10": 1,
-                "p90": 7,
+                "p90": 8,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 4,
-                "playerId": "nfl-athlete-4430027",
-                "name": "Sam LaPorta",
-                "team": "DET",
-                "opponent": "NYG",
-                "providerEventId": "401873155",
-                "kickoffUtc": "2026-12-29T01:15Z",
-                "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 3,
-                "p10": 1,
-                "p90": 7,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
                 "playerId": "nfl-athlete-4429795",
                 "name": "Jahmyr Gibbs",
                 "team": "DET",
@@ -3749,10 +4064,25 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 3,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 4,
                 "p10": 1,
-                "p90": 7,
+                "p90": 8,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 5,
+                "playerId": "nfl-athlete-4430027",
+                "name": "Sam LaPorta",
+                "team": "DET",
+                "opponent": "NYG",
+                "providerEventId": "401873155",
+                "kickoffUtc": "2026-12-29T01:15Z",
+                "etDate": "2026-12-28",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 4,
+                "p10": 1,
+                "p90": 8,
                 "pricingState": "NOT_PROBED"
               }
             ],
@@ -3767,7 +4097,7 @@
             "source": "OFFICIAL_PLAYER_BOARD",
             "topN": 5,
             "state": "PUBLISHED",
-            "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing",
+            "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
             "rows": [
               {
                 "rank": 1,
@@ -3778,12 +4108,38 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.791884,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.8859,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 2,
+                "playerId": "nfl-athlete-4696981",
+                "name": "Cam Skattebo",
+                "team": "NYG",
+                "opponent": "DET",
+                "providerEventId": "401873155",
+                "kickoffUtc": "2026-12-29T01:15Z",
+                "etDate": "2026-12-28",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.4594,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 3,
+                "playerId": "nfl-athlete-4361050",
+                "name": "Isaiah Likely",
+                "team": "NYG",
+                "opponent": "DET",
+                "providerEventId": "401873155",
+                "kickoffUtc": "2026-12-29T01:15Z",
+                "etDate": "2026-12-28",
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.3619,
+                "pricingState": "NOT_PROBED"
+              },
+              {
+                "rank": 4,
                 "playerId": "nfl-athlete-4426388",
                 "name": "Jameson Williams",
                 "team": "DET",
@@ -3791,51 +4147,25 @@
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.423622,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-5123663",
-                "name": "Isaac TeSlaa",
-                "team": "DET",
-                "opponent": "NYG",
-                "providerEventId": "401873155",
-                "kickoffUtc": "2026-12-29T01:15Z",
-                "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.282193,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4430027",
-                "name": "Sam LaPorta",
-                "team": "DET",
-                "opponent": "NYG",
-                "providerEventId": "401873155",
-                "kickoffUtc": "2026-12-29T01:15Z",
-                "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.234227,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.3569,
                 "pricingState": "NOT_PROBED"
               },
               {
                 "rank": 5,
-                "playerId": "nfl-athlete-3046779",
-                "name": "Jared Goff",
-                "team": "DET",
-                "opponent": "NYG",
+                "playerId": "nfl-athlete-4595348",
+                "name": "Malik Nabers",
+                "team": "NYG",
+                "opponent": "DET",
                 "providerEventId": "401873155",
                 "kickoffUtc": "2026-12-29T01:15Z",
                 "etDate": "2026-12-28",
-                "participation": "ACTIVE_PROJECTED",
-                "value": 0.210977,
+                "participation": "AVAILABLE_ROLE_UNCERTAIN",
+                "value": 0.3108,
                 "pricingState": "NOT_PROBED"
               }
             ],
-            "availabilityExcluded": 1
+            "availabilityExcluded": 3
           }
         ]
       }
@@ -3904,7 +4234,7 @@
               "providerEventId": "401873142",
               "kickoffUtc": "2026-12-25T21:30Z",
               "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
               "value": 241.24,
               "p10": 127.15,
               "p90": 365.44
@@ -3946,13 +4276,13 @@
               "providerEventId": "401873155",
               "kickoffUtc": "2026-12-29T01:15Z",
               "etDate": "2026-12-28",
-              "participation": "ACTIVE_PROJECTED",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
               "value": 231.55,
               "p10": 120.04,
               "p90": 354.42
             }
           ],
-          "availabilityExcluded": 2
+          "availabilityExcluded": 3
         },
         {
           "id": "top5_rush_yds",
@@ -3962,15 +4292,41 @@
           "label": "Rushing yards",
           "source": "OFFICIAL_PLAYER_BOARD",
           "topN": 5,
-          "state": "ESTIMATE",
-          "estimate": {
-            "label": "Estimate · calibration standard not yet met",
-            "reason": "SHADOW_ELIGIBLE — failed bar(s): calOk",
-            "caveat": "its uncertainty calibration failed the preregistered bar — the range shown may be mis-sized even where the middle is reasonable."
-          },
+          "state": "PUBLISHED",
+          "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
           "rows": [
             {
               "rank": 1,
+              "playerId": "nfl-athlete-4429795",
+              "name": "Jahmyr Gibbs",
+              "team": "DET",
+              "opponent": "NYG",
+              "providerEventId": "401873155",
+              "kickoffUtc": "2026-12-29T01:15Z",
+              "etDate": "2026-12-28",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 83.6688,
+              "p10": 28.7654,
+              "p90": 185.2773,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 2,
+              "playerId": "nfl-athlete-4379399",
+              "name": "James Cook",
+              "team": "BUF",
+              "opponent": "DEN",
+              "providerEventId": "401873142",
+              "kickoffUtc": "2026-12-25T21:30Z",
+              "etDate": "2026-12-25",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 81.8159,
+              "p10": 27.6117,
+              "p90": 183.082,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 3,
               "playerId": "nfl-athlete-4241416",
               "name": "Chuba Hubbard",
               "team": "CAR",
@@ -3979,51 +4335,25 @@
               "kickoffUtc": "2026-12-27T18:00Z",
               "etDate": "2026-12-27",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 78.11,
-              "p10": 34.01,
-              "p90": 137.66
-            },
-            {
-              "rank": 2,
-              "playerId": "nfl-athlete-4429795",
-              "name": "Jahmyr Gibbs",
-              "team": "DET",
-              "opponent": "NYG",
-              "providerEventId": "401873155",
-              "kickoffUtc": "2026-12-29T01:15Z",
-              "etDate": "2026-12-28",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 70.37,
-              "p10": 28.94,
-              "p90": 130.36
-            },
-            {
-              "rank": 3,
-              "playerId": "nfl-athlete-4379399",
-              "name": "James Cook III",
-              "team": "BUF",
-              "opponent": "DEN",
-              "providerEventId": "401873142",
-              "kickoffUtc": "2026-12-25T21:30Z",
-              "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 69.98,
-              "p10": 30.23,
-              "p90": 125.75
+              "value": 78.4375,
+              "p10": 25.5776,
+              "p90": 178.9263,
+              "pricingState": "NOT_PROBED"
             },
             {
               "rank": 4,
-              "playerId": "nfl-athlete-4567048",
-              "name": "Kenneth Walker III",
-              "team": "KC",
-              "opponent": "SF",
-              "providerEventId": "401873153",
-              "kickoffUtc": "2026-12-27T21:25Z",
+              "playerId": "nfl-athlete-3916148",
+              "name": "Tony Pollard",
+              "team": "TEN",
+              "opponent": "LV",
+              "providerEventId": "401873152",
+              "kickoffUtc": "2026-12-27T21:05Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 67.63,
-              "p10": 28.79,
-              "p90": 122.62
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 72.482,
+              "p10": 23.3538,
+              "p90": 166.4438,
+              "pricingState": "NOT_PROBED"
             },
             {
               "rank": 5,
@@ -4034,13 +4364,14 @@
               "providerEventId": "401873143",
               "kickoffUtc": "2026-12-26T01:15Z",
               "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 63.55,
-              "p10": 24.43,
-              "p90": 120.81
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 71.6188,
+              "p10": 20.8847,
+              "p90": 173.6151,
+              "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 16
+          "availabilityExcluded": 18
         },
         {
           "id": "top5_reception_yds",
@@ -4051,7 +4382,7 @@
           "source": "OFFICIAL_PLAYER_BOARD",
           "topN": 5,
           "state": "PUBLISHED",
-          "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+          "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
           "rows": [
             {
               "rank": 1,
@@ -4062,29 +4393,14 @@
               "providerEventId": "401873143",
               "kickoffUtc": "2026-12-26T01:15Z",
               "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 90.23,
-              "p10": 32.28,
-              "p90": 172.84,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 95.7133,
+              "p10": 40.6333,
+              "p90": 186.1862,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 2,
-              "playerId": "nfl-athlete-4241389",
-              "name": "CeeDee Lamb",
-              "team": "DAL",
-              "opponent": "JAX",
-              "providerEventId": "401873154",
-              "kickoffUtc": "2026-12-28T01:20Z",
-              "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 62.8,
-              "p10": 19.47,
-              "p90": 126.77,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 3,
               "playerId": "nfl-athlete-4362628",
               "name": "Ja'Marr Chase",
               "team": "CIN",
@@ -4092,40 +4408,55 @@
               "providerEventId": "401873145",
               "kickoffUtc": "2026-12-26T21:30Z",
               "etDate": "2026-12-26",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 62.79,
-              "p10": 19.17,
-              "p90": 129.42,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 88.3513,
+              "p10": 40.3843,
+              "p90": 164.4926,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 3,
+              "playerId": "nfl-athlete-4241389",
+              "name": "CeeDee Lamb",
+              "team": "DAL",
+              "opponent": "JAX",
+              "providerEventId": "401873154",
+              "kickoffUtc": "2026-12-28T01:20Z",
+              "etDate": "2026-12-27",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 80.3484,
+              "p10": 34.927,
+              "p90": 154.1308,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 4,
-              "playerId": "nfl-athlete-4595348",
-              "name": "Malik Nabers",
-              "team": "NYG",
-              "opponent": "DET",
-              "providerEventId": "401873155",
-              "kickoffUtc": "2026-12-29T01:15Z",
-              "etDate": "2026-12-28",
+              "playerId": "nfl-athlete-4262921",
+              "name": "Justin Jefferson",
+              "team": "MIN",
+              "opponent": "WSH",
+              "providerEventId": "401873147",
+              "kickoffUtc": "2026-12-27T01:00Z",
+              "etDate": "2026-12-26",
               "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 59.86,
-              "p10": 18.25,
-              "p90": 120.54,
+              "value": 74.1503,
+              "p10": 32.5218,
+              "p90": 141.5162,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-4429615",
-              "name": "Zay Flowers",
-              "team": "BAL",
-              "opponent": "CLE",
-              "providerEventId": "401873149",
+              "playerId": "nfl-athlete-4361370",
+              "name": "Chris Olave",
+              "team": "NO",
+              "opponent": "ARI",
+              "providerEventId": "401873148",
               "kickoffUtc": "2026-12-27T18:00Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 59.39,
-              "p10": 16.43,
-              "p90": 124.93,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 71.8287,
+              "p10": 28.7884,
+              "p90": 144.0303,
               "pricingState": "NOT_PROBED"
             }
           ],
@@ -4140,40 +4471,10 @@
           "source": "OFFICIAL_PLAYER_BOARD",
           "topN": 5,
           "state": "PUBLISHED",
-          "basis": "props-v1 evaluation: n=3575, all promotion bars pass",
+          "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
           "rows": [
             {
               "rank": 1,
-              "playerId": "nfl-athlete-4430878",
-              "name": "Jaxon Smith-Njigba",
-              "team": "SEA",
-              "opponent": "LAR",
-              "providerEventId": "401873143",
-              "kickoffUtc": "2026-12-26T01:15Z",
-              "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 6,
-              "p10": 3,
-              "p90": 11,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 2,
-              "playerId": "nfl-athlete-4595348",
-              "name": "Malik Nabers",
-              "team": "NYG",
-              "opponent": "DET",
-              "providerEventId": "401873155",
-              "kickoffUtc": "2026-12-29T01:15Z",
-              "etDate": "2026-12-28",
-              "participation": "AVAILABLE_ROLE_UNCERTAIN",
-              "value": 5,
-              "p10": 2,
-              "p90": 9,
-              "pricingState": "NOT_PROBED"
-            },
-            {
-              "rank": 3,
               "playerId": "nfl-athlete-4362628",
               "name": "Ja'Marr Chase",
               "team": "CIN",
@@ -4181,14 +4482,29 @@
               "providerEventId": "401873145",
               "kickoffUtc": "2026-12-26T21:30Z",
               "etDate": "2026-12-26",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 5,
-              "p10": 2,
-              "p90": 9,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 7,
+              "p10": 3,
+              "p90": 13,
               "pricingState": "NOT_PROBED"
             },
             {
-              "rank": 4,
+              "rank": 2,
+              "playerId": "nfl-athlete-4430878",
+              "name": "Jaxon Smith-Njigba",
+              "team": "SEA",
+              "opponent": "LAR",
+              "providerEventId": "401873143",
+              "kickoffUtc": "2026-12-26T01:15Z",
+              "etDate": "2026-12-25",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 6,
+              "p10": 2,
+              "p90": 14,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 3,
               "playerId": "nfl-athlete-4262921",
               "name": "Justin Jefferson",
               "team": "MIN",
@@ -4196,25 +4512,40 @@
               "providerEventId": "401873147",
               "kickoffUtc": "2026-12-27T01:00Z",
               "etDate": "2026-12-26",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 5,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 6,
               "p10": 2,
-              "p90": 9,
+              "p90": 13,
+              "pricingState": "NOT_PROBED"
+            },
+            {
+              "rank": 4,
+              "playerId": "nfl-athlete-4241389",
+              "name": "CeeDee Lamb",
+              "team": "DAL",
+              "opponent": "JAX",
+              "providerEventId": "401873154",
+              "kickoffUtc": "2026-12-28T01:20Z",
+              "etDate": "2026-12-27",
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 6,
+              "p10": 2,
+              "p90": 12,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-5083076",
-              "name": "Harold Fannin Jr.",
-              "team": "CLE",
-              "opponent": "BAL",
-              "providerEventId": "401873149",
+              "playerId": "nfl-athlete-4361307",
+              "name": "Trey McBride",
+              "team": "ARI",
+              "opponent": "NO",
+              "providerEventId": "401873148",
               "kickoffUtc": "2026-12-27T18:00Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 5,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 6,
               "p10": 2,
-              "p90": 9,
+              "p90": 12,
               "pricingState": "NOT_PROBED"
             }
           ],
@@ -4229,7 +4560,7 @@
           "source": "OFFICIAL_PLAYER_BOARD",
           "topN": 5,
           "state": "PUBLISHED",
-          "basis": "anytime-td-v1 calibration: held-out 2025 n=3965, beats both baselines; DNP settles void, so probabilities condition on playing",
+          "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
           "rows": [
             {
               "rank": 1,
@@ -4240,64 +4571,64 @@
               "providerEventId": "401873155",
               "kickoffUtc": "2026-12-29T01:15Z",
               "etDate": "2026-12-28",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.791884,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.8859,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 2,
-              "playerId": "nfl-athlete-3043078",
-              "name": "Derrick Henry",
-              "team": "BAL",
-              "opponent": "CLE",
-              "providerEventId": "401873149",
+              "playerId": "nfl-athlete-4241416",
+              "name": "Chuba Hubbard",
+              "team": "CAR",
+              "opponent": "PIT",
+              "providerEventId": "401873144",
               "kickoffUtc": "2026-12-27T18:00Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.59026,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.8608,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 3,
-              "playerId": "nfl-athlete-4567048",
-              "name": "Kenneth Walker III",
-              "team": "KC",
-              "opponent": "SF",
-              "providerEventId": "401873153",
-              "kickoffUtc": "2026-12-27T21:25Z",
+              "playerId": "nfl-athlete-4361579",
+              "name": "Javonte Williams",
+              "team": "DAL",
+              "opponent": "JAX",
+              "providerEventId": "401873154",
+              "kickoffUtc": "2026-12-28T01:20Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.576799,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.7204,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 4,
-              "playerId": "nfl-athlete-4430878",
-              "name": "Jaxon Smith-Njigba",
-              "team": "SEA",
-              "opponent": "LAR",
-              "providerEventId": "401873143",
-              "kickoffUtc": "2026-12-26T01:15Z",
+              "playerId": "nfl-athlete-4379399",
+              "name": "James Cook",
+              "team": "BUF",
+              "opponent": "DEN",
+              "providerEventId": "401873142",
+              "kickoffUtc": "2026-12-25T21:30Z",
               "etDate": "2026-12-25",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.514148,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.7148,
               "pricingState": "NOT_PROBED"
             },
             {
               "rank": 5,
-              "playerId": "nfl-athlete-4882093",
-              "name": "Bhayshul Tuten",
-              "team": "JAX",
-              "opponent": "DAL",
-              "providerEventId": "401873154",
-              "kickoffUtc": "2026-12-28T01:20Z",
+              "playerId": "nfl-athlete-3117251",
+              "name": "Christian McCaffrey",
+              "team": "SF",
+              "opponent": "KC",
+              "providerEventId": "401873153",
+              "kickoffUtc": "2026-12-27T21:25Z",
               "etDate": "2026-12-27",
-              "participation": "ACTIVE_PROJECTED",
-              "value": 0.489757,
+              "participation": "AVAILABLE_ROLE_UNCERTAIN",
+              "value": 0.7071,
               "pricingState": "NOT_PROBED"
             }
           ],
-          "availabilityExcluded": 18
+          "availabilityExcluded": 35
         }
       ]
     }
