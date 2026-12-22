@@ -4,19 +4,81 @@
  "dataClass": "PRIVATE_PAPER_RECORD",
  "ledger": "experimental-forecast",
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T02:35:23Z",
+ "generatedAt": "2026-12-22T16:45:46Z",
  "modelVersion": "nfl-regular-season-public-v1",
  "scope": "Experimental FORECAST accuracy only. This ledger is separate from validated picks, the market benchmark, MLB, Bank Builder, Moonshot, and Mr. Dub, and can never move money.",
  "whatIsGraded": "A forecast is a distribution, not a wager: winner correctness, margin/total error, 80% interval coverage, Brier and log loss. There is no W-L or ROI here because nothing was staked.",
- "events": [],
- "pending": [
+ "events": [
   {
    "canonicalEventId": "nfl-401873139",
+   "providerEventId": "401873139",
    "matchup": "NE @ KC",
-   "state": "AWAITING_OFFICIAL_RESULT",
    "kickoffUtc": "2026-12-22T01:15Z",
-   "observed": "no result row"
-  },
+   "seasonType": 2,
+   "week": 15,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-22/401873139.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "4c321c09019cd114",
+    "forecastGeneratedAt": "2026-12-22T00:00:37Z",
+    "revisionChain": [
+     {
+      "file": "401873139.json",
+      "generatedAt": "2026-12-22T00:00:37Z",
+      "inputHash": "4c321c09019cd114"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_scoreboard",
+    "resultObservedAt": "2026-12-22T16:40:19Z",
+    "settledAt": "2026-12-22T16:45:46Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 20,
+     "away": 23,
+     "margin": -3,
+     "total": 43,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "AWAY",
+     "modelFavoured": "HOME",
+     "correct": false,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": 3,
+     "actual": -3,
+     "absError": 6,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 42,
+     "actual": 43,
+     "absError": 1,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 23,
+      "away": 19,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 7
+    },
+    "probabilistic": {
+     "brier": 0.325927,
+     "logLoss": 0.846065
+    }
+   },
+   "marketBenchmark": null
+  }
+ ],
+ "pending": [
   {
    "canonicalEventId": "nfl-401873140",
    "matchup": "HOU @ PHI",
@@ -118,24 +180,24 @@
  "recordElsewhere": [],
  "accounting": {
   "receipts": 17,
-  "settled": 0,
-  "pending": 17,
+  "settled": 1,
+  "pending": 16,
   "quarantined": 0,
   "recordElsewhere": 0,
   "reconciles": true
  },
  "metrics": {
-  "settledForecasts": 0,
-  "decisive": 0,
+  "settledForecasts": 1,
+  "decisive": 1,
   "ties": 0,
   "winnerCorrect": 0,
-  "winnerAccuracy": null,
-  "marginMAE": null,
-  "totalMAE": null,
-  "marginInterval80Coverage": null,
-  "totalInterval80Coverage": null,
-  "brier": null,
-  "logLoss": null
+  "winnerAccuracy": 0,
+  "marginMAE": 6,
+  "totalMAE": 1,
+  "marginInterval80Coverage": 1,
+  "totalInterval80Coverage": 1,
+  "brier": 0.3259,
+  "logLoss": 0.8461
  },
  "marketBenchmark": null,
  "comparison": null
