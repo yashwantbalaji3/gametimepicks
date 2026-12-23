@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "artifact": "nfl-player-board",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-23T16:36:02Z",
- "sourceGeneratedAt": "2026-12-23T16:36:02Z",
+ "generatedAt": "2026-12-23T20:08:44Z",
+ "sourceGeneratedAt": "2026-12-23T20:08:44Z",
  "forecastInputHash": "ae5b6197356aa66a",
  "providerEventId": "401873140",
  "matchup": "HOU @ PHI",
@@ -12,8 +12,8 @@
  "week": 16,
  "participationBasis": "Availability refreshes until kickoff.",
  "availability": {
-  "injuriesCapturedAt": "2026-12-23T16:36:02Z",
-  "roleEvidenceAt": "2026-12-23T16:36:02Z",
+  "injuriesCapturedAt": "2026-12-23T20:08:44Z",
+  "roleEvidenceAt": "2026-12-23T20:08:44Z",
   "injuries": "FRESH",
   "rosters": "FRESH"
  },
@@ -22,7 +22,15 @@
    "label": "Passing yards",
    "state": "ESTIMATE",
    "reason": "RESEARCH_ONLY — failed bar(s): beatsRolling, beatsShareVol, coverOk, calOk",
-   "caveat": "on held-out 2025 a simple rolling recent-form baseline predicted passing yards better than this model — read the line as a rough indication, not a validated forecast."
+   "caveat": "on held-out 2025 a simple rolling recent-form baseline predicted passing yards better than this model — read the line as a rough indication, not a validated forecast.",
+   "withheldPassers": [
+    {
+     "team": "PHI",
+     "playerId": "nfl-athlete-4685201",
+     "name": "Tanner McKee",
+     "reason": "Tanner McKee starts for PHI (depth chart QB1) — experimental projection in research (limited individual history: 216 verified NFL pass attempts, little of it as PHI's starter)"
+    }
+   ]
   },
   "player_rush_yds": {
    "label": "Rushing yards",
@@ -99,7 +107,7 @@
  "marketCoverage": {
   "probed": false,
   "priced": 0,
-  "absent": 64,
+  "absent": 63,
   "referenceBook": "draftkings"
  },
  "coverage": {
@@ -269,10 +277,16 @@
      "state": "PROJECTED",
      "families": [
       "anytime_td",
-      "player_pass_yds",
       "player_rush_yds"
      ],
-     "participation": "QUESTIONABLE"
+     "participation": "QUESTIONABLE",
+     "notModeled": [
+      {
+       "family": "player_pass_yds",
+       "state": "NOT_MODELED_BY_FAMILY",
+       "reason": "not PHI's starting quarterback (Tanner McKee, depth chart QB1) — the team's passing projection belongs to the starter"
+      }
+     ]
     },
     {
      "playerId": "nfl-athlete-15835",
@@ -336,7 +350,14 @@
       "anytime_td",
       "player_rush_yds"
      ],
-     "participation": "AVAILABLE_ROLE_UNCERTAIN"
+     "participation": "AVAILABLE_ROLE_UNCERTAIN",
+     "notModeled": [
+      {
+       "family": "player_pass_yds",
+       "state": "NOT_MODELED_BY_FAMILY",
+       "reason": "Tanner McKee starts for PHI (depth chart QB1) — experimental projection in research (limited individual history: 216 verified NFL pass attempts, little of it as PHI's starter)"
+      }
+     ]
     },
     {
      "playerId": "nfl-athlete-4429013",
@@ -428,7 +449,7 @@
   "qbStarter": [
    {
     "team": "HOU",
-    "snapshotAt": "2026-12-23T07:01:09Z",
+    "snapshotAt": "2026-12-23T17:01:25Z",
     "skipped": [],
     "state": "APPLIED",
     "tier": "A_CLUB_HISTORY",
@@ -445,20 +466,26 @@
    },
    {
     "team": "PHI",
-    "snapshotAt": "2026-12-23T07:01:09Z",
+    "snapshotAt": "2026-12-23T17:01:25Z",
     "skipped": [],
-    "state": "APPLIED",
-    "tier": "A_CLUB_HISTORY",
+    "state": "WITHHELD_STARTER_NOT_CONFIRMED",
+    "tier": "B_ALL_CLUB_HISTORY",
     "starter": {
-     "playerId": "nfl-athlete-4360698",
-     "name": "Joe Milton III"
+     "playerId": "nfl-athlete-4685201",
+     "name": "Tanner McKee"
     },
     "source": "depth chart QB1",
-    "basis": "club share 0.89 ≥ 0.75",
-    "passers": [
-     "nfl-athlete-4360698"
-    ],
-    "removed": []
+    "reason": "Tanner McKee starts for PHI (depth chart QB1) — experimental projection in research (limited individual history: 216 verified NFL pass attempts, little of it as PHI's starter)",
+    "experimental": true,
+    "careerAttempts": 216,
+    "passers": [],
+    "removed": [
+     {
+      "playerId": "nfl-athlete-4360698",
+      "name": "Joe Milton III",
+      "reason": "not PHI's starting quarterback (Tanner McKee, depth chart QB1) — the team's passing projection belongs to the starter"
+     }
+    ]
    }
   ],
   "pools": [
@@ -551,11 +578,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-22T23:29Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -597,11 +624,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-22T23:53Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -643,11 +670,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-21T01:57Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -689,11 +716,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-23T00:39Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -735,11 +762,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-21T02:13Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -790,11 +817,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-21T02:07Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -827,11 +854,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-20T02:45Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -842,16 +869,6 @@
    "team": "PHI",
    "participation": "QUESTIONABLE",
    "markets": {
-    "player_pass_yds": {
-     "mean": 82.207,
-     "p10": 0,
-     "p25": 16.96,
-     "median": 60.09,
-     "p75": 128.86,
-     "p90": 196.35,
-     "tier": "A_CLUB_HISTORY",
-     "pricingState": "NOT_PROBED"
-    },
     "player_rush_yds": {
      "mean": 19.7558,
      "p10": 0.3489,
@@ -876,12 +893,12 @@
     "sources": {
      "injuries": {
       "status": "Doubtful",
-      "statedAt": "2026-12-23T00:20Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "statedAt": "2026-12-23T16:29Z",
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -926,11 +943,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-23T00:47Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -974,11 +991,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1020,11 +1037,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-21T05:42Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1066,11 +1083,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-21T17:17Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1106,11 +1123,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-23T00:17Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1155,11 +1172,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-23T00:55Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1201,11 +1218,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-20T02:48Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1247,11 +1264,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-23T00:05Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1296,11 +1313,11 @@
      "injuries": {
       "status": "Questionable",
       "statedAt": "2026-12-23T00:54Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1333,11 +1350,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-23T01:52Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1381,11 +1398,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1427,11 +1444,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-23T01:57Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1464,11 +1481,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-22T14:19Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1511,11 +1528,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-21T02:04Z",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
@@ -1550,11 +1567,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2026-12-23T16:36:02Z"
+      "fetchedAt": "2026-12-23T20:08:44Z"
      }
     }
    }
