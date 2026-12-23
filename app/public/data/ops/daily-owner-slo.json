@@ -1,8 +1,8 @@
 {
   "kind": "daily-owner-slo",
   "date": "2026-12-23",
-  "checkedAt": "2026-12-23T09:47:19.650Z",
-  "treeHead": "f820c1640",
+  "checkedAt": "2026-12-23T12:24:54.432Z",
+  "treeHead": "b05c3ac27",
   "state": "STALE",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
@@ -51,12 +51,12 @@
       "dependsOn": [
         "mlb-markets"
       ],
-      "receiptPath": null
+      "receiptPath": "parlays/risk-ladder/2026-12-23.json"
     },
     {
       "id": "settlement",
-      "state": "NOT_DUE",
-      "reason": "not due until 2026-12-23T12:00:00.000Z",
+      "state": "DUE",
+      "reason": "past 2026-12-23T12:00:00.000Z, inside grace",
       "dueAtIso": "2026-12-23T12:00:00.000Z",
       "label": "Nightly settlement (previous day)",
       "workflow": "nightly-settle",
@@ -101,7 +101,7 @@
     {
       "id": "ufc-card",
       "state": "STALE",
-      "reason": "receipt is 267.3h old against a 30h bound",
+      "reason": "receipt is 269.9h old against a 30h bound",
       "dueAtIso": "2026-12-23T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:28:34Z",
       "label": "UFC card + model read",
@@ -112,7 +112,7 @@
     {
       "id": "ufc-lane",
       "state": "STALE",
-      "reason": "receipt is 267.3h old against a 30h bound",
+      "reason": "receipt is 269.9h old against a 30h bound",
       "dueAtIso": "2026-12-23T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:29:28Z",
       "label": "UFC lane status",
@@ -135,7 +135,7 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1750.1h old against a 48h bound",
+      "reason": "receipt is 1752.7h old against a 48h bound",
       "dueAtIso": "2026-12-23T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
@@ -148,7 +148,7 @@
       "state": "HEALTHY",
       "reason": "receipt present",
       "dueAtIso": "2026-12-23T12:00:00.000Z",
-      "receiptAt": "2026-12-23T09:26:23Z",
+      "receiptAt": "2026-12-23T12:24:44Z",
       "label": "Offered-window matrix (all sports)",
       "workflow": "nightly-settle",
       "dependsOn": [],
