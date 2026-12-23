@@ -1,9 +1,9 @@
 {
   "kind": "daily-owner-slo",
   "date": "2026-12-23",
-  "checkedAt": "2026-12-23T12:43:45.043Z",
-  "treeHead": "e80ddf051",
-  "state": "STALE",
+  "checkedAt": "2026-12-23T14:31:29.077Z",
+  "treeHead": "dfc380d8e",
+  "state": "INCIDENT",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
   "owners": [
@@ -55,8 +55,8 @@
     },
     {
       "id": "settlement",
-      "state": "DUE",
-      "reason": "past 2026-12-23T12:00:00.000Z, inside grace",
+      "state": "INCIDENT",
+      "reason": "no receipt for 2026-12-23; due 2026-12-23T12:00:00.000Z plus 120m grace has passed",
       "dueAtIso": "2026-12-23T12:00:00.000Z",
       "label": "Nightly settlement (previous day)",
       "workflow": "nightly-settle",
@@ -101,7 +101,7 @@
     {
       "id": "ufc-card",
       "state": "STALE",
-      "reason": "receipt is 270.3h old against a 30h bound",
+      "reason": "receipt is 272.0h old against a 30h bound",
       "dueAtIso": "2026-12-23T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:28:34Z",
       "label": "UFC card + model read",
@@ -112,7 +112,7 @@
     {
       "id": "ufc-lane",
       "state": "STALE",
-      "reason": "receipt is 270.2h old against a 30h bound",
+      "reason": "receipt is 272.0h old against a 30h bound",
       "dueAtIso": "2026-12-23T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:29:28Z",
       "label": "UFC lane status",
@@ -135,7 +135,7 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1753.0h old against a 48h bound",
+      "reason": "receipt is 1754.8h old against a 48h bound",
       "dueAtIso": "2026-12-23T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
@@ -148,7 +148,7 @@
       "state": "HEALTHY",
       "reason": "receipt present",
       "dueAtIso": "2026-12-23T12:00:00.000Z",
-      "receiptAt": "2026-12-23T12:24:44Z",
+      "receiptAt": "2026-12-23T14:31:16Z",
       "label": "Offered-window matrix (all sports)",
       "workflow": "nightly-settle",
       "dependsOn": [],
