@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "artifact": "nfl-model-differentiation",
   "dataClass": "PRIVATE_RESEARCH",
-  "generatedAt": "2026-12-24T01:12:13Z",
+  "generatedAt": "2026-12-24T16:32:17Z",
   "slateDate": "2026-12-24",
   "eventCount": 16,
   "engineVersion": "nfl-regular-season-public-v1@v2",
@@ -75,7 +75,7 @@
       "canonicalEventId": "nfl-401873141",
       "matchup": "GB @ CHI",
       "kickoffUtc": "2026-12-25T18:00Z",
-      "inputHash": "6f61fe7dae8bde6c",
+      "inputHash": "41ba1588707bc8ff",
       "engineVersion": "nfl-regular-season-public-v1@v2",
       "expected": {
         "marginMean": 5,
@@ -96,34 +96,34 @@
         "totalP10": 32,
         "totalP90": 66
       },
-      "receiptGeneratedAt": "2026-12-24T01:12:13Z"
+      "receiptGeneratedAt": "2026-12-24T16:32:17Z"
     },
     {
       "canonicalEventId": "nfl-401873142",
       "matchup": "BUF @ DEN",
       "kickoffUtc": "2026-12-25T21:30Z",
-      "inputHash": "536750b11a4f58db",
+      "inputHash": "0f0fea3d4b0b7110",
       "engineVersion": "nfl-regular-season-public-v1@v2",
       "expected": {
-        "marginMean": 3,
-        "marginMedian": 3,
+        "marginMean": 4,
+        "marginMedian": 4,
         "totalMedian": 49,
         "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.5409205592911444,
+        "winProbHome": 0.5548707288156285,
         "winProbIsRounded": false,
         "projected": {
-          "home": 26,
-          "away": 23,
+          "home": 27,
+          "away": 22,
           "convention": "scores-derived-from-total-and-margin-v1"
         }
       },
       "intervals": {
-        "marginP10": -15,
-        "marginP90": 20,
+        "marginP10": -14,
+        "marginP90": 21,
         "totalP10": 32,
         "totalP90": 66
       },
-      "receiptGeneratedAt": "2026-12-24T01:12:13Z"
+      "receiptGeneratedAt": "2026-12-24T16:32:17Z"
     },
     {
       "canonicalEventId": "nfl-401873143",
@@ -237,7 +237,7 @@
       "canonicalEventId": "nfl-401873150",
       "matchup": "LAC @ MIA",
       "kickoffUtc": "2026-12-27T18:00Z",
-      "inputHash": "f00a958e891e354c",
+      "inputHash": "60df5e58131b8d41",
       "engineVersion": "nfl-regular-season-public-v1@v2",
       "expected": {
         "marginMean": -1,
@@ -258,7 +258,7 @@
         "totalP10": 25,
         "totalP90": 59
       },
-      "receiptGeneratedAt": "2026-12-24T01:12:13Z"
+      "receiptGeneratedAt": "2026-12-24T16:32:17Z"
     },
     {
       "canonicalEventId": "nfl-401873148",
@@ -479,6 +479,20 @@
   ],
   "fingerprintCollisions": [],
   "roundedTies": [
+    {
+      "roundedScore": "22-27",
+      "events": [
+        "GB @ CHI",
+        "BUF @ DEN"
+      ],
+      "underlyingWinProbabilities": [
+        68.91,
+        55.49
+      ],
+      "distributionsDiffer": true,
+      "precision": "FULL",
+      "verdict": "LEGITIMATE — the same rounded scoreline sits on top of distinct distributions; integer football scores are a coarse view of a continuous margin"
+    },
     {
       "roundedScore": "22-26",
       "events": [
