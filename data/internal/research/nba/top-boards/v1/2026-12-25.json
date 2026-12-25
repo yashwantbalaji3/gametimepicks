@@ -7152,6 +7152,6869 @@
      "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
     }
    }
+  },
+  {
+   "edition": 2,
+   "frozenAt": "2026-12-25T12:50:20Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2026-12-25.json",
+    "sha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+    "artifactGeneratedAt": "2026-12-25T10:00:21Z",
+    "artifactInputAsOf": "2026-12-25T10:00:21Z",
+    "runs": 2,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401909097",
+     "tipoffUtc": "2026-12-25T17:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "New York Knicks",
+      "abbr": "NYK",
+      "espnAbbr": "NY",
+      "providerTeamId": "18"
+     },
+     "away": {
+      "name": "San Antonio Spurs",
+      "abbr": "SAS",
+      "espnAbbr": "SA",
+      "providerTeamId": "24"
+     },
+     "forecastGeneratedAt": "2026-12-25T10:00:21Z",
+     "forecastInputAsOf": "2026-12-25T10:00:21Z",
+     "gamePayloadSha256": "77345ec2ce1c454f636c76549c39d2260b8a665419e6fec322d70ae9a85a5e57",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401909098",
+     "tipoffUtc": "2026-12-25T19:30Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Boston Celtics",
+      "abbr": "BOS",
+      "espnAbbr": "BOS",
+      "providerTeamId": "2"
+     },
+     "away": {
+      "name": "Miami Heat",
+      "abbr": "MIA",
+      "espnAbbr": "MIA",
+      "providerTeamId": "14"
+     },
+     "forecastGeneratedAt": "2026-12-25T12:50:20Z",
+     "forecastInputAsOf": "2026-12-25T12:50:20Z",
+     "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e2|points|401909098|4065648",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 25,
+        "mean": 25.06
+       },
+       "range": {
+        "p10": 15,
+        "p25": 19,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.51,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.06,
+        "expectedMinutes": 33.51,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e2|points|401909098|3032977",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Giannis Antetokounmpo",
+        "providerAthleteId": "3032977"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.17
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 33
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.29,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.17,
+        "expectedMinutes": 30.29,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e2|points|401909098|4066261",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Bam Adebayo",
+        "providerAthleteId": "4066261"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.81
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9742,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.18,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.81,
+        "expectedMinutes": 33.18,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e2|points|401909098|4251",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.81
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.17,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.81,
+        "expectedMinutes": 28.17,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e2|points|401909098|3078576",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.97
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9745,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.96,
+       "minutesSd": 6.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.97,
+        "expectedMinutes": 28.96,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e2|points|401909098|4066354",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.6
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9726,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.35,
+       "minutesSd": 5.99,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.6,
+        "expectedMinutes": 26.35,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e2|points|401909098|4278053",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Davion Mitchell",
+        "providerAthleteId": "4278053"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.76
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 15,
+        "p90": 19
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.76,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.76,
+        "expectedMinutes": 33.76,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e2|points|401909098|6475",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Klay Thompson",
+        "providerAthleteId": "6475"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.71
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 15,
+        "p90": 20
+       },
+       "playRate": 0.9589,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.72,
+       "minutesSd": 6.06,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.71,
+        "expectedMinutes": 22.72,
+        "p90": 20
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e2|points|401909098|4601025",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Pelle Larsson",
+        "providerAthleteId": "4601025"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 9,
+        "mean": 10.1
+       },
+       "range": {
+        "p10": 4,
+        "p25": 6,
+        "p75": 13,
+        "p90": 17
+       },
+       "playRate": 0.9773,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.66,
+       "minutesSd": 6.77,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.1,
+        "expectedMinutes": 26.66,
+        "p90": 17
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-25|v1|e2|points|401909098|4397424",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.27
+       },
+       "range": {
+        "p10": 3,
+        "p25": 6,
+        "p75": 12,
+        "p90": 16
+       },
+       "playRate": 0.9731,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.56,
+       "minutesSd": 6.24,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.27,
+        "expectedMinutes": 20.56,
+        "p90": 16
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 16,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "LOW_PLAY_RATE": 17,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528210",
+        "name": "Tim Hardaway Jr.",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3064482",
+        "name": "Bobby Portis",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3899664",
+        "name": "Simone Fontecchio",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066993",
+        "name": "Dru Smith",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278076",
+        "name": "Nick Richards",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431772",
+        "name": "Myron Gardner",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431786",
+        "name": "Keshad Johnson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700818",
+        "name": "Vladislav Goldin",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4837356",
+        "name": "Tre Donaldson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4997528",
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5107157",
+        "name": "Ryan Conwell",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|3032977",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Giannis Antetokounmpo",
+        "providerAthleteId": "3032977"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.48
+       },
+       "range": {
+        "p10": 6,
+        "p25": 7,
+        "p75": 13,
+        "p90": 16
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.29,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.48,
+        "expectedMinutes": 30.29,
+        "p90": 16
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|4066261",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Bam Adebayo",
+        "providerAthleteId": "4066261"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.05
+       },
+       "range": {
+        "p10": 4,
+        "p25": 6,
+        "p75": 11,
+        "p90": 14
+       },
+       "playRate": 0.9742,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.18,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.05,
+        "expectedMinutes": 33.18,
+        "p90": 14
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|4065648",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 7,
+        "mean": 7.67
+       },
+       "range": {
+        "p10": 4,
+        "p25": 5,
+        "p75": 10,
+        "p90": 12
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.51,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.67,
+        "expectedMinutes": 33.51,
+        "p90": 12
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|4397424",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.37
+       },
+       "range": {
+        "p10": 2,
+        "p25": 4,
+        "p75": 8,
+        "p90": 11
+       },
+       "playRate": 0.9731,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.56,
+       "minutesSd": 6.24,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.37,
+        "expectedMinutes": 20.56,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|4251",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.51
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.17,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.51,
+        "expectedMinutes": 28.17,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|3078576",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.54
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9745,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.96,
+       "minutesSd": 6.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.54,
+        "expectedMinutes": 28.96,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|4601025",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Pelle Larsson",
+        "providerAthleteId": "4601025"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.36
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9773,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.66,
+       "minutesSd": 6.77,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.36,
+        "expectedMinutes": 26.66,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|4278053",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Davion Mitchell",
+        "providerAthleteId": "4278053"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.98
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.76,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.98,
+        "expectedMinutes": 33.76,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|4066354",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.92
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9726,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.35,
+       "minutesSd": 5.99,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.92,
+        "expectedMinutes": 26.35,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-25|v1|e2|rebounds|401909098|3059319",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Andrew Wiggins",
+        "providerAthleteId": "3059319"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.85
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.968,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.5,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.85,
+        "expectedMinutes": 20.5,
+        "p90": 6
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 16,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "LOW_PLAY_RATE": 17,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528210",
+        "name": "Tim Hardaway Jr.",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3064482",
+        "name": "Bobby Portis",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3899664",
+        "name": "Simone Fontecchio",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066993",
+        "name": "Dru Smith",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278076",
+        "name": "Nick Richards",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431772",
+        "name": "Myron Gardner",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431786",
+        "name": "Keshad Johnson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700818",
+        "name": "Vladislav Goldin",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4837356",
+        "name": "Tre Donaldson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4997528",
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5107157",
+        "name": "Ryan Conwell",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|4278053",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Davion Mitchell",
+        "providerAthleteId": "4278053"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 7,
+        "mean": 6.91
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.76,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.91,
+        "expectedMinutes": 33.76,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|4065648",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.1
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 8,
+        "p90": 10
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.51,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.1,
+        "expectedMinutes": 33.51,
+        "p90": 10
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|3078576",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.69
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9745,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.96,
+       "minutesSd": 6.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.69,
+        "expectedMinutes": 28.96,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|3032977",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Giannis Antetokounmpo",
+        "providerAthleteId": "3032977"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.5
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 7
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.29,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.5,
+        "expectedMinutes": 30.29,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|4066354",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.1
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9726,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.35,
+       "minutesSd": 5.99,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.1,
+        "expectedMinutes": 26.35,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|4251",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.42
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.17,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.42,
+        "expectedMinutes": 28.17,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|4066261",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Bam Adebayo",
+        "providerAthleteId": "4066261"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.03
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9742,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.18,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.03,
+        "expectedMinutes": 33.18,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|4601025",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Pelle Larsson",
+        "providerAthleteId": "4601025"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.74
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9773,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.66,
+       "minutesSd": 6.77,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.74,
+        "expectedMinutes": 26.66,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|4397424",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.78
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9731,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.56,
+       "minutesSd": 6.24,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.78,
+        "expectedMinutes": 20.56,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-25|v1|e2|assists|401909098|6475",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Klay Thompson",
+        "providerAthleteId": "6475"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.61
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9589,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.72,
+       "minutesSd": 6.06,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.61,
+        "expectedMinutes": 22.72,
+        "p90": 3
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 16,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "LOW_PLAY_RATE": 17,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528210",
+        "name": "Tim Hardaway Jr.",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3064482",
+        "name": "Bobby Portis",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3899664",
+        "name": "Simone Fontecchio",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066993",
+        "name": "Dru Smith",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278076",
+        "name": "Nick Richards",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431772",
+        "name": "Myron Gardner",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431786",
+        "name": "Keshad Johnson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700818",
+        "name": "Vladislav Goldin",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4837356",
+        "name": "Tre Donaldson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4997528",
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5107157",
+        "name": "Ryan Conwell",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|6475",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Klay Thompson",
+        "providerAthleteId": "6475"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.92
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9589,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.72,
+       "minutesSd": 6.06,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.92,
+        "expectedMinutes": 22.72,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|4065648",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.87
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.51,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.87,
+        "expectedMinutes": 33.51,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|4251",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.56
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.17,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.56,
+        "expectedMinutes": 28.17,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|3078576",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.15
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9745,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.96,
+       "minutesSd": 6.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.15,
+        "expectedMinutes": 28.96,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|4066354",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.08
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9726,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.35,
+       "minutesSd": 5.99,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.08,
+        "expectedMinutes": 26.35,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|4278053",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Davion Mitchell",
+        "providerAthleteId": "4278053"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.68
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.76,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.68,
+        "expectedMinutes": 33.76,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|4066261",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Bam Adebayo",
+        "providerAthleteId": "4066261"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.54
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9742,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.18,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.54,
+        "expectedMinutes": 33.18,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|3059319",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Andrew Wiggins",
+        "providerAthleteId": "3059319"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.24
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.968,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.5,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.24,
+        "expectedMinutes": 20.5,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|4601025",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Pelle Larsson",
+        "providerAthleteId": "4601025"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.01
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 2
+       },
+       "playRate": 0.9773,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.66,
+       "minutesSd": 6.77,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.01,
+        "expectedMinutes": 26.66,
+        "p90": 2
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-25|v1|e2|threes|401909098|3032977",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Giannis Antetokounmpo",
+        "providerAthleteId": "3032977"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 0,
+        "mean": 0.64
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.29,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.64,
+        "expectedMinutes": 30.29,
+        "p90": 2
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 16,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "LOW_PLAY_RATE": 17,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528210",
+        "name": "Tim Hardaway Jr.",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3064482",
+        "name": "Bobby Portis",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3899664",
+        "name": "Simone Fontecchio",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066993",
+        "name": "Dru Smith",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278076",
+        "name": "Nick Richards",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431772",
+        "name": "Myron Gardner",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431786",
+        "name": "Keshad Johnson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700818",
+        "name": "Vladislav Goldin",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4837356",
+        "name": "Tre Donaldson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4997528",
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5107157",
+        "name": "Ryan Conwell",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|4065648",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 38,
+        "mean": 38.83
+       },
+       "range": {
+        "p10": 25,
+        "p25": 31,
+        "p75": 46,
+        "p90": 53
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.51,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 38.83,
+        "expectedMinutes": 33.51,
+        "p90": 53
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|3032977",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Giannis Antetokounmpo",
+        "providerAthleteId": "3032977"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 36,
+        "mean": 37.15
+       },
+       "range": {
+        "p10": 23,
+        "p25": 29,
+        "p75": 44,
+        "p90": 52
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.29,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 37.15,
+        "expectedMinutes": 30.29,
+        "p90": 52
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|4066261",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Bam Adebayo",
+        "providerAthleteId": "4066261"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 29,
+        "mean": 29.88
+       },
+       "range": {
+        "p10": 18,
+        "p25": 23,
+        "p75": 36,
+        "p90": 42
+       },
+       "playRate": 0.9742,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.18,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 29.88,
+        "expectedMinutes": 33.18,
+        "p90": 42
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|4251",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 24,
+        "mean": 24.73
+       },
+       "range": {
+        "p10": 14,
+        "p25": 18,
+        "p75": 30,
+        "p90": 37
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.17,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 24.73,
+        "expectedMinutes": 28.17,
+        "p90": 37
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|3078576",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.2
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 33
+       },
+       "playRate": 0.9745,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.96,
+       "minutesSd": 6.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.2,
+        "expectedMinutes": 28.96,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|4278053",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Davion Mitchell",
+        "providerAthleteId": "4278053"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.66
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 32
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.76,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.66,
+        "expectedMinutes": 33.76,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|4066354",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.62
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 26,
+        "p90": 31
+       },
+       "playRate": 0.9726,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.35,
+       "minutesSd": 5.99,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.62,
+        "expectedMinutes": 26.35,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|4397424",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.42
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 22,
+        "p90": 28
+       },
+       "playRate": 0.9731,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.56,
+       "minutesSd": 6.24,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.42,
+        "expectedMinutes": 20.56,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|4601025",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Pelle Larsson",
+        "providerAthleteId": "4601025"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.2
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9773,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.66,
+       "minutesSd": 6.77,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.2,
+        "expectedMinutes": 26.66,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-25|v1|e2|pra|401909098|6475",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Klay Thompson",
+        "providerAthleteId": "6475"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.36
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9589,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.72,
+       "minutesSd": 6.06,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.36,
+        "expectedMinutes": 22.72,
+        "p90": 25
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 16,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "LOW_PLAY_RATE": 17,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528210",
+        "name": "Tim Hardaway Jr.",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3064482",
+        "name": "Bobby Portis",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3899664",
+        "name": "Simone Fontecchio",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066993",
+        "name": "Dru Smith",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278076",
+        "name": "Nick Richards",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431772",
+        "name": "Myron Gardner",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431786",
+        "name": "Keshad Johnson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700818",
+        "name": "Vladislav Goldin",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4837356",
+        "name": "Tre Donaldson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4997528",
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5107157",
+        "name": "Ryan Conwell",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|4065648",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.73
+       },
+       "range": {
+        "p10": 21,
+        "p25": 26,
+        "p75": 39,
+        "p90": 46
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.51,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.73,
+        "expectedMinutes": 33.51,
+        "p90": 46
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|3032977",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Giannis Antetokounmpo",
+        "providerAthleteId": "3032977"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.65
+       },
+       "range": {
+        "p10": 20,
+        "p25": 25,
+        "p75": 39,
+        "p90": 46
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.29,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.65,
+        "expectedMinutes": 30.29,
+        "p90": 46
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|4066261",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Bam Adebayo",
+        "providerAthleteId": "4066261"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.86
+       },
+       "range": {
+        "p10": 16,
+        "p25": 20,
+        "p75": 33,
+        "p90": 39
+       },
+       "playRate": 0.9742,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.18,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.86,
+        "expectedMinutes": 33.18,
+        "p90": 39
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|4251",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.31
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 27,
+        "p90": 32
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.17,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.31,
+        "expectedMinutes": 28.17,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|3078576",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.51
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9745,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.96,
+       "minutesSd": 6.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.51,
+        "expectedMinutes": 28.96,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|4066354",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.52
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9726,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.35,
+       "minutesSd": 5.99,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.52,
+        "expectedMinutes": 26.35,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|4397424",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.65
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9731,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.56,
+       "minutesSd": 6.24,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.65,
+        "expectedMinutes": 20.56,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|4278053",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Davion Mitchell",
+        "providerAthleteId": "4278053"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.74
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 23
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.76,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.74,
+        "expectedMinutes": 33.76,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|6475",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Klay Thompson",
+        "providerAthleteId": "6475"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.75
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 23
+       },
+       "playRate": 0.9589,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.72,
+       "minutesSd": 6.06,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.75,
+        "expectedMinutes": 22.72,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-25|v1|e2|ptsReb|401909098|4601025",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Pelle Larsson",
+        "providerAthleteId": "4601025"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.46
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 17,
+        "p90": 21
+       },
+       "playRate": 0.9773,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.66,
+       "minutesSd": 6.77,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.46,
+        "expectedMinutes": 26.66,
+        "p90": 21
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 16,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "LOW_PLAY_RATE": 17,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528210",
+        "name": "Tim Hardaway Jr.",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3064482",
+        "name": "Bobby Portis",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3899664",
+        "name": "Simone Fontecchio",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066993",
+        "name": "Dru Smith",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278076",
+        "name": "Nick Richards",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431772",
+        "name": "Myron Gardner",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431786",
+        "name": "Keshad Johnson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700818",
+        "name": "Vladislav Goldin",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4837356",
+        "name": "Tre Donaldson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4997528",
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5107157",
+        "name": "Ryan Conwell",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|4065648",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 31,
+        "mean": 31.16
+       },
+       "range": {
+        "p10": 19,
+        "p25": 24,
+        "p75": 37,
+        "p90": 43
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.51,
+       "minutesSd": 6.62,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 31.16,
+        "expectedMinutes": 33.51,
+        "p90": 43
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|3032977",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Giannis Antetokounmpo",
+        "providerAthleteId": "3032977"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.67
+       },
+       "range": {
+        "p10": 15,
+        "p25": 20,
+        "p75": 33,
+        "p90": 39
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 30.29,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.67,
+        "expectedMinutes": 30.29,
+        "p90": 39
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|4066261",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Bam Adebayo",
+        "providerAthleteId": "4066261"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.84
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 26,
+        "p90": 31
+       },
+       "playRate": 0.9742,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.18,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.84,
+        "expectedMinutes": 33.18,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|4251",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.22
+       },
+       "range": {
+        "p10": 10,
+        "p25": 15,
+        "p75": 25,
+        "p90": 31
+       },
+       "playRate": 0.9722,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.17,
+       "minutesSd": 7.28,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.22,
+        "expectedMinutes": 28.17,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|4278053",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Davion Mitchell",
+        "providerAthleteId": "4278053"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.68
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.976,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.76,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.68,
+        "expectedMinutes": 33.76,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|3078576",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.66
+       },
+       "range": {
+        "p10": 10,
+        "p25": 13,
+        "p75": 23,
+        "p90": 29
+       },
+       "playRate": 0.9745,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.96,
+       "minutesSd": 6.67,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.66,
+        "expectedMinutes": 28.96,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|4066354",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.7
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9726,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.35,
+       "minutesSd": 5.99,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.7,
+        "expectedMinutes": 26.35,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|6475",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Klay Thompson",
+        "providerAthleteId": "6475"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.33
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 17,
+        "p90": 22
+       },
+       "playRate": 0.9589,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.72,
+       "minutesSd": 6.06,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.33,
+        "expectedMinutes": 22.72,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|4601025",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Pelle Larsson",
+        "providerAthleteId": "4601025"
+       },
+       "team": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "away",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.84
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 16,
+        "p90": 21
+       },
+       "playRate": 0.9773,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.66,
+       "minutesSd": 6.77,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.84,
+        "expectedMinutes": 26.66,
+        "p90": 21
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-25|v1|e2|ptsAst|401909098|4397424",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Miami Heat",
+        "abbr": "MIA",
+        "espnAbbr": "MIA",
+        "providerTeamId": "14"
+       },
+       "homeAway": "home",
+       "eventId": "401909098",
+       "tipoffUtc": "2026-12-25T19:30Z",
+       "projection": {
+        "p50": 10,
+        "mean": 11.05
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 15,
+        "p90": 19
+       },
+       "playRate": 0.9731,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.56,
+       "minutesSd": 6.24,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T12:50:20Z",
+        "generatedAt": "2026-12-25T12:50:20Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "91e74d8e4f1d488dd0d39240a366541bc4610c3f45efd82984620649984158c3",
+        "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.05,
+        "expectedMinutes": 20.56,
+        "p90": 19
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 16,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "LOW_PLAY_RATE": 17,
+       "INSUFFICIENT_HISTORY": 1,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528210",
+        "name": "Tim Hardaway Jr.",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3064482",
+        "name": "Bobby Portis",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3899664",
+        "name": "Simone Fontecchio",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066993",
+        "name": "Dru Smith",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278076",
+        "name": "Nick Richards",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431772",
+        "name": "Myron Gardner",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431786",
+        "name": "Keshad Johnson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4700818",
+        "name": "Vladislav Goldin",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4837356",
+        "name": "Tre Donaldson",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4997528",
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "5107157",
+        "name": "Ryan Conwell",
+        "team": "MIA",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401909098",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
   }
  ]
 }
