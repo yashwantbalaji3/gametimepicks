@@ -14015,6 +14015,6808 @@
      "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
     }
    }
+  },
+  {
+   "edition": 3,
+   "frozenAt": "2026-12-25T14:51:37Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2026-12-25.json",
+    "sha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+    "artifactGeneratedAt": "2026-12-25T10:00:21Z",
+    "artifactInputAsOf": "2026-12-25T10:00:21Z",
+    "runs": 3,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401909097",
+     "tipoffUtc": "2026-12-25T17:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "New York Knicks",
+      "abbr": "NYK",
+      "espnAbbr": "NY",
+      "providerTeamId": "18"
+     },
+     "away": {
+      "name": "San Antonio Spurs",
+      "abbr": "SAS",
+      "espnAbbr": "SA",
+      "providerTeamId": "24"
+     },
+     "forecastGeneratedAt": "2026-12-25T10:00:21Z",
+     "forecastInputAsOf": "2026-12-25T10:00:21Z",
+     "gamePayloadSha256": "77345ec2ce1c454f636c76549c39d2260b8a665419e6fec322d70ae9a85a5e57",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401909098",
+     "tipoffUtc": "2026-12-25T19:30Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Boston Celtics",
+      "abbr": "BOS",
+      "espnAbbr": "BOS",
+      "providerTeamId": "2"
+     },
+     "away": {
+      "name": "Miami Heat",
+      "abbr": "MIA",
+      "espnAbbr": "MIA",
+      "providerTeamId": "14"
+     },
+     "forecastGeneratedAt": "2026-12-25T12:50:20Z",
+     "forecastInputAsOf": "2026-12-25T12:50:20Z",
+     "gamePayloadSha256": "b9ab08b9684bc8977d1773a77dc52cfa37c3281dee340630f0db8960436a1842",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401909099",
+     "tipoffUtc": "2026-12-25T22:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Los Angeles Lakers",
+      "abbr": "LAL",
+      "espnAbbr": "LAL",
+      "providerTeamId": "13"
+     },
+     "away": {
+      "name": "Philadelphia 76ers",
+      "abbr": "PHI",
+      "espnAbbr": "PHI",
+      "providerTeamId": "20"
+     },
+     "forecastGeneratedAt": "2026-12-25T14:51:37Z",
+     "forecastInputAsOf": "2026-12-25T14:51:37Z",
+     "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e3|points|401909099|4066457",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Austin Reaves",
+        "providerAthleteId": "4066457"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 27,
+        "mean": 27.42
+       },
+       "range": {
+        "p10": 17,
+        "p25": 21,
+        "p75": 33,
+        "p90": 39
+       },
+       "playRate": 0.9782,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 39.64,
+       "minutesSd": 6.91,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 27.42,
+        "expectedMinutes": 39.64,
+        "p90": 39
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e3|points|401909099|4431678",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Tyrese Maxey",
+        "providerAthleteId": "4431678"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.53
+       },
+       "range": {
+        "p10": 11,
+        "p25": 14,
+        "p75": 24,
+        "p90": 29
+       },
+       "playRate": 0.9765,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.26,
+       "minutesSd": 6.31,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.53,
+        "expectedMinutes": 31.26,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e3|points|401909099|3917376",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jaylen Brown",
+        "providerAthleteId": "3917376"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.93
+       },
+       "range": {
+        "p10": 10,
+        "p25": 13,
+        "p75": 24,
+        "p90": 29
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.91,
+       "minutesSd": 7.16,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.93,
+        "expectedMinutes": 28.91,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e3|points|401909099|4433136",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Walker Kessler",
+        "providerAthleteId": "4433136"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.88
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 23
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 35.37,
+       "minutesSd": 6.82,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.88,
+        "expectedMinutes": 35.37,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e3|points|401909099|4397014",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Quentin Grimes",
+        "providerAthleteId": "4397014"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.57
+       },
+       "range": {
+        "p10": 6,
+        "p25": 10,
+        "p75": 19,
+        "p90": 24
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.24,
+       "minutesSd": 8.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.57,
+        "expectedMinutes": 31.24,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e3|points|401909099|5124612",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "VJ Edgecombe",
+        "providerAthleteId": "5124612"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.23
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.27,
+       "minutesSd": 6.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.23,
+        "expectedMinutes": 31.27,
+        "p90": 20
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e3|points|401909099|4433137",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ziaire Williams",
+        "providerAthleteId": "4433137"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.79
+       },
+       "range": {
+        "p10": 3,
+        "p25": 6,
+        "p75": 13,
+        "p90": 17
+       },
+       "playRate": 0.9607,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.07,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.79,
+        "expectedMinutes": 22.07,
+        "p90": 17
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e3|points|401909099|4592691",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jake LaRavia",
+        "providerAthleteId": "4592691"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.17
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 12,
+        "p90": 16
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.71,
+       "minutesSd": 8.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.17,
+        "expectedMinutes": 28.71,
+        "p90": 16
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e3|points|401909099|3912848",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dean Wade",
+        "providerAthleteId": "3912848"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.85
+       },
+       "range": {
+        "p10": 0,
+        "p25": 2,
+        "p75": 7,
+        "p90": 10
+       },
+       "playRate": 0.9598,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.55,
+       "minutesSd": 5.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.85,
+        "expectedMinutes": 20.55,
+        "p90": 10
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 1,
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INSUFFICIENT_HISTORY": 2,
+       "INJURY_DESIGNATION": 2
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 19,
+       "LOW_EXPECTED_MINUTES": 20,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INJURY_DESIGNATION": 5,
+       "NULL_MINUTES": 5,
+       "TEAM_POOL_FALLBACK_RATES": 5,
+       "MISSING_DISTRIBUTION": 5,
+       "INSUFFICIENT_HISTORY": 2,
+       "AVAILABILITY_UNVERIFIED": 2
+      },
+      "players": [
+       {
+        "providerAthleteId": "1966",
+        "name": "LeBron James",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "2581018",
+        "name": "Kentavious Caldwell-Pope",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3059318",
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3155535",
+        "name": "Kevon Looney",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3904625",
+        "name": "Tacko Fall",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3907498",
+        "name": "Matisse Thybulle",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3945274",
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277811",
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4278077",
+        "name": "Jarred Vanderbilt",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278580",
+        "name": "Sandro Mamukelashvili",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4351851",
+        "name": "Anfernee Simons",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4432446",
+        "name": "Jabari Walker",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433144",
+        "name": "Caleb Love",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433599",
+        "name": "Arthur Kaluma",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4683774",
+        "name": "Bronny James",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702972",
+        "name": "Chris Manon",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4711297",
+        "name": "Justin Edwards",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4868423",
+        "name": "Jaden Hardy",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4870562",
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4871141",
+        "name": "Ariel Hukporti",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4873090",
+        "name": "Labaron Philon Jr.",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5060631",
+        "name": "Adou Thiero",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5099752",
+        "name": "Rayan Rupert",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105637",
+        "name": "Adem Bona",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "5105817",
+        "name": "Carson Cooper",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5113969",
+        "name": "Cameron Carr",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5114350",
+        "name": "AK Okereke",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|4433136",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Walker Kessler",
+        "providerAthleteId": "4433136"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.49
+       },
+       "range": {
+        "p10": 6,
+        "p25": 8,
+        "p75": 14,
+        "p90": 17
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 35.37,
+       "minutesSd": 6.82,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.49,
+        "expectedMinutes": 35.37,
+        "p90": 17
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|3917376",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jaylen Brown",
+        "providerAthleteId": "3917376"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 5.37
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.91,
+       "minutesSd": 7.16,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 5.37,
+        "expectedMinutes": 28.91,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|5124612",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "VJ Edgecombe",
+        "providerAthleteId": "5124612"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.93
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.27,
+       "minutesSd": 6.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.93,
+        "expectedMinutes": 31.27,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|4066457",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Austin Reaves",
+        "providerAthleteId": "4066457"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.9
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9782,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 39.64,
+       "minutesSd": 6.91,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.9,
+        "expectedMinutes": 39.64,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|4592691",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jake LaRavia",
+        "providerAthleteId": "4592691"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.54
+       },
+       "range": {
+        "p10": 1,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.71,
+       "minutesSd": 8.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.54,
+        "expectedMinutes": 28.71,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|3912848",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dean Wade",
+        "providerAthleteId": "3912848"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.65
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9598,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.55,
+       "minutesSd": 5.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.65,
+        "expectedMinutes": 20.55,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|4397014",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Quentin Grimes",
+        "providerAthleteId": "4397014"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.63
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.24,
+       "minutesSd": 8.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.63,
+        "expectedMinutes": 31.24,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|4431678",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Tyrese Maxey",
+        "providerAthleteId": "4431678"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.25
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.9765,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.26,
+       "minutesSd": 6.31,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.25,
+        "expectedMinutes": 31.26,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e3|rebounds|401909099|4433137",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ziaire Williams",
+        "providerAthleteId": "4433137"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.54
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9607,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.07,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.54,
+        "expectedMinutes": 22.07,
+        "p90": 5
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 1,
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INSUFFICIENT_HISTORY": 2,
+       "INJURY_DESIGNATION": 2
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 19,
+       "LOW_EXPECTED_MINUTES": 20,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INJURY_DESIGNATION": 5,
+       "NULL_MINUTES": 5,
+       "TEAM_POOL_FALLBACK_RATES": 5,
+       "MISSING_DISTRIBUTION": 5,
+       "INSUFFICIENT_HISTORY": 2,
+       "AVAILABILITY_UNVERIFIED": 2
+      },
+      "players": [
+       {
+        "providerAthleteId": "1966",
+        "name": "LeBron James",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "2581018",
+        "name": "Kentavious Caldwell-Pope",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3059318",
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3155535",
+        "name": "Kevon Looney",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3904625",
+        "name": "Tacko Fall",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3907498",
+        "name": "Matisse Thybulle",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3945274",
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277811",
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4278077",
+        "name": "Jarred Vanderbilt",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278580",
+        "name": "Sandro Mamukelashvili",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4351851",
+        "name": "Anfernee Simons",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4432446",
+        "name": "Jabari Walker",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433144",
+        "name": "Caleb Love",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433599",
+        "name": "Arthur Kaluma",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4683774",
+        "name": "Bronny James",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702972",
+        "name": "Chris Manon",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4711297",
+        "name": "Justin Edwards",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4868423",
+        "name": "Jaden Hardy",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4870562",
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4871141",
+        "name": "Ariel Hukporti",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4873090",
+        "name": "Labaron Philon Jr.",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5060631",
+        "name": "Adou Thiero",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5099752",
+        "name": "Rayan Rupert",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105637",
+        "name": "Adem Bona",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "5105817",
+        "name": "Carson Cooper",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5113969",
+        "name": "Cameron Carr",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5114350",
+        "name": "AK Okereke",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|4066457",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Austin Reaves",
+        "providerAthleteId": "4066457"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.11
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 8,
+        "p90": 9
+       },
+       "playRate": 0.9782,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 39.64,
+       "minutesSd": 6.91,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.11,
+        "expectedMinutes": 39.64,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|4431678",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Tyrese Maxey",
+        "providerAthleteId": "4431678"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.39
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 7
+       },
+       "playRate": 0.9765,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.26,
+       "minutesSd": 6.31,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.39,
+        "expectedMinutes": 31.26,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|5124612",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "VJ Edgecombe",
+        "providerAthleteId": "5124612"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.6
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.27,
+       "minutesSd": 6.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.6,
+        "expectedMinutes": 31.27,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|3917376",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jaylen Brown",
+        "providerAthleteId": "3917376"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.48
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.91,
+       "minutesSd": 7.16,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.48,
+        "expectedMinutes": 28.91,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|4397014",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Quentin Grimes",
+        "providerAthleteId": "4397014"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.41
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.24,
+       "minutesSd": 8.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.41,
+        "expectedMinutes": 31.24,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|4433136",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Walker Kessler",
+        "providerAthleteId": "4433136"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.67
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 35.37,
+       "minutesSd": 6.82,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.67,
+        "expectedMinutes": 35.37,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|4592691",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jake LaRavia",
+        "providerAthleteId": "4592691"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.23
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.71,
+       "minutesSd": 8.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.23,
+        "expectedMinutes": 28.71,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|4433137",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ziaire Williams",
+        "providerAthleteId": "4433137"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.42
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9607,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.07,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.42,
+        "expectedMinutes": 22.07,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e3|assists|401909099|3912848",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dean Wade",
+        "providerAthleteId": "3912848"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.31
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9598,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.55,
+       "minutesSd": 5.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.31,
+        "expectedMinutes": 20.55,
+        "p90": 3
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 1,
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INSUFFICIENT_HISTORY": 2,
+       "INJURY_DESIGNATION": 2
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 19,
+       "LOW_EXPECTED_MINUTES": 20,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INJURY_DESIGNATION": 5,
+       "NULL_MINUTES": 5,
+       "TEAM_POOL_FALLBACK_RATES": 5,
+       "MISSING_DISTRIBUTION": 5,
+       "INSUFFICIENT_HISTORY": 2,
+       "AVAILABILITY_UNVERIFIED": 2
+      },
+      "players": [
+       {
+        "providerAthleteId": "1966",
+        "name": "LeBron James",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "2581018",
+        "name": "Kentavious Caldwell-Pope",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3059318",
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3155535",
+        "name": "Kevon Looney",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3904625",
+        "name": "Tacko Fall",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3907498",
+        "name": "Matisse Thybulle",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3945274",
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277811",
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4278077",
+        "name": "Jarred Vanderbilt",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278580",
+        "name": "Sandro Mamukelashvili",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4351851",
+        "name": "Anfernee Simons",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4432446",
+        "name": "Jabari Walker",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433144",
+        "name": "Caleb Love",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433599",
+        "name": "Arthur Kaluma",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4683774",
+        "name": "Bronny James",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702972",
+        "name": "Chris Manon",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4711297",
+        "name": "Justin Edwards",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4868423",
+        "name": "Jaden Hardy",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4870562",
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4871141",
+        "name": "Ariel Hukporti",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4873090",
+        "name": "Labaron Philon Jr.",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5060631",
+        "name": "Adou Thiero",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5099752",
+        "name": "Rayan Rupert",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105637",
+        "name": "Adem Bona",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "5105817",
+        "name": "Carson Cooper",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5113969",
+        "name": "Cameron Carr",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5114350",
+        "name": "AK Okereke",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|4066457",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Austin Reaves",
+        "providerAthleteId": "4066457"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.6
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9782,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 39.64,
+       "minutesSd": 6.91,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.6,
+        "expectedMinutes": 39.64,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|4431678",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Tyrese Maxey",
+        "providerAthleteId": "4431678"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.13
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9765,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.26,
+       "minutesSd": 6.31,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.13,
+        "expectedMinutes": 31.26,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|4397014",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Quentin Grimes",
+        "providerAthleteId": "4397014"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.83
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.24,
+       "minutesSd": 8.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.83,
+        "expectedMinutes": 31.24,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|5124612",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "VJ Edgecombe",
+        "providerAthleteId": "5124612"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.6
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.27,
+       "minutesSd": 6.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.6,
+        "expectedMinutes": 31.27,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|3917376",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jaylen Brown",
+        "providerAthleteId": "3917376"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.54
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.91,
+       "minutesSd": 7.16,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.54,
+        "expectedMinutes": 28.91,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|4433137",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ziaire Williams",
+        "providerAthleteId": "4433137"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.48
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9607,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.07,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.48,
+        "expectedMinutes": 22.07,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|4592691",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jake LaRavia",
+        "providerAthleteId": "4592691"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.12
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.71,
+       "minutesSd": 8.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.12,
+        "expectedMinutes": 28.71,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|3912848",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dean Wade",
+        "providerAthleteId": "3912848"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 2
+       },
+       "playRate": 0.9598,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.55,
+       "minutesSd": 5.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1,
+        "expectedMinutes": 20.55,
+        "p90": 2
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e3|threes|401909099|4433136",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Walker Kessler",
+        "providerAthleteId": "4433136"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 0,
+        "mean": 0.3
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 35.37,
+       "minutesSd": 6.82,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.3,
+        "expectedMinutes": 35.37,
+        "p90": 1
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 1,
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INSUFFICIENT_HISTORY": 2,
+       "INJURY_DESIGNATION": 2
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 19,
+       "LOW_EXPECTED_MINUTES": 20,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INJURY_DESIGNATION": 5,
+       "NULL_MINUTES": 5,
+       "TEAM_POOL_FALLBACK_RATES": 5,
+       "MISSING_DISTRIBUTION": 5,
+       "INSUFFICIENT_HISTORY": 2,
+       "AVAILABILITY_UNVERIFIED": 2
+      },
+      "players": [
+       {
+        "providerAthleteId": "1966",
+        "name": "LeBron James",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "2581018",
+        "name": "Kentavious Caldwell-Pope",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3059318",
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3155535",
+        "name": "Kevon Looney",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3904625",
+        "name": "Tacko Fall",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3907498",
+        "name": "Matisse Thybulle",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3945274",
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277811",
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4278077",
+        "name": "Jarred Vanderbilt",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278580",
+        "name": "Sandro Mamukelashvili",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4351851",
+        "name": "Anfernee Simons",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4432446",
+        "name": "Jabari Walker",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433144",
+        "name": "Caleb Love",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433599",
+        "name": "Arthur Kaluma",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4683774",
+        "name": "Bronny James",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702972",
+        "name": "Chris Manon",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4711297",
+        "name": "Justin Edwards",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4868423",
+        "name": "Jaden Hardy",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4870562",
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4871141",
+        "name": "Ariel Hukporti",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4873090",
+        "name": "Labaron Philon Jr.",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5060631",
+        "name": "Adou Thiero",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5099752",
+        "name": "Rayan Rupert",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105637",
+        "name": "Adem Bona",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "5105817",
+        "name": "Carson Cooper",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5113969",
+        "name": "Cameron Carr",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5114350",
+        "name": "AK Okereke",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|4066457",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Austin Reaves",
+        "providerAthleteId": "4066457"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 38,
+        "mean": 38.43
+       },
+       "range": {
+        "p10": 25,
+        "p25": 31,
+        "p75": 45,
+        "p90": 52
+       },
+       "playRate": 0.9782,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 39.64,
+       "minutesSd": 6.91,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 38.43,
+        "expectedMinutes": 39.64,
+        "p90": 52
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|4433136",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Walker Kessler",
+        "providerAthleteId": "4433136"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 28,
+        "mean": 29.04
+       },
+       "range": {
+        "p10": 18,
+        "p25": 22,
+        "p75": 35,
+        "p90": 41
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 35.37,
+       "minutesSd": 6.82,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 29.04,
+        "expectedMinutes": 35.37,
+        "p90": 41
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|3917376",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jaylen Brown",
+        "providerAthleteId": "3917376"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 27,
+        "mean": 27.79
+       },
+       "range": {
+        "p10": 16,
+        "p25": 21,
+        "p75": 34,
+        "p90": 41
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.91,
+       "minutesSd": 7.16,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 27.79,
+        "expectedMinutes": 28.91,
+        "p90": 41
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|4431678",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Tyrese Maxey",
+        "providerAthleteId": "4431678"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 27,
+        "mean": 27.18
+       },
+       "range": {
+        "p10": 17,
+        "p25": 21,
+        "p75": 33,
+        "p90": 39
+       },
+       "playRate": 0.9765,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.26,
+       "minutesSd": 6.31,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 27.18,
+        "expectedMinutes": 31.26,
+        "p90": 39
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|4397014",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Quentin Grimes",
+        "providerAthleteId": "4397014"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.61
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 27,
+        "p90": 33
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.24,
+       "minutesSd": 8.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.61,
+        "expectedMinutes": 31.24,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|5124612",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "VJ Edgecombe",
+        "providerAthleteId": "5124612"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.76
+       },
+       "range": {
+        "p10": 12,
+        "p25": 15,
+        "p75": 25,
+        "p90": 31
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.27,
+       "minutesSd": 6.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.76,
+        "expectedMinutes": 31.27,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|4592691",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jake LaRavia",
+        "providerAthleteId": "4592691"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.93
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.71,
+       "minutesSd": 8.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.93,
+        "expectedMinutes": 28.71,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|4433137",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ziaire Williams",
+        "providerAthleteId": "4433137"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.75
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9607,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.07,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.75,
+        "expectedMinutes": 22.07,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e3|pra|401909099|3912848",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dean Wade",
+        "providerAthleteId": "3912848"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.82
+       },
+       "range": {
+        "p10": 4,
+        "p25": 6,
+        "p75": 13,
+        "p90": 17
+       },
+       "playRate": 0.9598,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.55,
+       "minutesSd": 5.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.82,
+        "expectedMinutes": 20.55,
+        "p90": 17
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 1,
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INSUFFICIENT_HISTORY": 2,
+       "INJURY_DESIGNATION": 2
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 19,
+       "LOW_EXPECTED_MINUTES": 20,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INJURY_DESIGNATION": 5,
+       "NULL_MINUTES": 5,
+       "TEAM_POOL_FALLBACK_RATES": 5,
+       "MISSING_DISTRIBUTION": 5,
+       "INSUFFICIENT_HISTORY": 2,
+       "AVAILABILITY_UNVERIFIED": 2
+      },
+      "players": [
+       {
+        "providerAthleteId": "1966",
+        "name": "LeBron James",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "2581018",
+        "name": "Kentavious Caldwell-Pope",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3059318",
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3155535",
+        "name": "Kevon Looney",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3904625",
+        "name": "Tacko Fall",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3907498",
+        "name": "Matisse Thybulle",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3945274",
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277811",
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4278077",
+        "name": "Jarred Vanderbilt",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278580",
+        "name": "Sandro Mamukelashvili",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4351851",
+        "name": "Anfernee Simons",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4432446",
+        "name": "Jabari Walker",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433144",
+        "name": "Caleb Love",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433599",
+        "name": "Arthur Kaluma",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4683774",
+        "name": "Bronny James",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702972",
+        "name": "Chris Manon",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4711297",
+        "name": "Justin Edwards",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4868423",
+        "name": "Jaden Hardy",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4870562",
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4871141",
+        "name": "Ariel Hukporti",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4873090",
+        "name": "Labaron Philon Jr.",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5060631",
+        "name": "Adou Thiero",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5099752",
+        "name": "Rayan Rupert",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105637",
+        "name": "Adem Bona",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "5105817",
+        "name": "Carson Cooper",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5113969",
+        "name": "Cameron Carr",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5114350",
+        "name": "AK Okereke",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|4066457",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Austin Reaves",
+        "providerAthleteId": "4066457"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.33
+       },
+       "range": {
+        "p10": 21,
+        "p25": 26,
+        "p75": 39,
+        "p90": 45
+       },
+       "playRate": 0.9782,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 39.64,
+       "minutesSd": 6.91,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.33,
+        "expectedMinutes": 39.64,
+        "p90": 45
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|4433136",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Walker Kessler",
+        "providerAthleteId": "4433136"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.37
+       },
+       "range": {
+        "p10": 16,
+        "p25": 20,
+        "p75": 32,
+        "p90": 38
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 35.37,
+       "minutesSd": 6.82,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.37,
+        "expectedMinutes": 35.37,
+        "p90": 38
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|3917376",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jaylen Brown",
+        "providerAthleteId": "3917376"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 24,
+        "mean": 24.3
+       },
+       "range": {
+        "p10": 14,
+        "p25": 18,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.91,
+       "minutesSd": 7.16,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 24.3,
+        "expectedMinutes": 28.91,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|4431678",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Tyrese Maxey",
+        "providerAthleteId": "4431678"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.79
+       },
+       "range": {
+        "p10": 13,
+        "p25": 17,
+        "p75": 28,
+        "p90": 33
+       },
+       "playRate": 0.9765,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.26,
+       "minutesSd": 6.31,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.79,
+        "expectedMinutes": 31.26,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|4397014",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Quentin Grimes",
+        "providerAthleteId": "4397014"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.2
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 29
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.24,
+       "minutesSd": 8.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.2,
+        "expectedMinutes": 31.24,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|5124612",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "VJ Edgecombe",
+        "providerAthleteId": "5124612"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 17.16
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.27,
+       "minutesSd": 6.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.16,
+        "expectedMinutes": 31.27,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|4592691",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jake LaRavia",
+        "providerAthleteId": "4592691"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.71
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.71,
+       "minutesSd": 8.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.71,
+        "expectedMinutes": 28.71,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|4433137",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ziaire Williams",
+        "providerAthleteId": "4433137"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.33
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.9607,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.07,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.33,
+        "expectedMinutes": 22.07,
+        "p90": 20
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e3|ptsReb|401909099|3912848",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dean Wade",
+        "providerAthleteId": "3912848"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 8,
+        "mean": 8.5
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 11,
+        "p90": 15
+       },
+       "playRate": 0.9598,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.55,
+       "minutesSd": 5.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 8.5,
+        "expectedMinutes": 20.55,
+        "p90": 15
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 1,
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INSUFFICIENT_HISTORY": 2,
+       "INJURY_DESIGNATION": 2
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 19,
+       "LOW_EXPECTED_MINUTES": 20,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INJURY_DESIGNATION": 5,
+       "NULL_MINUTES": 5,
+       "TEAM_POOL_FALLBACK_RATES": 5,
+       "MISSING_DISTRIBUTION": 5,
+       "INSUFFICIENT_HISTORY": 2,
+       "AVAILABILITY_UNVERIFIED": 2
+      },
+      "players": [
+       {
+        "providerAthleteId": "1966",
+        "name": "LeBron James",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "2581018",
+        "name": "Kentavious Caldwell-Pope",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3059318",
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3155535",
+        "name": "Kevon Looney",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3904625",
+        "name": "Tacko Fall",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3907498",
+        "name": "Matisse Thybulle",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3945274",
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277811",
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4278077",
+        "name": "Jarred Vanderbilt",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278580",
+        "name": "Sandro Mamukelashvili",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4351851",
+        "name": "Anfernee Simons",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4432446",
+        "name": "Jabari Walker",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433144",
+        "name": "Caleb Love",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433599",
+        "name": "Arthur Kaluma",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4683774",
+        "name": "Bronny James",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702972",
+        "name": "Chris Manon",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4711297",
+        "name": "Justin Edwards",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4868423",
+        "name": "Jaden Hardy",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4870562",
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4871141",
+        "name": "Ariel Hukporti",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4873090",
+        "name": "Labaron Philon Jr.",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5060631",
+        "name": "Adou Thiero",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5099752",
+        "name": "Rayan Rupert",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105637",
+        "name": "Adem Bona",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "5105817",
+        "name": "Carson Cooper",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5113969",
+        "name": "Cameron Carr",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5114350",
+        "name": "AK Okereke",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|4066457",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Austin Reaves",
+        "providerAthleteId": "4066457"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 33,
+        "mean": 33.53
+       },
+       "range": {
+        "p10": 22,
+        "p25": 27,
+        "p75": 40,
+        "p90": 46
+       },
+       "playRate": 0.9782,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 39.64,
+       "minutesSd": 6.91,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 33.53,
+        "expectedMinutes": 39.64,
+        "p90": 46
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|4431678",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Tyrese Maxey",
+        "providerAthleteId": "4431678"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 23,
+        "mean": 23.92
+       },
+       "range": {
+        "p10": 14,
+        "p25": 18,
+        "p75": 29,
+        "p90": 35
+       },
+       "playRate": 0.9765,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.26,
+       "minutesSd": 6.31,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 23.92,
+        "expectedMinutes": 31.26,
+        "p90": 35
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|3917376",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jaylen Brown",
+        "providerAthleteId": "3917376"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.41
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 28,
+        "p90": 33
+       },
+       "playRate": 0.9764,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.91,
+       "minutesSd": 7.16,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.41,
+        "expectedMinutes": 28.91,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|4397014",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Quentin Grimes",
+        "providerAthleteId": "4397014"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.98
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9746,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.24,
+       "minutesSd": 8.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.98,
+        "expectedMinutes": 31.24,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|4433136",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Walker Kessler",
+        "providerAthleteId": "4433136"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.55
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9725,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 35.37,
+       "minutesSd": 6.82,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.55,
+        "expectedMinutes": 35.37,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|5124612",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "VJ Edgecombe",
+        "providerAthleteId": "5124612"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.83
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 31.27,
+       "minutesSd": 6.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.83,
+        "expectedMinutes": 31.27,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|4592691",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jake LaRavia",
+        "providerAthleteId": "4592691"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.4
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 15,
+        "p90": 19
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.71,
+       "minutesSd": 8.38,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.4,
+        "expectedMinutes": 28.71,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|4433137",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Ziaire Williams",
+        "providerAthleteId": "4433137"
+       },
+       "team": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "opponent": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "homeAway": "home",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.21
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 15,
+        "p90": 19
+       },
+       "playRate": 0.9607,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 22.07,
+       "minutesSd": 6.58,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.21,
+        "expectedMinutes": 22.07,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-25|v1|e3|ptsAst|401909099|3912848",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Dean Wade",
+        "providerAthleteId": "3912848"
+       },
+       "team": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "espnAbbr": "PHI",
+        "providerTeamId": "20"
+       },
+       "opponent": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL",
+        "espnAbbr": "LAL",
+        "providerTeamId": "13"
+       },
+       "homeAway": "away",
+       "eventId": "401909099",
+       "tipoffUtc": "2026-12-25T22:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.17
+       },
+       "range": {
+        "p10": 1,
+        "p25": 3,
+        "p75": 9,
+        "p90": 12
+       },
+       "playRate": 0.9598,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.55,
+       "minutesSd": 5.92,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-25T14:51:37Z",
+        "generatedAt": "2026-12-25T14:51:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "8fead70b98b283ae644d8cf61c71648e6b78073410f8b95f46fd121c98172805",
+        "gamePayloadSha256": "6936049b7c43414f609633f8e090683c14afddfd61634d81cf622c59b2f48fb0"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.17,
+        "expectedMinutes": 20.55,
+        "p90": 12
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 27,
+      "byPrimaryReason": {
+       "MINUTES_TOO_UNCERTAIN": 1,
+       "LOW_EXPECTED_MINUTES": 5,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INSUFFICIENT_HISTORY": 2,
+       "INJURY_DESIGNATION": 2
+      },
+      "byReason": {
+       "MINUTES_TOO_UNCERTAIN": 19,
+       "LOW_EXPECTED_MINUTES": 20,
+       "LOW_PLAY_RATE": 14,
+       "AVAILABILITY_OUT": 3,
+       "INJURY_DESIGNATION": 5,
+       "NULL_MINUTES": 5,
+       "TEAM_POOL_FALLBACK_RATES": 5,
+       "MISSING_DISTRIBUTION": 5,
+       "INSUFFICIENT_HISTORY": 2,
+       "AVAILABILITY_UNVERIFIED": 2
+      },
+      "players": [
+       {
+        "providerAthleteId": "1966",
+        "name": "LeBron James",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "2581018",
+        "name": "Kentavious Caldwell-Pope",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "3059318",
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3155535",
+        "name": "Kevon Looney",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3904625",
+        "name": "Tacko Fall",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3907498",
+        "name": "Matisse Thybulle",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "MINUTES_TOO_UNCERTAIN"
+       },
+       {
+        "providerAthleteId": "3945274",
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277811",
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4278077",
+        "name": "Jarred Vanderbilt",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4278580",
+        "name": "Sandro Mamukelashvili",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4351851",
+        "name": "Anfernee Simons",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4432446",
+        "name": "Jabari Walker",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433144",
+        "name": "Caleb Love",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433599",
+        "name": "Arthur Kaluma",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4683774",
+        "name": "Bronny James",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702972",
+        "name": "Chris Manon",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4711297",
+        "name": "Justin Edwards",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4868423",
+        "name": "Jaden Hardy",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4870562",
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4871141",
+        "name": "Ariel Hukporti",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4873090",
+        "name": "Labaron Philon Jr.",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5060631",
+        "name": "Adou Thiero",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5099752",
+        "name": "Rayan Rupert",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105637",
+        "name": "Adem Bona",
+        "team": "PHI",
+        "eventId": "401909099",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "5105817",
+        "name": "Carson Cooper",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5113969",
+        "name": "Cameron Carr",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5114350",
+        "name": "AK Okereke",
+        "team": "LAL",
+        "eventId": "401909099",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "NULL_MINUTES",
+         "AVAILABILITY_UNVERIFIED",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
   }
  ]
 }
