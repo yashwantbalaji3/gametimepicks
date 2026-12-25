@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "artifact": "nfl-weekly-boards",
   "dataClass": "PUBLIC",
-  "generatedAt": "2026-12-25T01:06:35Z",
+  "generatedAt": "2026-12-25T16:21:05Z",
   "period": {
     "seasonType": 2,
     "week": 16
   },
   "scope": {
     "kind": "FULL_WEEK",
-    "eventsIncluded": 16,
+    "eventsIncluded": 15,
     "eventsDroppedAfterKickoff": 0
   },
   "model": {
@@ -1060,20 +1060,6 @@
           "pricingState": "NOT_PROBED"
         },
         {
-          "playerId": "nfl-athlete-4241478",
-          "name": "DeVonta Smith",
-          "team": "PHI",
-          "opponent": "HOU",
-          "providerEventId": "401873140",
-          "kickoffUtc": "2026-12-25T01:15Z",
-          "participation": "AVAILABLE_ROLE_UNCERTAIN",
-          "value": 67.5779,
-          "p10": 26,
-          "median": 68,
-          "p90": 137,
-          "pricingState": "NOT_PROBED"
-        },
-        {
           "playerId": "nfl-athlete-4248528",
           "name": "Christian Watson",
           "team": "GB",
@@ -1099,6 +1085,20 @@
           "p10": 27,
           "median": 66,
           "p90": 133,
+          "pricingState": "NOT_PROBED"
+        },
+        {
+          "playerId": "nfl-athlete-4595348",
+          "name": "Malik Nabers",
+          "team": "NYG",
+          "opponent": "DET",
+          "providerEventId": "401873155",
+          "kickoffUtc": "2026-12-29T01:15Z",
+          "participation": "AVAILABLE_ROLE_UNCERTAIN",
+          "value": 65.7748,
+          "p10": 27,
+          "median": 66,
+          "p90": 131,
           "pricingState": "NOT_PROBED"
         }
       ],
@@ -1430,10 +1430,9 @@
     "weekly": {
       "scope": {
         "kind": "FULL_WEEK",
-        "eventsIncluded": 16,
+        "eventsIncluded": 15,
         "eventsDroppedAfterKickoff": 0,
         "events": [
-          "401873140",
           "401873141",
           "401873142",
           "401873143",
@@ -1889,397 +1888,6 @@
       ]
     },
     "daily": [
-      {
-        "etDate": "2026-12-24",
-        "scope": {
-          "kind": "FULL_DAY",
-          "eventsIncluded": 1,
-          "eventsDroppedAfterKickoff": 0,
-          "events": [
-            "401873140"
-          ]
-        },
-        "boards": [
-          {
-            "id": "top5_pass_yds",
-            "family": "player_pass_yds",
-            "method": "median",
-            "title": "Top 5 · Passing yards",
-            "label": "Passing yards",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "ESTIMATE",
-            "estimate": {
-              "label": "Estimate · calibration standard not yet met",
-              "reason": "RESEARCH_ONLY — failed bar(s): beatsRolling, beatsShareVol, coverOk, calOk",
-              "caveat": "on held-out 2025 a simple rolling recent-form baseline predicted passing yards better than this model — read the line as a rough indication, not a validated forecast."
-            },
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4432577",
-                "name": "C.J. Stroud",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 175.67,
-                "p10": 68.81,
-                "p90": 291.45
-              }
-            ],
-            "availabilityExcluded": 0
-          },
-          {
-            "id": "top5_rush_yds",
-            "family": "player_rush_yds",
-            "method": "median",
-            "title": "Top 5 · Rushing yards",
-            "label": "Rushing yards",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "PUBLISHED",
-            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (14,502 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (1391 graded player-games).",
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4429059",
-                "name": "Woody Marks",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 32.071,
-                "p10": 6.819,
-                "p90": 91.2001,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4429013",
-                "name": "Tank Bigsby",
-                "team": "PHI",
-                "opponent": "HOU",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 11.0744,
-                "p10": 0.6708,
-                "p90": 51.102,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4432577",
-                "name": "C.J. Stroud",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 6.6051,
-                "p10": 0.0807,
-                "p90": 43.5281,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4362478",
-                "name": "Emari Demercado",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3.2699,
-                "p10": 0.0001,
-                "p90": 32.2023,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-4242546",
-                "name": "Davis Mills",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 1.0727,
-                "p10": 0,
-                "p90": 22.1699,
-                "pricingState": "NOT_PROBED"
-              }
-            ],
-            "availabilityExcluded": 0
-          },
-          {
-            "id": "top5_reception_yds",
-            "family": "player_reception_yds",
-            "method": "median",
-            "title": "Top 5 · Receiving yards",
-            "label": "Receiving yards",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "PUBLISHED",
-            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4241478",
-                "name": "DeVonta Smith",
-                "team": "PHI",
-                "opponent": "HOU",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 67.5779,
-                "p10": 26.4354,
-                "p90": 137.2367,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4258173",
-                "name": "Nico Collins",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 51.1023,
-                "p10": 18.5172,
-                "p90": 107.4619,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4870795",
-                "name": "Makai Lemon",
-                "team": "PHI",
-                "opponent": "HOU",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 35.7777,
-                "p10": 10.7408,
-                "p90": 80.6802,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4686422",
-                "name": "Xavier Hutchinson",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 32.0462,
-                "p10": 8.1472,
-                "p90": 75.3889,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-4432708",
-                "name": "Marvin Harrison Jr.",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 28.9537,
-                "p10": 5.5788,
-                "p90": 71.5222,
-                "pricingState": "NOT_PROBED"
-              }
-            ],
-            "availabilityExcluded": 0
-          },
-          {
-            "id": "top5_receptions",
-            "family": "player_receptions",
-            "method": "median",
-            "title": "Top 5 · Receptions",
-            "label": "Receptions",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "PUBLISHED",
-            "basis": "Share-level model: cleared every bar when re-tested on 2014–2021 (27,134 player-games) — a second look at seasons examined once before, not a blind test. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (2646 graded player-games).",
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4241478",
-                "name": "DeVonta Smith",
-                "team": "PHI",
-                "opponent": "HOU",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 5,
-                "p10": 2,
-                "p90": 11,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4258173",
-                "name": "Nico Collins",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4,
-                "p10": 1,
-                "p90": 9,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4870795",
-                "name": "Makai Lemon",
-                "team": "PHI",
-                "opponent": "HOU",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 4,
-                "p10": 1,
-                "p90": 8,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4686422",
-                "name": "Xavier Hutchinson",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3,
-                "p10": 1,
-                "p90": 7,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-3117256",
-                "name": "Dalton Schultz",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 3,
-                "p10": 1,
-                "p90": 6,
-                "pricingState": "NOT_PROBED"
-              }
-            ],
-            "availabilityExcluded": 0
-          },
-          {
-            "id": "top5_anytime_td",
-            "family": "anytime_td",
-            "method": "probability",
-            "title": "Top 5 · Anytime touchdown",
-            "label": "Anytime touchdown",
-            "source": "OFFICIAL_PLAYER_BOARD",
-            "topN": 5,
-            "state": "PUBLISHED",
-            "basis": "Opportunity touchdown model: cleared every bar on a blind test of 2014–2021 (35,128 player-games never used to build it). Probabilities condition on playing — a player who does not play settles void. Each week's forecast is frozen before the first kickoff and graded; its blind 2026 record is holding every bar (3441 graded player-games).",
-            "rows": [
-              {
-                "rank": 1,
-                "playerId": "nfl-athlete-4241478",
-                "name": "DeVonta Smith",
-                "team": "PHI",
-                "opponent": "HOU",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.3787,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 2,
-                "playerId": "nfl-athlete-4258173",
-                "name": "Nico Collins",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.332,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 3,
-                "playerId": "nfl-athlete-4686422",
-                "name": "Xavier Hutchinson",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.2694,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 4,
-                "playerId": "nfl-athlete-4432708",
-                "name": "Marvin Harrison Jr.",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.2559,
-                "pricingState": "NOT_PROBED"
-              },
-              {
-                "rank": 5,
-                "playerId": "nfl-athlete-4429059",
-                "name": "Woody Marks",
-                "team": "HOU",
-                "opponent": "PHI",
-                "providerEventId": "401873140",
-                "kickoffUtc": "2026-12-25T01:15Z",
-                "etDate": "2026-12-24",
-                "participation": "AVAILABLE_ROLE_UNCERTAIN",
-                "value": 0.2368,
-                "pricingState": "NOT_PROBED"
-              }
-            ],
-            "availabilityExcluded": 0
-          }
-        ]
-      },
       {
         "etDate": "2026-12-25",
         "scope": {
@@ -4013,10 +3621,9 @@
     "fullWeek": {
       "scope": {
         "kind": "FULL_WEEK_WITH_COMPLETED",
-        "eventsIncluded": 16,
+        "eventsIncluded": 15,
         "eventsCompleted": 0,
         "events": [
-          "401873140",
           "401873141",
           "401873142",
           "401873143",
