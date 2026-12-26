@@ -4,18 +4,81 @@
  "dataClass": "PRIVATE_PAPER_RECORD",
  "ledger": "experimental-forecast",
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T00:57:13Z",
+ "generatedAt": "2026-12-26T15:46:42Z",
  "modelVersion": "nfl-regular-season-public-v1",
  "scope": "Experimental FORECAST accuracy only. This ledger is separate from validated picks, the market benchmark, MLB, Bank Builder, Moonshot, and Mr. Dub, and can never move money.",
  "whatIsGraded": "A forecast is a distribution, not a wager: winner correctness, margin/total error, 80% interval coverage, Brier and log loss. There is no W-L or ROI here because nothing was staked.",
- "events": [],
- "pending": [
+ "events": [
   {
    "canonicalEventId": "nfl-401873143",
+   "providerEventId": "401873143",
    "matchup": "LAR @ SEA",
-   "state": "PRE_KICKOFF",
-   "kickoffUtc": "2026-12-26T01:15Z"
-  },
+   "kickoffUtc": "2026-12-26T01:15Z",
+   "seasonType": 2,
+   "week": 16,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-26/401873143.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "0516ae9d2f8e55e6",
+    "forecastGeneratedAt": "2026-12-26T00:23:53Z",
+    "revisionChain": [
+     {
+      "file": "401873143.json",
+      "generatedAt": "2026-12-26T00:23:53Z",
+      "inputHash": "0516ae9d2f8e55e6"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_scoreboard",
+    "resultObservedAt": "2026-12-26T15:40:07Z",
+    "settledAt": "2026-12-26T15:46:42Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 20,
+     "away": 13,
+     "margin": 7,
+     "total": 33,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "HOME",
+     "modelFavoured": "HOME",
+     "correct": true,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": 4,
+     "actual": 7,
+     "absError": 3,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 44,
+     "actual": 33,
+     "absError": 11,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 24,
+      "away": 20,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 11
+    },
+    "probabilistic": {
+     "brier": 0.138012,
+     "logLoss": 0.464419
+    }
+   },
+   "marketBenchmark": null
+  }
+ ],
+ "pending": [
   {
    "canonicalEventId": "nfl-401873144",
    "matchup": "CAR @ PIT",
@@ -93,24 +156,24 @@
  "recordElsewhere": [],
  "accounting": {
   "receipts": 13,
-  "settled": 0,
-  "pending": 13,
+  "settled": 1,
+  "pending": 12,
   "quarantined": 0,
   "recordElsewhere": 0,
   "reconciles": true
  },
  "metrics": {
-  "settledForecasts": 0,
-  "decisive": 0,
+  "settledForecasts": 1,
+  "decisive": 1,
   "ties": 0,
-  "winnerCorrect": 0,
-  "winnerAccuracy": null,
-  "marginMAE": null,
-  "totalMAE": null,
-  "marginInterval80Coverage": null,
-  "totalInterval80Coverage": null,
-  "brier": null,
-  "logLoss": null
+  "winnerCorrect": 1,
+  "winnerAccuracy": 1,
+  "marginMAE": 3,
+  "totalMAE": 11,
+  "marginInterval80Coverage": 1,
+  "totalInterval80Coverage": 1,
+  "brier": 0.138,
+  "logLoss": 0.4644
  },
  "marketBenchmark": null,
  "comparison": null
