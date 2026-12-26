@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "nfl-role-evidence",
  "dataClass": "PRIVATE_RESEARCH",
- "generatedAt": "2026-12-26T21:07:44Z",
+ "generatedAt": "2026-12-26T21:20:33Z",
  "date": "2026-12-26",
  "states": [
   "ACTIVE_EXPECTED",
@@ -72,8 +72,8 @@
      "teamAbbr": "IND",
      "rosterSize": 80,
      "counts": {
-      "ACTIVE_UNCERTAIN": 67,
-      "OUT": 13
+      "ACTIVE_UNCERTAIN": 68,
+      "OUT": 12
      },
      "players": [
       {
@@ -190,6 +190,16 @@
        "playerId": "nfl-athlete-4683423",
        "name": "Riley Leonard",
        "position": "QB",
+       "team": "IND",
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": null,
+       "injuryStatedAt": null
+      },
+      {
+       "playerId": "nfl-athlete-4362523",
+       "name": "Will Mallory",
+       "position": "TE",
        "team": "IND",
        "state": "ACTIVE_UNCERTAIN",
        "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
@@ -655,16 +665,6 @@
        "because": "published designation: Injured Reserve",
        "injuryStatus": "Injured Reserve",
        "injuryStatedAt": "2026-12-17T00:15Z"
-      },
-      {
-       "playerId": "nfl-athlete-4362523",
-       "name": "Will Mallory",
-       "position": "TE",
-       "team": "IND",
-       "state": "OUT",
-       "because": "published designation: Injured Reserve",
-       "injuryStatus": "Injured Reserve",
-       "injuryStatedAt": "2026-12-19T22:35Z"
       },
       {
        "playerId": "nfl-athlete-4249030",
@@ -3860,8 +3860,8 @@
        "team": "ATL",
        "state": "ACTIVE_UNCERTAIN",
        "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
-       "injuryStatus": "Active",
-       "injuryStatedAt": "2026-12-20T16:44Z"
+       "injuryStatus": null,
+       "injuryStatedAt": null
       },
       {
        "playerId": "nfl-athlete-3931395",
@@ -4060,8 +4060,8 @@
        "team": "ATL",
        "state": "ACTIVE_UNCERTAIN",
        "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
-       "injuryStatus": null,
-       "injuryStatedAt": null
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-26T21:05Z"
       },
       {
        "playerId": "nfl-athlete-4431448",
@@ -4893,8 +4893,8 @@
      "rosterSize": 79,
      "counts": {
       "ACTIVE_UNCERTAIN": 64,
-      "OUT": 14,
-      "QUESTIONABLE": 1
+      "OUT": 13,
+      "QUESTIONABLE": 2
      },
      "players": [
       {
@@ -5482,10 +5482,10 @@
        "name": "Trey Moore",
        "position": "LB",
        "team": "MIA",
-       "state": "OUT",
-       "because": "published designation: Injured Reserve",
-       "injuryStatus": "Injured Reserve",
-       "injuryStatedAt": "2026-12-20T02:02Z"
+       "state": "QUESTIONABLE",
+       "because": "published designation: Questionable",
+       "injuryStatus": "Questionable",
+       "injuryStatedAt": "2026-12-26T21:04Z"
       },
       {
        "playerId": "nfl-athlete-4837188",
@@ -9186,9 +9186,9 @@
        "position": "FB",
        "team": "NE",
        "state": "OUT",
-       "because": "published designation: Out",
-       "injuryStatus": "Out",
-       "injuryStatedAt": "2026-12-25T22:32Z"
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-26T21:03Z"
       },
       {
        "playerId": "nfl-athlete-3046439",
@@ -10313,8 +10313,8 @@
        "position": "CB",
        "team": "PIT",
        "state": "OUT",
-       "because": "published designation: Out",
-       "injuryStatus": "Out",
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
        "injuryStatedAt": "2026-12-26T04:39Z"
       },
       {
@@ -11937,9 +11937,9 @@
        "position": "LB",
        "team": "BAL",
        "state": "OUT",
-       "because": "published designation: Out",
-       "injuryStatus": "Out",
-       "injuryStatedAt": "2026-12-25T19:52Z"
+       "because": "published designation: Injured Reserve",
+       "injuryStatus": "Injured Reserve",
+       "injuryStatedAt": "2026-12-26T21:18Z"
       },
       {
        "playerId": "nfl-athlete-4575517",
@@ -18484,7 +18484,7 @@
        "state": "QUESTIONABLE",
        "because": "published designation: Questionable",
        "injuryStatus": "Questionable",
-       "injuryStatedAt": "2026-12-25T23:24Z"
+       "injuryStatedAt": "2026-12-26T20:55Z"
       },
       {
        "playerId": "nfl-athlete-4429035",
@@ -18524,7 +18524,7 @@
        "state": "QUESTIONABLE",
        "because": "published designation: Questionable",
        "injuryStatus": "Questionable",
-       "injuryStatedAt": "2026-12-26T17:17Z"
+       "injuryStatedAt": "2026-12-26T20:52Z"
       },
       {
        "playerId": "nfl-athlete-5123663",
@@ -19237,9 +19237,8 @@
      "teamAbbr": "NYG",
      "rosterSize": 85,
      "counts": {
-      "ACTIVE_UNCERTAIN": 75,
-      "QUESTIONABLE": 6,
-      "OUT": 4
+      "ACTIVE_UNCERTAIN": 77,
+      "OUT": 8
      },
      "players": [
       {
@@ -19367,10 +19366,10 @@
        "name": "Chris Manhertz",
        "position": "TE",
        "team": "NYG",
-       "state": "QUESTIONABLE",
-       "because": "published designation: Questionable",
-       "injuryStatus": "Questionable",
-       "injuryStatedAt": "2026-12-24T21:59Z"
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-26T21:13Z"
       },
       {
        "playerId": "nfl-athlete-4870914",
@@ -19407,10 +19406,10 @@
        "name": "Darnell Mooney",
        "position": "WR",
        "team": "NYG",
-       "state": "QUESTIONABLE",
-       "because": "published designation: Questionable",
-       "injuryStatus": "Questionable",
-       "injuryStatedAt": "2026-12-25T23:18Z"
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-26T21:08Z"
       },
       {
        "playerId": "nfl-athlete-4595348",
@@ -19437,10 +19436,10 @@
        "name": "Jon Runyan",
        "position": "G",
        "team": "NYG",
-       "state": "QUESTIONABLE",
-       "because": "published designation: Questionable",
-       "injuryStatus": "Questionable",
-       "injuryStatedAt": "2026-12-22T00:57Z"
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-26T21:09Z"
       },
       {
        "playerId": "nfl-athlete-4240771",
@@ -19527,10 +19526,10 @@
        "name": "Paulson Adebo",
        "position": "CB",
        "team": "NYG",
-       "state": "QUESTIONABLE",
-       "because": "published designation: Questionable",
-       "injuryStatus": "Questionable",
-       "injuryStatedAt": "2026-12-22T19:57Z"
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-26T21:08Z"
       },
       {
        "playerId": "nfl-athlete-4426542",
@@ -19547,10 +19546,10 @@
        "name": "Deonte Banks",
        "position": "CB",
        "team": "NYG",
-       "state": "QUESTIONABLE",
-       "because": "published designation: Questionable",
-       "injuryStatus": "Questionable",
-       "injuryStatedAt": "2026-12-20T18:50Z"
+       "state": "OUT",
+       "because": "published designation: Out",
+       "injuryStatus": "Out",
+       "injuryStatedAt": "2026-12-26T21:09Z"
       },
       {
        "playerId": "nfl-athlete-4362234",
@@ -19767,10 +19766,10 @@
        "name": "Kayvon Thibodeaux",
        "position": "LB",
        "team": "NYG",
-       "state": "QUESTIONABLE",
-       "because": "published designation: Questionable",
-       "injuryStatus": "Questionable",
-       "injuryStatedAt": "2026-12-24T22:00Z"
+       "state": "ACTIVE_UNCERTAIN",
+       "because": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+       "injuryStatus": "Active",
+       "injuryStatedAt": "2026-12-26T21:13Z"
       },
       {
        "playerId": "nfl-athlete-4362492",
