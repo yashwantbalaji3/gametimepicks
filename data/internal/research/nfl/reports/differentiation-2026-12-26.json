@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "artifact": "nfl-model-differentiation",
   "dataClass": "PRIVATE_RESEARCH",
-  "generatedAt": "2026-12-26T21:20:33Z",
+  "generatedAt": "2026-12-26T23:18:13Z",
   "slateDate": "2026-12-26",
-  "eventCount": 12,
+  "eventCount": 11,
   "engineVersion": "nfl-regular-season-public-v1@v2",
   "config": {
     "lambda": 0.25,
@@ -22,11 +22,11 @@
       "observedVariationIsNoise": false,
       "teamSignalState": "APPLIED",
       "tStatistic": -0.5746,
-      "distinctValues": 12,
+      "distinctValues": 11,
       "spread": 0.469389,
       "classification": "EVENT_SPECIFIC",
       "declaredSharedPrior": false,
-      "reading": "win probability spans 26.00%-72.94% across 12 events, so the engine is consuming team-specific evidence"
+      "reading": "win probability spans 26.00%-72.94% across 11 events, so the engine is consuming team-specific evidence"
     },
     {
       "head": "total",
@@ -40,37 +40,10 @@
       "spread": 11,
       "classification": "EVENT_SPECIFIC",
       "declaredSharedPrior": false,
-      "reading": "published totals span 40-51 across 12 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
+      "reading": "published totals span 40-51 across 11 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
     }
   ],
   "events": [
-    {
-      "canonicalEventId": "nfl-401873145",
-      "matchup": "CIN @ IND",
-      "kickoffUtc": "2026-12-26T21:30Z",
-      "inputHash": "18774595abc2c451",
-      "engineVersion": "nfl-regular-season-public-v1@v2",
-      "expected": {
-        "marginMean": -3,
-        "marginMedian": -3,
-        "totalMedian": 48,
-        "totalHead": "matchup-totals-v3-play-efficiency",
-        "winProbHome": 0.3152681029342576,
-        "winProbIsRounded": false,
-        "projected": {
-          "home": 23,
-          "away": 25,
-          "convention": "scores-derived-from-total-and-margin-v1"
-        }
-      },
-      "intervals": {
-        "marginP10": -20,
-        "marginP90": 14,
-        "totalP10": 31,
-        "totalP90": 65
-      },
-      "receiptGeneratedAt": "2026-12-26T15:46:42Z"
-    },
     {
       "canonicalEventId": "nfl-401873147",
       "matchup": "WSH @ MIN",
