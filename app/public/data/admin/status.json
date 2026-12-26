@@ -1,6 +1,6 @@
 {
   "_note": "Machine-readable ops status derived from CANONICAL data. Read-only; never a source of truth for money. Regenerate with build-admin-status.mjs.",
-  "generatedAt": "2026-12-26T14:16:13.741Z",
+  "generatedAt": "2026-12-26T15:00:13.476Z",
   "canonical": {
     "record": "47-52",
     "bankroll": 14065.4,
@@ -105,15 +105,15 @@
     "forwardCoverage": {
       "present": true,
       "date": "2026-12-26",
-      "generatedAt": "2026-12-26T09:58:55Z",
+      "generatedAt": "2026-12-26T14:20:24Z",
       "sports": [
         {
           "sport": "epl",
           "state": "DERIVED",
           "counts": {
-            "scheduled": 30,
-            "priced": 21,
-            "generated": 13,
+            "scheduled": 29,
+            "priced": 20,
+            "generated": 12,
             "frozen": 0,
             "started": 0
           },
@@ -168,12 +168,17 @@
     "dailyLifecycle": {
       "receiptDate": "2026-12-26",
       "present": true,
-      "generatedAt": "2026-12-26T09:58:54Z",
+      "generatedAt": "2026-12-26T14:20:23Z",
       "watchdog": [
         {
           "product": "homer-nukes",
           "kind": "INCIDENT_OPEN",
           "detail": "NOT_RUN: no Homer Nukes board exists for 2026-12-26"
+        },
+        {
+          "product": "epl-cards",
+          "kind": "STALE_ACTIVE_CARD",
+          "detail": "locked 2026-12-26T00:59:11Z, still ACTIVE"
         }
       ],
       "states": {
@@ -217,16 +222,16 @@
     "pendingApprovals": 4
   },
   "workflowHealth": {
-    "lastRunAt": "2026-12-26T14:16:13.237Z",
+    "lastRunAt": "2026-12-26T15:00:12.800Z",
     "ageHours": 0,
     "ok": true,
     "status": "pass",
-    "phase": "mlb-daily-production"
+    "phase": "nightly-settle"
   },
   "todayReadiness": {
     "_note": "Answers 'is TODAY's slate ready?' — distinct from workflowHealth, which answers 'did the last workflow finish?'.",
     "etDate": "2026-12-26",
-    "etTime": "09:16",
+    "etTime": "10:00",
     "stages": [
       {
         "stage": "schedule",
