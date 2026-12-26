@@ -3,7 +3,7 @@
  "artifact": "daily-product-receipt",
  "dataClass": "PRIVATE_OPERATING_RECORD",
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T14:20:23Z",
+ "generatedAt": "2026-12-26T17:17:25Z",
  "states": [
   "NOT_RUN",
   "INPUTS_MISSING",
@@ -43,24 +43,41 @@
    "events": 77
   },
   "nflModelEligible": false,
-  "portfolioSource": null,
+  "portfolioSource": "published mr-dub/daily-portfolio.json",
   "nflNote": "NFL contributes NO legs: PUBLIC_EXPERIMENTAL — sportsbook prices are not a GameTimePicks pick"
  },
  "products": [
   {
    "product": "bank-builder",
    "label": "Bank Builder",
-   "state": "OFF_SEASON",
-   "reason": "MLB is out of season for 2026-12-26: MLB is out of season: the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26. Bank Builder is not in the daily product universe until games return.",
+   "state": "NO_PLAY",
+   "reason": "the daily evaluation completed over a real candidate pool and nothing met policy — a hold is the product's answer, not an outage",
    "candidatesEvaluated": 0,
-   "rejections": [],
+   "rejections": [
+    {
+     "lane": "A",
+     "step": 2,
+     "status": "awaiting",
+     "legsFound": 0,
+     "legsRequired": 2,
+     "reason": "MLB is out of season — the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26"
+    },
+    {
+     "lane": "B",
+     "step": 1,
+     "status": "awaiting",
+     "legsFound": 0,
+     "legsRequired": 2,
+     "reason": "MLB is out of season — the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26"
+    }
+   ],
    "card": null,
    "lifecycle": {
-    "state": "OFF_SEASON",
+    "state": "NO_PLAY",
     "policyVersion": "bank-builder@1",
     "evidence": {
      "policyVersion": "bank-builder@1",
-     "reason": "MLB is out of season for 2026-12-26: MLB is out of season: the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26. Bank Builder is not in the daily product universe until games return."
+     "reason": "the daily evaluation completed over a real candidate pool and nothing met policy — a hold is the product's answer, not an outage"
     },
     "transitions": [
      {
@@ -68,8 +85,8 @@
       "runId": "open:bank-builder:2026-12-26"
      },
      {
-      "to": "OFF_SEASON",
-      "runId": "eval:2026-12-26:off-season"
+      "to": "NO_PLAY",
+      "runId": "eval:2026-12-26:3fc3cca6e88c"
      }
     ]
    }
@@ -77,17 +94,34 @@
   {
    "product": "moonshot",
    "label": "Moonshot",
-   "state": "OFF_SEASON",
-   "reason": "MLB is out of season for 2026-12-26: MLB is out of season: the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26. Moonshot is not in the daily product universe until games return.",
+   "state": "NO_PLAY",
+   "reason": "the daily evaluation completed over a real candidate pool and nothing met policy — a hold is the product's answer, not an outage",
    "candidatesEvaluated": 0,
-   "rejections": [],
+   "rejections": [
+    {
+     "lane": "A",
+     "step": 2,
+     "status": "awaiting",
+     "legsFound": 0,
+     "legsRequired": 2,
+     "reason": "MLB is out of season — the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26"
+    },
+    {
+     "lane": "B",
+     "step": 1,
+     "status": "awaiting",
+     "legsFound": 0,
+     "legsRequired": 2,
+     "reason": "MLB is out of season — the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26"
+    }
+   ],
    "card": null,
    "lifecycle": {
-    "state": "OFF_SEASON",
+    "state": "NO_PLAY",
     "policyVersion": "moonshot@2",
     "evidence": {
      "policyVersion": "moonshot@2",
-     "reason": "MLB is out of season for 2026-12-26: MLB is out of season: the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26. Moonshot is not in the daily product universe until games return."
+     "reason": "the daily evaluation completed over a real candidate pool and nothing met policy — a hold is the product's answer, not an outage"
     },
     "transitions": [
      {
@@ -95,8 +129,8 @@
       "runId": "open:moonshot:2026-12-26"
      },
      {
-      "to": "OFF_SEASON",
-      "runId": "eval:2026-12-26:off-season"
+      "to": "NO_PLAY",
+      "runId": "eval:2026-12-26:3fc3cca6e88c"
      }
     ]
    }
@@ -189,15 +223,15 @@
    "product": "epl-cards",
    "label": "EPL paper cards",
    "state": "ACTIVE",
-   "reason": "3 paper cards published for the 2026-12-26 event",
-   "candidatesEvaluated": 7,
+   "reason": "1 paper card published for the 2026-12-26 event",
+   "candidatesEvaluated": 2,
    "rejections": [],
    "card": [
     {
      "tier": "medium",
      "slipId": "epl-medium-2026-12-26",
-     "combinedAmerican": 130,
-     "combinedDecimal": 2.296,
+     "combinedAmerican": 158,
+     "combinedDecimal": 2.579,
      "legs": [
       {
        "sport": "epl",
@@ -210,119 +244,24 @@
        "marketLabel": "Match result",
        "side": "away",
        "line": null,
-       "odds": -210,
-       "decimal": 1.4761904761904763,
+       "odds": -165,
+       "decimal": 1.606060606060606,
        "books": 11
       },
-      {
-       "sport": "epl",
-       "eventId": "soccer:epl:brentford-v-ipswich-town:20261226t1500",
-       "player": null,
-       "matchup": "Ipswich Town v Brentford",
-       "kickoffUtc": "2026-12-26T15:00:00Z",
-       "team": null,
-       "market": "total_goals",
-       "marketLabel": "Total goals 2.5",
-       "side": "over",
-       "line": 2.5,
-       "odds": -180,
-       "decimal": 1.5555555555555556,
-       "books": 3
-      }
-     ],
-     "status": "pending",
-     "tierRecord": null
-    },
-    {
-     "tier": "high",
-     "slipId": "epl-high-2026-12-26",
-     "combinedAmerican": 307,
-     "combinedDecimal": 4.066,
-     "legs": [
       {
        "sport": "epl",
        "eventId": "soccer:epl:manchester-city-v-newcastle-united:20261226t2000",
        "player": null,
        "matchup": "Newcastle United v Manchester City",
        "kickoffUtc": "2026-12-26T20:00:00Z",
-       "team": "Manchester City",
-       "market": "match_result",
-       "marketLabel": "Match result",
-       "side": "away",
-       "line": null,
-       "odds": -110,
-       "decimal": 1.9090909090909092,
-       "books": 11
-      },
-      {
-       "sport": "epl",
-       "eventId": "soccer:epl:everton-v-sunderland:20261226t1500",
-       "player": null,
-       "matchup": "Everton v Sunderland",
-       "kickoffUtc": "2026-12-26T15:00:00Z",
        "team": null,
        "market": "total_goals",
-       "marketLabel": "Total goals 2.5",
-       "side": "over",
-       "line": 2.5,
-       "odds": 113,
-       "decimal": 2.13,
-       "books": 7
-      }
-     ],
-     "status": "pending",
-     "tierRecord": null
-    },
-    {
-     "tier": "longshot",
-     "slipId": "epl-longshot-2026-12-26",
-     "combinedAmerican": 639,
-     "combinedDecimal": 7.389,
-     "legs": [
-      {
-       "sport": "epl",
-       "eventId": "soccer:epl:bournemouth-v-tottenham-hotspur:20261226t1500",
-       "player": null,
-       "matchup": "Tottenham Hotspur v Bournemouth",
-       "kickoffUtc": "2026-12-26T15:00:00Z",
-       "team": null,
-       "market": "total_goals",
-       "marketLabel": "Total goals 2.5",
-       "side": "over",
-       "line": 2.5,
-       "odds": -136,
-       "decimal": 1.7352941176470589,
-       "books": 7
-      },
-      {
-       "sport": "epl",
-       "eventId": "soccer:epl:aston-villa-v-leeds-united:20261226t1230",
-       "player": null,
-       "matchup": "Aston Villa v Leeds United",
-       "kickoffUtc": "2026-12-26T12:30:00Z",
-       "team": "Aston Villa",
-       "market": "match_result",
-       "marketLabel": "Match result",
-       "side": "home",
-       "line": null,
-       "odds": 115,
-       "decimal": 2.15,
-       "books": 11
-      },
-      {
-       "sport": "epl",
-       "eventId": "soccer:epl:brighton-hove-albion-v-fulham:20261226t1500",
-       "player": null,
-       "matchup": "Fulham v Brighton and Hove Albion",
-       "kickoffUtc": "2026-12-26T15:00:00Z",
-       "team": null,
-       "market": "total_goals",
-       "marketLabel": "Total goals 2.5",
+       "marketLabel": "Total goals 3.5",
        "side": "under",
-       "line": 2.5,
-       "odds": -102,
-       "decimal": 1.9803921568627452,
-       "books": 7
+       "line": 3.5,
+       "odds": -165,
+       "decimal": 1.606060606060606,
+       "books": 3
       }
      ],
      "status": "pending",
@@ -335,8 +274,8 @@
     "policyVersion": "epl-cards@1",
     "evidence": {
      "policyVersion": "epl-cards@1",
-     "cardRef": "card+card+card",
-     "lockAt": "2026-12-26T00:59:11Z"
+     "cardRef": "card",
+     "lockAt": "2026-12-26T16:48:42Z"
     },
     "transitions": [
      {
@@ -353,18 +292,18 @@
   {
    "product": "mlb-cards",
    "label": "MLB suggested cards",
-   "state": "OFF_SEASON",
-   "reason": "MLB is out of season for 2026-12-26: MLB is out of season: the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26",
+   "state": "NO_PLAY",
+   "reason": "no priced card in this tier on today's slate · no priced card in this tier on today's slate · no priced card in this tier on today's slate · no priced card in this tier on today's slate",
    "candidatesEvaluated": 0,
    "rejections": [],
    "card": null,
    "ledgerOwned": true,
    "lifecycle": {
-    "state": "OFF_SEASON",
+    "state": "NO_PLAY",
     "policyVersion": "mlb-cards@1",
     "evidence": {
      "policyVersion": "mlb-cards@1",
-     "reason": "MLB is out of season for 2026-12-26: MLB is out of season: the 2026 season is over — StatsAPI lists no game left to play on or after 2026-12-26"
+     "reason": "no priced card in this tier on today's slate · no priced card in this tier on today's slate · no priced card in this tier on today's slate · no priced card in this tier on today's slate"
     },
     "transitions": [
      {
@@ -372,8 +311,8 @@
       "runId": "open:mlb-cards:2026-12-26"
      },
      {
-      "to": "OFF_SEASON",
-      "runId": "eval:2026-12-26:off-season"
+      "to": "NO_PLAY",
+      "runId": "eval:2026-12-26:3fc3cca6e88c"
      }
     ]
    }
@@ -382,7 +321,7 @@
    "product": "multi-cards",
    "label": "Multi-sport paper cards",
    "state": "NO_PLAY",
-   "reason": "multi grid state NOT_ELIGIBLE — the stream opens only when two single-sport streams are live",
+   "reason": "NOT_ELIGIBLE",
    "candidatesEvaluated": 0,
    "rejections": [],
    "card": null,
@@ -392,7 +331,7 @@
     "policyVersion": "multi-cards@1",
     "evidence": {
      "policyVersion": "multi-cards@1",
-     "reason": "multi grid state NOT_ELIGIBLE — the stream opens only when two single-sport streams are live"
+     "reason": "NOT_ELIGIBLE"
     },
     "transitions": [
      {
@@ -422,11 +361,6 @@
    "product": "homer-nukes",
    "kind": "INCIDENT_OPEN",
    "detail": "NOT_RUN: no Homer Nukes board exists for 2026-12-26"
-  },
-  {
-   "product": "epl-cards",
-   "kind": "STALE_ACTIVE_CARD",
-   "detail": "locked 2026-12-26T00:59:11Z, still ACTIVE"
   }
  ],
  "authorities": {
