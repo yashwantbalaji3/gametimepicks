@@ -10215,6 +10215,2265 @@
     },
     "payloadSha256": "0d2b02f67a43ede8c1bb6817db1d059f9192e8bdbb594a6a59787ea474939263"
    }
+  },
+  {
+   "providerEventId": "401910191",
+   "label": "NBA REGULAR SEASON — SHADOW",
+   "seasonType": 2,
+   "population": "regular",
+   "dateUtc": "2026-12-27T00:00Z",
+   "etDate": "2026-12-26",
+   "neutralSite": false,
+   "venue": "Kia Center",
+   "home": {
+    "name": "Orlando Magic",
+    "abbr": "ORL",
+    "providerTeamId": "19",
+    "rating": {
+     "rating": 1526.0915,
+     "games": 297,
+     "basis": "regular"
+    },
+    "minutesModel": {
+     "modelVersion": "nba-minutes-model-v0",
+     "seasonUsed": 2027,
+     "teamGamesInSeason": 29,
+     "teamGamesInWindow": 10,
+     "windowFromDateUtc": "2026-12-03T01:00Z",
+     "windowToDateUtc": "2026-12-24T00:00Z"
+    },
+    "rosterReconciliation": {
+     "state": "CAPTURED",
+     "asOf": "2026-12-26T15:40:10Z",
+     "rosterSize": 18,
+     "simulatedOnRoster": 18,
+     "onRosterWithoutHistory": [],
+     "simulatedButNotOnRoster": [],
+     "poolRule": "v0: pool = box-score history; roster reconciled, not applied"
+    },
+    "pool": {
+     "poolVersion": "nba-roster-gated-pool-v0.1",
+     "rosterAsOf": "2026-12-26T15:40:10Z",
+     "rosterAgeHours": 0.42,
+     "maxAgeHours": 48,
+     "rule": "pool = captured roster as of the forecast instant; history looked up by athlete (same team, else last team); no roster → refuse; no history → INSUFFICIENT_HISTORY (null, never 0); two-way never inferred",
+     "rosterSize": 18,
+     "rosterCapturedAt": "2026-12-26T15:40:10Z",
+     "simulated": 12,
+     "insufficientHistory": [],
+     "out": [
+      {
+       "providerAthleteId": "4065654",
+       "name": "Jonathan Isaac",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4348700",
+       "name": "Goga Bitadze",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4432573",
+       "name": "Paolo Banchero",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4566434",
+       "name": "Franz Wagner",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "5107251",
+       "name": "Izaiyah Nelson",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "5214637",
+       "name": "Noah Penda",
+       "injuryStatus": "Out"
+      }
+     ],
+     "otherTeamHistory": [],
+     "excludedNotOnRoster": [],
+     "v0PoolSize": 15,
+     "v0PoolRetained": 15
+    }
+   },
+   "away": {
+    "name": "Toronto Raptors",
+    "abbr": "TOR",
+    "providerTeamId": "28",
+    "rating": {
+     "rating": 1469.7996,
+     "games": 283,
+     "basis": "regular"
+    },
+    "minutesModel": {
+     "modelVersion": "nba-minutes-model-v0",
+     "seasonUsed": 2027,
+     "teamGamesInSeason": 30,
+     "teamGamesInWindow": 10,
+     "windowFromDateUtc": "2026-12-03T01:00Z",
+     "windowToDateUtc": "2026-12-24T01:00Z"
+    },
+    "rosterReconciliation": {
+     "state": "CAPTURED",
+     "asOf": "2026-12-26T15:40:10Z",
+     "rosterSize": 18,
+     "simulatedOnRoster": 18,
+     "onRosterWithoutHistory": [],
+     "simulatedButNotOnRoster": [],
+     "poolRule": "v0: pool = box-score history; roster reconciled, not applied"
+    },
+    "pool": {
+     "poolVersion": "nba-roster-gated-pool-v0.1",
+     "rosterAsOf": "2026-12-26T15:40:10Z",
+     "rosterAgeHours": 0.42,
+     "maxAgeHours": 48,
+     "rule": "pool = captured roster as of the forecast instant; history looked up by athlete (same team, else last team); no roster → refuse; no history → INSUFFICIENT_HISTORY (null, never 0); two-way never inferred",
+     "rosterSize": 18,
+     "rosterCapturedAt": "2026-12-26T15:40:10Z",
+     "simulated": 13,
+     "insufficientHistory": [
+      {
+       "providerAthleteId": "4411057",
+       "name": "Kevin McCullar Jr.",
+       "position": "G",
+       "experienceYears": 2,
+       "gamesUsed": 0,
+       "dnpCount": 4,
+       "historyBasis": "same-team"
+      }
+     ],
+     "out": [
+      {
+       "providerAthleteId": "6450",
+       "name": "Kawhi Leonard",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "3134908",
+       "name": "Jakob Poeltl",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4431684",
+       "name": "Trayce Jackson-Davis",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4433134",
+       "name": "Scottie Barnes",
+       "injuryStatus": "Out"
+      }
+     ],
+     "otherTeamHistory": [],
+     "excludedNotOnRoster": [],
+     "v0PoolSize": 18,
+     "v0PoolRetained": 18
+    }
+   },
+   "poolVersion": "nba-roster-gated-pool-v0.1",
+   "forecast": {
+    "modelVersion": "nba-preseason-experimental-v0",
+    "providerEventId": "401910191",
+    "inputAsOf": "2026-12-26T16:05:08Z",
+    "simulations": 10000,
+    "seed": "15759a43",
+    "seedPolicy": "fixed-per-game: hash(providerEventId)",
+    "neutralSite": false,
+    "elo": {
+     "home": {
+      "rating": 1526.0915,
+      "games": 297,
+      "basis": "regular"
+     },
+     "away": {
+      "rating": 1469.7996,
+      "games": 283,
+      "basis": "regular"
+     },
+     "pHome": 0.6741,
+     "pAway": 0.3259
+    },
+    "sim": {
+     "pHome": 0.626,
+     "pAway": 0.374,
+     "tieMass": 0.0138,
+     "tieRule": "regulation ties split 0.5/0.5 (overtime not modelled in v0)",
+     "home": {
+      "mean": 113.34,
+      "sd": 21.54,
+      "p10": 86,
+      "p50": 113,
+      "p90": 142
+     },
+     "away": {
+      "mean": 104.03,
+      "sd": 17.03,
+      "p10": 82,
+      "p50": 104,
+      "p90": 127
+     },
+     "margin": {
+      "mean": 9.31,
+      "sd": 27.5,
+      "p10": -26,
+      "p50": 9,
+      "p90": 45
+     },
+     "total": {
+      "mean": 217.37,
+      "sd": 27.43,
+      "p10": 182,
+      "p50": 217,
+      "p90": 253
+     }
+    },
+    "eloVsSimGap": -0.0481,
+    "players": {
+     "home": [
+      {
+       "providerAthleteId": "4066320",
+       "name": "Desmond Bane",
+       "expectedMinutes": 36.5131,
+       "minutesSd": 4.2238,
+       "starterRate": 1,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.63,
+        "reb": 0.086,
+        "ast": 0.095,
+        "threePm": 0.142
+       },
+       "minutes": {
+        "mean": 36.56,
+        "sd": 4.21,
+        "p10": 31.09,
+        "p50": 36.55,
+        "p90": 41.94
+       },
+       "pts": {
+        "mean": 23.02,
+        "sd": 7.84,
+        "p10": 13.25,
+        "p50": 22.64,
+        "p90": 33.13
+       },
+       "reb": {
+        "mean": 3.15,
+        "sd": 1.05,
+        "p10": 1.82,
+        "p50": 3.11,
+        "p90": 4.51
+       },
+       "ast": {
+        "mean": 3.47,
+        "sd": 1.06,
+        "p10": 2.15,
+        "p50": 3.43,
+        "p90": 4.84
+       },
+       "threePm": {
+        "mean": 5.21,
+        "sd": 2.41,
+        "p10": 2.15,
+        "p50": 5.12,
+        "p90": 8.33
+       },
+       "pra": {
+        "mean": 29.63,
+        "sd": 8.25,
+        "p10": 19.36,
+        "p50": 29.24,
+        "p90": 40.49
+       },
+       "ptsAst": {
+        "mean": 26.49,
+        "sd": 8.05,
+        "p10": 16.46,
+        "p50": 26.1,
+        "p90": 37.06
+       },
+       "ptsReb": {
+        "mean": 26.16,
+        "sd": 8.02,
+        "p10": 16.21,
+        "p50": 25.8,
+        "p90": 36.55
+       }
+      },
+      {
+       "providerAthleteId": "4702382",
+       "name": "Tristan da Silva",
+       "expectedMinutes": 34.3525,
+       "minutesSd": 4.2238,
+       "starterRate": 0.6,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.418,
+        "reb": 0.123,
+        "ast": 0.053,
+        "threePm": 0.101
+       },
+       "minutes": {
+        "mean": 34.39,
+        "sd": 4.26,
+        "p10": 28.98,
+        "p50": 34.32,
+        "p90": 39.9
+       },
+       "pts": {
+        "mean": 14.35,
+        "sd": 5.76,
+        "p10": 7.09,
+        "p50": 14.14,
+        "p90": 21.82
+       },
+       "reb": {
+        "mean": 4.26,
+        "sd": 2.19,
+        "p10": 1.43,
+        "p50": 4.18,
+        "p90": 7.11
+       },
+       "ast": {
+        "mean": 1.91,
+        "sd": 1.41,
+        "p10": 0,
+        "p50": 1.79,
+        "p90": 3.84
+       },
+       "threePm": {
+        "mean": 3.52,
+        "sd": 1.99,
+        "p10": 0.85,
+        "p50": 3.43,
+        "p90": 6.11
+       },
+       "pra": {
+        "mean": 20.52,
+        "sd": 6.56,
+        "p10": 12.26,
+        "p50": 20.26,
+        "p90": 29.12
+       },
+       "ptsAst": {
+        "mean": 16.26,
+        "sd": 6.02,
+        "p10": 8.64,
+        "p50": 15.97,
+        "p90": 24.15
+       },
+       "ptsReb": {
+        "mean": 18.61,
+        "sd": 6.3,
+        "p10": 10.65,
+        "p50": 18.37,
+        "p90": 26.83
+       }
+      },
+      {
+       "providerAthleteId": "4712849",
+       "name": "Anthony Black",
+       "expectedMinutes": 32.4081,
+       "minutesSd": 3.1393,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.367,
+        "reb": 0.173,
+        "ast": 0.16,
+        "threePm": 0.043
+       },
+       "minutes": {
+        "mean": 32.43,
+        "sd": 3.14,
+        "p10": 28.4,
+        "p50": 32.43,
+        "p90": 36.44
+       },
+       "pts": {
+        "mean": 11.99,
+        "sd": 6.51,
+        "p10": 3.55,
+        "p50": 11.75,
+        "p90": 20.52
+       },
+       "reb": {
+        "mean": 5.63,
+        "sd": 2.33,
+        "p10": 2.72,
+        "p50": 5.55,
+        "p90": 8.62
+       },
+       "ast": {
+        "mean": 5.18,
+        "sd": 2.46,
+        "p10": 1.99,
+        "p50": 5.14,
+        "p90": 8.39
+       },
+       "threePm": {
+        "mean": 1.6,
+        "sd": 1.41,
+        "p10": 0,
+        "p50": 1.42,
+        "p90": 3.56
+       },
+       "pra": {
+        "mean": 22.8,
+        "sd": 7.57,
+        "p10": 13.23,
+        "p50": 22.51,
+        "p90": 32.73
+       },
+       "ptsAst": {
+        "mean": 17.18,
+        "sd": 7.06,
+        "p10": 8,
+        "p50": 16.91,
+        "p90": 26.53
+       },
+       "ptsReb": {
+        "mean": 17.62,
+        "sd": 7.02,
+        "p10": 8.6,
+        "p50": 17.34,
+        "p90": 26.81
+       }
+      },
+      {
+       "providerAthleteId": "4277847",
+       "name": "Wendell Carter Jr.",
+       "expectedMinutes": 32.0483,
+       "minutesSd": 5.3743,
+       "starterRate": 1,
+       "basis": "trailing10",
+       "gamesUsed": 9,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.352,
+        "reb": 0.27,
+        "ast": 0.041,
+        "threePm": 0.026
+       },
+       "minutes": {
+        "mean": 32.05,
+        "sd": 5.45,
+        "p10": 24.95,
+        "p50": 32.01,
+        "p90": 39.06
+       },
+       "pts": {
+        "mean": 11.3,
+        "sd": 5.77,
+        "p10": 4.18,
+        "p50": 10.9,
+        "p90": 18.92
+       },
+       "reb": {
+        "mean": 8.7,
+        "sd": 3.13,
+        "p10": 4.9,
+        "p50": 8.52,
+        "p90": 12.77
+       },
+       "ast": {
+        "mean": 1.35,
+        "sd": 0.97,
+        "p10": 0,
+        "p50": 1.27,
+        "p90": 2.67
+       },
+       "threePm": {
+        "mean": 1.11,
+        "sd": 1.15,
+        "p10": 0,
+        "p50": 0.82,
+        "p90": 2.74
+       },
+       "pra": {
+        "mean": 21.36,
+        "sd": 7.21,
+        "p10": 12.56,
+        "p50": 20.82,
+        "p90": 30.95
+       },
+       "ptsAst": {
+        "mean": 12.66,
+        "sd": 5.94,
+        "p10": 5.33,
+        "p50": 12.21,
+        "p90": 20.41
+       },
+       "ptsReb": {
+        "mean": 20,
+        "sd": 7.03,
+        "p10": 11.46,
+        "p50": 19.41,
+        "p90": 29.37
+       }
+      },
+      {
+       "providerAthleteId": "4432165",
+       "name": "Jalen Suggs",
+       "expectedMinutes": 30.5716,
+       "minutesSd": 5.4143,
+       "starterRate": 1,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.643,
+        "reb": 0.201,
+        "ast": 0.198,
+        "threePm": 0.078
+       },
+       "minutes": {
+        "mean": 30.46,
+        "sd": 5.41,
+        "p10": 23.48,
+        "p50": 30.42,
+        "p90": 37.4
+       },
+       "pts": {
+        "mean": 19.75,
+        "sd": 10.92,
+        "p10": 5.88,
+        "p50": 19.02,
+        "p90": 33.94
+       },
+       "reb": {
+        "mean": 6.15,
+        "sd": 2.66,
+        "p10": 2.85,
+        "p50": 5.99,
+        "p90": 9.64
+       },
+       "ast": {
+        "mean": 6.1,
+        "sd": 3.45,
+        "p10": 1.67,
+        "p50": 5.92,
+        "p90": 10.66
+       },
+       "threePm": {
+        "mean": 2.41,
+        "sd": 1.39,
+        "p10": 0.65,
+        "p50": 2.31,
+        "p90": 4.26
+       },
+       "pra": {
+        "mean": 32,
+        "sd": 12.38,
+        "p10": 16.5,
+        "p50": 31.08,
+        "p90": 48.31
+       },
+       "ptsAst": {
+        "mean": 25.86,
+        "sd": 11.69,
+        "p10": 11.09,
+        "p50": 25.02,
+        "p90": 41.32
+       },
+       "ptsReb": {
+        "mean": 25.9,
+        "sd": 11.56,
+        "p10": 11.35,
+        "p50": 25.11,
+        "p90": 41.23
+       }
+      },
+      {
+       "providerAthleteId": "6478",
+       "name": "Nikola Vucevic",
+       "expectedMinutes": 19.8769,
+       "minutesSd": 10.1102,
+       "starterRate": 0.3,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.359,
+        "reb": 0.31,
+        "ast": 0.092,
+        "threePm": 0.038
+       },
+       "minutes": {
+        "mean": 20.08,
+        "sd": 9.91,
+        "p10": 6.97,
+        "p50": 20.07,
+        "p90": 33.14
+       },
+       "pts": {
+        "mean": 7.89,
+        "sd": 8.01,
+        "p10": 0,
+        "p50": 5.78,
+        "p90": 18.95
+       },
+       "reb": {
+        "mean": 6.22,
+        "sd": 4.07,
+        "p10": 1.4,
+        "p50": 5.63,
+        "p90": 11.71
+       },
+       "ast": {
+        "mean": 1.91,
+        "sd": 1.76,
+        "p10": 0,
+        "p50": 1.54,
+        "p90": 4.3
+       },
+       "threePm": {
+        "mean": 0.86,
+        "sd": 0.95,
+        "p10": 0,
+        "p50": 0.59,
+        "p90": 2.18
+       },
+       "pra": {
+        "mean": 16.02,
+        "sd": 11,
+        "p10": 3.81,
+        "p50": 13.95,
+        "p90": 30.92
+       },
+       "ptsAst": {
+        "mean": 9.8,
+        "sd": 8.64,
+        "p10": 0.94,
+        "p50": 7.65,
+        "p90": 21.78
+       },
+       "ptsReb": {
+        "mean": 14.11,
+        "sd": 10.24,
+        "p10": 3.03,
+        "p50": 12,
+        "p90": 28.24
+       }
+      },
+      {
+       "providerAthleteId": "4397140",
+       "name": "Kevin Porter Jr.",
+       "expectedMinutes": 19.7689,
+       "minutesSd": 3.7788,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.585,
+        "reb": 0.186,
+        "ast": 0.126,
+        "threePm": 0.044
+       },
+       "minutes": {
+        "mean": 19.71,
+        "sd": 3.77,
+        "p10": 14.86,
+        "p50": 19.72,
+        "p90": 24.55
+       },
+       "pts": {
+        "mean": 11.51,
+        "sd": 6.46,
+        "p10": 3.33,
+        "p50": 11.03,
+        "p90": 20.04
+       },
+       "reb": {
+        "mean": 3.69,
+        "sd": 2.06,
+        "p10": 1.07,
+        "p50": 3.57,
+        "p90": 6.37
+       },
+       "ast": {
+        "mean": 2.52,
+        "sd": 1.72,
+        "p10": 0.22,
+        "p50": 2.37,
+        "p90": 4.8
+       },
+       "threePm": {
+        "mean": 0.98,
+        "sd": 0.91,
+        "p10": 0,
+        "p50": 0.83,
+        "p90": 2.22
+       },
+       "pra": {
+        "mean": 17.72,
+        "sd": 7.44,
+        "p10": 8.56,
+        "p50": 17.1,
+        "p90": 27.45
+       },
+       "ptsAst": {
+        "mean": 14.03,
+        "sd": 6.88,
+        "p10": 5.42,
+        "p50": 13.5,
+        "p90": 23.12
+       },
+       "ptsReb": {
+        "mean": 15.2,
+        "sd": 7.02,
+        "p10": 6.44,
+        "p50": 14.61,
+        "p90": 24.53
+       }
+      },
+      {
+       "providerAthleteId": "3133635",
+       "name": "Jevon Carter",
+       "expectedMinutes": 11.0728,
+       "minutesSd": 7.4344,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 8,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.195,
+        "reb": 0.061,
+        "ast": 0.134,
+        "threePm": 0.024
+       },
+       "minutes": {
+        "mean": 11.21,
+        "sd": 7.01,
+        "p10": 1.37,
+        "p50": 10.95,
+        "p90": 20.5
+       },
+       "pts": {
+        "mean": 2.39,
+        "sd": 2.79,
+        "p10": 0,
+        "p50": 1.49,
+        "p90": 6.23
+       },
+       "reb": {
+        "mean": 0.81,
+        "sd": 1.03,
+        "p10": 0,
+        "p50": 0.42,
+        "p90": 2.24
+       },
+       "ast": {
+        "mean": 1.75,
+        "sd": 2.16,
+        "p10": 0,
+        "p50": 1.01,
+        "p90": 4.69
+       },
+       "threePm": {
+        "mean": 0.33,
+        "sd": 0.43,
+        "p10": 0,
+        "p50": 0.17,
+        "p90": 0.94
+       },
+       "pra": {
+        "mean": 4.95,
+        "sd": 4.4,
+        "p10": 0.18,
+        "p50": 3.93,
+        "p90": 10.87
+       },
+       "ptsAst": {
+        "mean": 4.14,
+        "sd": 3.96,
+        "p10": 0,
+        "p50": 3.14,
+        "p90": 9.49
+       },
+       "ptsReb": {
+        "mean": 3.2,
+        "sd": 3.22,
+        "p10": 0,
+        "p50": 2.31,
+        "p90": 7.58
+       }
+      },
+      {
+       "providerAthleteId": "4397204",
+       "name": "Colin Castleton",
+       "expectedMinutes": 9.7224,
+       "minutesSd": 7.2194,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 4,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.306,
+        "reb": 0.306,
+        "ast": 0.056,
+        "threePm": 0
+       },
+       "minutes": {
+        "mean": 9.97,
+        "sd": 6.67,
+        "p10": 0.53,
+        "p50": 9.71,
+        "p90": 18.88
+       },
+       "pts": {
+        "mean": 3.71,
+        "sd": 4.98,
+        "p10": 0,
+        "p50": 1.71,
+        "p90": 10.39
+       },
+       "reb": {
+        "mean": 3.04,
+        "sd": 2.62,
+        "p10": 0,
+        "p50": 2.5,
+        "p90": 6.51
+       },
+       "ast": {
+        "mean": 0.58,
+        "sd": 0.6,
+        "p10": 0,
+        "p50": 0.41,
+        "p90": 1.41
+       },
+       "threePm": {
+        "mean": 0,
+        "sd": 0,
+        "p10": 0,
+        "p50": 0,
+        "p90": 0
+       },
+       "pra": {
+        "mean": 7.32,
+        "sd": 6.77,
+        "p10": 0.26,
+        "p50": 5.64,
+        "p90": 16.24
+       },
+       "ptsAst": {
+        "mean": 4.28,
+        "sd": 5.2,
+        "p10": 0,
+        "p50": 2.21,
+        "p90": 11.27
+       },
+       "ptsReb": {
+        "mean": 6.75,
+        "sd": 6.48,
+        "p10": 0.14,
+        "p50": 5.02,
+        "p90": 15.32
+       }
+      },
+      {
+       "providerAthleteId": "5239561",
+       "name": "Jase Richardson",
+       "expectedMinutes": 5.8334,
+       "minutesSd": 4.9271,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 5,
+       "availability": "active",
+       "injuryStatus": "Day-To-Day",
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.556,
+        "reb": 0.074,
+        "ast": 0.185,
+        "threePm": 0.037
+       },
+       "minutes": {
+        "mean": 6.16,
+        "sd": 4.41,
+        "p10": 0,
+        "p50": 5.86,
+        "p90": 12.11
+       },
+       "pts": {
+        "mean": 4.12,
+        "sd": 5.63,
+        "p10": 0,
+        "p50": 1.81,
+        "p90": 11.81
+       },
+       "reb": {
+        "mean": 0.55,
+        "sd": 0.76,
+        "p10": 0,
+        "p50": 0.24,
+        "p90": 1.6
+       },
+       "ast": {
+        "mean": 1.17,
+        "sd": 1.27,
+        "p10": 0,
+        "p50": 0.8,
+        "p90": 2.88
+       },
+       "threePm": {
+        "mean": 0.25,
+        "sd": 0.3,
+        "p10": 0,
+        "p50": 0.15,
+        "p90": 0.67
+       },
+       "pra": {
+        "mean": 5.84,
+        "sd": 6.46,
+        "p10": 0,
+        "p50": 3.7,
+        "p90": 14.55
+       },
+       "ptsAst": {
+        "mean": 5.29,
+        "sd": 6.18,
+        "p10": 0,
+        "p50": 3.06,
+        "p90": 13.69
+       },
+       "ptsReb": {
+        "mean": 4.67,
+        "sd": 5.88,
+        "p10": 0,
+        "p50": 2.37,
+        "p90": 12.71
+       }
+      },
+      {
+       "providerAthleteId": "4593034",
+       "name": "Alex Morales",
+       "expectedMinutes": 4.051,
+       "minutesSd": 2.2275,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 4,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.333,
+        "reb": 0.067,
+        "ast": 0.133,
+        "threePm": 0
+       },
+       "minutes": {
+        "mean": 4.07,
+        "sd": 2.19,
+        "p10": 1.13,
+        "p50": 4.02,
+        "p90": 6.97
+       },
+       "pts": {
+        "mean": 1.52,
+        "sd": 1.75,
+        "p10": 0,
+        "p50": 0.98,
+        "p90": 3.95
+       },
+       "reb": {
+        "mean": 0.37,
+        "sd": 0.48,
+        "p10": 0,
+        "p50": 0.19,
+        "p90": 1.04
+       },
+       "ast": {
+        "mean": 0.58,
+        "sd": 0.6,
+        "p10": 0,
+        "p50": 0.42,
+        "p90": 1.39
+       },
+       "threePm": {
+        "mean": 0,
+        "sd": 0,
+        "p10": 0,
+        "p50": 0,
+        "p90": 0
+       },
+       "pra": {
+        "mean": 2.47,
+        "sd": 2.14,
+        "p10": 0.27,
+        "p50": 1.93,
+        "p90": 5.38
+       },
+       "ptsAst": {
+        "mean": 2.1,
+        "sd": 1.97,
+        "p10": 0.11,
+        "p50": 1.57,
+        "p90": 4.8
+       },
+       "ptsReb": {
+        "mean": 1.89,
+        "sd": 1.91,
+        "p10": 0.01,
+        "p50": 1.36,
+        "p90": 4.51
+       }
+      },
+      {
+       "providerAthleteId": "4278572",
+       "name": "Jamal Cain",
+       "expectedMinutes": 3.7809,
+       "minutesSd": 2.7957,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 6,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.429,
+        "reb": 0.333,
+        "ast": 0,
+        "threePm": 0.095
+       },
+       "minutes": {
+        "mean": 3.88,
+        "sd": 2.56,
+        "p10": 0.29,
+        "p50": 3.76,
+        "p90": 7.33
+       },
+       "pts": {
+        "mean": 1.79,
+        "sd": 2.01,
+        "p10": 0,
+        "p50": 1.16,
+        "p90": 4.57
+       },
+       "reb": {
+        "mean": 1.5,
+        "sd": 1.95,
+        "p10": 0,
+        "p50": 0.76,
+        "p90": 4.23
+       },
+       "ast": {
+        "mean": 0,
+        "sd": 0,
+        "p10": 0,
+        "p50": 0,
+        "p90": 0
+       },
+       "threePm": {
+        "mean": 0.41,
+        "sd": 0.51,
+        "p10": 0,
+        "p50": 0.24,
+        "p90": 1.12
+       },
+       "pra": {
+        "mean": 3.29,
+        "sd": 3.19,
+        "p10": 0,
+        "p50": 2.47,
+        "p90": 7.58
+       },
+       "ptsAst": {
+        "mean": 1.79,
+        "sd": 2.01,
+        "p10": 0,
+        "p50": 1.16,
+        "p90": 4.57
+       },
+       "ptsReb": {
+        "mean": 3.29,
+        "sd": 3.19,
+        "p10": 0,
+        "p50": 2.47,
+        "p90": 7.58
+       }
+      }
+     ],
+     "away": [
+      {
+       "providerAthleteId": "4395625",
+       "name": "RJ Barrett",
+       "expectedMinutes": 28.9838,
+       "minutesSd": 4.799,
+       "starterRate": 1,
+       "basis": "trailing10",
+       "gamesUsed": 7,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.509,
+        "reb": 0.153,
+        "ast": 0.117,
+        "threePm": 0.041
+       },
+       "minutes": {
+        "mean": 28.97,
+        "sd": 4.8,
+        "p10": 22.84,
+        "p50": 29,
+        "p90": 35.1
+       },
+       "pts": {
+        "mean": 14.75,
+        "sd": 5,
+        "p10": 8.65,
+        "p50": 14.44,
+        "p90": 21.3
+       },
+       "reb": {
+        "mean": 4.45,
+        "sd": 1.95,
+        "p10": 2.05,
+        "p50": 4.33,
+        "p90": 7
+       },
+       "ast": {
+        "mean": 3.39,
+        "sd": 1.25,
+        "p10": 1.86,
+        "p50": 3.32,
+        "p90": 5.03
+       },
+       "threePm": {
+        "mean": 1.27,
+        "sd": 0.95,
+        "p10": 0,
+        "p50": 1.18,
+        "p90": 2.57
+       },
+       "pra": {
+        "mean": 22.59,
+        "sd": 6.13,
+        "p10": 15.07,
+        "p50": 22.16,
+        "p90": 30.75
+       },
+       "ptsAst": {
+        "mean": 18.14,
+        "sd": 5.41,
+        "p10": 11.49,
+        "p50": 17.75,
+        "p90": 25.32
+       },
+       "ptsReb": {
+        "mean": 19.2,
+        "sd": 5.7,
+        "p10": 12.19,
+        "p50": 18.79,
+        "p90": 26.73
+       }
+      },
+      {
+       "providerAthleteId": "4395724",
+       "name": "Immanuel Quickley",
+       "expectedMinutes": 28.7371,
+       "minutesSd": 4.5495,
+       "starterRate": 1,
+       "basis": "trailing10",
+       "gamesUsed": 9,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.572,
+        "reb": 0.124,
+        "ast": 0.223,
+        "threePm": 0.071
+       },
+       "minutes": {
+        "mean": 28.75,
+        "sd": 4.56,
+        "p10": 22.95,
+        "p50": 28.73,
+        "p90": 34.66
+       },
+       "pts": {
+        "mean": 16.38,
+        "sd": 8.21,
+        "p10": 6.03,
+        "p50": 16.01,
+        "p90": 27.2
+       },
+       "reb": {
+        "mean": 3.57,
+        "sd": 1.92,
+        "p10": 1.13,
+        "p50": 3.46,
+        "p90": 6.09
+       },
+       "ast": {
+        "mean": 6.37,
+        "sd": 2.74,
+        "p10": 3,
+        "p50": 6.22,
+        "p90": 9.89
+       },
+       "threePm": {
+        "mean": 2.08,
+        "sd": 1.32,
+        "p10": 0.32,
+        "p50": 2.01,
+        "p90": 3.84
+       },
+       "pra": {
+        "mean": 26.32,
+        "sd": 9.41,
+        "p10": 14.52,
+        "p50": 25.85,
+        "p90": 38.92
+       },
+       "ptsAst": {
+        "mean": 22.75,
+        "sd": 8.97,
+        "p10": 11.44,
+        "p50": 22.27,
+        "p90": 34.84
+       },
+       "ptsReb": {
+        "mean": 19.95,
+        "sd": 8.63,
+        "p10": 8.95,
+        "p50": 19.53,
+        "p90": 31.34
+       }
+      },
+      {
+       "providerAthleteId": "4684272",
+       "name": "Ja'Kobe Walter",
+       "expectedMinutes": 27.326,
+       "minutesSd": 4.8255,
+       "starterRate": 0.4,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.321,
+        "reb": 0.12,
+        "ast": 0.06,
+        "threePm": 0.057
+       },
+       "minutes": {
+        "mean": 27.33,
+        "sd": 4.78,
+        "p10": 21.35,
+        "p50": 27.34,
+        "p90": 33.45
+       },
+       "pts": {
+        "mean": 8.89,
+        "sd": 5.1,
+        "p10": 2.36,
+        "p50": 8.57,
+        "p90": 15.64
+       },
+       "reb": {
+        "mean": 3.3,
+        "sd": 1.82,
+        "p10": 1.02,
+        "p50": 3.18,
+        "p90": 5.64
+       },
+       "ast": {
+        "mean": 1.67,
+        "sd": 1.11,
+        "p10": 0.18,
+        "p50": 1.58,
+        "p90": 3.14
+       },
+       "threePm": {
+        "mean": 1.58,
+        "sd": 0.92,
+        "p10": 0.4,
+        "p50": 1.52,
+        "p90": 2.8
+       },
+       "pra": {
+        "mean": 13.86,
+        "sd": 5.79,
+        "p10": 6.67,
+        "p50": 13.44,
+        "p90": 21.54
+       },
+       "ptsAst": {
+        "mean": 10.56,
+        "sd": 5.3,
+        "p10": 3.8,
+        "p50": 10.17,
+        "p90": 17.63
+       },
+       "ptsReb": {
+        "mean": 12.19,
+        "sd": 5.58,
+        "p10": 5.16,
+        "p50": 11.8,
+        "p90": 19.54
+       }
+      },
+      {
+       "providerAthleteId": "5093267",
+       "name": "Collin Murray-Boyles",
+       "expectedMinutes": 24.0661,
+       "minutesSd": 6.5308,
+       "starterRate": 0.5,
+       "basis": "trailing10",
+       "gamesUsed": 6,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.595,
+        "reb": 0.259,
+        "ast": 0.146,
+        "threePm": 0.032
+       },
+       "minutes": {
+        "mean": 24.01,
+        "sd": 6.47,
+        "p10": 15.84,
+        "p50": 23.9,
+        "p90": 32.39
+       },
+       "pts": {
+        "mean": 14.3,
+        "sd": 4.33,
+        "p10": 9.01,
+        "p50": 14.03,
+        "p90": 19.97
+       },
+       "reb": {
+        "mean": 6.21,
+        "sd": 1.93,
+        "p10": 3.82,
+        "p50": 6.09,
+        "p90": 8.73
+       },
+       "ast": {
+        "mean": 3.5,
+        "sd": 1.81,
+        "p10": 1.34,
+        "p50": 3.3,
+        "p90": 5.87
+       },
+       "threePm": {
+        "mean": 0.79,
+        "sd": 0.58,
+        "p10": 0.05,
+        "p50": 0.71,
+        "p90": 1.55
+       },
+       "pra": {
+        "mean": 24.01,
+        "sd": 7.01,
+        "p10": 15.34,
+        "p50": 23.64,
+        "p90": 33.16
+       },
+       "ptsAst": {
+        "mean": 17.8,
+        "sd": 5.42,
+        "p10": 11.17,
+        "p50": 17.47,
+        "p90": 24.9
+       },
+       "ptsReb": {
+        "mean": 20.51,
+        "sd": 5.95,
+        "p10": 13.08,
+        "p50": 20.19,
+        "p90": 28.25
+       }
+      },
+      {
+       "providerAthleteId": "4432241",
+       "name": "Jamal Shead",
+       "expectedMinutes": 23.3962,
+       "minutesSd": 5.8152,
+       "starterRate": 0.5,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.344,
+        "reb": 0.07,
+        "ast": 0.207,
+        "threePm": 0.027
+       },
+       "minutes": {
+        "mean": 23.36,
+        "sd": 5.8,
+        "p10": 15.89,
+        "p50": 23.36,
+        "p90": 30.79
+       },
+       "pts": {
+        "mean": 8.2,
+        "sd": 4.97,
+        "p10": 1.99,
+        "p50": 7.71,
+        "p90": 14.87
+       },
+       "reb": {
+        "mean": 1.72,
+        "sd": 1.32,
+        "p10": 0,
+        "p50": 1.54,
+        "p90": 3.5
+       },
+       "ast": {
+        "mean": 4.89,
+        "sd": 2.82,
+        "p10": 1.47,
+        "p50": 4.61,
+        "p90": 8.63
+       },
+       "threePm": {
+        "mean": 0.68,
+        "sd": 0.56,
+        "p10": 0,
+        "p50": 0.6,
+        "p90": 1.43
+       },
+       "pra": {
+        "mean": 14.81,
+        "sd": 6.47,
+        "p10": 7.06,
+        "p50": 14.13,
+        "p90": 23.43
+       },
+       "ptsAst": {
+        "mean": 13.09,
+        "sd": 6.11,
+        "p10": 5.65,
+        "p50": 12.36,
+        "p90": 21.22
+       },
+       "ptsReb": {
+        "mean": 9.92,
+        "sd": 5.3,
+        "p10": 3.39,
+        "p50": 9.36,
+        "p90": 17.03
+       }
+      },
+      {
+       "providerAthleteId": "4431893",
+       "name": "Jamison Battle",
+       "expectedMinutes": 22.326,
+       "minutesSd": 4.4416,
+       "starterRate": 0.286,
+       "basis": "trailing10",
+       "gamesUsed": 7,
+       "availability": "active",
+       "injuryStatus": "Day-To-Day",
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.526,
+        "reb": 0.222,
+        "ast": 0.035,
+        "threePm": 0.117
+       },
+       "minutes": {
+        "mean": 22.38,
+        "sd": 4.43,
+        "p10": 16.63,
+        "p50": 22.42,
+        "p90": 27.98
+       },
+       "pts": {
+        "mean": 11.79,
+        "sd": 5.79,
+        "p10": 4.58,
+        "p50": 11.48,
+        "p90": 19.38
+       },
+       "reb": {
+        "mean": 4.97,
+        "sd": 2.31,
+        "p10": 2.14,
+        "p50": 4.8,
+        "p90": 7.97
+       },
+       "ast": {
+        "mean": 0.85,
+        "sd": 0.71,
+        "p10": 0,
+        "p50": 0.77,
+        "p90": 1.84
+       },
+       "threePm": {
+        "mean": 2.7,
+        "sd": 1.98,
+        "p10": 0,
+        "p50": 2.52,
+        "p90": 5.37
+       },
+       "pra": {
+        "mean": 17.61,
+        "sd": 6.71,
+        "p10": 9.31,
+        "p50": 17.12,
+        "p90": 26.37
+       },
+       "ptsAst": {
+        "mean": 12.65,
+        "sd": 5.89,
+        "p10": 5.3,
+        "p50": 12.35,
+        "p90": 20.29
+       },
+       "ptsReb": {
+        "mean": 16.76,
+        "sd": 6.6,
+        "p10": 8.65,
+        "p50": 16.25,
+        "p90": 25.44
+       }
+      },
+      {
+       "providerAthleteId": "5149115",
+       "name": "Allen Graves",
+       "expectedMinutes": 22.2081,
+       "minutesSd": 7.3625,
+       "starterRate": 0.8,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.243,
+        "reb": 0.222,
+        "ast": 0.029,
+        "threePm": 0.021
+       },
+       "minutes": {
+        "mean": 22.31,
+        "sd": 7.36,
+        "p10": 12.81,
+        "p50": 22.3,
+        "p90": 31.75
+       },
+       "pts": {
+        "mean": 5.78,
+        "sd": 5.11,
+        "p10": 0,
+        "p50": 4.85,
+        "p90": 12.58
+       },
+       "reb": {
+        "mean": 4.95,
+        "sd": 2.1,
+        "p10": 2.41,
+        "p50": 4.78,
+        "p90": 7.73
+       },
+       "ast": {
+        "mean": 0.71,
+        "sd": 0.64,
+        "p10": 0,
+        "p50": 0.58,
+        "p90": 1.6
+       },
+       "threePm": {
+        "mean": 0.57,
+        "sd": 0.61,
+        "p10": 0,
+        "p50": 0.41,
+        "p90": 1.43
+       },
+       "pra": {
+        "mean": 11.44,
+        "sd": 6.23,
+        "p10": 4.49,
+        "p50": 10.34,
+        "p90": 19.7
+       },
+       "ptsAst": {
+        "mean": 6.49,
+        "sd": 5.25,
+        "p10": 0.67,
+        "p50": 5.52,
+        "p90": 13.51
+       },
+       "ptsReb": {
+        "mean": 10.73,
+        "sd": 6.06,
+        "p10": 3.98,
+        "p50": 9.64,
+        "p90": 18.9
+       }
+      },
+      {
+       "providerAthleteId": "4279143",
+       "name": "Tyreke Key",
+       "expectedMinutes": 16.4504,
+       "minutesSd": 4.9351,
+       "starterRate": 0,
+       "basis": "insufficient",
+       "gamesUsed": 1,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "team-pool-fallback",
+       "rates": {
+        "pts": 0.4275,
+        "reb": 0.1625,
+        "ast": 0.1121,
+        "threePm": 0.0512
+       },
+       "minutes": {
+        "mean": 16.41,
+        "sd": 4.92,
+        "p10": 10.02,
+        "p50": 16.32,
+        "p90": 22.75
+       },
+       "pts": {
+        "mean": 7.04,
+        "sd": 4.15,
+        "p10": 2.01,
+        "p50": 6.58,
+        "p90": 12.56
+       },
+       "reb": {
+        "mean": 2.71,
+        "sd": 1.58,
+        "p10": 0.81,
+        "p50": 2.52,
+        "p90": 4.81
+       },
+       "ast": {
+        "mean": 1.86,
+        "sd": 1.07,
+        "p10": 0.56,
+        "p50": 1.75,
+        "p90": 3.29
+       },
+       "threePm": {
+        "mean": 0.84,
+        "sd": 0.5,
+        "p10": 0.24,
+        "p50": 0.78,
+        "p90": 1.51
+       },
+       "pra": {
+        "mean": 11.61,
+        "sd": 5.23,
+        "p10": 5.27,
+        "p50": 11.07,
+        "p90": 18.52
+       },
+       "ptsAst": {
+        "mean": 8.9,
+        "sd": 4.54,
+        "p10": 3.41,
+        "p50": 8.44,
+        "p90": 14.94
+       },
+       "ptsReb": {
+        "mean": 9.75,
+        "sd": 4.81,
+        "p10": 3.96,
+        "p50": 9.19,
+        "p90": 16.22
+       }
+      },
+      {
+       "providerAthleteId": "4702656",
+       "name": "Alijah Martin",
+       "expectedMinutes": 15.9935,
+       "minutesSd": 6.1113,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 10,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.377,
+        "reb": 0.177,
+        "ast": 0.051,
+        "threePm": 0.046
+       },
+       "minutes": {
+        "mean": 16.11,
+        "sd": 6.1,
+        "p10": 8.19,
+        "p50": 16.19,
+        "p90": 23.96
+       },
+       "pts": {
+        "mean": 6.18,
+        "sd": 4.63,
+        "p10": 0.65,
+        "p50": 5.46,
+        "p90": 12.43
+       },
+       "reb": {
+        "mean": 2.84,
+        "sd": 1.77,
+        "p10": 0.76,
+        "p50": 2.62,
+        "p90": 5.22
+       },
+       "ast": {
+        "mean": 0.84,
+        "sd": 0.62,
+        "p10": 0.1,
+        "p50": 0.74,
+        "p90": 1.69
+       },
+       "threePm": {
+        "mean": 0.87,
+        "sd": 0.91,
+        "p10": 0,
+        "p50": 0.63,
+        "p90": 2.13
+       },
+       "pra": {
+        "mean": 9.86,
+        "sd": 5.64,
+        "p10": 3.3,
+        "p50": 9.06,
+        "p90": 17.53
+       },
+       "ptsAst": {
+        "mean": 7.02,
+        "sd": 4.82,
+        "p10": 1.34,
+        "p50": 6.24,
+        "p90": 13.55
+       },
+       "ptsReb": {
+        "mean": 9.02,
+        "sd": 5.41,
+        "p10": 2.74,
+        "p50": 8.24,
+        "p90": 16.38
+       }
+      },
+      {
+       "providerAthleteId": "4397784",
+       "name": "Malachi Smith",
+       "expectedMinutes": 10.053,
+       "minutesSd": 4.4773,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 7,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.351,
+        "reb": 0.117,
+        "ast": 0.065,
+        "threePm": 0.052
+       },
+       "minutes": {
+        "mean": 10.07,
+        "sd": 4.46,
+        "p10": 4.11,
+        "p50": 10.07,
+        "p90": 15.89
+       },
+       "pts": {
+        "mean": 3.64,
+        "sd": 3.21,
+        "p10": 0,
+        "p50": 3.04,
+        "p90": 8.06
+       },
+       "reb": {
+        "mean": 1.2,
+        "sd": 0.93,
+        "p10": 0.1,
+        "p50": 1.04,
+        "p90": 2.44
+       },
+       "ast": {
+        "mean": 0.79,
+        "sd": 0.93,
+        "p10": 0,
+        "p50": 0.5,
+        "p90": 2.07
+       },
+       "threePm": {
+        "mean": 0.57,
+        "sd": 0.57,
+        "p10": 0,
+        "p50": 0.43,
+        "p90": 1.37
+       },
+       "pra": {
+        "mean": 5.63,
+        "sd": 3.92,
+        "p10": 1.28,
+        "p50": 4.89,
+        "p90": 11.05
+       },
+       "ptsAst": {
+        "mean": 4.43,
+        "sd": 3.53,
+        "p10": 0.53,
+        "p50": 3.74,
+        "p90": 9.26
+       },
+       "ptsReb": {
+        "mean": 4.83,
+        "sd": 3.58,
+        "p10": 0.89,
+        "p50": 4.16,
+        "p90": 9.76
+       }
+      },
+      {
+       "providerAthleteId": "4432586",
+       "name": "Nate Bittle",
+       "expectedMinutes": 9.7917,
+       "minutesSd": 6.2594,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 7,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.44,
+        "reb": 0.173,
+        "ast": 0.053,
+        "threePm": 0.093
+       },
+       "minutes": {
+        "mean": 9.92,
+        "sd": 6,
+        "p10": 1.65,
+        "p50": 9.72,
+        "p90": 17.9
+       },
+       "pts": {
+        "mean": 4.42,
+        "sd": 4.11,
+        "p10": 0,
+        "p50": 3.5,
+        "p90": 9.93
+       },
+       "reb": {
+        "mean": 2.18,
+        "sd": 2.84,
+        "p10": 0,
+        "p50": 1.07,
+        "p90": 6.05
+       },
+       "ast": {
+        "mean": 0.58,
+        "sd": 0.65,
+        "p10": 0,
+        "p50": 0.38,
+        "p90": 1.46
+       },
+       "threePm": {
+        "mean": 1,
+        "sd": 1.08,
+        "p10": 0,
+        "p50": 0.68,
+        "p90": 2.5
+       },
+       "pra": {
+        "mean": 7.18,
+        "sd": 5.9,
+        "p10": 0.58,
+        "p50": 5.94,
+        "p90": 15.2
+       },
+       "ptsAst": {
+        "mean": 5,
+        "sd": 4.37,
+        "p10": 0.23,
+        "p50": 4.02,
+        "p90": 10.9
+       },
+       "ptsReb": {
+        "mean": 6.6,
+        "sd": 5.63,
+        "p10": 0.31,
+        "p50": 5.38,
+        "p90": 14.29
+       }
+      },
+      {
+       "providerAthleteId": "2993874",
+       "name": "Kyle Anderson",
+       "expectedMinutes": 5.849,
+       "minutesSd": 4.0148,
+       "starterRate": 0,
+       "basis": "trailing10",
+       "gamesUsed": 5,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.125,
+        "reb": 0.188,
+        "ast": 0.188,
+        "threePm": 0
+       },
+       "minutes": {
+        "mean": 5.99,
+        "sd": 3.79,
+        "p10": 0.69,
+        "p50": 5.88,
+        "p90": 10.99
+       },
+       "pts": {
+        "mean": 0.9,
+        "sd": 1.16,
+        "p10": 0,
+        "p50": 0.46,
+        "p90": 2.5
+       },
+       "reb": {
+        "mean": 1.24,
+        "sd": 1.42,
+        "p10": 0,
+        "p50": 0.81,
+        "p90": 3.14
+       },
+       "ast": {
+        "mean": 1.14,
+        "sd": 1.11,
+        "p10": 0,
+        "p50": 0.87,
+        "p90": 2.67
+       },
+       "threePm": {
+        "mean": 0,
+        "sd": 0,
+        "p10": 0,
+        "p50": 0,
+        "p90": 0
+       },
+       "pra": {
+        "mean": 3.28,
+        "sd": 2.7,
+        "p10": 0.21,
+        "p50": 2.74,
+        "p90": 6.98
+       },
+       "ptsAst": {
+        "mean": 2.04,
+        "sd": 1.83,
+        "p10": 0.05,
+        "p50": 1.63,
+        "p90": 4.48
+       },
+       "ptsReb": {
+        "mean": 2.14,
+        "sd": 2.04,
+        "p10": 0,
+        "p50": 1.63,
+        "p90": 4.96
+       }
+      },
+      {
+       "providerAthleteId": "4432737",
+       "name": "Jaden Bradley",
+       "expectedMinutes": 4.8191,
+       "minutesSd": 3.2206,
+       "starterRate": 0,
+       "basis": "season",
+       "gamesUsed": 11,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "player-window",
+       "rates": {
+        "pts": 0.31,
+        "reb": 0.103,
+        "ast": 0.155,
+        "threePm": 0
+       },
+       "minutes": {
+        "mean": 4.91,
+        "sd": 3.03,
+        "p10": 0.71,
+        "p50": 4.76,
+        "p90": 8.93
+       },
+       "pts": {
+        "mean": 1.77,
+        "sd": 2.16,
+        "p10": 0,
+        "p50": 1.02,
+        "p90": 4.74
+       },
+       "reb": {
+        "mean": 0.55,
+        "sd": 0.64,
+        "p10": 0,
+        "p50": 0.35,
+        "p90": 1.43
+       },
+       "ast": {
+        "mean": 0.83,
+        "sd": 0.95,
+        "p10": 0,
+        "p50": 0.53,
+        "p90": 2.11
+       },
+       "threePm": {
+        "mean": 0,
+        "sd": 0,
+        "p10": 0,
+        "p50": 0,
+        "p90": 0
+       },
+       "pra": {
+        "mean": 3.15,
+        "sd": 2.86,
+        "p10": 0.2,
+        "p50": 2.39,
+        "p90": 7.04
+       },
+       "ptsAst": {
+        "mean": 2.6,
+        "sd": 2.58,
+        "p10": 0,
+        "p50": 1.84,
+        "p90": 6.13
+       },
+       "ptsReb": {
+        "mean": 2.32,
+        "sd": 2.42,
+        "p10": 0,
+        "p50": 1.57,
+        "p90": 5.64
+       }
+      }
+     ]
+    },
+    "assumptions": {
+     "availability": {
+      "home": {
+       "source": "injuries-feed",
+       "rule": "status contains 'Out' → excluded; Day-To-Day and unlisted → simulated at full expected minutes",
+       "excludedOut": [
+        {
+         "providerAthleteId": "4065654",
+         "name": "Jonathan Isaac",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4348700",
+         "name": "Goga Bitadze",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4432573",
+         "name": "Paolo Banchero",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4566434",
+         "name": "Franz Wagner",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "5107251",
+         "name": "Izaiyah Nelson",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "5214637",
+         "name": "Noah Penda",
+         "injuryStatus": "Out"
+        }
+       ],
+       "excludedNoMinutes": [],
+       "poolSize": 12
+      },
+      "away": {
+       "source": "injuries-feed",
+       "rule": "status contains 'Out' → excluded; Day-To-Day and unlisted → simulated at full expected minutes",
+       "excludedOut": [
+        {
+         "providerAthleteId": "6450",
+         "name": "Kawhi Leonard",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "3134908",
+         "name": "Jakob Poeltl",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4431684",
+         "name": "Trayce Jackson-Davis",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4433134",
+         "name": "Scottie Barnes",
+         "injuryStatus": "Out"
+        }
+       ],
+       "excludedNoMinutes": [
+        {
+         "providerAthleteId": "4411057",
+         "name": "Kevin McCullar Jr.",
+         "basis": "insufficient",
+         "dnpCount": 4
+        }
+       ],
+       "poolSize": 13
+      }
+     },
+     "minutes": {
+      "home": {
+       "model": "nba-minutes-model-v0",
+       "population": "regular",
+       "seasonUsed": 2027,
+       "window": {
+        "from": "2026-12-03T01:00Z",
+        "to": "2026-12-24T00:00Z",
+        "teamGames": 10
+       },
+       "rawPoolMinutes": 222.17,
+       "rescaleFactor": 1.0803,
+       "rescaleBounds": {
+        "min": 0.5,
+        "max": 1.5
+       },
+       "targetTeamMinutes": 240,
+       "scaledPoolMinutes": 240,
+       "defaultSdSubstitutions": 0,
+       "poolRateSubstitutions": 0,
+       "poolRate": {
+        "pts": 0.4594,
+        "reb": 0.1801,
+        "ast": 0.1075,
+        "threePm": 0.0655
+       }
+      },
+      "away": {
+       "model": "nba-minutes-model-v0",
+       "population": "regular",
+       "seasonUsed": 2027,
+       "window": {
+        "from": "2026-12-03T01:00Z",
+        "to": "2026-12-24T01:00Z",
+        "teamGames": 10
+       },
+       "rawPoolMinutes": 262.61,
+       "rescaleFactor": 0.9139,
+       "rescaleBounds": {
+        "min": 0.5,
+        "max": 1.5
+       },
+       "targetTeamMinutes": 240,
+       "scaledPoolMinutes": 240,
+       "defaultSdSubstitutions": 1,
+       "poolRateSubstitutions": 1,
+       "poolRate": {
+        "pts": 0.4275,
+        "reb": 0.1625,
+        "ast": 0.1121,
+        "threePm": 0.0512
+       }
+      }
+     }
+    },
+    "publishedSide": "HOME",
+    "sideRule": {
+     "id": "nba-winner-side@1",
+     "head": "elo",
+     "tooClose": "exact 0.5 only (no band; N4 open)",
+     "generation": "nba-experimental-v0.2-season-2026-27"
+    }
+   },
+   "receipt": {
+    "schema": "nba-forecast-receipt@1",
+    "eventId": "401910191",
+    "family": "v0.2",
+    "modelVersion": "nba-experimental-v0.2-season-2026-27",
+    "generatedAt": "2026-12-26T16:05:08Z",
+    "tipUtc": "2026-12-27T00:00Z",
+    "preTip": true,
+    "inputs": {
+     "injuries": {
+      "file": "injuries/nba/latest.json",
+      "state": "CURRENT",
+      "generatedAt": "2026-12-26T16:05:08Z",
+      "sourceAsOf": "2026-12-26T16:05:10Z",
+      "entries": 110,
+      "sha256": "09292a25f68e8fcfd9247b4e6457e2c7df0452b076572b89a9167cc0e4983804",
+      "ageMinutesAtForecast": 0
+     },
+     "rosters": {
+      "file": "rosters/latest.json",
+      "asOf": "2026-12-26T15:40:10Z",
+      "contractVersion": "nba-roster-contract-v1",
+      "sha256": "22cd51bc3c1058f17abe63ea27b228a0aa3a44351601c4715568d68adb7ea323"
+     },
+     "schedule": {
+      "file": "app/public/data/nba/schedule/latest.json",
+      "generatedAt": "2026-12-26T15:39:58Z"
+     },
+     "corpus": {
+      "file": "corpus-v1.json",
+      "generatedAt": "2026-08-10T18:35:00Z",
+      "rows": 4179
+     },
+     "boxscores": {
+      "dir": "boxscores/",
+      "docs": 4704
+     },
+     "finals": {
+      "file": "app/public/data/nba/results/finals-2026-27.json",
+      "sha256": "22d6e60405429fcfce0cd8812b71a34f1f76f9e5b158ae832f81bea6bb361f72",
+      "folded": 523
+     },
+     "fetchedBoxscores": {
+      "folded": 525
+     }
+    },
+    "payloadSha256": "88abf1bf8b25662ff6f3017f0230b50f3f075afe6ff99f504737802db1992725"
+   }
   }
  ],
  "manifest": {
@@ -10444,6 +12703,53 @@
     {
      "providerEventId": "401910191",
      "outcome": "OUTSIDE_HORIZON",
+     "tipUtc": "2026-12-27T00:00Z"
+    },
+    {
+     "providerEventId": "401910192",
+     "outcome": "OUTSIDE_HORIZON",
+     "tipUtc": "2026-12-27T01:00Z"
+    },
+    {
+     "providerEventId": "401910193",
+     "outcome": "OUTSIDE_HORIZON",
+     "tipUtc": "2026-12-27T01:00Z"
+    },
+    {
+     "providerEventId": "401910194",
+     "outcome": "OUTSIDE_HORIZON",
+     "tipUtc": "2026-12-27T03:30Z"
+    }
+   ],
+   "refused": [],
+   "injuries": "CURRENT"
+  },
+  {
+   "at": "2026-12-26T16:05:08Z",
+   "added": [
+    "401910191"
+   ],
+   "horizonHours": 8,
+   "outcomes": [
+    {
+     "providerEventId": "401910187",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910188",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910189",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910190",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910191",
+     "outcome": "ADDED",
      "tipUtc": "2026-12-27T00:00Z"
     },
     {
