@@ -4,23 +4,23 @@
  "dataClass": "FORECAST_PUBLIC",
  "public": true,
  "competition": "epl",
- "generatedAt": "2026-12-27T18:15:59Z",
+ "generatedAt": "2026-12-27T19:02:41Z",
  "oddsCapturedAt": "2026-12-27T17:52:56Z",
  "counts": {
-  "CURRENT_PRE_EVENT": 11
+  "CURRENT_PRE_EVENT": 10
  },
  "kickoffSource": {
   "source": "ESPN eng.1 scheduled events",
   "scheduleState": "FRESH",
-  "scheduleCapturedAt": "2026-12-27T18:15:39Z"
+  "scheduleCapturedAt": "2026-12-27T19:02:14Z"
  },
  "unverifiedKickoffs": [],
  "validation": "VALIDATED_OUT_OF_SAMPLE_HISTORY",
  "validationNote": "Tested blind on nine past Premier League seasons (2013-14 to 2021-22, 3,420 matches) it was never fit on, where it beat the previous model and a plain rating system. Its total-goals numbers follow the league's recent scoring rate, so they are the same for every match — in that test they were more accurate than the previous model's team-by-team totals. Its live record this season is still being graded.",
- "trackRecord": "76 Premier League matches have been graded under this model — far too few to support any accuracy claim. No live win rate or accuracy figure is quoted until its season record is large enough to mean something. 36 matches were graded under the model this one replaced; that record is kept separately and is not evidence for this model.",
+ "trackRecord": "77 Premier League matches have been graded under this model — far too few to support any accuracy claim. No live win rate or accuracy figure is quoted until its season record is large enough to mean something. 36 matches were graded under the model this one replaced; that record is kept separately and is not evidence for this model.",
  "gradedRecord": {
   "modelId": "epl-model-v2-elo-poisson",
-  "gradedUnderThisModel": 76,
+  "gradedUnderThisModel": 77,
   "priorModels": [
    {
     "modelId": "epl-model-v1-split-poisson",
@@ -28,283 +28,11 @@
    }
   ],
   "unattributed": 0,
-  "ledgerTotal": 112,
+  "ledgerTotal": 113,
   "note": "Counts by the modelId on each graded row. Figures for the live model exist only over its own rows; a previous model's record is not this model's evidence."
  },
  "note": "Model distributions only — not picks, not advice, and not compared against a price.",
  "rows": [
-  {
-   "eventId": "soccer:epl:arsenal-v-crystal-palace:20261227t1900",
-   "matchup": "Crystal Palace v Arsenal",
-   "homeClub": "Crystal Palace",
-   "awayClub": "Arsenal",
-   "slug": "crystal-palace-v-arsenal-2026-12-27",
-   "kickoffUtc": "2026-12-27T19:00:00Z",
-   "kickoffSource": "ESPN",
-   "espnEventId": "401878735",
-   "matchweek": 17,
-   "state": "CURRENT_PRE_EVENT",
-   "unavailableReason": null,
-   "modelOnly": false,
-   "sparseInput": null,
-   "probs": {
-    "home": 0.182795,
-    "draw": 0.222657,
-    "away": 0.594547
-   },
-   "expectedGoals": 2.7947,
-   "over25": 0.529289,
-   "coldStart": {
-    "home": false,
-    "away": false
-   },
-   "lambdas": {
-    "home": 0.9273,
-    "away": 1.8675
-   },
-   "totals": {
-    "expected": 2.7947,
-    "over25": 0.529289,
-    "under25": 0.470711,
-    "quantiles": {
-     "p10": 1,
-     "p25": 2,
-     "p50": 3,
-     "p75": 4,
-     "p90": 5
-    },
-    "distribution": [
-     0.061131,
-     0.170846,
-     0.238734,
-     0.2224,
-     0.155387,
-     0.086853,
-     0.040455,
-     0.016152,
-     0.005642,
-     0.001752,
-     0.00049,
-     0.000123,
-     0.000027,
-     0.000005,
-     0.000001,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "ladder": [
-     {
-      "line": 0.5,
-      "over": 0.938869,
-      "under": 0.061131
-     },
-     {
-      "line": 1.5,
-      "over": 0.768023,
-      "under": 0.231977
-     },
-     {
-      "line": 2.5,
-      "over": 0.529289,
-      "under": 0.470711
-     },
-     {
-      "line": 3.5,
-      "over": 0.306889,
-      "under": 0.693111
-     },
-     {
-      "line": 4.5,
-      "over": 0.151501,
-      "under": 0.848499
-     }
-    ]
-   },
-   "teamGoals": {
-    "home": {
-     "expected": 0.9273,
-     "distribution": [
-      0.395631,
-      0.366858,
-      0.170089,
-      0.052573,
-      0.012187,
-      0.00226,
-      0.000349,
-      0.000046,
-      0.000005,
-      0.000001,
-      0
-     ]
-    },
-    "away": {
-     "expected": 1.8674,
-     "distribution": [
-      0.154516,
-      0.288552,
-      0.269431,
-      0.167717,
-      0.078302,
-      0.029245,
-      0.009102,
-      0.002428,
-      0.000567,
-      0.000118,
-      0.000022
-     ]
-    }
-   },
-   "btts": {
-    "yes": 0.510984,
-    "no": 0.489016
-   },
-   "cleanSheet": {
-    "home": 0.154516,
-    "away": 0.395631
-   },
-   "doubleChance": {
-    "homeOrDraw": 0.405453,
-    "drawOrAway": 0.817205,
-    "homeOrAway": 0.777343
-   },
-   "margin": {
-    "expected": -0.9402,
-    "distribution": [
-     {
-      "margin": -10,
-      "p": 0.000009
-     },
-     {
-      "margin": -9,
-      "p": 0.000055
-     },
-     {
-      "margin": -8,
-      "p": 0.000271
-     },
-     {
-      "margin": -7,
-      "p": 0.00119
-     },
-     {
-      "margin": -6,
-      "p": 0.004595
-     },
-     {
-      "margin": -5,
-      "p": 0.015354
-     },
-     {
-      "margin": -4,
-      "p": 0.04339
-     },
-     {
-      "margin": -3,
-      "p": 0.100564
-     },
-     {
-      "margin": -2,
-      "p": 0.183096
-     },
-     {
-      "margin": -1,
-      "p": 0.246024
-     },
-     {
-      "margin": 0,
-      "p": 0.222657
-     },
-     {
-      "margin": 1,
-      "p": 0.122161
-     },
-     {
-      "margin": 2,
-      "p": 0.045143
-     },
-     {
-      "margin": 3,
-      "p": 0.012311
-     },
-     {
-      "margin": 4,
-      "p": 0.002638
-     },
-     {
-      "margin": 5,
-      "p": 0.000463
-     },
-     {
-      "margin": 6,
-      "p": 0.000069
-     },
-     {
-      "margin": 7,
-      "p": 0.000009
-     },
-     {
-      "margin": 8,
-      "p": 0.000001
-     },
-     {
-      "margin": 9,
-      "p": 0
-     },
-     {
-      "margin": 10,
-      "p": 0
-     }
-    ]
-   },
-   "topScorelines": [
-    {
-     "score": "0-1",
-     "p": 0.11416
-    },
-    {
-     "score": "0-2",
-     "p": 0.106595
-    },
-    {
-     "score": "1-1",
-     "p": 0.105858
-    },
-    {
-     "score": "1-2",
-     "p": 0.098843
-    },
-    {
-     "score": "0-3",
-     "p": 0.066354
-    },
-    {
-     "score": "1-3",
-     "p": 0.061528
-    },
-    {
-     "score": "0-0",
-     "p": 0.061131
-    },
-    {
-     "score": "1-0",
-     "p": 0.056685
-    },
-    {
-     "score": "2-1",
-     "p": 0.04908
-    },
-    {
-     "score": "2-2",
-     "p": 0.045827
-    }
-   ],
-   "topScorelinesMass": 0.766062,
-   "modelId": "epl-model-v2-elo-poisson"
-  },
   {
    "eventId": "soccer:epl:hull-city-v-leeds-united:20261229t1930",
    "matchup": "Hull City v Leeds United",
