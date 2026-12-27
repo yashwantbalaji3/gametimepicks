@@ -2,131 +2,17 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-12-27T21:18:52Z",
+  "generatedAt": "2026-12-27T23:31:25Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
-    "upcomingEvents": 3,
-    "eventsWhereTeamForecastIsBlindToAnExclusion": 3,
+    "upcomingEvents": 2,
+    "eventsWhereTeamForecastIsBlindToAnExclusion": 2,
     "eventsWithAMaterialExclusion": 1,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
-    {
-      "sport": "nfl",
-      "eventId": "401873153",
-      "matchup": "SF @ KC",
-      "kickoffUtc": "2026-12-27T21:25Z",
-      "forecastSnapshot": {
-        "model": "nfl-regular-season-public-v1",
-        "version": 2,
-        "inputHash": "3cf04e2a343f9746",
-        "simulations": 10000,
-        "generatedAt": "2026-12-27T21:18:52Z"
-      },
-      "availability": {
-        "consumedByTeamForecast": false,
-        "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-27T21:18:52Z",
-        "participationInputHash": "f9dda149521a630e",
-        "excludedCount": 11,
-        "materialExclusions": [],
-        "excluded": [
-          {
-            "name": "Brashard Smith",
-            "team": "KC",
-            "state": "roster day-to-day",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Nate Carter",
-            "team": "KC",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Tyquan Thornton",
-            "team": "KC",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Jalen Royals",
-            "team": "KC",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Justin Watson",
-            "team": "KC",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Jared Wiley",
-            "team": "KC",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Deebo Samuel Sr.",
-            "team": "SF",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Isaac Guerendo",
-            "team": "SF",
-            "state": "Out",
-            "families": [
-              "rushAttempts"
-            ]
-          },
-          {
-            "name": "Mike Evans",
-            "team": "SF",
-            "state": "Out",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Ricky Pearsall",
-            "team": "SF",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Jake Tonges",
-            "team": "SF",
-            "state": "roster day-to-day",
-            "families": [
-              "targets"
-            ]
-          }
-        ]
-      },
-      "coherent": false
-    },
     {
       "sport": "nfl",
       "eventId": "401873154",
@@ -137,13 +23,13 @@
         "version": 2,
         "inputHash": "a304a9b325b7200b",
         "simulations": 10000,
-        "generatedAt": "2026-12-27T21:18:52Z"
+        "generatedAt": "2026-12-27T23:31:25Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-27T21:18:52Z",
-        "participationInputHash": "d7a1b0bde42adf05",
+        "snapshotAsOf": "2026-12-27T23:31:25Z",
+        "participationInputHash": "7d8d34db52601f75",
         "excludedCount": 9,
         "materialExclusions": [],
         "excluded": [
@@ -237,13 +123,13 @@
         "version": 2,
         "inputHash": "ddec1ce2a82b0fcd",
         "simulations": 10000,
-        "generatedAt": "2026-12-27T21:18:52Z"
+        "generatedAt": "2026-12-27T23:31:25Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-27T21:18:52Z",
-        "participationInputHash": "34d53cecd86597f5",
+        "snapshotAsOf": "2026-12-27T23:31:25Z",
+        "participationInputHash": "c39ab6bbc63bdc16",
         "excludedCount": 6,
         "materialExclusions": [
           {
@@ -260,7 +146,7 @@
             "name": "Gunner Olszewski",
             "team": "NYG",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-27T21:18:52Z",
+            "statedAt": "2026-12-27T23:31:25Z",
             "families": [
               "passAttempts",
               "targets"
