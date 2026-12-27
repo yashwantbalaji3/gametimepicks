@@ -1,8 +1,8 @@
 {
   "kind": "daily-owner-slo",
   "date": "2026-12-27",
-  "checkedAt": "2026-12-27T09:29:51.566Z",
-  "treeHead": "0b81c80fa",
+  "checkedAt": "2026-12-27T09:58:12.297Z",
+  "treeHead": "521b2c6ef",
   "state": "STALE",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
@@ -15,7 +15,7 @@
       "label": "MLB board (projections)",
       "workflow": "morning-projections",
       "dependsOn": [],
-      "receiptPath": null
+      "receiptPath": "mlb/boards/2026-12-27.json"
     },
     {
       "id": "mlb-markets",
@@ -39,7 +39,7 @@
       "dependsOn": [
         "mlb-board"
       ],
-      "receiptPath": null
+      "receiptPath": "mlb/game-simulations/2026-12-27.json"
     },
     {
       "id": "risk-ladder",
@@ -102,7 +102,7 @@
     {
       "id": "ufc-card",
       "state": "STALE",
-      "reason": "receipt is 363.0h old against a 30h bound",
+      "reason": "receipt is 363.5h old against a 30h bound",
       "dueAtIso": "2026-12-27T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:28:34Z",
       "label": "UFC card + model read",
@@ -113,7 +113,7 @@
     {
       "id": "ufc-lane",
       "state": "STALE",
-      "reason": "receipt is 363.0h old against a 30h bound",
+      "reason": "receipt is 363.5h old against a 30h bound",
       "dueAtIso": "2026-12-27T13:00:00.000Z",
       "receiptAt": "2026-12-12T06:29:28Z",
       "label": "UFC lane status",
@@ -137,7 +137,7 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1845.8h old against a 48h bound",
+      "reason": "receipt is 1846.3h old against a 48h bound",
       "dueAtIso": "2026-12-27T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
