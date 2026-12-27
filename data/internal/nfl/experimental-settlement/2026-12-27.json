@@ -4,7 +4,7 @@
  "dataClass": "PRIVATE_PAPER_RECORD",
  "ledger": "experimental-forecast",
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T20:58:14Z",
+ "generatedAt": "2026-12-27T21:18:52Z",
  "modelVersion": "nfl-regular-season-public-v1",
  "scope": "Experimental FORECAST accuracy only. This ledger is separate from validated picks, the market benchmark, MLB, Bank Builder, Moonshot, and Mr. Dub, and can never move money.",
  "whatIsGraded": "A forecast is a distribution, not a wager: winner correctness, margin/total error, 80% interval coverage, Brier and log loss. There is no W-L or ROI here because nothing was staked.",
@@ -76,6 +76,79 @@
     }
    },
    "marketBenchmark": null
+  },
+  {
+   "canonicalEventId": "nfl-401873151",
+   "providerEventId": "401873151",
+   "matchup": "NE @ NYJ",
+   "kickoffUtc": "2026-12-27T18:00Z",
+   "seasonType": 2,
+   "week": 16,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-27/401873151-rev-1608Z.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "cd59f291ec7ede46",
+    "forecastGeneratedAt": "2026-12-27T16:08:14Z",
+    "revisionChain": [
+     {
+      "file": "401873151.json",
+      "generatedAt": "2026-12-27T00:07:40Z",
+      "inputHash": "3dd96fa868ef1f94"
+     },
+     {
+      "file": "401873151-rev-1608Z.json",
+      "generatedAt": "2026-12-27T16:08:14Z",
+      "inputHash": "cd59f291ec7ede46"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-27T20:58:14Z",
+    "settledAt": "2026-12-27T21:18:52Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 34,
+     "away": 0,
+     "margin": 34,
+     "total": 34,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "HOME",
+     "modelFavoured": "AWAY",
+     "correct": false,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": -6,
+     "actual": 34,
+     "absError": 40,
+     "insideInterval80": false
+    },
+    "total": {
+     "projected": 45,
+     "actual": 34,
+     "absError": 11,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 20,
+      "away": 25,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 39
+    },
+    "probabilistic": {
+     "brier": 0.494631,
+     "logLoss": 1.215034
+    }
+   },
+   "marketBenchmark": null
   }
  ],
  "pending": [
@@ -115,17 +188,11 @@
    "observed": "STATUS_SCHEDULED"
   },
   {
-   "canonicalEventId": "nfl-401873151",
-   "matchup": "NE @ NYJ",
-   "state": "AWAITING_OFFICIAL_RESULT",
-   "kickoffUtc": "2026-12-27T18:00Z",
-   "observed": "STATUS_SCHEDULED"
-  },
-  {
    "canonicalEventId": "nfl-401873152",
    "matchup": "TEN @ LV",
-   "state": "PRE_KICKOFF",
-   "kickoffUtc": "2026-12-27T21:05Z"
+   "state": "AWAITING_OFFICIAL_RESULT",
+   "kickoffUtc": "2026-12-27T21:05Z",
+   "observed": "STATUS_SCHEDULED"
   },
   {
    "canonicalEventId": "nfl-401873153",
@@ -150,24 +217,24 @@
  "recordElsewhere": [],
  "accounting": {
   "receipts": 11,
-  "settled": 1,
-  "pending": 10,
+  "settled": 2,
+  "pending": 9,
   "quarantined": 0,
   "recordElsewhere": 0,
   "reconciles": true
  },
  "metrics": {
-  "settledForecasts": 1,
-  "decisive": 1,
+  "settledForecasts": 2,
+  "decisive": 2,
   "ties": 0,
   "winnerCorrect": 0,
   "winnerAccuracy": 0,
-  "marginMAE": 15,
-  "totalMAE": 14,
-  "marginInterval80Coverage": 1,
+  "marginMAE": 27.5,
+  "totalMAE": 12.5,
+  "marginInterval80Coverage": 0.5,
   "totalInterval80Coverage": 1,
-  "brier": 0.5333,
-  "logLoss": 1.3104
+  "brier": 0.514,
+  "logLoss": 1.2627
  },
  "marketBenchmark": null,
  "comparison": null
