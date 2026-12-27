@@ -63415,6 +63415,6425 @@
     },
     "payloadSha256": "771bb12f26602be9fa4d7f40683de69f0228e89c7f1d260444f8089e4aba75cc"
    }
+  },
+  {
+   "providerEventId": "401910204",
+   "label": "NBA REGULAR SEASON — SHADOW",
+   "seasonType": 2,
+   "population": "regular",
+   "dateUtc": "2026-12-28T01:30Z",
+   "etDate": "2026-12-27",
+   "neutralSite": false,
+   "venue": "Chase Center",
+   "home": {
+    "name": "Golden State Warriors",
+    "abbr": "GS",
+    "providerTeamId": "9",
+    "rating": {
+     "rating": 1453.501,
+     "games": 293,
+     "basis": "regular"
+    },
+    "minutesModel": {
+     "modelVersion": "nba-minutes-model-v0",
+     "seasonUsed": 2027,
+     "teamGamesInSeason": 31,
+     "teamGamesInWindow": 10,
+     "windowFromDateUtc": "2026-12-08T01:00Z",
+     "windowToDateUtc": "2026-12-26T03:30Z"
+    },
+    "rosterReconciliation": {
+     "state": "CAPTURED",
+     "asOf": "2026-12-27T16:03:12Z",
+     "rosterSize": 18,
+     "simulatedOnRoster": 18,
+     "onRosterWithoutHistory": [],
+     "simulatedButNotOnRoster": [],
+     "poolRule": "v0: pool = box-score history; roster reconciled, not applied"
+    },
+    "pool": {
+     "poolVersion": "nba-roster-gated-pool-v0.1",
+     "rosterAsOf": "2026-12-27T16:03:12Z",
+     "rosterAgeHours": 1.5,
+     "maxAgeHours": 48,
+     "rule": "pool = captured roster as of the forecast instant; history looked up by athlete (same team, else last team); no roster → refuse; no history → INSUFFICIENT_HISTORY (null, never 0); two-way never inferred",
+     "rosterSize": 18,
+     "rosterCapturedAt": "2026-12-27T16:03:12Z",
+     "simulated": 14,
+     "insufficientHistory": [],
+     "out": [
+      {
+       "providerAthleteId": "6430",
+       "name": "Jimmy Butler III",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "3102531",
+       "name": "Kristaps Porzingis",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4066436",
+       "name": "De'Anthony Melton",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4432171",
+       "name": "Moses Moody",
+       "injuryStatus": "Out"
+      }
+     ],
+     "otherTeamHistory": [],
+     "excludedNotOnRoster": [],
+     "v0PoolSize": 15,
+     "v0PoolRetained": 15
+    }
+   },
+   "away": {
+    "name": "Minnesota Timberwolves",
+    "abbr": "MIN",
+    "providerTeamId": "16",
+    "rating": {
+     "rating": 1576.9443,
+     "games": 321,
+     "basis": "regular"
+    },
+    "minutesModel": {
+     "modelVersion": "nba-minutes-model-v0",
+     "seasonUsed": 2027,
+     "teamGamesInSeason": 32,
+     "teamGamesInWindow": 10,
+     "windowFromDateUtc": "2026-12-03T03:30Z",
+     "windowToDateUtc": "2026-12-26T01:00Z"
+    },
+    "rosterReconciliation": {
+     "state": "CAPTURED",
+     "asOf": "2026-12-27T16:03:12Z",
+     "rosterSize": 17,
+     "simulatedOnRoster": 17,
+     "onRosterWithoutHistory": [],
+     "simulatedButNotOnRoster": [],
+     "poolRule": "v0: pool = box-score history; roster reconciled, not applied"
+    },
+    "pool": {
+     "poolVersion": "nba-roster-gated-pool-v0.1",
+     "rosterAsOf": "2026-12-27T16:03:12Z",
+     "rosterAgeHours": 1.5,
+     "maxAgeHours": 48,
+     "rule": "pool = captured roster as of the forecast instant; history looked up by athlete (same team, else last team); no roster → refuse; no history → INSUFFICIENT_HISTORY (null, never 0); two-way never inferred",
+     "rosterSize": 17,
+     "rosterCapturedAt": "2026-12-27T16:03:12Z",
+     "simulated": 11,
+     "insufficientHistory": [],
+     "out": [
+      {
+       "providerAthleteId": "3934673",
+       "name": "Donte DiVincenzo",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4432247",
+       "name": "Jaylen Clark",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4432847",
+       "name": "Terrence Shannon Jr.",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4592492",
+       "name": "Bones Hyland",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "4594268",
+       "name": "Anthony Edwards",
+       "injuryStatus": "Out"
+      },
+      {
+       "providerAthleteId": "5279133",
+       "name": "Joan Beringer",
+       "injuryStatus": "Out"
+      }
+     ],
+     "otherTeamHistory": [],
+     "excludedNotOnRoster": [],
+     "v0PoolSize": 17,
+     "v0PoolRetained": 17
+    }
+   },
+   "poolVersion": "nba-roster-gated-pool-v0.1",
+   "forecast": {
+    "modelVersion": "nba-sim-v1-coherent",
+    "providerEventId": "401910204",
+    "inputAsOf": "2026-12-27T17:33:13Z",
+    "simulations": 10000,
+    "seed": "d188534c",
+    "seedPolicy": "fixed-per-game: hash(providerEventId); draw i uses mulberry32(fnv1a32(seed + ':' + i))",
+    "neutralSite": false,
+    "engine": {
+     "structure": "shared-pace team scoring → quarter split → overtime → player allocation",
+     "simulations": 10000,
+     "seed": "d188534c",
+     "seedPolicy": "fixed-per-game: hash(providerEventId); draw i uses mulberry32(fnv1a32(seed + ':' + i))",
+     "params": {
+      "HCA_POINTS": 1.982,
+      "ELO_TO_MARGIN": 0.05115,
+      "TOTAL_WEIGHT": 1.956,
+      "TOTAL_OFFSET": -2.947,
+      "TEAM_NOISE_SD": 10.152,
+      "PACE_SD": 0.0446,
+      "QUARTER_SHARES": [
+       0.2513,
+       0.2518,
+       0.2534,
+       0.2435
+      ],
+      "QUARTER_DIRICHLET_ALPHA": 432.2,
+      "OT_SCALE": 0.917,
+      "MINUTES_POWER": 1.25,
+      "PACE_FLOOR": 0.7,
+      "MIN_REGULATION_POINTS": 50,
+      "THREE_FEASIBILITY_RESAMPLES": 20
+     },
+     "otCap": 8,
+     "otCapRule": "at most 8 OT periods; a tied 8th period is redrawn until untied (rejection, counted in notes.otCapRedraws)",
+     "expectations": {
+      "leagueTotal": 226.89,
+      "offenceHome": 118,
+      "offenceAway": 114.47,
+      "defenceHome": 114.57,
+      "defenceAway": 111.85,
+      "rawTotal": 229.45,
+      "muMargin": -4.33,
+      "muTotal": 228.94,
+      "home": 112.31,
+      "away": 116.64
+     },
+     "league": {
+      "basis": "as-of-league",
+      "games": 600,
+      "fromUtc": "2026-03-27T23:30:00.000Z",
+      "toUtc": "2026-12-27T03:30:00.000Z",
+      "pointsPerTeamGame": 113.44,
+      "p3": 0.3571,
+      "p2": 0.5444
+     },
+     "notes": {
+      "threeFeasibilityResamples": 1,
+      "threeThinned": 0,
+      "minutesTopUps": 7,
+      "otCapRedraws": 0
+     }
+    },
+    "elo": {
+     "home": {
+      "rating": 1453.501,
+      "games": 293,
+      "basis": "regular"
+     },
+     "away": {
+      "rating": 1576.9443,
+      "games": 321,
+      "basis": "regular"
+     },
+     "pHome": 0.4237,
+     "pAway": 0.5763
+    },
+    "sim": {
+     "pHome": 0.3826,
+     "pAway": 0.6174,
+     "tieMass": 0,
+     "tieRule": "overtime resolves every regulation tie (5-minute periods until untied; cap rule in engine.otCapRule)",
+     "overtimeRate": 0.0271,
+     "home": {
+      "mean": 112.64,
+      "sd": 11.77,
+      "p10": 98,
+      "p25": 105,
+      "p50": 112,
+      "p75": 121,
+      "p90": 128
+     },
+     "away": {
+      "mean": 117.04,
+      "sd": 11.52,
+      "p10": 102,
+      "p25": 109,
+      "p50": 117,
+      "p75": 125,
+      "p90": 132
+     },
+     "margin": {
+      "mean": -4.41,
+      "sd": 14.58,
+      "p10": -23,
+      "p25": -14,
+      "p50": -4,
+      "p75": 5,
+      "p90": 14
+     },
+     "total": {
+      "mean": 229.68,
+      "sd": 18.16,
+      "p10": 207,
+      "p25": 218,
+      "p50": 229,
+      "p75": 241,
+      "p90": 253
+     },
+     "totalHistogram": [
+      {
+       "value": 155,
+       "probability": 0.0001
+      },
+      {
+       "value": 156,
+       "probability": 0.0001
+      },
+      {
+       "value": 171,
+       "probability": 0.0004
+      },
+      {
+       "value": 172,
+       "probability": 0.0001
+      },
+      {
+       "value": 173,
+       "probability": 0.0003
+      },
+      {
+       "value": 175,
+       "probability": 0.0001
+      },
+      {
+       "value": 176,
+       "probability": 0.0003
+      },
+      {
+       "value": 177,
+       "probability": 0.0007
+      },
+      {
+       "value": 178,
+       "probability": 0.0003
+      },
+      {
+       "value": 179,
+       "probability": 0.0004
+      },
+      {
+       "value": 180,
+       "probability": 0.0006
+      },
+      {
+       "value": 181,
+       "probability": 0.0006
+      },
+      {
+       "value": 182,
+       "probability": 0.0009
+      },
+      {
+       "value": 183,
+       "probability": 0.0006
+      },
+      {
+       "value": 184,
+       "probability": 0.0004
+      },
+      {
+       "value": 185,
+       "probability": 0.0011
+      },
+      {
+       "value": 186,
+       "probability": 0.0015
+      },
+      {
+       "value": 187,
+       "probability": 0.0014
+      },
+      {
+       "value": 188,
+       "probability": 0.0014
+      },
+      {
+       "value": 189,
+       "probability": 0.0024
+      },
+      {
+       "value": 190,
+       "probability": 0.0016
+      },
+      {
+       "value": 191,
+       "probability": 0.0027
+      },
+      {
+       "value": 192,
+       "probability": 0.0024
+      },
+      {
+       "value": 193,
+       "probability": 0.0015
+      },
+      {
+       "value": 194,
+       "probability": 0.0026
+      },
+      {
+       "value": 195,
+       "probability": 0.0029
+      },
+      {
+       "value": 196,
+       "probability": 0.0032
+      },
+      {
+       "value": 197,
+       "probability": 0.0042
+      },
+      {
+       "value": 198,
+       "probability": 0.0049
+      },
+      {
+       "value": 199,
+       "probability": 0.0062
+      },
+      {
+       "value": 200,
+       "probability": 0.0045
+      },
+      {
+       "value": 201,
+       "probability": 0.0064
+      },
+      {
+       "value": 202,
+       "probability": 0.0051
+      },
+      {
+       "value": 203,
+       "probability": 0.0071
+      },
+      {
+       "value": 204,
+       "probability": 0.0089
+      },
+      {
+       "value": 205,
+       "probability": 0.009
+      },
+      {
+       "value": 206,
+       "probability": 0.0106
+      },
+      {
+       "value": 207,
+       "probability": 0.0109
+      },
+      {
+       "value": 208,
+       "probability": 0.0105
+      },
+      {
+       "value": 209,
+       "probability": 0.011
+      },
+      {
+       "value": 210,
+       "probability": 0.0121
+      },
+      {
+       "value": 211,
+       "probability": 0.0137
+      },
+      {
+       "value": 212,
+       "probability": 0.0124
+      },
+      {
+       "value": 213,
+       "probability": 0.0141
+      },
+      {
+       "value": 214,
+       "probability": 0.016
+      },
+      {
+       "value": 215,
+       "probability": 0.0167
+      },
+      {
+       "value": 216,
+       "probability": 0.0163
+      },
+      {
+       "value": 217,
+       "probability": 0.0184
+      },
+      {
+       "value": 218,
+       "probability": 0.0186
+      },
+      {
+       "value": 219,
+       "probability": 0.0195
+      },
+      {
+       "value": 220,
+       "probability": 0.0155
+      },
+      {
+       "value": 221,
+       "probability": 0.0197
+      },
+      {
+       "value": 222,
+       "probability": 0.0208
+      },
+      {
+       "value": 223,
+       "probability": 0.0227
+      },
+      {
+       "value": 224,
+       "probability": 0.0205
+      },
+      {
+       "value": 225,
+       "probability": 0.0248
+      },
+      {
+       "value": 226,
+       "probability": 0.0227
+      },
+      {
+       "value": 227,
+       "probability": 0.0234
+      },
+      {
+       "value": 228,
+       "probability": 0.024
+      },
+      {
+       "value": 229,
+       "probability": 0.0226
+      },
+      {
+       "value": 230,
+       "probability": 0.0226
+      },
+      {
+       "value": 231,
+       "probability": 0.0226
+      },
+      {
+       "value": 232,
+       "probability": 0.0193
+      },
+      {
+       "value": 233,
+       "probability": 0.024
+      },
+      {
+       "value": 234,
+       "probability": 0.0222
+      },
+      {
+       "value": 235,
+       "probability": 0.0201
+      },
+      {
+       "value": 236,
+       "probability": 0.0216
+      },
+      {
+       "value": 237,
+       "probability": 0.0209
+      },
+      {
+       "value": 238,
+       "probability": 0.0181
+      },
+      {
+       "value": 239,
+       "probability": 0.0201
+      },
+      {
+       "value": 240,
+       "probability": 0.0162
+      },
+      {
+       "value": 241,
+       "probability": 0.0191
+      },
+      {
+       "value": 242,
+       "probability": 0.0161
+      },
+      {
+       "value": 243,
+       "probability": 0.015
+      },
+      {
+       "value": 244,
+       "probability": 0.0136
+      },
+      {
+       "value": 245,
+       "probability": 0.0168
+      },
+      {
+       "value": 246,
+       "probability": 0.0142
+      },
+      {
+       "value": 247,
+       "probability": 0.0151
+      },
+      {
+       "value": 248,
+       "probability": 0.0112
+      },
+      {
+       "value": 249,
+       "probability": 0.0123
+      },
+      {
+       "value": 250,
+       "probability": 0.0122
+      },
+      {
+       "value": 251,
+       "probability": 0.0095
+      },
+      {
+       "value": 252,
+       "probability": 0.0074
+      },
+      {
+       "value": 253,
+       "probability": 0.0096
+      },
+      {
+       "value": 254,
+       "probability": 0.0071
+      },
+      {
+       "value": 255,
+       "probability": 0.0095
+      },
+      {
+       "value": 256,
+       "probability": 0.0069
+      },
+      {
+       "value": 257,
+       "probability": 0.0077
+      },
+      {
+       "value": 258,
+       "probability": 0.0059
+      },
+      {
+       "value": 259,
+       "probability": 0.0051
+      },
+      {
+       "value": 260,
+       "probability": 0.0059
+      },
+      {
+       "value": 261,
+       "probability": 0.0049
+      },
+      {
+       "value": 262,
+       "probability": 0.0049
+      },
+      {
+       "value": 263,
+       "probability": 0.005
+      },
+      {
+       "value": 264,
+       "probability": 0.0038
+      },
+      {
+       "value": 265,
+       "probability": 0.0037
+      },
+      {
+       "value": 266,
+       "probability": 0.0026
+      },
+      {
+       "value": 267,
+       "probability": 0.0023
+      },
+      {
+       "value": 268,
+       "probability": 0.0019
+      },
+      {
+       "value": 269,
+       "probability": 0.0018
+      },
+      {
+       "value": 270,
+       "probability": 0.0015
+      },
+      {
+       "value": 271,
+       "probability": 0.0015
+      },
+      {
+       "value": 272,
+       "probability": 0.0015
+      },
+      {
+       "value": 273,
+       "probability": 0.0016
+      },
+      {
+       "value": 274,
+       "probability": 0.0015
+      },
+      {
+       "value": 275,
+       "probability": 0.0011
+      },
+      {
+       "value": 276,
+       "probability": 0.0008
+      },
+      {
+       "value": 277,
+       "probability": 0.0011
+      },
+      {
+       "value": 278,
+       "probability": 0.0007
+      },
+      {
+       "value": 279,
+       "probability": 0.0006
+      },
+      {
+       "value": 280,
+       "probability": 0.0006
+      },
+      {
+       "value": 281,
+       "probability": 0.0002
+      },
+      {
+       "value": 282,
+       "probability": 0.0007
+      },
+      {
+       "value": 283,
+       "probability": 0.0004
+      },
+      {
+       "value": 284,
+       "probability": 0.0004
+      },
+      {
+       "value": 285,
+       "probability": 0.0002
+      },
+      {
+       "value": 286,
+       "probability": 0.0003
+      },
+      {
+       "value": 287,
+       "probability": 0.0004
+      },
+      {
+       "value": 288,
+       "probability": 0.0002
+      },
+      {
+       "value": 289,
+       "probability": 0.0001
+      },
+      {
+       "value": 290,
+       "probability": 0.0002
+      },
+      {
+       "value": 291,
+       "probability": 0.0002
+      },
+      {
+       "value": 292,
+       "probability": 0.0002
+      },
+      {
+       "value": 293,
+       "probability": 0.0001
+      },
+      {
+       "value": 295,
+       "probability": 0.0002
+      },
+      {
+       "value": 297,
+       "probability": 0.0001
+      },
+      {
+       "value": 299,
+       "probability": 0.0002
+      },
+      {
+       "value": 309,
+       "probability": 0.0001
+      },
+      {
+       "value": 317,
+       "probability": 0.0001
+      }
+     ],
+     "marginHistogram": [
+      {
+       "value": -62,
+       "probability": 0.0001
+      },
+      {
+       "value": -57,
+       "probability": 0.0001
+      },
+      {
+       "value": -56,
+       "probability": 0.0001
+      },
+      {
+       "value": -51,
+       "probability": 0.0004
+      },
+      {
+       "value": -50,
+       "probability": 0.0001
+      },
+      {
+       "value": -49,
+       "probability": 0.0002
+      },
+      {
+       "value": -48,
+       "probability": 0.0002
+      },
+      {
+       "value": -47,
+       "probability": 0.0004
+      },
+      {
+       "value": -46,
+       "probability": 0.0005
+      },
+      {
+       "value": -45,
+       "probability": 0.0009
+      },
+      {
+       "value": -44,
+       "probability": 0.0007
+      },
+      {
+       "value": -43,
+       "probability": 0.0011
+      },
+      {
+       "value": -42,
+       "probability": 0.0011
+      },
+      {
+       "value": -41,
+       "probability": 0.0007
+      },
+      {
+       "value": -40,
+       "probability": 0.0014
+      },
+      {
+       "value": -39,
+       "probability": 0.0019
+      },
+      {
+       "value": -38,
+       "probability": 0.0025
+      },
+      {
+       "value": -37,
+       "probability": 0.0028
+      },
+      {
+       "value": -36,
+       "probability": 0.0025
+      },
+      {
+       "value": -35,
+       "probability": 0.0029
+      },
+      {
+       "value": -34,
+       "probability": 0.0032
+      },
+      {
+       "value": -33,
+       "probability": 0.0046
+      },
+      {
+       "value": -32,
+       "probability": 0.0046
+      },
+      {
+       "value": -31,
+       "probability": 0.0034
+      },
+      {
+       "value": -30,
+       "probability": 0.0063
+      },
+      {
+       "value": -29,
+       "probability": 0.0064
+      },
+      {
+       "value": -28,
+       "probability": 0.008
+      },
+      {
+       "value": -27,
+       "probability": 0.0076
+      },
+      {
+       "value": -26,
+       "probability": 0.0093
+      },
+      {
+       "value": -25,
+       "probability": 0.0103
+      },
+      {
+       "value": -24,
+       "probability": 0.0104
+      },
+      {
+       "value": -23,
+       "probability": 0.0117
+      },
+      {
+       "value": -22,
+       "probability": 0.0133
+      },
+      {
+       "value": -21,
+       "probability": 0.0162
+      },
+      {
+       "value": -20,
+       "probability": 0.0145
+      },
+      {
+       "value": -19,
+       "probability": 0.0172
+      },
+      {
+       "value": -18,
+       "probability": 0.0173
+      },
+      {
+       "value": -17,
+       "probability": 0.02
+      },
+      {
+       "value": -16,
+       "probability": 0.0179
+      },
+      {
+       "value": -15,
+       "probability": 0.021
+      },
+      {
+       "value": -14,
+       "probability": 0.0231
+      },
+      {
+       "value": -13,
+       "probability": 0.0225
+      },
+      {
+       "value": -12,
+       "probability": 0.0246
+      },
+      {
+       "value": -11,
+       "probability": 0.023
+      },
+      {
+       "value": -10,
+       "probability": 0.0247
+      },
+      {
+       "value": -9,
+       "probability": 0.0258
+      },
+      {
+       "value": -8,
+       "probability": 0.0271
+      },
+      {
+       "value": -7,
+       "probability": 0.0276
+      },
+      {
+       "value": -6,
+       "probability": 0.0292
+      },
+      {
+       "value": -5,
+       "probability": 0.0276
+      },
+      {
+       "value": -4,
+       "probability": 0.0291
+      },
+      {
+       "value": -3,
+       "probability": 0.0303
+      },
+      {
+       "value": -2,
+       "probability": 0.0289
+      },
+      {
+       "value": -1,
+       "probability": 0.0301
+      },
+      {
+       "value": 1,
+       "probability": 0.0297
+      },
+      {
+       "value": 2,
+       "probability": 0.0253
+      },
+      {
+       "value": 3,
+       "probability": 0.0284
+      },
+      {
+       "value": 4,
+       "probability": 0.026
+      },
+      {
+       "value": 5,
+       "probability": 0.024
+      },
+      {
+       "value": 6,
+       "probability": 0.0207
+      },
+      {
+       "value": 7,
+       "probability": 0.0201
+      },
+      {
+       "value": 8,
+       "probability": 0.0185
+      },
+      {
+       "value": 9,
+       "probability": 0.0189
+      },
+      {
+       "value": 10,
+       "probability": 0.0166
+      },
+      {
+       "value": 11,
+       "probability": 0.018
+      },
+      {
+       "value": 12,
+       "probability": 0.0141
+      },
+      {
+       "value": 13,
+       "probability": 0.0128
+      },
+      {
+       "value": 14,
+       "probability": 0.0118
+      },
+      {
+       "value": 15,
+       "probability": 0.011
+      },
+      {
+       "value": 16,
+       "probability": 0.0105
+      },
+      {
+       "value": 17,
+       "probability": 0.0089
+      },
+      {
+       "value": 18,
+       "probability": 0.0095
+      },
+      {
+       "value": 19,
+       "probability": 0.0064
+      },
+      {
+       "value": 20,
+       "probability": 0.0071
+      },
+      {
+       "value": 21,
+       "probability": 0.0066
+      },
+      {
+       "value": 22,
+       "probability": 0.0065
+      },
+      {
+       "value": 23,
+       "probability": 0.0042
+      },
+      {
+       "value": 24,
+       "probability": 0.004
+      },
+      {
+       "value": 25,
+       "probability": 0.0035
+      },
+      {
+       "value": 26,
+       "probability": 0.0024
+      },
+      {
+       "value": 27,
+       "probability": 0.003
+      },
+      {
+       "value": 28,
+       "probability": 0.0027
+      },
+      {
+       "value": 29,
+       "probability": 0.0023
+      },
+      {
+       "value": 30,
+       "probability": 0.0018
+      },
+      {
+       "value": 31,
+       "probability": 0.0023
+      },
+      {
+       "value": 32,
+       "probability": 0.0012
+      },
+      {
+       "value": 33,
+       "probability": 0.0006
+      },
+      {
+       "value": 34,
+       "probability": 0.0003
+      },
+      {
+       "value": 35,
+       "probability": 0.0005
+      },
+      {
+       "value": 36,
+       "probability": 0.0003
+      },
+      {
+       "value": 37,
+       "probability": 0.0004
+      },
+      {
+       "value": 38,
+       "probability": 0.0004
+      },
+      {
+       "value": 39,
+       "probability": 0.0004
+      },
+      {
+       "value": 40,
+       "probability": 0.0002
+      },
+      {
+       "value": 42,
+       "probability": 0.0001
+      },
+      {
+       "value": 43,
+       "probability": 0.0001
+      },
+      {
+       "value": 44,
+       "probability": 0.0001
+      },
+      {
+       "value": 46,
+       "probability": 0.0001
+      },
+      {
+       "value": 49,
+       "probability": 0.0001
+      },
+      {
+       "value": 50,
+       "probability": 0.0001
+      },
+      {
+       "value": 52,
+       "probability": 0.0001
+      }
+     ]
+    },
+    "eloVsSimGap": -0.0411,
+    "representativeSamples": [
+     {
+      "runIndex": 363,
+      "label": "typical",
+      "selectionRule": "draw minimising ((margin−p50 margin)/sd margin)² + ((total−p50 total)/sd total)²; ties → lowest runIndex",
+      "final": {
+       "home": 113,
+       "away": 117
+      },
+      "periods": [
+       {
+        "period": 1,
+        "label": "Q1",
+        "home": 40,
+        "away": 25
+       },
+       {
+        "period": 2,
+        "label": "Q2",
+        "home": 35,
+        "away": 23
+       },
+       {
+        "period": 3,
+        "label": "Q3",
+        "home": 17,
+        "away": 34
+       },
+       {
+        "period": 4,
+        "label": "Q4",
+        "home": 21,
+        "away": 35
+       }
+      ],
+      "overtimePeriods": 0,
+      "team": {
+       "home": {
+        "pts": 113,
+        "reb": 50,
+        "ast": 28,
+        "threePa": 34,
+        "threePm": 8,
+        "twoPm": 36,
+        "ftm": 17,
+        "fgm": 44
+       },
+       "away": {
+        "pts": 117,
+        "reb": 39,
+        "ast": 26,
+        "threePa": 34,
+        "threePm": 13,
+        "twoPm": 31,
+        "ftm": 16,
+        "fgm": 44
+       }
+      },
+      "players": {
+       "home": [
+        {
+         "providerAthleteId": "4709138",
+         "name": "Brandin Podziemski",
+         "minutes": 31.38,
+         "pts": 15,
+         "reb": 8,
+         "ast": 6,
+         "threePa": 7,
+         "threePm": 0,
+         "twoPm": 6,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "5175737",
+         "name": "Yaxel Lendeborg",
+         "minutes": 36.53,
+         "pts": 19,
+         "reb": 4,
+         "ast": 2,
+         "threePa": 2,
+         "threePm": 1,
+         "twoPm": 7,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "3975",
+         "name": "Stephen Curry",
+         "minutes": 33.33,
+         "pts": 22,
+         "reb": 6,
+         "ast": 4,
+         "threePa": 8,
+         "threePm": 2,
+         "twoPm": 5,
+         "ftm": 6
+        },
+        {
+         "providerAthleteId": "6589",
+         "name": "Draymond Green",
+         "minutes": 20.27,
+         "pts": 4,
+         "reb": 2,
+         "ast": 3,
+         "threePa": 3,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4997536",
+         "name": "Gui Santos",
+         "minutes": 24.42,
+         "pts": 17,
+         "reb": 7,
+         "ast": 6,
+         "threePa": 3,
+         "threePm": 2,
+         "twoPm": 4,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "4397886",
+         "name": "Charles Bassey",
+         "minutes": 24.64,
+         "pts": 5,
+         "reb": 10,
+         "ast": 5,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "3213",
+         "name": "Al Horford",
+         "minutes": 18.48,
+         "pts": 9,
+         "reb": 3,
+         "ast": 1,
+         "threePa": 3,
+         "threePm": 1,
+         "twoPm": 3,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4397040",
+         "name": "Brandon Williams",
+         "minutes": 11.02,
+         "pts": 9,
+         "reb": 4,
+         "ast": 0,
+         "threePa": 2,
+         "threePm": 1,
+         "twoPm": 2,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "2990969",
+         "name": "Georges Niang",
+         "minutes": 19.24,
+         "pts": 0,
+         "reb": 4,
+         "ast": 0,
+         "threePa": 2,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897262",
+         "name": "Will Richard",
+         "minutes": 1.97,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "3134903",
+         "name": "Gary Payton II",
+         "minutes": 18.72,
+         "pts": 13,
+         "reb": 2,
+         "ast": 1,
+         "threePa": 4,
+         "threePm": 1,
+         "twoPm": 5,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4433149",
+         "name": "LJ Cryer",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4703396",
+         "name": "Graham Ike",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897449",
+         "name": "Malevy Leons",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        }
+       ],
+       "away": [
+        {
+         "providerAthleteId": "4431671",
+         "name": "Jaden McDaniels",
+         "minutes": 46.06,
+         "pts": 26,
+         "reb": 6,
+         "ast": 3,
+         "threePa": 7,
+         "threePm": 4,
+         "twoPm": 6,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "4397002",
+         "name": "Ayo Dosunmu",
+         "minutes": 33.7,
+         "pts": 23,
+         "reb": 4,
+         "ast": 5,
+         "threePa": 3,
+         "threePm": 1,
+         "twoPm": 9,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "3032976",
+         "name": "Rudy Gobert",
+         "minutes": 42.58,
+         "pts": 13,
+         "reb": 13,
+         "ast": 1,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 5,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "4433247",
+         "name": "Jonathan Kuminga",
+         "minutes": 33.81,
+         "pts": 10,
+         "reb": 4,
+         "ast": 2,
+         "threePa": 5,
+         "threePm": 1,
+         "twoPm": 2,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "4432816",
+         "name": "LaMelo Ball",
+         "minutes": 34.26,
+         "pts": 24,
+         "reb": 7,
+         "ast": 7,
+         "threePa": 12,
+         "threePm": 5,
+         "twoPm": 4,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "3136196",
+         "name": "Trey Lyles",
+         "minutes": 10.46,
+         "pts": 4,
+         "reb": 3,
+         "ast": 0,
+         "threePa": 3,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4592979",
+         "name": "Zyon Pullin",
+         "minutes": 32.12,
+         "pts": 17,
+         "reb": 2,
+         "ast": 7,
+         "threePa": 4,
+         "threePm": 2,
+         "twoPm": 3,
+         "ftm": 5
+        },
+        {
+         "providerAthleteId": "4895758",
+         "name": "Cody Williams",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4433569",
+         "name": "Johni Broome",
+         "minutes": 7.01,
+         "pts": 0,
+         "reb": 0,
+         "ast": 1,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "5157587",
+         "name": "Rocco Zikarsky",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "5061585",
+         "name": "Isaiah Evans",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        }
+       ]
+      }
+     },
+     {
+      "runIndex": 207,
+      "label": "close",
+      "selectionRule": "among draws with the smallest |final margin| (1), the one whose total is nearest p50 total; ties → lowest runIndex",
+      "final": {
+       "home": 115,
+       "away": 114
+      },
+      "periods": [
+       {
+        "period": 1,
+        "label": "Q1",
+        "home": 34,
+        "away": 34
+       },
+       {
+        "period": 2,
+        "label": "Q2",
+        "home": 27,
+        "away": 17
+       },
+       {
+        "period": 3,
+        "label": "Q3",
+        "home": 23,
+        "away": 33
+       },
+       {
+        "period": 4,
+        "label": "Q4",
+        "home": 31,
+        "away": 30
+       }
+      ],
+      "overtimePeriods": 0,
+      "team": {
+       "home": {
+        "pts": 115,
+        "reb": 37,
+        "ast": 25,
+        "threePa": 54,
+        "threePm": 17,
+        "twoPm": 17,
+        "ftm": 30,
+        "fgm": 34
+       },
+       "away": {
+        "pts": 114,
+        "reb": 47,
+        "ast": 26,
+        "threePa": 35,
+        "threePm": 13,
+        "twoPm": 29,
+        "ftm": 17,
+        "fgm": 42
+       }
+      },
+      "players": {
+       "home": [
+        {
+         "providerAthleteId": "4709138",
+         "name": "Brandin Podziemski",
+         "minutes": 26.36,
+         "pts": 17,
+         "reb": 2,
+         "ast": 1,
+         "threePa": 7,
+         "threePm": 4,
+         "twoPm": 1,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "5175737",
+         "name": "Yaxel Lendeborg",
+         "minutes": 39.59,
+         "pts": 13,
+         "reb": 6,
+         "ast": 6,
+         "threePa": 4,
+         "threePm": 0,
+         "twoPm": 3,
+         "ftm": 7
+        },
+        {
+         "providerAthleteId": "3975",
+         "name": "Stephen Curry",
+         "minutes": 40.67,
+         "pts": 33,
+         "reb": 6,
+         "ast": 2,
+         "threePa": 21,
+         "threePm": 5,
+         "twoPm": 5,
+         "ftm": 8
+        },
+        {
+         "providerAthleteId": "6589",
+         "name": "Draymond Green",
+         "minutes": 14.54,
+         "pts": 6,
+         "reb": 4,
+         "ast": 3,
+         "threePa": 5,
+         "threePm": 2,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4997536",
+         "name": "Gui Santos",
+         "minutes": 17.33,
+         "pts": 0,
+         "reb": 4,
+         "ast": 1,
+         "threePa": 2,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4397886",
+         "name": "Charles Bassey",
+         "minutes": 13.55,
+         "pts": 8,
+         "reb": 5,
+         "ast": 2,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 3,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "3213",
+         "name": "Al Horford",
+         "minutes": 10.97,
+         "pts": 3,
+         "reb": 2,
+         "ast": 1,
+         "threePa": 2,
+         "threePm": 1,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4397040",
+         "name": "Brandon Williams",
+         "minutes": 25.37,
+         "pts": 15,
+         "reb": 2,
+         "ast": 7,
+         "threePa": 2,
+         "threePm": 1,
+         "twoPm": 3,
+         "ftm": 6
+        },
+        {
+         "providerAthleteId": "2990969",
+         "name": "Georges Niang",
+         "minutes": 16.92,
+         "pts": 15,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 6,
+         "threePm": 3,
+         "twoPm": 2,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "4897262",
+         "name": "Will Richard",
+         "minutes": 11.66,
+         "pts": 3,
+         "reb": 2,
+         "ast": 1,
+         "threePa": 4,
+         "threePm": 1,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "3134903",
+         "name": "Gary Payton II",
+         "minutes": 14.94,
+         "pts": 1,
+         "reb": 3,
+         "ast": 1,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "4433149",
+         "name": "LJ Cryer",
+         "minutes": 0.67,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4703396",
+         "name": "Graham Ike",
+         "minutes": 3.99,
+         "pts": 0,
+         "reb": 1,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897449",
+         "name": "Malevy Leons",
+         "minutes": 3.44,
+         "pts": 1,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 1
+        }
+       ],
+       "away": [
+        {
+         "providerAthleteId": "4431671",
+         "name": "Jaden McDaniels",
+         "minutes": 46.02,
+         "pts": 17,
+         "reb": 10,
+         "ast": 6,
+         "threePa": 5,
+         "threePm": 1,
+         "twoPm": 5,
+         "ftm": 4
+        },
+        {
+         "providerAthleteId": "4397002",
+         "name": "Ayo Dosunmu",
+         "minutes": 34.25,
+         "pts": 18,
+         "reb": 2,
+         "ast": 6,
+         "threePa": 7,
+         "threePm": 3,
+         "twoPm": 4,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "3032976",
+         "name": "Rudy Gobert",
+         "minutes": 39.73,
+         "pts": 10,
+         "reb": 19,
+         "ast": 1,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 3,
+         "ftm": 4
+        },
+        {
+         "providerAthleteId": "4433247",
+         "name": "Jonathan Kuminga",
+         "minutes": 48,
+         "pts": 40,
+         "reb": 9,
+         "ast": 4,
+         "threePa": 9,
+         "threePm": 6,
+         "twoPm": 9,
+         "ftm": 4
+        },
+        {
+         "providerAthleteId": "4432816",
+         "name": "LaMelo Ball",
+         "minutes": 36.9,
+         "pts": 14,
+         "reb": 3,
+         "ast": 6,
+         "threePa": 8,
+         "threePm": 2,
+         "twoPm": 3,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "3136196",
+         "name": "Trey Lyles",
+         "minutes": 16.99,
+         "pts": 7,
+         "reb": 2,
+         "ast": 2,
+         "threePa": 5,
+         "threePm": 1,
+         "twoPm": 2,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4592979",
+         "name": "Zyon Pullin",
+         "minutes": 14.95,
+         "pts": 5,
+         "reb": 1,
+         "ast": 1,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "4895758",
+         "name": "Cody Williams",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4433569",
+         "name": "Johni Broome",
+         "minutes": 3.16,
+         "pts": 3,
+         "reb": 1,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 1,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "5157587",
+         "name": "Rocco Zikarsky",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "5061585",
+         "name": "Isaiah Evans",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        }
+       ]
+      }
+     },
+     {
+      "runIndex": 1353,
+      "label": "high",
+      "selectionRule": "draw whose total is nearest the 95th-percentile total (260), then margin nearest p50 margin; ties → lowest runIndex",
+      "final": {
+       "home": 128,
+       "away": 132
+      },
+      "periods": [
+       {
+        "period": 1,
+        "label": "Q1",
+        "home": 35,
+        "away": 32
+       },
+       {
+        "period": 2,
+        "label": "Q2",
+        "home": 39,
+        "away": 32
+       },
+       {
+        "period": 3,
+        "label": "Q3",
+        "home": 32,
+        "away": 34
+       },
+       {
+        "period": 4,
+        "label": "Q4",
+        "home": 22,
+        "away": 34
+       }
+      ],
+      "overtimePeriods": 0,
+      "team": {
+       "home": {
+        "pts": 128,
+        "reb": 37,
+        "ast": 35,
+        "threePa": 41,
+        "threePm": 11,
+        "twoPm": 34,
+        "ftm": 27,
+        "fgm": 45
+       },
+       "away": {
+        "pts": 132,
+        "reb": 54,
+        "ast": 39,
+        "threePa": 33,
+        "threePm": 7,
+        "twoPm": 47,
+        "ftm": 17,
+        "fgm": 54
+       }
+      },
+      "players": {
+       "home": [
+        {
+         "providerAthleteId": "4709138",
+         "name": "Brandin Podziemski",
+         "minutes": 34.39,
+         "pts": 12,
+         "reb": 4,
+         "ast": 6,
+         "threePa": 6,
+         "threePm": 0,
+         "twoPm": 5,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "5175737",
+         "name": "Yaxel Lendeborg",
+         "minutes": 39.1,
+         "pts": 41,
+         "reb": 8,
+         "ast": 5,
+         "threePa": 6,
+         "threePm": 3,
+         "twoPm": 11,
+         "ftm": 10
+        },
+        {
+         "providerAthleteId": "3975",
+         "name": "Stephen Curry",
+         "minutes": 20.46,
+         "pts": 16,
+         "reb": 2,
+         "ast": 2,
+         "threePa": 5,
+         "threePm": 2,
+         "twoPm": 2,
+         "ftm": 6
+        },
+        {
+         "providerAthleteId": "6589",
+         "name": "Draymond Green",
+         "minutes": 21,
+         "pts": 8,
+         "reb": 4,
+         "ast": 5,
+         "threePa": 4,
+         "threePm": 2,
+         "twoPm": 1,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4997536",
+         "name": "Gui Santos",
+         "minutes": 20.06,
+         "pts": 3,
+         "reb": 3,
+         "ast": 2,
+         "threePa": 2,
+         "threePm": 0,
+         "twoPm": 1,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "4397886",
+         "name": "Charles Bassey",
+         "minutes": 13.39,
+         "pts": 4,
+         "reb": 3,
+         "ast": 4,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "3213",
+         "name": "Al Horford",
+         "minutes": 17.62,
+         "pts": 6,
+         "reb": 5,
+         "ast": 2,
+         "threePa": 4,
+         "threePm": 0,
+         "twoPm": 3,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4397040",
+         "name": "Brandon Williams",
+         "minutes": 23.07,
+         "pts": 12,
+         "reb": 2,
+         "ast": 4,
+         "threePa": 7,
+         "threePm": 0,
+         "twoPm": 3,
+         "ftm": 6
+        },
+        {
+         "providerAthleteId": "2990969",
+         "name": "Georges Niang",
+         "minutes": 15.27,
+         "pts": 4,
+         "reb": 3,
+         "ast": 3,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897262",
+         "name": "Will Richard",
+         "minutes": 8.35,
+         "pts": 6,
+         "reb": 1,
+         "ast": 0,
+         "threePa": 3,
+         "threePm": 2,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "3134903",
+         "name": "Gary Payton II",
+         "minutes": 12.11,
+         "pts": 6,
+         "reb": 1,
+         "ast": 2,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 3,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4433149",
+         "name": "LJ Cryer",
+         "minutes": 6.96,
+         "pts": 6,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 2,
+         "threePm": 2,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4703396",
+         "name": "Graham Ike",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897449",
+         "name": "Malevy Leons",
+         "minutes": 8.22,
+         "pts": 4,
+         "reb": 1,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 1,
+         "ftm": 2
+        }
+       ],
+       "away": [
+        {
+         "providerAthleteId": "4431671",
+         "name": "Jaden McDaniels",
+         "minutes": 33.08,
+         "pts": 21,
+         "reb": 3,
+         "ast": 4,
+         "threePa": 7,
+         "threePm": 2,
+         "twoPm": 7,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "4397002",
+         "name": "Ayo Dosunmu",
+         "minutes": 27.86,
+         "pts": 16,
+         "reb": 8,
+         "ast": 4,
+         "threePa": 4,
+         "threePm": 0,
+         "twoPm": 7,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "3032976",
+         "name": "Rudy Gobert",
+         "minutes": 26.94,
+         "pts": 15,
+         "reb": 13,
+         "ast": 2,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 6,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "4433247",
+         "name": "Jonathan Kuminga",
+         "minutes": 43.76,
+         "pts": 16,
+         "reb": 6,
+         "ast": 6,
+         "threePa": 4,
+         "threePm": 0,
+         "twoPm": 6,
+         "ftm": 4
+        },
+        {
+         "providerAthleteId": "4432816",
+         "name": "LaMelo Ball",
+         "minutes": 37.86,
+         "pts": 32,
+         "reb": 9,
+         "ast": 14,
+         "threePa": 10,
+         "threePm": 4,
+         "twoPm": 9,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "3136196",
+         "name": "Trey Lyles",
+         "minutes": 22,
+         "pts": 7,
+         "reb": 6,
+         "ast": 3,
+         "threePa": 2,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "4592979",
+         "name": "Zyon Pullin",
+         "minutes": 17.4,
+         "pts": 4,
+         "reb": 4,
+         "ast": 4,
+         "threePa": 3,
+         "threePm": 1,
+         "twoPm": 0,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "4895758",
+         "name": "Cody Williams",
+         "minutes": 23.38,
+         "pts": 18,
+         "reb": 4,
+         "ast": 2,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 9,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4433569",
+         "name": "Johni Broome",
+         "minutes": 3.53,
+         "pts": 2,
+         "reb": 1,
+         "ast": 0,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 1,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "5157587",
+         "name": "Rocco Zikarsky",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "5061585",
+         "name": "Isaiah Evans",
+         "minutes": 4.19,
+         "pts": 1,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 1
+        }
+       ]
+      }
+     },
+     {
+      "runIndex": 631,
+      "label": "low",
+      "selectionRule": "draw whose total is nearest the 5th-percentile total (200), then margin nearest p50 margin; ties → lowest runIndex",
+      "final": {
+       "home": 98,
+       "away": 102
+      },
+      "periods": [
+       {
+        "period": 1,
+        "label": "Q1",
+        "home": 22,
+        "away": 36
+       },
+       {
+        "period": 2,
+        "label": "Q2",
+        "home": 31,
+        "away": 22
+       },
+       {
+        "period": 3,
+        "label": "Q3",
+        "home": 17,
+        "away": 25
+       },
+       {
+        "period": 4,
+        "label": "Q4",
+        "home": 28,
+        "away": 19
+       }
+      ],
+      "overtimePeriods": 0,
+      "team": {
+       "home": {
+        "pts": 98,
+        "reb": 36,
+        "ast": 24,
+        "threePa": 33,
+        "threePm": 11,
+        "twoPm": 22,
+        "ftm": 21,
+        "fgm": 33
+       },
+       "away": {
+        "pts": 102,
+        "reb": 34,
+        "ast": 25,
+        "threePa": 33,
+        "threePm": 19,
+        "twoPm": 17,
+        "ftm": 11,
+        "fgm": 36
+       }
+      },
+      "players": {
+       "home": [
+        {
+         "providerAthleteId": "4709138",
+         "name": "Brandin Podziemski",
+         "minutes": 32.77,
+         "pts": 20,
+         "reb": 3,
+         "ast": 4,
+         "threePa": 9,
+         "threePm": 4,
+         "twoPm": 3,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "5175737",
+         "name": "Yaxel Lendeborg",
+         "minutes": 31.03,
+         "pts": 12,
+         "reb": 4,
+         "ast": 5,
+         "threePa": 2,
+         "threePm": 1,
+         "twoPm": 4,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "3975",
+         "name": "Stephen Curry",
+         "minutes": 38.11,
+         "pts": 11,
+         "reb": 3,
+         "ast": 6,
+         "threePa": 8,
+         "threePm": 1,
+         "twoPm": 1,
+         "ftm": 6
+        },
+        {
+         "providerAthleteId": "6589",
+         "name": "Draymond Green",
+         "minutes": 33.76,
+         "pts": 8,
+         "reb": 3,
+         "ast": 1,
+         "threePa": 5,
+         "threePm": 1,
+         "twoPm": 2,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "4997536",
+         "name": "Gui Santos",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4397886",
+         "name": "Charles Bassey",
+         "minutes": 27.77,
+         "pts": 15,
+         "reb": 10,
+         "ast": 2,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 6,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "3213",
+         "name": "Al Horford",
+         "minutes": 18.65,
+         "pts": 0,
+         "reb": 2,
+         "ast": 4,
+         "threePa": 3,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4397040",
+         "name": "Brandon Williams",
+         "minutes": 14.06,
+         "pts": 6,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 1,
+         "ftm": 4
+        },
+        {
+         "providerAthleteId": "2990969",
+         "name": "Georges Niang",
+         "minutes": 12.42,
+         "pts": 4,
+         "reb": 3,
+         "ast": 1,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897262",
+         "name": "Will Richard",
+         "minutes": 3.62,
+         "pts": 4,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 2,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "3134903",
+         "name": "Gary Payton II",
+         "minutes": 11.68,
+         "pts": 10,
+         "reb": 3,
+         "ast": 0,
+         "threePa": 2,
+         "threePm": 2,
+         "twoPm": 1,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "4433149",
+         "name": "LJ Cryer",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4703396",
+         "name": "Graham Ike",
+         "minutes": 5.42,
+         "pts": 6,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 2,
+         "threePm": 2,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897449",
+         "name": "Malevy Leons",
+         "minutes": 10.71,
+         "pts": 2,
+         "reb": 5,
+         "ast": 1,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 2
+        }
+       ],
+       "away": [
+        {
+         "providerAthleteId": "4431671",
+         "name": "Jaden McDaniels",
+         "minutes": 44.48,
+         "pts": 15,
+         "reb": 7,
+         "ast": 3,
+         "threePa": 4,
+         "threePm": 3,
+         "twoPm": 2,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "4397002",
+         "name": "Ayo Dosunmu",
+         "minutes": 41.28,
+         "pts": 17,
+         "reb": 4,
+         "ast": 3,
+         "threePa": 9,
+         "threePm": 4,
+         "twoPm": 2,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "3032976",
+         "name": "Rudy Gobert",
+         "minutes": 46.83,
+         "pts": 10,
+         "reb": 10,
+         "ast": 3,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 4,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "4433247",
+         "name": "Jonathan Kuminga",
+         "minutes": 48,
+         "pts": 15,
+         "reb": 6,
+         "ast": 6,
+         "threePa": 3,
+         "threePm": 3,
+         "twoPm": 1,
+         "ftm": 4
+        },
+        {
+         "providerAthleteId": "4432816",
+         "name": "LaMelo Ball",
+         "minutes": 31.75,
+         "pts": 34,
+         "reb": 4,
+         "ast": 9,
+         "threePa": 11,
+         "threePm": 8,
+         "twoPm": 5,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "3136196",
+         "name": "Trey Lyles",
+         "minutes": 11.01,
+         "pts": 0,
+         "reb": 1,
+         "ast": 1,
+         "threePa": 2,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4592979",
+         "name": "Zyon Pullin",
+         "minutes": 0.26,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4895758",
+         "name": "Cody Williams",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4433569",
+         "name": "Johni Broome",
+         "minutes": 11.93,
+         "pts": 11,
+         "reb": 1,
+         "ast": 0,
+         "threePa": 2,
+         "threePm": 1,
+         "twoPm": 3,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "5157587",
+         "name": "Rocco Zikarsky",
+         "minutes": 4.46,
+         "pts": 0,
+         "reb": 1,
+         "ast": 0,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "5061585",
+         "name": "Isaiah Evans",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        }
+       ]
+      }
+     },
+     {
+      "runIndex": 2857,
+      "label": "upset",
+      "selectionRule": "the sim underdog (home, pHome 0.3826) wins in 3826 draws; among them, the draw nearest their median (margin, total) in sd units; ties → lowest runIndex",
+      "final": {
+       "home": 119,
+       "away": 111
+      },
+      "periods": [
+       {
+        "period": 1,
+        "label": "Q1",
+        "home": 30,
+        "away": 18
+       },
+       {
+        "period": 2,
+        "label": "Q2",
+        "home": 27,
+        "away": 34
+       },
+       {
+        "period": 3,
+        "label": "Q3",
+        "home": 24,
+        "away": 33
+       },
+       {
+        "period": 4,
+        "label": "Q4",
+        "home": 38,
+        "away": 26
+       }
+      ],
+      "overtimePeriods": 0,
+      "team": {
+       "home": {
+        "pts": 119,
+        "reb": 47,
+        "ast": 29,
+        "threePa": 46,
+        "threePm": 24,
+        "twoPm": 16,
+        "ftm": 15,
+        "fgm": 40
+       },
+       "away": {
+        "pts": 111,
+        "reb": 47,
+        "ast": 28,
+        "threePa": 42,
+        "threePm": 17,
+        "twoPm": 23,
+        "ftm": 14,
+        "fgm": 40
+       }
+      },
+      "players": {
+       "home": [
+        {
+         "providerAthleteId": "4709138",
+         "name": "Brandin Podziemski",
+         "minutes": 35.46,
+         "pts": 23,
+         "reb": 6,
+         "ast": 6,
+         "threePa": 6,
+         "threePm": 4,
+         "twoPm": 4,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "5175737",
+         "name": "Yaxel Lendeborg",
+         "minutes": 30.57,
+         "pts": 3,
+         "reb": 9,
+         "ast": 5,
+         "threePa": 3,
+         "threePm": 0,
+         "twoPm": 1,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "3975",
+         "name": "Stephen Curry",
+         "minutes": 24.4,
+         "pts": 20,
+         "reb": 6,
+         "ast": 2,
+         "threePa": 10,
+         "threePm": 6,
+         "twoPm": 0,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "6589",
+         "name": "Draymond Green",
+         "minutes": 22.68,
+         "pts": 0,
+         "reb": 4,
+         "ast": 2,
+         "threePa": 4,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4997536",
+         "name": "Gui Santos",
+         "minutes": 12.24,
+         "pts": 11,
+         "reb": 3,
+         "ast": 2,
+         "threePa": 2,
+         "threePm": 2,
+         "twoPm": 2,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "4397886",
+         "name": "Charles Bassey",
+         "minutes": 7.38,
+         "pts": 2,
+         "reb": 3,
+         "ast": 1,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 1,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "3213",
+         "name": "Al Horford",
+         "minutes": 25.39,
+         "pts": 5,
+         "reb": 4,
+         "ast": 3,
+         "threePa": 5,
+         "threePm": 1,
+         "twoPm": 1,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4397040",
+         "name": "Brandon Williams",
+         "minutes": 19.46,
+         "pts": 15,
+         "reb": 5,
+         "ast": 6,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 4,
+         "ftm": 7
+        },
+        {
+         "providerAthleteId": "2990969",
+         "name": "Georges Niang",
+         "minutes": 17.81,
+         "pts": 14,
+         "reb": 1,
+         "ast": 2,
+         "threePa": 5,
+         "threePm": 4,
+         "twoPm": 1,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897262",
+         "name": "Will Richard",
+         "minutes": 21.93,
+         "pts": 7,
+         "reb": 2,
+         "ast": 0,
+         "threePa": 5,
+         "threePm": 2,
+         "twoPm": 0,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "3134903",
+         "name": "Gary Payton II",
+         "minutes": 8.48,
+         "pts": 6,
+         "reb": 2,
+         "ast": 0,
+         "threePa": 2,
+         "threePm": 2,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4433149",
+         "name": "LJ Cryer",
+         "minutes": 8.37,
+         "pts": 10,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 2,
+         "threePm": 2,
+         "twoPm": 2,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4703396",
+         "name": "Graham Ike",
+         "minutes": 5.83,
+         "pts": 3,
+         "reb": 2,
+         "ast": 0,
+         "threePa": 1,
+         "threePm": 1,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4897449",
+         "name": "Malevy Leons",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        }
+       ],
+       "away": [
+        {
+         "providerAthleteId": "4431671",
+         "name": "Jaden McDaniels",
+         "minutes": 46.41,
+         "pts": 20,
+         "reb": 5,
+         "ast": 3,
+         "threePa": 6,
+         "threePm": 3,
+         "twoPm": 5,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "4397002",
+         "name": "Ayo Dosunmu",
+         "minutes": 40.45,
+         "pts": 27,
+         "reb": 5,
+         "ast": 2,
+         "threePa": 10,
+         "threePm": 4,
+         "twoPm": 6,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "3032976",
+         "name": "Rudy Gobert",
+         "minutes": 47.75,
+         "pts": 12,
+         "reb": 14,
+         "ast": 9,
+         "threePa": 1,
+         "threePm": 0,
+         "twoPm": 4,
+         "ftm": 4
+        },
+        {
+         "providerAthleteId": "4433247",
+         "name": "Jonathan Kuminga",
+         "minutes": 26.27,
+         "pts": 9,
+         "reb": 3,
+         "ast": 2,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 3,
+         "ftm": 3
+        },
+        {
+         "providerAthleteId": "4432816",
+         "name": "LaMelo Ball",
+         "minutes": 39.11,
+         "pts": 30,
+         "reb": 10,
+         "ast": 8,
+         "threePa": 21,
+         "threePm": 9,
+         "twoPm": 1,
+         "ftm": 1
+        },
+        {
+         "providerAthleteId": "3136196",
+         "name": "Trey Lyles",
+         "minutes": 18.98,
+         "pts": 13,
+         "reb": 3,
+         "ast": 1,
+         "threePa": 2,
+         "threePm": 1,
+         "twoPm": 4,
+         "ftm": 2
+        },
+        {
+         "providerAthleteId": "4592979",
+         "name": "Zyon Pullin",
+         "minutes": 9.69,
+         "pts": 0,
+         "reb": 4,
+         "ast": 2,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4895758",
+         "name": "Cody Williams",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "4433569",
+         "name": "Johni Broome",
+         "minutes": 11.01,
+         "pts": 0,
+         "reb": 3,
+         "ast": 1,
+         "threePa": 2,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "5157587",
+         "name": "Rocco Zikarsky",
+         "minutes": 0,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        },
+        {
+         "providerAthleteId": "5061585",
+         "name": "Isaiah Evans",
+         "minutes": 0.33,
+         "pts": 0,
+         "reb": 0,
+         "ast": 0,
+         "threePa": 0,
+         "threePm": 0,
+         "twoPm": 0,
+         "ftm": 0
+        }
+       ]
+      }
+     }
+    ],
+    "players": {
+     "home": [
+      {
+       "providerAthleteId": "4709138",
+       "name": "Brandin Podziemski",
+       "expectedMinutes": 33.8,
+       "minutesSd": 6.82,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 111,
+       "gamesThisSeason": 29,
+       "gamesPriorSeason": 82,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9391,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.5126,
+        "reb": 0.1643,
+        "ast": 0.1241,
+        "threePm": 0.0767,
+        "threePa": 0.1931,
+        "twoPm": 0.0998,
+        "ftm": 0.0831
+       },
+       "p3": 0.3852,
+       "playRate": 0.9779,
+       "playRateInput": 0.9749,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 33.8,
+        "sd": 6.82,
+        "p10": 25.1,
+        "p25": 29.14,
+        "p50": 33.63,
+        "p75": 38.28,
+        "p90": 43.01
+       },
+       "pts": {
+        "mean": 16.1,
+        "sd": 6.72,
+        "p10": 8,
+        "p25": 11,
+        "p50": 16,
+        "p75": 20,
+        "p90": 25
+       },
+       "reb": {
+        "mean": 5.44,
+        "sd": 2.65,
+        "p10": 2,
+        "p25": 4,
+        "p50": 5,
+        "p75": 7,
+        "p90": 9
+       },
+       "ast": {
+        "mean": 3.94,
+        "sd": 2.1,
+        "p10": 1,
+        "p25": 2,
+        "p50": 4,
+        "p75": 5,
+        "p90": 7
+       },
+       "threePm": {
+        "mean": 2.5,
+        "sd": 1.67,
+        "p10": 1,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 5
+       },
+       "threePa": {
+        "mean": 6.53,
+        "sd": 2.89,
+        "p10": 3,
+        "p25": 4,
+        "p50": 6,
+        "p75": 8,
+        "p90": 10
+       },
+       "twoPm": {
+        "mean": 3.05,
+        "sd": 1.91,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 4,
+        "p90": 6
+       },
+       "ftm": {
+        "mean": 2.52,
+        "sd": 1.76,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "pra": {
+        "mean": 25.48,
+        "sd": 8.5,
+        "p10": 15,
+        "p25": 19,
+        "p50": 25,
+        "p75": 31,
+        "p90": 37
+       },
+       "ptsAst": {
+        "mean": 20.04,
+        "sd": 7.47,
+        "p10": 11,
+        "p25": 15,
+        "p50": 19,
+        "p75": 25,
+        "p90": 30
+       },
+       "ptsReb": {
+        "mean": 21.53,
+        "sd": 7.73,
+        "p10": 12,
+        "p25": 16,
+        "p50": 21,
+        "p75": 26,
+        "p90": 32
+       }
+      },
+      {
+       "providerAthleteId": "5175737",
+       "name": "Yaxel Lendeborg",
+       "expectedMinutes": 32.83,
+       "minutesSd": 6.51,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 31,
+       "gamesThisSeason": 31,
+       "gamesPriorSeason": 0,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.8861,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.5456,
+        "reb": 0.2173,
+        "ast": 0.1365,
+        "threePm": 0.0507,
+        "threePa": 0.1555,
+        "twoPm": 0.1486,
+        "ftm": 0.0963
+       },
+       "p3": 0.3415,
+       "playRate": 0.9698,
+       "playRateInput": 0.9722,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 32.83,
+        "sd": 6.51,
+        "p10": 24.78,
+        "p25": 28.28,
+        "p50": 32.54,
+        "p75": 37.18,
+        "p90": 41.57
+       },
+       "pts": {
+        "mean": 16.85,
+        "sd": 6.8,
+        "p10": 8,
+        "p25": 12,
+        "p50": 16,
+        "p75": 21,
+        "p90": 26
+       },
+       "reb": {
+        "mean": 7.02,
+        "sd": 3.12,
+        "p10": 3,
+        "p25": 5,
+        "p50": 7,
+        "p75": 9,
+        "p90": 11
+       },
+       "ast": {
+        "mean": 4.22,
+        "sd": 2.17,
+        "p10": 2,
+        "p25": 3,
+        "p50": 4,
+        "p75": 6,
+        "p90": 7
+       },
+       "threePm": {
+        "mean": 1.74,
+        "sd": 1.36,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "threePa": {
+        "mean": 5.11,
+        "sd": 2.47,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 7,
+        "p90": 8
+       },
+       "twoPm": {
+        "mean": 4.38,
+        "sd": 2.36,
+        "p10": 2,
+        "p25": 3,
+        "p50": 4,
+        "p75": 6,
+        "p90": 8
+       },
+       "ftm": {
+        "mean": 2.87,
+        "sd": 1.88,
+        "p10": 1,
+        "p25": 1,
+        "p50": 3,
+        "p75": 4,
+        "p90": 5
+       },
+       "pra": {
+        "mean": 28.09,
+        "sd": 9.01,
+        "p10": 17,
+        "p25": 22,
+        "p50": 27,
+        "p75": 34,
+        "p90": 40
+       },
+       "ptsAst": {
+        "mean": 21.07,
+        "sd": 7.64,
+        "p10": 12,
+        "p25": 16,
+        "p50": 20,
+        "p75": 26,
+        "p90": 31
+       },
+       "ptsReb": {
+        "mean": 23.87,
+        "sd": 8.15,
+        "p10": 14,
+        "p25": 18,
+        "p50": 23,
+        "p75": 29,
+        "p90": 34
+       }
+      },
+      {
+       "providerAthleteId": "3975",
+       "name": "Stephen Curry",
+       "expectedMinutes": 28.75,
+       "minutesSd": 7.51,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 61,
+       "gamesThisSeason": 18,
+       "gamesPriorSeason": 43,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9188,
+       "availability": "active",
+       "injuryStatus": "Day-To-Day",
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.8741,
+        "reb": 0.1282,
+        "ast": 0.1453,
+        "threePm": 0.1442,
+        "threePa": 0.3451,
+        "twoPm": 0.1306,
+        "ftm": 0.1806
+       },
+       "p3": 0.4032,
+       "playRate": 0.9765,
+       "playRateInput": 0.9746,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 28.75,
+        "sd": 7.51,
+        "p10": 19.19,
+        "p25": 23.52,
+        "p50": 28.54,
+        "p75": 33.8,
+        "p90": 38.48
+       },
+       "pts": {
+        "mean": 23.29,
+        "sd": 8.76,
+        "p10": 12,
+        "p25": 17,
+        "p50": 23,
+        "p75": 29,
+        "p90": 35
+       },
+       "reb": {
+        "mean": 3.62,
+        "sd": 2.17,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 5,
+        "p90": 7
+       },
+       "ast": {
+        "mean": 3.91,
+        "sd": 2.13,
+        "p10": 1,
+        "p25": 2,
+        "p50": 4,
+        "p75": 5,
+        "p90": 7
+       },
+       "threePm": {
+        "mean": 4.02,
+        "sd": 2.23,
+        "p10": 1,
+        "p25": 2,
+        "p50": 4,
+        "p75": 5,
+        "p90": 7
+       },
+       "threePa": {
+        "mean": 9.94,
+        "sd": 4.05,
+        "p10": 5,
+        "p25": 7,
+        "p50": 10,
+        "p75": 12,
+        "p90": 15
+       },
+       "twoPm": {
+        "mean": 3.32,
+        "sd": 2.05,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 5,
+        "p90": 6
+       },
+       "ftm": {
+        "mean": 4.59,
+        "sd": 2.58,
+        "p10": 2,
+        "p25": 3,
+        "p50": 4,
+        "p75": 6,
+        "p90": 8
+       },
+       "pra": {
+        "mean": 30.83,
+        "sd": 10.49,
+        "p10": 18,
+        "p25": 23,
+        "p50": 30,
+        "p75": 38,
+        "p90": 45
+       },
+       "ptsAst": {
+        "mean": 27.21,
+        "sd": 9.63,
+        "p10": 15,
+        "p25": 20,
+        "p50": 27,
+        "p75": 33,
+        "p90": 40
+       },
+       "ptsReb": {
+        "mean": 26.92,
+        "sd": 9.61,
+        "p10": 15,
+        "p25": 20,
+        "p50": 26,
+        "p75": 33,
+        "p90": 40
+       }
+      },
+      {
+       "providerAthleteId": "6589",
+       "name": "Draymond Green",
+       "expectedMinutes": 25.53,
+       "minutesSd": 6.41,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 91,
+       "gamesThisSeason": 23,
+       "gamesPriorSeason": 68,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9257,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.2612,
+        "reb": 0.1859,
+        "ast": 0.204,
+        "threePm": 0.042,
+        "threePa": 0.1346,
+        "twoPm": 0.0522,
+        "ftm": 0.0308
+       },
+       "p3": 0.3311,
+       "playRate": 0.9731,
+       "playRateInput": 0.9749,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 25.53,
+        "sd": 6.41,
+        "p10": 17.53,
+        "p25": 21.14,
+        "p50": 25.33,
+        "p75": 29.68,
+        "p90": 33.9
+       },
+       "pts": {
+        "mean": 6.52,
+        "sd": 4.25,
+        "p10": 1,
+        "p25": 3,
+        "p50": 6,
+        "p75": 9,
+        "p90": 12
+       },
+       "reb": {
+        "mean": 4.66,
+        "sd": 2.55,
+        "p10": 2,
+        "p25": 3,
+        "p50": 4,
+        "p75": 6,
+        "p90": 8
+       },
+       "ast": {
+        "mean": 4.93,
+        "sd": 2.55,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 7,
+        "p90": 8
+       },
+       "threePm": {
+        "mean": 1.14,
+        "sd": 1.11,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePa": {
+        "mean": 3.44,
+        "sd": 2.06,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 5,
+        "p90": 6
+       },
+       "twoPm": {
+        "mean": 1.19,
+        "sd": 1.14,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "ftm": {
+        "mean": 0.7,
+        "sd": 0.87,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "pra": {
+        "mean": 16.11,
+        "sd": 6.63,
+        "p10": 8,
+        "p25": 11,
+        "p50": 15,
+        "p75": 20,
+        "p90": 25
+       },
+       "ptsAst": {
+        "mean": 11.45,
+        "sd": 5.46,
+        "p10": 5,
+        "p25": 7,
+        "p50": 11,
+        "p75": 15,
+        "p90": 19
+       },
+       "ptsReb": {
+        "mean": 11.18,
+        "sd": 5.37,
+        "p10": 5,
+        "p25": 7,
+        "p50": 11,
+        "p75": 14,
+        "p90": 18
+       }
+      },
+      {
+       "providerAthleteId": "4997536",
+       "name": "Gui Santos",
+       "expectedMinutes": 22.1,
+       "minutesSd": 6.88,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 96,
+       "gamesThisSeason": 28,
+       "gamesPriorSeason": 68,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9141,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.4445,
+        "reb": 0.1786,
+        "ast": 0.1113,
+        "threePm": 0.0508,
+        "threePa": 0.1471,
+        "twoPm": 0.1072,
+        "ftm": 0.0776
+       },
+       "p3": 0.3506,
+       "playRate": 0.9719,
+       "playRateInput": 0.9734,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 22.1,
+        "sd": 6.88,
+        "p10": 13.44,
+        "p25": 17.37,
+        "p50": 21.81,
+        "p75": 26.5,
+        "p90": 31.02
+       },
+       "pts": {
+        "mean": 9.22,
+        "sd": 5.29,
+        "p10": 3,
+        "p25": 5,
+        "p50": 9,
+        "p75": 12,
+        "p90": 16
+       },
+       "reb": {
+        "mean": 3.86,
+        "sd": 2.37,
+        "p10": 1,
+        "p25": 2,
+        "p50": 4,
+        "p75": 5,
+        "p90": 7
+       },
+       "ast": {
+        "mean": 2.33,
+        "sd": 1.69,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 5
+       },
+       "threePm": {
+        "mean": 1.14,
+        "sd": 1.13,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePa": {
+        "mean": 3.26,
+        "sd": 2.08,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 4,
+        "p90": 6
+       },
+       "twoPm": {
+        "mean": 2.12,
+        "sd": 1.63,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "ftm": {
+        "mean": 1.55,
+        "sd": 1.38,
+        "p10": 0,
+        "p25": 1,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "pra": {
+        "mean": 15.41,
+        "sd": 7.15,
+        "p10": 7,
+        "p25": 10,
+        "p50": 15,
+        "p75": 20,
+        "p90": 25
+       },
+       "ptsAst": {
+        "mean": 11.55,
+        "sd": 6,
+        "p10": 4,
+        "p25": 7,
+        "p50": 11,
+        "p75": 15,
+        "p90": 20
+       },
+       "ptsReb": {
+        "mean": 13.08,
+        "sd": 6.41,
+        "p10": 5,
+        "p25": 8,
+        "p50": 12,
+        "p75": 17,
+        "p90": 22
+       }
+      },
+      {
+       "providerAthleteId": "4397886",
+       "name": "Charles Bassey",
+       "expectedMinutes": 16.89,
+       "minutesSd": 7.38,
+       "starterRate": 0.6,
+       "basis": "v1-blended-history",
+       "gamesUsed": 42,
+       "gamesThisSeason": 29,
+       "gamesPriorSeason": 13,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.8367,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.5056,
+        "reb": 0.3361,
+        "ast": 0.0696,
+        "threePm": 0.009,
+        "threePa": 0.0288,
+        "twoPm": 0.2001,
+        "ftm": 0.0782
+       },
+       "p3": 0.3521,
+       "playRate": 0.9363,
+       "playRateInput": 0.9418,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 16.89,
+        "sd": 7.38,
+        "p10": 7.47,
+        "p25": 11.65,
+        "p50": 16.47,
+        "p75": 21.85,
+        "p90": 26.72
+       },
+       "pts": {
+        "mean": 7.71,
+        "sd": 5.28,
+        "p10": 2,
+        "p25": 4,
+        "p50": 7,
+        "p75": 11,
+        "p90": 15
+       },
+       "reb": {
+        "mean": 5.59,
+        "sd": 3.51,
+        "p10": 1,
+        "p25": 3,
+        "p50": 5,
+        "p75": 8,
+        "p90": 10
+       },
+       "ast": {
+        "mean": 1.1,
+        "sd": 1.16,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePm": {
+        "mean": 0.16,
+        "sd": 0.41,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "threePa": {
+        "mean": 0.49,
+        "sd": 0.72,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "twoPm": {
+        "mean": 3.01,
+        "sd": 2.25,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 4,
+        "p90": 6
+       },
+       "ftm": {
+        "mean": 1.2,
+        "sd": 1.24,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "pra": {
+        "mean": 14.39,
+        "sd": 8.11,
+        "p10": 5,
+        "p25": 8,
+        "p50": 13,
+        "p75": 19,
+        "p90": 25
+       },
+       "ptsAst": {
+        "mean": 8.81,
+        "sd": 5.75,
+        "p10": 2,
+        "p25": 4,
+        "p50": 8,
+        "p75": 12,
+        "p90": 17
+       },
+       "ptsReb": {
+        "mean": 13.3,
+        "sd": 7.63,
+        "p10": 4,
+        "p25": 8,
+        "p50": 12,
+        "p75": 18,
+        "p90": 24
+       }
+      },
+      {
+       "providerAthleteId": "3213",
+       "name": "Al Horford",
+       "expectedMinutes": 15.53,
+       "minutesSd": 6.07,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 72,
+       "gamesThisSeason": 27,
+       "gamesPriorSeason": 45,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.8882,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.3489,
+        "reb": 0.2181,
+        "ast": 0.1171,
+        "threePm": 0.0669,
+        "threePa": 0.2016,
+        "twoPm": 0.0639,
+        "ftm": 0.0204
+       },
+       "p3": 0.3426,
+       "playRate": 0.9735,
+       "playRateInput": 0.9748,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 15.53,
+        "sd": 6.07,
+        "p10": 7.86,
+        "p25": 11.27,
+        "p50": 15.23,
+        "p75": 19.44,
+        "p90": 23.42
+       },
+       "pts": {
+        "mean": 5.34,
+        "sd": 4.18,
+        "p10": 0,
+        "p25": 2,
+        "p50": 5,
+        "p75": 8,
+        "p90": 11
+       },
+       "reb": {
+        "mean": 3.34,
+        "sd": 2.32,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 5,
+        "p90": 6
+       },
+       "ast": {
+        "mean": 1.73,
+        "sd": 1.47,
+        "p10": 0,
+        "p25": 1,
+        "p50": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "threePm": {
+        "mean": 1.08,
+        "sd": 1.13,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePa": {
+        "mean": 3.15,
+        "sd": 2.17,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 4,
+        "p90": 6
+       },
+       "twoPm": {
+        "mean": 0.91,
+        "sd": 1.02,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 1,
+        "p90": 2
+       },
+       "ftm": {
+        "mean": 0.29,
+        "sd": 0.56,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "pra": {
+        "mean": 10.42,
+        "sd": 5.98,
+        "p10": 3,
+        "p25": 6,
+        "p50": 10,
+        "p75": 14,
+        "p90": 18
+       },
+       "ptsAst": {
+        "mean": 7.08,
+        "sd": 4.76,
+        "p10": 1,
+        "p25": 4,
+        "p50": 6,
+        "p75": 10,
+        "p90": 13
+       },
+       "ptsReb": {
+        "mean": 8.69,
+        "sd": 5.35,
+        "p10": 2,
+        "p25": 5,
+        "p50": 8,
+        "p75": 12,
+        "p90": 16
+       }
+      },
+      {
+       "providerAthleteId": "4397040",
+       "name": "Brandon Williams",
+       "expectedMinutes": 15.31,
+       "minutesSd": 5.28,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 90,
+       "gamesThisSeason": 24,
+       "gamesPriorSeason": 66,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9004,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.6115,
+        "reb": 0.1341,
+        "ast": 0.1552,
+        "threePm": 0.0336,
+        "threePa": 0.1275,
+        "twoPm": 0.1698,
+        "ftm": 0.1712
+       },
+       "p3": 0.3114,
+       "playRate": 0.9754,
+       "playRateInput": 0.9749,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 15.31,
+        "sd": 5.28,
+        "p10": 8.68,
+        "p25": 11.67,
+        "p50": 15.1,
+        "p75": 18.67,
+        "p90": 22.31
+       },
+       "pts": {
+        "mean": 8.88,
+        "sd": 5.23,
+        "p10": 3,
+        "p25": 5,
+        "p50": 8,
+        "p75": 12,
+        "p90": 16
+       },
+       "reb": {
+        "mean": 2.01,
+        "sd": 1.6,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "ast": {
+        "mean": 2.24,
+        "sd": 1.67,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "threePm": {
+        "mean": 0.61,
+        "sd": 0.81,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "threePa": {
+        "mean": 1.94,
+        "sd": 1.55,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "twoPm": {
+        "mean": 2.35,
+        "sd": 1.77,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 5
+       },
+       "ftm": {
+        "mean": 2.34,
+        "sd": 1.79,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 5
+       },
+       "pra": {
+        "mean": 13.13,
+        "sd": 6.59,
+        "p10": 5,
+        "p25": 8,
+        "p50": 12,
+        "p75": 17,
+        "p90": 22
+       },
+       "ptsAst": {
+        "mean": 11.12,
+        "sd": 5.93,
+        "p10": 4,
+        "p25": 7,
+        "p50": 10,
+        "p75": 15,
+        "p90": 19
+       },
+       "ptsReb": {
+        "mean": 10.89,
+        "sd": 5.87,
+        "p10": 4,
+        "p25": 7,
+        "p50": 10,
+        "p75": 15,
+        "p90": 19
+       }
+      },
+      {
+       "providerAthleteId": "2990969",
+       "name": "Georges Niang",
+       "expectedMinutes": 14.53,
+       "minutesSd": 4.54,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 31,
+       "gamesThisSeason": 31,
+       "gamesPriorSeason": 0,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.8084,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.3758,
+        "reb": 0.1447,
+        "ast": 0.0912,
+        "threePm": 0.0602,
+        "threePa": 0.2171,
+        "twoPm": 0.082,
+        "ftm": 0.0311
+       },
+       "p3": 0.3206,
+       "playRate": 0.9605,
+       "playRateInput": 0.9589,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 14.53,
+        "sd": 4.54,
+        "p10": 8.85,
+        "p25": 11.4,
+        "p50": 14.28,
+        "p75": 17.4,
+        "p90": 20.44
+       },
+       "pts": {
+        "mean": 5.57,
+        "sd": 4.05,
+        "p10": 0,
+        "p25": 3,
+        "p50": 5,
+        "p75": 8,
+        "p90": 11
+       },
+       "reb": {
+        "mean": 2.08,
+        "sd": 1.61,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "ast": {
+        "mean": 1.26,
+        "sd": 1.18,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePm": {
+        "mean": 1.01,
+        "sd": 1.05,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 2
+       },
+       "threePa": {
+        "mean": 3.13,
+        "sd": 2.05,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 4,
+        "p90": 6
+       },
+       "twoPm": {
+        "mean": 1.07,
+        "sd": 1.11,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "ftm": {
+        "mean": 0.4,
+        "sd": 0.66,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "pra": {
+        "mean": 8.9,
+        "sd": 4.98,
+        "p10": 3,
+        "p25": 5,
+        "p50": 8,
+        "p75": 12,
+        "p90": 15
+       },
+       "ptsAst": {
+        "mean": 6.83,
+        "sd": 4.39,
+        "p10": 2,
+        "p25": 4,
+        "p50": 6,
+        "p75": 9,
+        "p90": 13
+       },
+       "ptsReb": {
+        "mean": 7.64,
+        "sd": 4.63,
+        "p10": 2,
+        "p25": 4,
+        "p50": 7,
+        "p75": 10,
+        "p90": 14
+       }
+      },
+      {
+       "providerAthleteId": "4897262",
+       "name": "Will Richard",
+       "expectedMinutes": 15.62,
+       "minutesSd": 6.87,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 97,
+       "gamesThisSeason": 28,
+       "gamesPriorSeason": 69,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9003,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.322,
+        "reb": 0.1305,
+        "ast": 0.0687,
+        "threePm": 0.049,
+        "threePa": 0.1449,
+        "twoPm": 0.069,
+        "ftm": 0.0369
+       },
+       "p3": 0.3474,
+       "playRate": 0.8976,
+       "playRateInput": 0.9028,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 15.62,
+        "sd": 6.87,
+        "p10": 6.94,
+        "p25": 10.71,
+        "p50": 15.32,
+        "p75": 19.97,
+        "p90": 24.71
+       },
+       "pts": {
+        "mean": 4.88,
+        "sd": 4.01,
+        "p10": 0,
+        "p25": 2,
+        "p50": 4,
+        "p75": 7,
+        "p90": 10
+       },
+       "reb": {
+        "mean": 1.99,
+        "sd": 1.71,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "ast": {
+        "mean": 1,
+        "sd": 1.1,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 2
+       },
+       "threePm": {
+        "mean": 0.78,
+        "sd": 0.96,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 1,
+        "p90": 2
+       },
+       "threePa": {
+        "mean": 2.25,
+        "sd": 1.82,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 5
+       },
+       "twoPm": {
+        "mean": 1,
+        "sd": 1.11,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "ftm": {
+        "mean": 0.52,
+        "sd": 0.76,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "pra": {
+        "mean": 7.88,
+        "sd": 5.23,
+        "p10": 2,
+        "p25": 4,
+        "p50": 7,
+        "p75": 11,
+        "p90": 15
+       },
+       "ptsAst": {
+        "mean": 5.88,
+        "sd": 4.42,
+        "p10": 1,
+        "p25": 3,
+        "p50": 5,
+        "p75": 9,
+        "p90": 12
+       },
+       "ptsReb": {
+        "mean": 6.87,
+        "sd": 4.8,
+        "p10": 1,
+        "p25": 3,
+        "p50": 6,
+        "p75": 10,
+        "p90": 13
+       }
+      },
+      {
+       "providerAthleteId": "3134903",
+       "name": "Gary Payton II",
+       "expectedMinutes": 13.4,
+       "minutesSd": 4.79,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 101,
+       "gamesThisSeason": 28,
+       "gamesPriorSeason": 73,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.8844,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.4473,
+        "reb": 0.2056,
+        "ast": 0.0932,
+        "threePm": 0.0327,
+        "threePa": 0.1218,
+        "twoPm": 0.1606,
+        "ftm": 0.0279
+       },
+       "p3": 0.3183,
+       "playRate": 0.9691,
+       "playRateInput": 0.9726,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 13.4,
+        "sd": 4.79,
+        "p10": 7.41,
+        "p25": 10.05,
+        "p50": 13.17,
+        "p75": 16.52,
+        "p90": 19.63
+       },
+       "pts": {
+        "mean": 5.74,
+        "sd": 4.12,
+        "p10": 0,
+        "p25": 2,
+        "p50": 5,
+        "p75": 8,
+        "p90": 11
+       },
+       "reb": {
+        "mean": 2.72,
+        "sd": 1.95,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "ast": {
+        "mean": 1.16,
+        "sd": 1.15,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePm": {
+        "mean": 0.52,
+        "sd": 0.74,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "threePa": {
+        "mean": 1.63,
+        "sd": 1.4,
+        "p10": 0,
+        "p25": 1,
+        "p50": 1,
+        "p75": 2,
+        "p90": 4
+       },
+       "twoPm": {
+        "mean": 1.92,
+        "sd": 1.58,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "ftm": {
+        "mean": 0.35,
+        "sd": 0.61,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "pra": {
+        "mean": 9.63,
+        "sd": 5.41,
+        "p10": 3,
+        "p25": 6,
+        "p50": 9,
+        "p75": 13,
+        "p90": 17
+       },
+       "ptsAst": {
+        "mean": 6.9,
+        "sd": 4.49,
+        "p10": 2,
+        "p25": 4,
+        "p50": 6,
+        "p75": 10,
+        "p90": 13
+       },
+       "ptsReb": {
+        "mean": 8.46,
+        "sd": 5.02,
+        "p10": 2,
+        "p25": 5,
+        "p50": 8,
+        "p75": 12,
+        "p90": 15
+       }
+      },
+      {
+       "providerAthleteId": "4433149",
+       "name": "LJ Cryer",
+       "expectedMinutes": 11.3,
+       "minutesSd": 6.51,
+       "starterRate": 0.2,
+       "basis": "v1-blended-history",
+       "gamesUsed": 35,
+       "gamesThisSeason": 17,
+       "gamesPriorSeason": 18,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.784,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.5247,
+        "reb": 0.1014,
+        "ast": 0.0964,
+        "threePm": 0.1152,
+        "threePa": 0.2967,
+        "twoPm": 0.0605,
+        "ftm": 0.0581
+       },
+       "p3": 0.3729,
+       "playRate": 0.5635,
+       "playRateInput": 0.5822,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 11.3,
+        "sd": 6.51,
+        "p10": 3.18,
+        "p25": 6.4,
+        "p50": 10.67,
+        "p75": 15.46,
+        "p90": 20.07
+       },
+       "pts": {
+        "mean": 5.58,
+        "sd": 4.86,
+        "p10": 0,
+        "p25": 2,
+        "p50": 5,
+        "p75": 8,
+        "p90": 12
+       },
+       "reb": {
+        "mean": 1.11,
+        "sd": 1.23,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "ast": {
+        "mean": 1.02,
+        "sd": 1.15,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePm": {
+        "mean": 1.26,
+        "sd": 1.33,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePa": {
+        "mean": 3.34,
+        "sd": 2.65,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 5,
+        "p90": 7
+       },
+       "twoPm": {
+        "mean": 0.61,
+        "sd": 0.85,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "ftm": {
+        "mean": 0.58,
+        "sd": 0.84,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "pra": {
+        "mean": 7.7,
+        "sd": 5.91,
+        "p10": 1,
+        "p25": 3,
+        "p50": 7,
+        "p75": 11,
+        "p90": 16
+       },
+       "ptsAst": {
+        "mean": 6.6,
+        "sd": 5.37,
+        "p10": 0,
+        "p25": 3,
+        "p50": 6,
+        "p75": 10,
+        "p90": 14
+       },
+       "ptsReb": {
+        "mean": 6.68,
+        "sd": 5.39,
+        "p10": 0,
+        "p25": 3,
+        "p50": 6,
+        "p75": 10,
+        "p90": 14
+       }
+      },
+      {
+       "providerAthleteId": "4703396",
+       "name": "Graham Ike",
+       "expectedMinutes": 7.14,
+       "minutesSd": 4.59,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 17,
+       "gamesThisSeason": 17,
+       "gamesPriorSeason": 0,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.5658,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.4333,
+        "reb": 0.2071,
+        "ast": 0.1252,
+        "threePm": 0.0413,
+        "threePa": 0.112,
+        "twoPm": 0.1117,
+        "ftm": 0.0858
+       },
+       "p3": 0.359,
+       "playRate": 0.6714,
+       "playRateInput": 0.7237,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 7.14,
+        "sd": 4.59,
+        "p10": 1.58,
+        "p25": 3.57,
+        "p50": 6.6,
+        "p75": 10.01,
+        "p90": 13.36
+       },
+       "pts": {
+        "mean": 2.83,
+        "sd": 3.06,
+        "p10": 0,
+        "p25": 0,
+        "p50": 2,
+        "p75": 4,
+        "p90": 7
+       },
+       "reb": {
+        "mean": 1.45,
+        "sd": 1.52,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 4
+       },
+       "ast": {
+        "mean": 0.85,
+        "sd": 1.07,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 1,
+        "p90": 2
+       },
+       "threePm": {
+        "mean": 0.28,
+        "sd": 0.56,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "threePa": {
+        "mean": 0.8,
+        "sd": 1.03,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "twoPm": {
+        "mean": 0.71,
+        "sd": 0.98,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "ftm": {
+        "mean": 0.55,
+        "sd": 0.84,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "pra": {
+        "mean": 5.13,
+        "sd": 4.42,
+        "p10": 0,
+        "p25": 2,
+        "p50": 4,
+        "p75": 8,
+        "p90": 11
+       },
+       "ptsAst": {
+        "mean": 3.68,
+        "sd": 3.57,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 6,
+        "p90": 9
+       },
+       "ptsReb": {
+        "mean": 4.28,
+        "sd": 3.89,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 6,
+        "p90": 10
+       }
+      },
+      {
+       "providerAthleteId": "4897449",
+       "name": "Malevy Leons",
+       "expectedMinutes": 7.27,
+       "minutesSd": 4.72,
+       "starterRate": 0.1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 39,
+       "gamesThisSeason": 14,
+       "gamesPriorSeason": 25,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.727,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.3297,
+        "reb": 0.1871,
+        "ast": 0.0838,
+        "threePm": 0.0274,
+        "threePa": 0.085,
+        "twoPm": 0.0929,
+        "ftm": 0.0617
+       },
+       "p3": 0.3505,
+       "playRate": 0.4737,
+       "playRateInput": 0.5034,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 7.27,
+        "sd": 4.72,
+        "p10": 1.6,
+        "p25": 3.65,
+        "p50": 6.55,
+        "p75": 10.14,
+        "p90": 13.87
+       },
+       "pts": {
+        "mean": 2.3,
+        "sd": 2.64,
+        "p10": 0,
+        "p25": 0,
+        "p50": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "reb": {
+        "mean": 1.34,
+        "sd": 1.46,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "ast": {
+        "mean": 0.59,
+        "sd": 0.86,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "threePm": {
+        "mean": 0.21,
+        "sd": 0.48,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "threePa": {
+        "mean": 0.59,
+        "sd": 0.86,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "twoPm": {
+        "mean": 0.63,
+        "sd": 0.9,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "ftm": {
+        "mean": 0.41,
+        "sd": 0.69,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "pra": {
+        "mean": 4.23,
+        "sd": 3.82,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 6,
+        "p90": 10
+       },
+       "ptsAst": {
+        "mean": 2.9,
+        "sd": 2.98,
+        "p10": 0,
+        "p25": 0,
+        "p50": 2,
+        "p75": 4,
+        "p90": 7
+       },
+       "ptsReb": {
+        "mean": 3.64,
+        "sd": 3.46,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 5,
+        "p90": 8
+       }
+      }
+     ],
+     "away": [
+      {
+       "providerAthleteId": "4431671",
+       "name": "Jaden McDaniels",
+       "expectedMinutes": 41.56,
+       "minutesSd": 6.66,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 104,
+       "gamesThisSeason": 31,
+       "gamesPriorSeason": 73,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9413,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.4823,
+        "reb": 0.1628,
+        "ast": 0.0985,
+        "threePm": 0.0444,
+        "threePa": 0.1173,
+        "twoPm": 0.1471,
+        "ftm": 0.0551
+       },
+       "p3": 0.3698,
+       "playRate": 0.9734,
+       "playRateInput": 0.9749,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 41.56,
+        "sd": 6.66,
+        "p10": 31.86,
+        "p25": 36.99,
+        "p50": 42.93,
+        "p75": 48,
+        "p90": 48
+       },
+       "pts": {
+        "mean": 20.29,
+        "sd": 7.21,
+        "p10": 11,
+        "p25": 15,
+        "p50": 20,
+        "p75": 25,
+        "p90": 30
+       },
+       "reb": {
+        "mean": 6.67,
+        "sd": 2.95,
+        "p10": 3,
+        "p25": 5,
+        "p50": 6,
+        "p75": 9,
+        "p90": 11
+       },
+       "ast": {
+        "mean": 4.14,
+        "sd": 2.1,
+        "p10": 2,
+        "p25": 3,
+        "p50": 4,
+        "p75": 5,
+        "p90": 7
+       },
+       "threePm": {
+        "mean": 1.8,
+        "sd": 1.39,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "threePa": {
+        "mean": 4.88,
+        "sd": 2.39,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 6,
+        "p90": 8
+       },
+       "twoPm": {
+        "mean": 6.27,
+        "sd": 2.76,
+        "p10": 3,
+        "p25": 4,
+        "p50": 6,
+        "p75": 8,
+        "p90": 10
+       },
+       "ftm": {
+        "mean": 2.35,
+        "sd": 1.63,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "pra": {
+        "mean": 31.11,
+        "sd": 9.09,
+        "p10": 20,
+        "p25": 25,
+        "p50": 31,
+        "p75": 37,
+        "p90": 43
+       },
+       "ptsAst": {
+        "mean": 24.44,
+        "sd": 7.94,
+        "p10": 15,
+        "p25": 19,
+        "p50": 24,
+        "p75": 30,
+        "p90": 35
+       },
+       "ptsReb": {
+        "mean": 26.97,
+        "sd": 8.34,
+        "p10": 17,
+        "p25": 21,
+        "p50": 27,
+        "p75": 32,
+        "p90": 38
+       }
+      },
+      {
+       "providerAthleteId": "4397002",
+       "name": "Ayo Dosunmu",
+       "expectedMinutes": 40.65,
+       "minutesSd": 7.16,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 101,
+       "gamesThisSeason": 32,
+       "gamesPriorSeason": 69,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9367,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.5326,
+        "reb": 0.1331,
+        "ast": 0.1179,
+        "threePm": 0.0621,
+        "threePa": 0.148,
+        "twoPm": 0.1439,
+        "ftm": 0.0585
+       },
+       "p3": 0.397,
+       "playRate": 0.9758,
+       "playRateInput": 0.9749,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 40.65,
+        "sd": 7.16,
+        "p10": 30.27,
+        "p25": 35.66,
+        "p50": 41.93,
+        "p75": 48,
+        "p90": 48
+       },
+       "pts": {
+        "mean": 21.62,
+        "sd": 7.64,
+        "p10": 12,
+        "p25": 16,
+        "p50": 21,
+        "p75": 27,
+        "p90": 32
+       },
+       "reb": {
+        "mean": 5.33,
+        "sd": 2.6,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 7,
+        "p90": 9
+       },
+       "ast": {
+        "mean": 4.82,
+        "sd": 2.31,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 6,
+        "p90": 8
+       },
+       "threePm": {
+        "mean": 2.4,
+        "sd": 1.6,
+        "p10": 1,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 5
+       },
+       "threePa": {
+        "mean": 6,
+        "sd": 2.66,
+        "p10": 3,
+        "p25": 4,
+        "p50": 6,
+        "p75": 8,
+        "p90": 10
+       },
+       "twoPm": {
+        "mean": 5.99,
+        "sd": 2.74,
+        "p10": 3,
+        "p25": 4,
+        "p50": 6,
+        "p75": 8,
+        "p90": 10
+       },
+       "ftm": {
+        "mean": 2.45,
+        "sd": 1.69,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 5
+       },
+       "pra": {
+        "mean": 31.77,
+        "sd": 9.47,
+        "p10": 20,
+        "p25": 25,
+        "p50": 31,
+        "p75": 38,
+        "p90": 44
+       },
+       "ptsAst": {
+        "mean": 26.45,
+        "sd": 8.51,
+        "p10": 16,
+        "p25": 21,
+        "p50": 26,
+        "p75": 32,
+        "p90": 38
+       },
+       "ptsReb": {
+        "mean": 26.95,
+        "sd": 8.58,
+        "p10": 16,
+        "p25": 21,
+        "p50": 27,
+        "p75": 33,
+        "p90": 38
+       }
+      },
+      {
+       "providerAthleteId": "3032976",
+       "name": "Rudy Gobert",
+       "expectedMinutes": 38.4,
+       "minutesSd": 7.97,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 106,
+       "gamesThisSeason": 30,
+       "gamesPriorSeason": 76,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9384,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.3403,
+        "reb": 0.3456,
+        "ast": 0.0677,
+        "threePm": 0.0034,
+        "threePa": 0.0126,
+        "twoPm": 0.1279,
+        "ftm": 0.0743
+       },
+       "p3": 0.3459,
+       "playRate": 0.976,
+       "playRateInput": 0.9743,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 38.4,
+        "sd": 7.97,
+        "p10": 27.36,
+        "p25": 32.78,
+        "p50": 38.96,
+        "p75": 45.91,
+        "p90": 48
+       },
+       "pts": {
+        "mean": 13.55,
+        "sd": 6.03,
+        "p10": 6,
+        "p25": 9,
+        "p50": 13,
+        "p75": 17,
+        "p90": 22
+       },
+       "reb": {
+        "mean": 13.08,
+        "sd": 4.88,
+        "p10": 7,
+        "p25": 10,
+        "p50": 13,
+        "p75": 16,
+        "p90": 20
+       },
+       "ast": {
+        "mean": 2.67,
+        "sd": 1.7,
+        "p10": 1,
+        "p25": 1,
+        "p50": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "threePm": {
+        "mean": 0.17,
+        "sd": 0.41,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "threePa": {
+        "mean": 0.49,
+        "sd": 0.7,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "twoPm": {
+        "mean": 5.05,
+        "sd": 2.58,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 7,
+        "p90": 8
+       },
+       "ftm": {
+        "mean": 2.95,
+        "sd": 1.9,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 4,
+        "p90": 6
+       },
+       "pra": {
+        "mean": 29.29,
+        "sd": 9.56,
+        "p10": 17,
+        "p25": 22,
+        "p50": 29,
+        "p75": 36,
+        "p90": 42
+       },
+       "ptsAst": {
+        "mean": 16.21,
+        "sd": 6.63,
+        "p10": 8,
+        "p25": 11,
+        "p50": 16,
+        "p75": 20,
+        "p90": 25
+       },
+       "ptsReb": {
+        "mean": 26.62,
+        "sd": 8.96,
+        "p10": 15,
+        "p25": 20,
+        "p50": 26,
+        "p75": 33,
+        "p90": 38
+       }
+      },
+      {
+       "providerAthleteId": "4433247",
+       "name": "Jonathan Kuminga",
+       "expectedMinutes": 38.17,
+       "minutesSd": 7.97,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 66,
+       "gamesThisSeason": 30,
+       "gamesPriorSeason": 36,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9184,
+       "availability": "active",
+       "injuryStatus": "Day-To-Day",
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.4778,
+        "reb": 0.194,
+        "ast": 0.0867,
+        "threePm": 0.0494,
+        "threePa": 0.1328,
+        "twoPm": 0.1219,
+        "ftm": 0.0857
+       },
+       "p3": 0.3654,
+       "playRate": 0.954,
+       "playRateInput": 0.9542,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 38.17,
+        "sd": 7.97,
+        "p10": 27.23,
+        "p25": 32.51,
+        "p50": 38.74,
+        "p75": 45.41,
+        "p90": 48
+       },
+       "pts": {
+        "mean": 18.42,
+        "sd": 7.18,
+        "p10": 9,
+        "p25": 13,
+        "p50": 18,
+        "p75": 23,
+        "p90": 28
+       },
+       "reb": {
+        "mean": 7.24,
+        "sd": 3.23,
+        "p10": 3,
+        "p25": 5,
+        "p50": 7,
+        "p75": 9,
+        "p90": 12
+       },
+       "ast": {
+        "mean": 3.33,
+        "sd": 1.93,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 5,
+        "p90": 6
+       },
+       "threePm": {
+        "mean": 1.86,
+        "sd": 1.41,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "threePa": {
+        "mean": 5.05,
+        "sd": 2.48,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 7,
+        "p90": 8
+       },
+       "twoPm": {
+        "mean": 4.73,
+        "sd": 2.42,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 6,
+        "p90": 8
+       },
+       "ftm": {
+        "mean": 3.38,
+        "sd": 2.04,
+        "p10": 1,
+        "p25": 2,
+        "p50": 3,
+        "p75": 5,
+        "p90": 6
+       },
+       "pra": {
+        "mean": 28.98,
+        "sd": 9.37,
+        "p10": 17,
+        "p25": 22,
+        "p50": 29,
+        "p75": 35,
+        "p90": 42
+       },
+       "ptsAst": {
+        "mean": 21.74,
+        "sd": 7.86,
+        "p10": 12,
+        "p25": 16,
+        "p50": 21,
+        "p75": 27,
+        "p90": 32
+       },
+       "ptsReb": {
+        "mean": 25.65,
+        "sd": 8.68,
+        "p10": 15,
+        "p25": 19,
+        "p50": 25,
+        "p75": 31,
+        "p90": 37
+       }
+      },
+      {
+       "providerAthleteId": "4432816",
+       "name": "LaMelo Ball",
+       "expectedMinutes": 37.3,
+       "minutesSd": 7.66,
+       "starterRate": 1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 97,
+       "gamesThisSeason": 25,
+       "gamesPriorSeason": 72,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.9321,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.6755,
+        "reb": 0.1614,
+        "ast": 0.2245,
+        "threePm": 0.125,
+        "threePa": 0.3377,
+        "twoPm": 0.1161,
+        "ftm": 0.0682
+       },
+       "p3": 0.3674,
+       "playRate": 0.9748,
+       "playRateInput": 0.9749,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 37.3,
+        "sd": 7.66,
+        "p10": 27.07,
+        "p25": 31.84,
+        "p50": 37.28,
+        "p75": 43.62,
+        "p90": 48
+       },
+       "pts": {
+        "mean": 25.42,
+        "sd": 8.73,
+        "p10": 14,
+        "p25": 19,
+        "p50": 25,
+        "p75": 31,
+        "p90": 37
+       },
+       "reb": {
+        "mean": 5.93,
+        "sd": 2.82,
+        "p10": 3,
+        "p25": 4,
+        "p50": 6,
+        "p75": 8,
+        "p90": 10
+       },
+       "ast": {
+        "mean": 8.48,
+        "sd": 3.2,
+        "p10": 4,
+        "p25": 6,
+        "p50": 8,
+        "p75": 11,
+        "p90": 13
+       },
+       "threePm": {
+        "mean": 4.67,
+        "sd": 2.35,
+        "p10": 2,
+        "p25": 3,
+        "p50": 4,
+        "p75": 6,
+        "p90": 8
+       },
+       "threePa": {
+        "mean": 12.65,
+        "sd": 4.45,
+        "p10": 7,
+        "p25": 9,
+        "p50": 12,
+        "p75": 16,
+        "p90": 19
+       },
+       "twoPm": {
+        "mean": 4.41,
+        "sd": 2.29,
+        "p10": 2,
+        "p25": 3,
+        "p50": 4,
+        "p75": 6,
+        "p90": 7
+       },
+       "ftm": {
+        "mean": 2.6,
+        "sd": 1.75,
+        "p10": 1,
+        "p25": 1,
+        "p50": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "pra": {
+        "mean": 39.83,
+        "sd": 11.33,
+        "p10": 25,
+        "p25": 32,
+        "p50": 39,
+        "p75": 47,
+        "p90": 55
+       },
+       "ptsAst": {
+        "mean": 33.91,
+        "sd": 10.22,
+        "p10": 21,
+        "p25": 27,
+        "p50": 33,
+        "p75": 41,
+        "p90": 47
+       },
+       "ptsReb": {
+        "mean": 31.35,
+        "sd": 9.78,
+        "p10": 19,
+        "p25": 25,
+        "p50": 31,
+        "p75": 38,
+        "p90": 44
+       }
+      },
+      {
+       "providerAthleteId": "3136196",
+       "name": "Trey Lyles",
+       "expectedMinutes": 25.93,
+       "minutesSd": 8.19,
+       "starterRate": 0.1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 32,
+       "gamesThisSeason": 32,
+       "gamesPriorSeason": 0,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.8404,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.3799,
+        "reb": 0.2225,
+        "ast": 0.0682,
+        "threePm": 0.0623,
+        "threePa": 0.1691,
+        "twoPm": 0.0705,
+        "ftm": 0.0519
+       },
+       "p3": 0.3622,
+       "playRate": 0.9713,
+       "playRateInput": 0.9724,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 25.93,
+        "sd": 8.19,
+        "p10": 16.15,
+        "p25": 20.29,
+        "p50": 25.34,
+        "p75": 30.73,
+        "p90": 36.87
+       },
+       "pts": {
+        "mean": 9.98,
+        "sd": 5.66,
+        "p10": 3,
+        "p25": 6,
+        "p50": 9,
+        "p75": 13,
+        "p90": 18
+       },
+       "reb": {
+        "mean": 5.7,
+        "sd": 3.08,
+        "p10": 2,
+        "p25": 3,
+        "p50": 5,
+        "p75": 8,
+        "p90": 10
+       },
+       "ast": {
+        "mean": 1.83,
+        "sd": 1.47,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "threePm": {
+        "mean": 1.59,
+        "sd": 1.36,
+        "p10": 0,
+        "p25": 1,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "threePa": {
+        "mean": 4.38,
+        "sd": 2.54,
+        "p10": 1,
+        "p25": 3,
+        "p50": 4,
+        "p75": 6,
+        "p90": 8
+       },
+       "twoPm": {
+        "mean": 1.92,
+        "sd": 1.53,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "ftm": {
+        "mean": 1.39,
+        "sd": 1.28,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "pra": {
+        "mean": 17.52,
+        "sd": 7.87,
+        "p10": 8,
+        "p25": 12,
+        "p50": 17,
+        "p75": 22,
+        "p90": 28
+       },
+       "ptsAst": {
+        "mean": 11.81,
+        "sd": 6.17,
+        "p10": 4,
+        "p25": 7,
+        "p50": 11,
+        "p75": 15,
+        "p90": 20
+       },
+       "ptsReb": {
+        "mean": 15.68,
+        "sd": 7.33,
+        "p10": 7,
+        "p25": 10,
+        "p50": 15,
+        "p75": 20,
+        "p90": 25
+       }
+      },
+      {
+       "providerAthleteId": "4592979",
+       "name": "Zyon Pullin",
+       "expectedMinutes": 13.76,
+       "minutesSd": 8.43,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 22,
+       "gamesThisSeason": 17,
+       "gamesPriorSeason": 5,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.6789,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.4629,
+        "reb": 0.1297,
+        "ast": 0.1378,
+        "threePm": 0.029,
+        "threePa": 0.0767,
+        "twoPm": 0.1322,
+        "ftm": 0.1115
+       },
+       "p3": 0.3603,
+       "playRate": 0.7647,
+       "playRateInput": 0.8071,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 13.76,
+        "sd": 8.43,
+        "p10": 3.54,
+        "p25": 7.44,
+        "p50": 12.85,
+        "p75": 18.79,
+        "p90": 24.96
+       },
+       "pts": {
+        "mean": 6.52,
+        "sd": 5.32,
+        "p10": 0,
+        "p25": 2,
+        "p50": 6,
+        "p75": 9,
+        "p90": 14
+       },
+       "reb": {
+        "mean": 1.77,
+        "sd": 1.73,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "ast": {
+        "mean": 1.91,
+        "sd": 1.78,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "threePm": {
+        "mean": 0.4,
+        "sd": 0.67,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "threePa": {
+        "mean": 1.06,
+        "sd": 1.2,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "twoPm": {
+        "mean": 1.87,
+        "sd": 1.79,
+        "p10": 0,
+        "p25": 0,
+        "p50": 2,
+        "p75": 3,
+        "p90": 4
+       },
+       "ftm": {
+        "mean": 1.59,
+        "sd": 1.63,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 4
+       },
+       "pra": {
+        "mean": 10.2,
+        "sd": 7.46,
+        "p10": 2,
+        "p25": 5,
+        "p50": 9,
+        "p75": 14,
+        "p90": 20
+       },
+       "ptsAst": {
+        "mean": 8.43,
+        "sd": 6.41,
+        "p10": 1,
+        "p25": 3,
+        "p50": 7,
+        "p75": 12,
+        "p90": 17
+       },
+       "ptsReb": {
+        "mean": 8.29,
+        "sd": 6.34,
+        "p10": 1,
+        "p25": 4,
+        "p50": 7,
+        "p75": 12,
+        "p90": 17
+       }
+      },
+      {
+       "providerAthleteId": "4895758",
+       "name": "Cody Williams",
+       "expectedMinutes": 18.94,
+       "minutesSd": 12.11,
+       "starterRate": 0.1,
+       "basis": "v1-blended-history",
+       "gamesUsed": 81,
+       "gamesThisSeason": 14,
+       "gamesPriorSeason": 67,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.901,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.3677,
+        "reb": 0.1253,
+        "ast": 0.0915,
+        "threePm": 0.0192,
+        "threePa": 0.0862,
+        "twoPm": 0.1264,
+        "ftm": 0.0574
+       },
+       "p3": 0.3043,
+       "playRate": 0.4258,
+       "playRateInput": 0.4803,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 18.94,
+        "sd": 12.11,
+        "p10": 3.8,
+        "p25": 9.11,
+        "p50": 17.59,
+        "p75": 27.16,
+        "p90": 36
+       },
+       "pts": {
+        "mean": 7.59,
+        "sd": 6.3,
+        "p10": 0,
+        "p25": 3,
+        "p50": 6,
+        "p75": 11,
+        "p90": 16
+       },
+       "reb": {
+        "mean": 2.3,
+        "sd": 2.13,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 3,
+        "p90": 5
+       },
+       "ast": {
+        "mean": 1.76,
+        "sd": 1.74,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "threePm": {
+        "mean": 0.49,
+        "sd": 0.77,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "threePa": {
+        "mean": 1.65,
+        "sd": 1.65,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "twoPm": {
+        "mean": 2.5,
+        "sd": 2.29,
+        "p10": 0,
+        "p25": 1,
+        "p50": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "ftm": {
+        "mean": 1.12,
+        "sd": 1.3,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "pra": {
+        "mean": 11.65,
+        "sd": 8.79,
+        "p10": 1,
+        "p25": 5,
+        "p50": 10,
+        "p75": 17,
+        "p90": 24
+       },
+       "ptsAst": {
+        "mean": 9.35,
+        "sd": 7.38,
+        "p10": 1,
+        "p25": 3,
+        "p50": 8,
+        "p75": 14,
+        "p90": 20
+       },
+       "ptsReb": {
+        "mean": 9.89,
+        "sd": 7.68,
+        "p10": 1,
+        "p25": 4,
+        "p50": 9,
+        "p75": 14,
+        "p90": 21
+       }
+      },
+      {
+       "providerAthleteId": "4433569",
+       "name": "Johni Broome",
+       "expectedMinutes": 5.71,
+       "minutesSd": 4.13,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 19,
+       "gamesThisSeason": 8,
+       "gamesPriorSeason": 11,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.4783,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.3388,
+        "reb": 0.2482,
+        "ast": 0.0839,
+        "threePm": 0.0289,
+        "threePa": 0.1115,
+        "twoPm": 0.0996,
+        "ftm": 0.0529
+       },
+       "p3": 0.3437,
+       "playRate": 0.58,
+       "playRateInput": 0.6217,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 5.71,
+        "sd": 4.13,
+        "p10": 1.24,
+        "p25": 2.79,
+        "p50": 5.04,
+        "p75": 7.79,
+        "p90": 10.64
+       },
+       "pts": {
+        "mean": 2.16,
+        "sd": 2.69,
+        "p10": 0,
+        "p25": 0,
+        "p50": 2,
+        "p75": 3,
+        "p90": 6
+       },
+       "reb": {
+        "mean": 1.4,
+        "sd": 1.59,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "ast": {
+        "mean": 0.49,
+        "sd": 0.8,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "threePm": {
+        "mean": 0.23,
+        "sd": 0.52,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "threePa": {
+        "mean": 0.66,
+        "sd": 0.96,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "twoPm": {
+        "mean": 0.58,
+        "sd": 0.87,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "ftm": {
+        "mean": 0.31,
+        "sd": 0.6,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "pra": {
+        "mean": 4.05,
+        "sd": 3.97,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 6,
+        "p90": 9
+       },
+       "ptsAst": {
+        "mean": 2.65,
+        "sd": 3.02,
+        "p10": 0,
+        "p25": 0,
+        "p50": 2,
+        "p75": 4,
+        "p90": 7
+       },
+       "ptsReb": {
+        "mean": 3.56,
+        "sd": 3.61,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 5,
+        "p90": 8
+       }
+      },
+      {
+       "providerAthleteId": "5157587",
+       "name": "Rocco Zikarsky",
+       "expectedMinutes": 6.43,
+       "minutesSd": 4.7,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 7,
+       "gamesThisSeason": 2,
+       "gamesPriorSeason": 5,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.2856,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.4315,
+        "reb": 0.231,
+        "ast": 0.0924,
+        "threePm": 0.0396,
+        "threePa": 0.1108,
+        "twoPm": 0.1152,
+        "ftm": 0.0823
+       },
+       "p3": 0.3571,
+       "playRate": 0.3797,
+       "playRateInput": 0.4316,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 6.43,
+        "sd": 4.7,
+        "p10": 1.1,
+        "p25": 2.83,
+        "p50": 5.7,
+        "p75": 9.03,
+        "p90": 12.53
+       },
+       "pts": {
+        "mean": 2.82,
+        "sd": 3.15,
+        "p10": 0,
+        "p25": 0,
+        "p50": 2,
+        "p75": 4,
+        "p90": 7
+       },
+       "reb": {
+        "mean": 1.47,
+        "sd": 1.66,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 4
+       },
+       "ast": {
+        "mean": 0.62,
+        "sd": 0.88,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "threePm": {
+        "mean": 0.25,
+        "sd": 0.54,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "threePa": {
+        "mean": 0.72,
+        "sd": 1,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "twoPm": {
+        "mean": 0.76,
+        "sd": 1.05,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "ftm": {
+        "mean": 0.55,
+        "sd": 0.85,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "pra": {
+        "mean": 4.91,
+        "sd": 4.61,
+        "p10": 0,
+        "p25": 1,
+        "p50": 4,
+        "p75": 7,
+        "p90": 11
+       },
+       "ptsAst": {
+        "mean": 3.44,
+        "sd": 3.57,
+        "p10": 0,
+        "p25": 0,
+        "p50": 3,
+        "p75": 5,
+        "p90": 8
+       },
+       "ptsReb": {
+        "mean": 4.29,
+        "sd": 4.17,
+        "p10": 0,
+        "p25": 1,
+        "p50": 3,
+        "p75": 6,
+        "p90": 10
+       }
+      },
+      {
+       "providerAthleteId": "5061585",
+       "name": "Isaiah Evans",
+       "expectedMinutes": 2.55,
+       "minutesSd": 2.13,
+       "starterRate": 0,
+       "basis": "v1-blended-history",
+       "gamesUsed": 9,
+       "gamesThisSeason": 9,
+       "gamesPriorSeason": 0,
+       "historyBasis": "same-team",
+       "shrinkWeight": 0.2079,
+       "availability": "active",
+       "injuryStatus": null,
+       "ratesBasis": "v1-shrunk-to-league",
+       "rates": {
+        "pts": 0.4035,
+        "reb": 0.1571,
+        "ast": 0.1013,
+        "threePm": 0.0439,
+        "threePa": 0.1825,
+        "twoPm": 0.1056,
+        "ftm": 0.0607
+       },
+       "p3": 0.34,
+       "playRate": 0.3259,
+       "playRateInput": 0.3267,
+       "conditioning": "quantiles over the draws in which the player played (minutes > 0); playRate is that share of all draws",
+       "minutes": {
+        "mean": 2.55,
+        "sd": 2.13,
+        "p10": 0.71,
+        "p25": 1.34,
+        "p50": 2.3,
+        "p75": 3.4,
+        "p90": 4.48
+       },
+       "pts": {
+        "mean": 1.16,
+        "sd": 1.9,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "reb": {
+        "mean": 0.4,
+        "sd": 0.7,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "ast": {
+        "mean": 0.26,
+        "sd": 0.56,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "threePm": {
+        "mean": 0.15,
+        "sd": 0.42,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "threePa": {
+        "mean": 0.46,
+        "sd": 0.78,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 1,
+        "p90": 1
+       },
+       "twoPm": {
+        "mean": 0.28,
+        "sd": 0.57,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "ftm": {
+        "mean": 0.15,
+        "sd": 0.4,
+        "p10": 0,
+        "p25": 0,
+        "p50": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "pra": {
+        "mean": 1.82,
+        "sd": 2.4,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 3,
+        "p90": 5
+       },
+       "ptsAst": {
+        "mean": 1.43,
+        "sd": 2.1,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 2,
+        "p90": 4
+       },
+       "ptsReb": {
+        "mean": 1.56,
+        "sd": 2.19,
+        "p10": 0,
+        "p25": 0,
+        "p50": 1,
+        "p75": 3,
+        "p90": 4
+       }
+      }
+     ]
+    },
+    "invariants": {
+     "checkedDraws": 10000,
+     "violations": 0,
+     "checks": [
+      "I1 team = Σ periods = Σ players",
+      "I2 pts = 3·3PM + 2·2PM + FTM, non-negative integers, 3PM ≤ 3PA",
+      "I3 minutes = 240 + 25·OT, 0 ≤ min ≤ 48 + 5·OT",
+      "I4 assists ≤ FGM",
+      "I5 untied",
+      "I6 Σ player reb = team reb",
+      "I7 0 minutes ⇒ 0 stats"
+     ]
+    },
+    "assumptions": {
+     "availability": {
+      "home": {
+       "source": "roster rows (availability re-read from the injuries feed under the current team)",
+       "rule": "status contains 'Out' → excluded; Day-To-Day and unlisted → simulated (injuryStatus recorded per player so boards can exclude Day-To-Day)",
+       "excludedOut": [
+        {
+         "providerAthleteId": "6430",
+         "name": "Jimmy Butler III",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "3102531",
+         "name": "Kristaps Porzingis",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4066436",
+         "name": "De'Anthony Melton",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4432171",
+         "name": "Moses Moody",
+         "injuryStatus": "Out"
+        }
+       ],
+       "excludedInsufficientHistory": [],
+       "excludedNoMinutes": [],
+       "poolSize": 14
+      },
+      "away": {
+       "source": "roster rows (availability re-read from the injuries feed under the current team)",
+       "rule": "status contains 'Out' → excluded; Day-To-Day and unlisted → simulated (injuryStatus recorded per player so boards can exclude Day-To-Day)",
+       "excludedOut": [
+        {
+         "providerAthleteId": "3934673",
+         "name": "Donte DiVincenzo",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4432247",
+         "name": "Jaylen Clark",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4432847",
+         "name": "Terrence Shannon Jr.",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4592492",
+         "name": "Bones Hyland",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "4594268",
+         "name": "Anthony Edwards",
+         "injuryStatus": "Out"
+        },
+        {
+         "providerAthleteId": "5279133",
+         "name": "Joan Beringer",
+         "injuryStatus": "Out"
+        }
+       ],
+       "excludedInsufficientHistory": [],
+       "excludedNoMinutes": [],
+       "poolSize": 11
+      }
+     },
+     "minutes": {
+      "home": {
+       "model": "nba-sim-v1-profile-1",
+       "params": {
+        "MINUTES_HALF_LIFE_APPS": 10,
+        "RATE_HALF_LIFE_APPS": 40,
+        "RATE_PRIOR_MINUTES": 100,
+        "P3_PRIOR_ATTEMPTS": 150,
+        "P2_PRIOR_ATTEMPTS": 100,
+        "PLAY_PRIOR": 0.85,
+        "PLAY_PRIOR_GAMES": 3,
+        "MINUTES_SD_PRIOR_RATIO": 0.3,
+        "MINUTES_SD_PRIOR_GAMES": 3,
+        "TEAM_HALF_LIFE_GAMES": 15,
+        "TEAM_PRIOR_GAMES": 10,
+        "LEAGUE_WINDOW_GAMES": 600
+       },
+       "rule": "per draw: Bernoulli(playRate) × N(mean, sd) clipped [0,48], water-filled to 240 + 25·OT with cap 48 + 5·OT",
+       "poolExpectedMinutes": 258.2,
+       "targetTeamMinutes": 240,
+       "defaultSdSubstitutions": 0,
+       "poolRateSubstitutions": 0,
+       "defence": {
+        "games": 113,
+        "ptsAllowed": 114.5691,
+        "ptsScored": 113.1104
+       }
+      },
+      "away": {
+       "model": "nba-sim-v1-profile-1",
+       "params": {
+        "MINUTES_HALF_LIFE_APPS": 10,
+        "RATE_HALF_LIFE_APPS": 40,
+        "RATE_PRIOR_MINUTES": 100,
+        "P3_PRIOR_ATTEMPTS": 150,
+        "P2_PRIOR_ATTEMPTS": 100,
+        "PLAY_PRIOR": 0.85,
+        "PLAY_PRIOR_GAMES": 3,
+        "MINUTES_SD_PRIOR_RATIO": 0.3,
+        "MINUTES_SD_PRIOR_GAMES": 3,
+        "TEAM_HALF_LIFE_GAMES": 15,
+        "TEAM_PRIOR_GAMES": 10,
+        "LEAGUE_WINDOW_GAMES": 600
+       },
+       "rule": "per draw: Bernoulli(playRate) × N(mean, sd) clipped [0,48], water-filled to 240 + 25·OT with cap 48 + 5·OT",
+       "poolExpectedMinutes": 203.84,
+       "targetTeamMinutes": 240,
+       "defaultSdSubstitutions": 0,
+       "poolRateSubstitutions": 0,
+       "defence": {
+        "games": 114,
+        "ptsAllowed": 111.8504,
+        "ptsScored": 114.4899
+       }
+      }
+     }
+    },
+    "publishedSide": "AWAY",
+    "sideRule": {
+     "id": "nba-winner-side@1",
+     "head": "elo",
+     "tooClose": "exact 0.5 only (no band; N4 open)",
+     "generation": "nba-sim-v1-coherent"
+    }
+   },
+   "receipt": {
+    "schema": "nba-forecast-receipt@1",
+    "eventId": "401910204",
+    "family": "v1",
+    "modelVersion": "nba-sim-v1-coherent",
+    "generatedAt": "2026-12-27T17:33:13Z",
+    "tipUtc": "2026-12-28T01:30Z",
+    "preTip": true,
+    "inputs": {
+     "injuries": {
+      "file": "injuries/nba/latest.json",
+      "state": "CURRENT",
+      "generatedAt": "2026-12-27T17:33:13Z",
+      "sourceAsOf": "2026-12-27T17:33:09Z",
+      "entries": 109,
+      "sha256": "9bb67034516619aae7471e27f0a463ce37f0f69872415f1ce189eccf871a4aaa",
+      "ageMinutesAtForecast": 0
+     },
+     "rosters": {
+      "file": "rosters/latest.json",
+      "asOf": "2026-12-27T16:03:12Z",
+      "contractVersion": "nba-roster-contract-v1",
+      "sha256": "19de97e827837cf3b9b35056f1dd5681ec159a0c2d15350887e97c03068fdeb2"
+     },
+     "schedule": {
+      "file": "app/public/data/nba/schedule/latest.json",
+      "generatedAt": "2026-12-27T16:03:02Z"
+     },
+     "corpus": {
+      "file": "corpus-v1.json",
+      "generatedAt": "2026-08-10T18:35:00Z",
+      "rows": 4179
+     },
+     "boxscores": {
+      "dir": "boxscores/",
+      "docs": 4712
+     },
+     "finals": {
+      "file": "app/public/data/nba/results/finals-2026-27.json",
+      "sha256": "a84d15947bfe6652bfdbfe80d01684cd3a20400e41ef70d55bd162b34bde98bf",
+      "folded": 531
+     },
+     "fetchedBoxscores": {
+      "folded": 533
+     }
+    },
+    "payloadSha256": "00ff9a3933b57ad8ad5132ac062dd974cb625335f9d4ef0ad6b4403eb5f142f1"
+   }
   }
  ],
  "manifest": {
@@ -63780,6 +70199,68 @@
     {
      "providerEventId": "401910204",
      "outcome": "OUTSIDE_HORIZON",
+     "tipUtc": "2026-12-28T01:30Z"
+    },
+    {
+     "providerEventId": "401910205",
+     "outcome": "OUTSIDE_HORIZON",
+     "tipUtc": "2026-12-28T02:00Z"
+    },
+    {
+     "providerEventId": "401910206",
+     "outcome": "OUTSIDE_HORIZON",
+     "tipUtc": "2026-12-28T02:00Z"
+    }
+   ],
+   "refused": [],
+   "injuries": "CURRENT"
+  },
+  {
+   "at": "2026-12-27T17:33:13Z",
+   "added": [
+    "401910204"
+   ],
+   "horizonHours": 8,
+   "outcomes": [
+    {
+     "providerEventId": "401910195",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910196",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910197",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910198",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910199",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910200",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910201",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910202",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910203",
+     "outcome": "ALREADY_FROZEN"
+    },
+    {
+     "providerEventId": "401910204",
+     "outcome": "ADDED",
      "tipUtc": "2026-12-28T01:30Z"
     },
     {
