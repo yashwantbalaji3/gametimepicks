@@ -2,36 +2,36 @@
   "schemaVersion": 1,
   "artifact": "epl-lane-status",
   "dataClass": "INTERNAL_ADMIN",
-  "generatedAt": "2026-12-27T19:24:32Z",
+  "generatedAt": "2026-12-28T00:54:02Z",
   "nextCluster": {
     "kickoffUtc": "2026-12-29T19:30:00.000Z",
     "fixtures": 2,
-    "hoursAway": 48.09
+    "hoursAway": 42.6
   },
   "freshness": {
     "fixtures": {
       "state": "READ",
-      "stampedAt": "2026-12-27T19:24:11Z",
+      "stampedAt": "2026-12-28T00:53:35Z",
       "ageHours": 0.01
     },
     "odds": {
       "state": "READ",
       "stampedAt": "2026-12-27T17:52:56Z",
-      "ageHours": 1.53
+      "ageHours": 7.02
     },
     "forecasts": {
       "state": "READ",
-      "stampedAt": "2026-12-27T19:24:28Z",
+      "stampedAt": "2026-12-28T00:53:59Z",
       "ageHours": 0
     },
     "playerProjections": {
       "state": "READ",
-      "stampedAt": "2026-12-27T19:24:29Z",
+      "stampedAt": "2026-12-28T00:54:00Z",
       "ageHours": 0
     },
     "results": {
       "state": "READ",
-      "stampedAt": "2026-12-27T19:24:13Z",
+      "stampedAt": "2026-12-28T00:53:37Z",
       "ageHours": 0.01
     }
   },
@@ -116,18 +116,18 @@
       "headroom": 76,
       "kickoffWindowHours": 30,
       "spendingFirings": 93,
-      "skippedFirings": 303
+      "skippedFirings": 302
     }
   },
   "forecastSet": {
-    "generatedAt": "2026-12-27T19:24:28Z",
+    "generatedAt": "2026-12-28T00:53:59Z",
     "counts": {
-      "CURRENT_PRE_EVENT": 10
+      "READY_EXCEPT_ODDS": 10
     },
     "rows": 10
   },
   "playerSet": {
-    "generatedAt": "2026-12-27T19:24:29Z",
+    "generatedAt": "2026-12-28T00:54:00Z",
     "validation": "VALIDATED_OUT_OF_SAMPLE",
     "counts": {
       "fixtures": 10,
@@ -141,11 +141,11 @@
   },
   "record": {
     "sampleState": "ACCUMULATING",
-    "matches": 113,
+    "matches": 114,
     "hits": 53,
-    "meanLogLoss": 1.0321561327433622,
-    "playerRows": 7668,
-    "playerVoided": 9880
+    "meanLogLoss": 1.0362786491228064,
+    "playerRows": 7730,
+    "playerVoided": 9898
   },
   "gate": {
     "maturity": "SCAFFOLDED",
@@ -174,7 +174,7 @@
     {
       "id": "calibration-backtest",
       "state": "ENGINEERING",
-      "detail": "101 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
+      "detail": "102 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
     }
   ]
 }
