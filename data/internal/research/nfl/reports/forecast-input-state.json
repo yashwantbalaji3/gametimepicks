@@ -2,126 +2,17 @@
   "schemaVersion": 1,
   "artifact": "forecast-input-state",
   "dataClass": "INTERNAL_RESEARCH",
-  "generatedAt": "2026-12-28T00:37:11Z",
+  "generatedAt": "2026-12-28T20:07:05Z",
   "question": "Do the team forecast and the player board for one game share an availability world?",
   "nfl": {
     "teamForecastConsumesAvailability": false,
     "playerBoardsConsumeAvailability": true,
-    "upcomingEvents": 2,
-    "eventsWhereTeamForecastIsBlindToAnExclusion": 2,
+    "upcomingEvents": 1,
+    "eventsWhereTeamForecastIsBlindToAnExclusion": 1,
     "eventsWithAMaterialExclusion": 1,
     "note": "The team head is an Elo family with replay receipts and no availability term. Giving it one is a model change requiring its own evidence; this records the exposure rather than inventing an adjustment."
   },
   "events": [
-    {
-      "sport": "nfl",
-      "eventId": "401873154",
-      "matchup": "JAX @ DAL",
-      "kickoffUtc": "2026-12-28T01:20Z",
-      "forecastSnapshot": {
-        "model": "nfl-regular-season-public-v1",
-        "version": 2,
-        "inputHash": "a304a9b325b7200b",
-        "simulations": 10000,
-        "generatedAt": "2026-12-28T00:13:16Z"
-      },
-      "availability": {
-        "consumedByTeamForecast": false,
-        "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-28T00:37:11Z",
-        "participationInputHash": "37edb0158b01ae9c",
-        "excludedCount": 10,
-        "materialExclusions": [],
-        "excluded": [
-          {
-            "name": "Malik Davis",
-            "team": "DAL",
-            "state": "Injured Reserve",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Jashaun Corbin",
-            "team": "DAL",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Israel Abanikanda",
-            "team": "DAL",
-            "state": "roster practice-squad",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Jake Ferguson",
-            "team": "DAL",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Jordan Hudson",
-            "team": "DAL",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Camden Brown",
-            "team": "DAL",
-            "state": "Injured Reserve",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Travis Hunter",
-            "team": "JAX",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "LeQuint Allen Jr.",
-            "team": "JAX",
-            "state": "Out",
-            "families": [
-              "rushAttempts",
-              "targets"
-            ]
-          },
-          {
-            "name": "Austin Trammell",
-            "team": "JAX",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          },
-          {
-            "name": "Tim Jones",
-            "team": "JAX",
-            "state": "roster practice-squad",
-            "families": [
-              "targets"
-            ]
-          }
-        ]
-      },
-      "coherent": false
-    },
     {
       "sport": "nfl",
       "eventId": "401873155",
@@ -130,15 +21,15 @@
       "forecastSnapshot": {
         "model": "nfl-regular-season-public-v1",
         "version": 2,
-        "inputHash": "ddec1ce2a82b0fcd",
+        "inputHash": "b579a56cdda8529c",
         "simulations": 10000,
-        "generatedAt": "2026-12-28T00:13:16Z"
+        "generatedAt": "2026-12-28T20:07:05Z"
       },
       "availability": {
         "consumedByTeamForecast": false,
         "consumedByPlayerBoards": true,
-        "snapshotAsOf": "2026-12-28T00:37:11Z",
-        "participationInputHash": "03106d7c011fc3bc",
+        "snapshotAsOf": "2026-12-28T20:07:05Z",
+        "participationInputHash": "33f094bc1d28e869",
         "excludedCount": 6,
         "materialExclusions": [
           {
@@ -155,7 +46,7 @@
             "name": "Gunner Olszewski",
             "team": "NYG",
             "state": "roster day-to-day",
-            "statedAt": "2026-12-28T00:37:11Z",
+            "statedAt": "2026-12-28T20:07:05Z",
             "families": [
               "passAttempts",
               "targets"
