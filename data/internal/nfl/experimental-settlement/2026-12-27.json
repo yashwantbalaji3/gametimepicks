@@ -4,7 +4,7 @@
  "dataClass": "PRIVATE_PAPER_RECORD",
  "ledger": "experimental-forecast",
  "date": "2026-12-27",
- "generatedAt": "2026-12-28T00:28:36Z",
+ "generatedAt": "2026-12-28T00:37:11Z",
  "modelVersion": "nfl-regular-season-public-v1",
  "scope": "Experimental FORECAST accuracy only. This ledger is separate from validated picks, the market benchmark, MLB, Bank Builder, Moonshot, and Mr. Dub, and can never move money.",
  "whatIsGraded": "A forecast is a distribution, not a wager: winner correctness, margin/total error, 80% interval coverage, Brier and log loss. There is no W-L or ROI here because nothing was staked.",
@@ -587,17 +587,82 @@
     }
    },
    "marketBenchmark": null
-  }
- ],
- "pending": [
+  },
   {
    "canonicalEventId": "nfl-401873153",
+   "providerEventId": "401873153",
    "matchup": "SF @ KC",
-   "state": "AWAITING_OFFICIAL_RESULT",
    "kickoffUtc": "2026-12-27T21:25Z",
-   "observed": "STATUS_SCHEDULED"
+   "seasonType": 2,
+   "week": 16,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2026-12-27/401873153-rev-1608Z.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "3cf04e2a343f9746",
+    "forecastGeneratedAt": "2026-12-27T16:08:14Z",
+    "revisionChain": [
+     {
+      "file": "401873153.json",
+      "generatedAt": "2026-12-27T00:07:40Z",
+      "inputHash": "83da3327f07e8959"
+     },
+     {
+      "file": "401873153-rev-1608Z.json",
+      "generatedAt": "2026-12-27T16:08:14Z",
+      "inputHash": "3cf04e2a343f9746"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_official_box_score",
+    "resultObservedAt": "2026-12-28T00:28:36Z",
+    "settledAt": "2026-12-28T00:37:11Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 20,
+     "away": 9,
+     "margin": 11,
+     "total": 29,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "HOME",
+     "modelFavoured": "AWAY",
+     "correct": false,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": -3,
+     "actual": 11,
+     "absError": 14,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 46,
+     "actual": 29,
+     "absError": 17,
+     "insideInterval80": true
+    },
+    "score": {
+     "projected": {
+      "home": 22,
+      "away": 24,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 17
+    },
+    "probabilistic": {
+     "brier": 0.443556,
+     "logLoss": 1.096614
+    }
+   },
+   "marketBenchmark": null
   }
  ],
+ "pending": [],
  "quarantined": [],
  "recordElsewhere": [
   {
@@ -613,24 +678,24 @@
  ],
  "accounting": {
   "receipts": 11,
-  "settled": 8,
-  "pending": 1,
+  "settled": 9,
+  "pending": 0,
   "quarantined": 0,
   "recordElsewhere": 2,
   "reconciles": true
  },
  "metrics": {
-  "settledForecasts": 8,
-  "decisive": 8,
+  "settledForecasts": 9,
+  "decisive": 9,
   "ties": 0,
   "winnerCorrect": 4,
-  "winnerAccuracy": 0.5,
-  "marginMAE": 15.125,
-  "totalMAE": 11.25,
-  "marginInterval80Coverage": 0.625,
-  "totalInterval80Coverage": 0.75,
-  "brier": 0.2877,
-  "logLoss": 0.7772
+  "winnerAccuracy": 0.4444,
+  "marginMAE": 15,
+  "totalMAE": 11.8889,
+  "marginInterval80Coverage": 0.6667,
+  "totalInterval80Coverage": 0.7778,
+  "brier": 0.305,
+  "logLoss": 0.8126
  },
  "marketBenchmark": null,
  "comparison": null
