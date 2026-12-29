@@ -1,8 +1,8 @@
 {
   "kind": "daily-owner-slo",
   "date": "2026-12-29",
-  "checkedAt": "2026-12-29T09:29:28.844Z",
-  "treeHead": "e07590a4d",
+  "checkedAt": "2026-12-29T09:53:17.096Z",
+  "treeHead": "e7db0e73a",
   "state": "STALE",
   "scheduleSource": "mlb-statsapi",
   "scheduledMlb": 0,
@@ -15,7 +15,7 @@
       "label": "MLB board (projections)",
       "workflow": "morning-projections",
       "dependsOn": [],
-      "receiptPath": null
+      "receiptPath": "mlb/boards/2026-12-29.json"
     },
     {
       "id": "mlb-markets",
@@ -39,7 +39,7 @@
       "dependsOn": [
         "mlb-board"
       ],
-      "receiptPath": null
+      "receiptPath": "mlb/game-simulations/2026-12-29.json"
     },
     {
       "id": "risk-ladder",
@@ -135,7 +135,7 @@
     {
       "id": "nfl-markets",
       "state": "STALE",
-      "reason": "receipt is 1893.8h old against a 48h bound",
+      "reason": "receipt is 1894.2h old against a 48h bound",
       "dueAtIso": "2026-12-29T15:00:00.000Z",
       "receiptAt": "2026-10-11T11:41:55Z",
       "label": "NFL market capture",
