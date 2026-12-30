@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "artifact": "model-health",
  "dataClass": "INTERNAL_OPS",
- "generatedAt": "2026-12-29T17:41:30Z",
+ "generatedAt": "2026-12-30T09:27:42Z",
  "worst": "BREACHED",
  "counts": {
   "INSUFFICIENT_SAMPLE": 1,
@@ -53,7 +53,7 @@
    "label": "NFL blind forward test · pass yds",
    "baseline": "its preregistered forward bars",
    "state": "BREACHED",
-   "n": 430,
+   "n": 462,
    "judgement": {
     "receiptState": "FORWARD_BREACHED",
     "bars": {
@@ -239,31 +239,31 @@
    "label": "EPL match result (home/draw/away)",
    "baseline": "even odds (log loss 1.0986)",
    "state": "HOLDING",
-   "n": 114,
+   "n": 117,
    "judgement": {
     "state": "HOLDING",
-    "n": 114,
+    "n": 117,
     "needed": 60,
-    "meanDiff": -0.0623,
-    "lo95": -0.144,
-    "hi95": 0.0193
+    "meanDiff": -0.0565,
+    "lo95": -0.1415,
+    "hi95": 0.0169
    },
    "context": {
-    "modelLogLoss": 1.0363,
+    "modelLogLoss": 1.0421,
     "market": {
      "model": {
-      "logLoss": 1.039852,
-      "brier": 0.632829
+      "logLoss": 1.042753,
+      "brier": 0.634946
      },
      "market": {
-      "logLoss": 1.020292,
-      "brier": 0.614098
+      "logLoss": 1.02156,
+      "brier": 0.615206
      },
-     "logLossDelta": 0.01956,
-     "brierDelta": 0.018731
+     "logLossDelta": 0.021193,
+     "brierDelta": 0.01974
     },
     "marketComparisonState": "MODEL_BEHIND",
-    "stoppingRule": "NO_MEASURABLE_ADVANTAGE"
+    "stoppingRule": "STOP_AND_DEMOTE"
    },
    "source": "app/public/data/soccer/epl/results/graded-forecasts.jsonl",
    "bar": {
@@ -423,7 +423,7 @@
    "label": "NFL blind forward test · anytime td",
    "baseline": "its preregistered forward bars",
    "state": "HOLDING",
-   "n": 3441,
+   "n": 3704,
    "judgement": {
     "receiptState": "FORWARD_HOLDING",
     "bars": {
@@ -446,7 +446,7 @@
    "label": "NFL blind forward test · reception yds",
    "baseline": "its preregistered forward bars",
    "state": "HOLDING",
-   "n": 2646,
+   "n": 2846,
    "judgement": {
     "receiptState": "FORWARD_HOLDING",
     "bars": {
@@ -472,7 +472,7 @@
    "label": "NFL blind forward test · receptions",
    "baseline": "its preregistered forward bars",
    "state": "HOLDING",
-   "n": 2646,
+   "n": 2846,
    "judgement": {
     "receiptState": "FORWARD_HOLDING",
     "bars": {
@@ -498,7 +498,7 @@
    "label": "NFL blind forward test · rush yds",
    "baseline": "its preregistered forward bars",
    "state": "HOLDING",
-   "n": 1391,
+   "n": 1495,
    "judgement": {
     "receiptState": "FORWARD_HOLDING",
     "bars": {
