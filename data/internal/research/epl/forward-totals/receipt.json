@@ -3,67 +3,67 @@
  "artifact": "epl-totals-shadow-receipt",
  "dataClass": "PRIVATE_RESEARCH",
  "program": "305-F",
- "updatedAt": "2026-12-28T00:53:57Z",
+ "updatedAt": "2026-12-30T18:14:51Z",
  "shadowModelId": "epl-totals-shadow-v1-goal-ratios",
  "liveModelId": "epl-model-v2-elo-poisson",
  "state": "SHADOW_INCONCLUSIVE",
- "n": 78,
+ "n": 81,
  "needed": 60,
  "pairedTotalLogLoss": {
-  "meanDifference": -0.0063,
-  "lo95": -0.0178,
-  "hi95": 0.0056
+  "meanDifference": -0.0062,
+  "lo95": -0.0173,
+  "hi95": 0.0055
  },
  "shadow": {
-  "totalLogLoss": 1.79969,
-  "over15Brier": 0.16964,
-  "over25Brier": 0.25033,
-  "over35Brier": 0.18254,
-  "over15Ece": 0.0183,
-  "over25Ece": 0.10067,
-  "over35Ece": 0.07135,
-  "level": 1.08686,
-  "oneXTwoLogLoss": 1.02534,
-  "oneXTwoEce": 0.04244
+  "totalLogLoss": 1.81525,
+  "over15Brier": 0.17184,
+  "over25Brier": 0.25071,
+  "over35Brier": 0.18416,
+  "over15Ece": 0.01411,
+  "over25Ece": 0.10387,
+  "over35Ece": 0.06742,
+  "level": 1.09008,
+  "oneXTwoLogLoss": 1.03413,
+  "oneXTwoEce": 0.04731
  },
  "control": {
-  "totalLogLoss": 1.80599,
-  "over15Brier": 0.1707,
-  "over25Brier": 0.25552,
-  "over35Brier": 0.18337,
-  "over15Ece": 0.01414,
-  "over25Ece": 0.10605,
-  "over35Ece": 0.07597,
-  "level": 1.09514,
-  "oneXTwoLogLoss": 1.026,
-  "oneXTwoEce": 0.03919
+  "totalLogLoss": 1.82146,
+  "over15Brier": 0.17299,
+  "over25Brier": 0.25571,
+  "over35Brier": 0.18483,
+  "over15Ece": 0.00987,
+  "over25Ece": 0.10938,
+  "over35Ece": 0.07218,
+  "level": 1.09863,
+  "oneXTwoLogLoss": 1.03486,
+  "oneXTwoEce": 0.04421
  },
  "bars": {
   "overLinesCalibrated": {
    "pass": false,
    "required": "over 1.5 / 2.5 / 3.5 reliability ECE each <= 0.03",
    "observed": {
-    "over15Ece": 0.0183,
-    "over25Ece": 0.10067,
-    "over35Ece": 0.07135
+    "over15Ece": 0.01411,
+    "over25Ece": 0.10387,
+    "over35Ece": 0.06742
    }
   },
   "level": {
    "pass": false,
    "required": "mean predicted total / mean actual within [0.97,1.03]",
-   "observed": 1.08686
+   "observed": 1.09008
   },
   "oneXTwoNotWorse": {
    "pass": true,
    "required": "1X2 log loss at most 0.001 above P304 and 1X2 ECE at most 0.005 above P304's, on the same matches",
    "observed": {
     "logLoss": [
-     1.02534,
-     1.026
+     1.03413,
+     1.03486
     ],
     "ece": [
-     0.04244,
-     0.03919
+     0.04731,
+     0.04421
     ]
    }
   }
