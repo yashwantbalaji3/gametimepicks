@@ -3,37 +3,37 @@
  "artifact": "epl-learning-report",
  "dataClass": "INTERNAL_RESEARCH",
  "public": false,
- "generatedAt": "2026-12-29T04:36:21Z",
+ "generatedAt": "2026-12-30T03:17:39Z",
  "corpus": {
   "historical": 1520,
-  "currentSeason": 170,
-  "total": 1690,
+  "currentSeason": 173,
+  "total": 1693,
   "season": "2026-27"
  },
  "sample": {
-  "graded": 114,
-  "pairedWithMarket": 102,
+  "graded": 117,
+  "pairedWithMarket": 104,
   "minSampleForComparison": 30,
   "scope": "ALL_MODELS"
  },
  "liveModel": {
   "modelId": "epl-model-v2-elo-poisson",
-  "n": 78,
-  "logLoss": 1.025999,
-  "brier": 0.616878,
-  "pairedWithMarket": 72,
+  "n": 81,
+  "logLoss": 1.034857,
+  "brier": 0.623331,
+  "pairedWithMarket": 74,
   "comparison": {
    "state": "MODEL_BEHIND",
    "onPairedMatches": {
     "model": {
-     "logLoss": 1.02657,
-     "brier": 0.618009
+     "logLoss": 1.031007,
+     "brier": 0.621385
     },
     "market": {
-     "logLoss": 0.995779,
-     "brier": 0.596011
+     "logLoss": 0.998224,
+     "brier": 0.598057
     },
-    "logLossDelta": 0.030791
+    "logLossDelta": 0.032783
    }
   }
  },
@@ -61,33 +61,33 @@
   },
   "epl-model-v2-elo-poisson": {
    "modelId": "epl-model-v2-elo-poisson",
-   "n": 78,
-   "logLoss": 1.025999,
-   "brier": 0.616878,
-   "pairedWithMarket": 72,
+   "n": 81,
+   "logLoss": 1.034857,
+   "brier": 0.623331,
+   "pairedWithMarket": 74,
    "comparison": {
     "state": "MODEL_BEHIND",
     "onPairedMatches": {
      "model": {
-      "logLoss": 1.02657,
-      "brier": 0.618009
+      "logLoss": 1.031007,
+      "brier": 0.621385
      },
      "market": {
-      "logLoss": 0.995779,
-      "brier": 0.596011
+      "logLoss": 0.998224,
+      "brier": 0.598057
      },
-     "logLossDelta": 0.030791
+     "logLossDelta": 0.032783
     }
    }
   }
  },
  "coverage": {
-  "paired": 102,
+  "paired": 104,
   "unpaired": {
-   "total": 12,
+   "total": 13,
    "byCause": {
     "UNRECORDED_CAUSE_PRE_P196": 5,
-    "UNPLACEABLE_OUTCOME_NAME": 7
+    "UNPLACEABLE_OUTCOME_NAME": 8
    }
   },
   "engineeringOwnedCauses": [
@@ -95,28 +95,28 @@
   ]
  },
  "model": {
-  "n": 114,
-  "logLoss": 1.036279,
-  "brier": 0.628793
+  "n": 117,
+  "logLoss": 1.042148,
+  "brier": 0.632955
  },
  "comparison": {
   "state": "MODEL_BEHIND",
-  "detail": "the model's mean log loss is 0.01956 HIGHER than the market's over 102 matches — it is losing to the price it stood next to.",
+  "detail": "the model's mean log loss is 0.021193 HIGHER than the market's over 104 matches — it is losing to the price it stood next to.",
   "onPairedMatches": {
    "model": {
-    "logLoss": 1.039852,
-    "brier": 0.632829
+    "logLoss": 1.042753,
+    "brier": 0.634946
    },
    "market": {
-    "logLoss": 1.020292,
-    "brier": 0.614098
+    "logLoss": 1.02156,
+    "brier": 0.615206
    },
-   "logLossDelta": 0.01956,
-   "brierDelta": 0.018731
+   "logLossDelta": 0.021193,
+   "brierDelta": 0.01974
   }
  },
  "stoppingRule": {
-  "state": "NO_MEASURABLE_ADVANTAGE",
-  "detail": "the model tracks the market without beating it. Publishing the distribution stays honest; claiming it adds information does not."
+  "state": "STOP_AND_DEMOTE",
+  "detail": "the model is materially worse than the market over a real sample. It becomes market context rather than a prediction surface. Do not tune and re-run: that is the loop this rule exists to end."
  }
 }
