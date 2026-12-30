@@ -2,11 +2,11 @@
  "schemaVersion": 2,
  "artifact": "risk-coverage-matrix",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2026-12-30T15:25:26Z",
+ "generatedAt": "2026-12-30T19:01:02Z",
  "note": "Five lanes x four risk tiers, every cell typed. PUBLISHED carries its card; NO_PLAY carries the ladder's own skip reason; LANE_CLOSED carries the eligibility gate's reason; MISSING is a defect, never a quiet gap.",
  "counts": {
-  "PUBLISHED": 1,
-  "NO_PLAY": 3,
+  "PUBLISHED": 3,
+  "NO_PLAY": 1,
   "LANE_CLOSED": 16,
   "MISSING": 0
  },
@@ -37,25 +37,25 @@
   },
   {
    "lane": "epl",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "laneState": "LIVE",
    "laneReason": null,
    "tiers": {
     "low": {
      "state": "NO_PLAY",
-     "reason": "no combination of today's prices lands in this band — 2 legs → +174 (medium) … +380 (high)"
+     "reason": "no combination of today's prices lands in this band — 2 legs → +133 (medium) … +332 (high)"
     },
     "medium": {
      "state": "PUBLISHED",
-     "slipId": "epl-medium-2026-12-29"
+     "slipId": "epl-medium-2026-12-30"
     },
     "high": {
-     "state": "NO_PLAY",
-     "reason": "not enough eligible priced fixtures to build a card"
+     "state": "PUBLISHED",
+     "slipId": "epl-high-2026-12-30"
     },
     "longshot": {
-     "state": "NO_PLAY",
-     "reason": "not enough eligible priced fixtures to build a card"
+     "state": "PUBLISHED",
+     "slipId": "epl-longshot-2026-12-30"
     }
    }
   },
@@ -109,7 +109,7 @@
   },
   {
    "lane": "multi",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "laneState": "CLOSED",
    "laneReason": "a cross-sport card needs two sports with an open suggested-card lane; only Premier League's lane is open (Bank Builder and Moonshot use a separate, stricter gate)",
    "tiers": {
