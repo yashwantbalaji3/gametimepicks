@@ -1,0 +1,163 @@
+{
+ "schemaVersion": 1,
+ "artifact": "soccer-dc-v2-shadow-forecasts",
+ "dataClass": "PRIVATE_RESEARCH",
+ "public": false,
+ "league": "laliga",
+ "season": "2026-27",
+ "date": "2026-12-30",
+ "modelId": "soccer-dixon-coles-v2",
+ "preregistration": "data/internal/research/soccer/preregistration-dixon-coles-v2.json",
+ "preregistrationSha256": "e670858640e70fc29deb1b117fcf7c0fb5046876ffe976265287fe06844171f0",
+ "rule": "one forecast per match, the first one written; never overwritten; scored only if the match kicked off after frozenAt",
+ "firstWrittenAt": "2026-12-30T17:21:05.000Z",
+ "runs": [
+  {
+   "at": "2026-12-30T17:21:05.000Z",
+   "added": 2
+  }
+ ],
+ "rows": [
+  {
+   "pairingKey": "2026-27|Vallecano|Ath Madrid",
+   "league": "laliga",
+   "season": "2026-27",
+   "eventId": "soccer:laliga:401882750",
+   "providerEventId": "401882750",
+   "kickoffUtc": "2027-01-02T13:00:00.000Z",
+   "matchup": "Rayo Vallecano v Atlético Madrid",
+   "homeClub": "Rayo Vallecano",
+   "awayClub": "Atlético Madrid",
+   "historyNames": {
+    "home": "Vallecano",
+    "away": "Ath Madrid"
+   },
+   "espnTeamIds": {
+    "home": "101",
+    "away": "1068"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-12-30T17:21:05.000Z",
+   "probs": {
+    "home": 0.266451,
+    "draw": 0.26536,
+    "away": 0.468189
+   },
+   "over25": 0.450714,
+   "under25": 0.549286,
+   "expectedGoals": {
+    "home": 1.0268,
+    "away": 1.4519
+   },
+   "lambdas": {
+    "home": 1.0268,
+    "away": 1.4519
+   },
+   "rho": -0.005706,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 159,
+    "away": 159
+   },
+   "fit": {
+    "cutoffIso": "2026-12-30T17:21:05.000Z",
+    "matchesFitted": 1589,
+    "lastFoldedUtc": "2026-09-20T19:00:00.000Z",
+    "sweeps": 23,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 10
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.232656,
+     "draw": 0.264488,
+     "away": 0.502856
+    },
+    "empirical": {
+     "home": 0.462312,
+     "draw": 0.253769,
+     "away": 0.28392
+    }
+   }
+  },
+  {
+   "pairingKey": "2026-27|Levante|Valencia",
+   "league": "laliga",
+   "season": "2026-27",
+   "eventId": "soccer:laliga:401882753",
+   "providerEventId": "401882753",
+   "kickoffUtc": "2027-01-02T15:15:00.000Z",
+   "matchup": "Levante v Valencia",
+   "homeClub": "Levante",
+   "awayClub": "Valencia",
+   "historyNames": {
+    "home": "Levante",
+    "away": "Valencia"
+   },
+   "espnTeamIds": {
+    "home": "1538",
+    "away": "94"
+   },
+   "modelId": "soccer-dixon-coles-v2",
+   "forecastAt": "2026-12-30T17:21:05.000Z",
+   "probs": {
+    "home": 0.467746,
+    "draw": 0.252672,
+    "away": 0.279582
+   },
+   "over25": 0.508971,
+   "under25": 0.491029,
+   "expectedGoals": {
+    "home": 1.5612,
+    "away": 1.1494
+   },
+   "lambdas": {
+    "home": 1.5612,
+    "away": 1.1494
+   },
+   "rho": -0.005706,
+   "tauClamped": 0,
+   "coldStart": {
+    "home": false,
+    "away": false
+   },
+   "clubMatchesFitted": {
+    "home": 44,
+    "away": 159
+   },
+   "fit": {
+    "cutoffIso": "2026-12-30T17:21:05.000Z",
+    "matchesFitted": 1589,
+    "lastFoldedUtc": "2026-09-20T19:00:00.000Z",
+    "sweeps": 23,
+    "converged": true
+   },
+   "corpusLag": {
+    "espnFinalsLookbackDays": 14,
+    "espnFinalsMissingFromCorpus": 10
+   },
+   "comparators": {
+    "v1SplitPoisson": {
+     "home": 0.45668,
+     "draw": 0.238231,
+     "away": 0.305089
+    },
+    "empirical": {
+     "home": 0.462312,
+     "draw": 0.253769,
+     "away": 0.28392
+    }
+   }
+  }
+ ],
+ "counts": {
+  "forecasts": 2
+ }
+}
