@@ -9939,6 +9939,6891 @@
      "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
     }
    }
+  },
+  {
+   "edition": 2,
+   "frozenAt": "2026-12-30T17:29:37Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2026-12-30.json",
+    "sha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+    "artifactGeneratedAt": "2026-12-30T16:35:45Z",
+    "artifactInputAsOf": "2026-12-30T16:35:45Z",
+    "runs": 2,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401910220",
+     "tipoffUtc": "2026-12-31T00:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Detroit Pistons",
+      "abbr": "DET",
+      "espnAbbr": "DET",
+      "providerTeamId": "8"
+     },
+     "away": {
+      "name": "New Orleans Pelicans",
+      "abbr": "NOP",
+      "espnAbbr": "NO",
+      "providerTeamId": "3"
+     },
+     "forecastGeneratedAt": "2026-12-30T16:35:45Z",
+     "forecastInputAsOf": "2026-12-30T16:35:45Z",
+     "gamePayloadSha256": "6dd0da4b0d1768d0fa9f64808dc0cfa9b4916cfeb3087828dcee780a045e4371",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401910221",
+     "tipoffUtc": "2026-12-31T00:30Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Toronto Raptors",
+      "abbr": "TOR",
+      "espnAbbr": "TOR",
+      "providerTeamId": "28"
+     },
+     "away": {
+      "name": "Washington Wizards",
+      "abbr": "WAS",
+      "espnAbbr": "WSH",
+      "providerTeamId": "27"
+     },
+     "forecastGeneratedAt": "2026-12-30T16:35:45Z",
+     "forecastInputAsOf": "2026-12-30T16:35:45Z",
+     "gamePayloadSha256": "9eb24154642b110d3fa72290079b6010a2d4661b85eac951027d2ea84c31ceb6",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401910222",
+     "tipoffUtc": "2026-12-31T01:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Chicago Bulls",
+      "abbr": "CHI",
+      "espnAbbr": "CHI",
+      "providerTeamId": "4"
+     },
+     "away": {
+      "name": "Boston Celtics",
+      "abbr": "BOS",
+      "espnAbbr": "BOS",
+      "providerTeamId": "2"
+     },
+     "forecastGeneratedAt": "2026-12-30T17:29:37Z",
+     "forecastInputAsOf": "2026-12-30T17:29:37Z",
+     "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-30|v1|e2|points|401910222|4065648",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 24,
+        "mean": 24.81
+       },
+       "range": {
+        "p10": 14,
+        "p25": 19,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.9728,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.14,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 24.81,
+        "expectedMinutes": 33.14,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-30|v1|e2|points|401910222|2595516",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Norman Powell",
+        "providerAthleteId": "2595516"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.3
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9673,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.92,
+       "minutesSd": 6.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.3,
+        "expectedMinutes": 25.92,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-30|v1|e2|points|401910222|4251",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.29
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9743,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.12,
+       "minutesSd": 7.25,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.29,
+        "expectedMinutes": 28.12,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-30|v1|e2|points|401910222|4066354",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.91
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.75,
+       "minutesSd": 5.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.91,
+        "expectedMinutes": 26.75,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-30|v1|e2|points|401910222|3078576",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.7
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.61,
+       "minutesSd": 6.72,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.7,
+        "expectedMinutes": 28.61,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-30|v1|e2|points|401910222|4711294",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Matas Buzelis",
+        "providerAthleteId": "4711294"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 13.04
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 17,
+        "p90": 21
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.78,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.04,
+        "expectedMinutes": 25.78,
+        "p90": 21
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-30|v1|e2|points|401910222|5095151",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Caleb Wilson",
+        "providerAthleteId": "5095151"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.89
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 17,
+        "p90": 22
+       },
+       "playRate": 0.9601,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.87,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.89,
+        "expectedMinutes": 24.87,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-30|v1|e2|points|401910222|4871145",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Giddey",
+        "providerAthleteId": "4871145"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.79
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 14,
+        "p90": 18
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.79,
+        "expectedMinutes": 26.86,
+        "p90": 18
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-30|v1|e2|points|401910222|4397424",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.45
+       },
+       "range": {
+        "p10": 3,
+        "p25": 6,
+        "p75": 13,
+        "p90": 16
+       },
+       "playRate": 0.9752,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.82,
+       "minutesSd": 6.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.45,
+        "expectedMinutes": 20.82,
+        "p90": 16
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-30|v1|e2|points|401910222|4278067",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nic Claxton",
+        "providerAthleteId": "4278067"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 7.48
+       },
+       "range": {
+        "p10": 2,
+        "p25": 4,
+        "p75": 10,
+        "p90": 14
+       },
+       "playRate": 0.9757,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.61,
+       "minutesSd": 6.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.48,
+        "expectedMinutes": 20.61,
+        "p90": 14
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 4,
+       "LOW_PLAY_RATE": 17,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "LOW_PLAY_RATE": 18,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 2,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990984",
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066650",
+        "name": "Zach Collins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4395626",
+        "name": "Tre Jones",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397189",
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431687",
+        "name": "Patrick Williams",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683750",
+        "name": "Jordan Hawkins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4848625",
+        "name": "Dailyn Swain",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4898010",
+        "name": "Jaylin Sellers",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5044385",
+        "name": "Leonard Miller",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105555",
+        "name": "Tobe Awaka",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5242496",
+        "name": "Noa Essengue",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|4065648",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 7.34
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 12
+       },
+       "playRate": 0.9728,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.14,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.34,
+        "expectedMinutes": 33.14,
+        "p90": 12
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|4397424",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.41
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 8,
+        "p90": 11
+       },
+       "playRate": 0.9752,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.82,
+       "minutesSd": 6.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.41,
+        "expectedMinutes": 20.82,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|4871145",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Giddey",
+        "providerAthleteId": "4871145"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.32
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 8,
+        "p90": 10
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.32,
+        "expectedMinutes": 26.86,
+        "p90": 10
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|4278067",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nic Claxton",
+        "providerAthleteId": "4278067"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.93
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 7,
+        "p90": 9
+       },
+       "playRate": 0.9757,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.61,
+       "minutesSd": 6.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.93,
+        "expectedMinutes": 20.61,
+        "p90": 9
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|4711294",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Matas Buzelis",
+        "providerAthleteId": "4711294"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.82
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.78,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.82,
+        "expectedMinutes": 25.78,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|5095151",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Caleb Wilson",
+        "providerAthleteId": "5095151"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.74
+       },
+       "range": {
+        "p10": 1,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9601,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.87,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.74,
+        "expectedMinutes": 24.87,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|4251",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.5
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9743,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.12,
+       "minutesSd": 7.25,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.5,
+        "expectedMinutes": 28.12,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|3078576",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.52
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.61,
+       "minutesSd": 6.72,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.52,
+        "expectedMinutes": 28.61,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|4066354",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.9
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.75,
+       "minutesSd": 5.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.9,
+        "expectedMinutes": 26.75,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-30|v1|e2|rebounds|401910222|2595516",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Norman Powell",
+        "providerAthleteId": "2595516"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.74
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9673,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.92,
+       "minutesSd": 6.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.74,
+        "expectedMinutes": 25.92,
+        "p90": 5
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 4,
+       "LOW_PLAY_RATE": 17,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "LOW_PLAY_RATE": 18,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 2,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990984",
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066650",
+        "name": "Zach Collins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4395626",
+        "name": "Tre Jones",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397189",
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431687",
+        "name": "Patrick Williams",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683750",
+        "name": "Jordan Hawkins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4848625",
+        "name": "Dailyn Swain",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4898010",
+        "name": "Jaylin Sellers",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5044385",
+        "name": "Leonard Miller",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105555",
+        "name": "Tobe Awaka",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5242496",
+        "name": "Noa Essengue",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|4871145",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Giddey",
+        "providerAthleteId": "4871145"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 6.98
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.98,
+        "expectedMinutes": 26.86,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|4065648",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.12
+       },
+       "range": {
+        "p10": 3,
+        "p25": 4,
+        "p75": 8,
+        "p90": 10
+       },
+       "playRate": 0.9728,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.14,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.12,
+        "expectedMinutes": 33.14,
+        "p90": 10
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|3078576",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.64
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.61,
+       "minutesSd": 6.72,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.64,
+        "expectedMinutes": 28.61,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|4066354",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.14
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.75,
+       "minutesSd": 5.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.14,
+        "expectedMinutes": 26.75,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|4251",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.4
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9743,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.12,
+       "minutesSd": 7.25,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.4,
+        "expectedMinutes": 28.12,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|4278067",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nic Claxton",
+        "providerAthleteId": "4278067"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.99
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9757,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.61,
+       "minutesSd": 6.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.99,
+        "expectedMinutes": 20.61,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|2595516",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Norman Powell",
+        "providerAthleteId": "2595516"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.85
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9673,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.92,
+       "minutesSd": 6.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.85,
+        "expectedMinutes": 25.92,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|4711294",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Matas Buzelis",
+        "providerAthleteId": "4711294"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.79
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.78,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.79,
+        "expectedMinutes": 25.78,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|4397424",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.78
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9752,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.82,
+       "minutesSd": 6.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.78,
+        "expectedMinutes": 20.82,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-30|v1|e2|assists|401910222|5095151",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Caleb Wilson",
+        "providerAthleteId": "5095151"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.76
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9601,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.87,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.76,
+        "expectedMinutes": 24.87,
+        "p90": 4
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 4,
+       "LOW_PLAY_RATE": 17,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "LOW_PLAY_RATE": 18,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 2,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990984",
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066650",
+        "name": "Zach Collins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4395626",
+        "name": "Tre Jones",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397189",
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431687",
+        "name": "Patrick Williams",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683750",
+        "name": "Jordan Hawkins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4848625",
+        "name": "Dailyn Swain",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4898010",
+        "name": "Jaylin Sellers",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5044385",
+        "name": "Leonard Miller",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105555",
+        "name": "Tobe Awaka",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5242496",
+        "name": "Noa Essengue",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|4065648",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 2.9
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9728,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.14,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.9,
+        "expectedMinutes": 33.14,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|4251",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.52
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9743,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.12,
+       "minutesSd": 7.25,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.52,
+        "expectedMinutes": 28.12,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|4066354",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.16
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.75,
+       "minutesSd": 5.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.16,
+        "expectedMinutes": 26.75,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|2595516",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Norman Powell",
+        "providerAthleteId": "2595516"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.15
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9673,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.92,
+       "minutesSd": 6.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.15,
+        "expectedMinutes": 25.92,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|3078576",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.1
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.61,
+       "minutesSd": 6.72,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.1,
+        "expectedMinutes": 28.61,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|4711294",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Matas Buzelis",
+        "providerAthleteId": "4711294"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.94
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.78,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.94,
+        "expectedMinutes": 25.78,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|5095151",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Caleb Wilson",
+        "providerAthleteId": "5095151"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.82
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9601,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.87,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.82,
+        "expectedMinutes": 24.87,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|4871145",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Giddey",
+        "providerAthleteId": "4871145"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.4
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.4,
+        "expectedMinutes": 26.86,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|4432822",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Isaac Okoro",
+        "providerAthleteId": "4432822"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.04
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 2
+       },
+       "playRate": 0.9713,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 23.36,
+       "minutesSd": 6.97,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.04,
+        "expectedMinutes": 23.36,
+        "p90": 2
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-30|v1|e2|threes|401910222|4397424",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 0,
+        "mean": 0.21
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 0,
+        "p90": 1
+       },
+       "playRate": 0.9752,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.82,
+       "minutesSd": 6.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.21,
+        "expectedMinutes": 20.82,
+        "p90": 1
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 4,
+       "LOW_PLAY_RATE": 17,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "LOW_PLAY_RATE": 18,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 2,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990984",
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066650",
+        "name": "Zach Collins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4395626",
+        "name": "Tre Jones",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397189",
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431687",
+        "name": "Patrick Williams",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683750",
+        "name": "Jordan Hawkins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4848625",
+        "name": "Dailyn Swain",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4898010",
+        "name": "Jaylin Sellers",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5044385",
+        "name": "Leonard Miller",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105555",
+        "name": "Tobe Awaka",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5242496",
+        "name": "Noa Essengue",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|4065648",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 38,
+        "mean": 38.26
+       },
+       "range": {
+        "p10": 24,
+        "p25": 31,
+        "p75": 45,
+        "p90": 52
+       },
+       "playRate": 0.9728,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.14,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 38.26,
+        "expectedMinutes": 33.14,
+        "p90": 52
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|4251",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 23,
+        "mean": 24.19
+       },
+       "range": {
+        "p10": 13,
+        "p25": 18,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.9743,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.12,
+       "minutesSd": 7.25,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 24.19,
+        "expectedMinutes": 28.12,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|4871145",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Giddey",
+        "providerAthleteId": "4871145"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 23,
+        "mean": 24.09
+       },
+       "range": {
+        "p10": 14,
+        "p25": 18,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 24.09,
+        "expectedMinutes": 26.86,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|3078576",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 21,
+        "mean": 21.86
+       },
+       "range": {
+        "p10": 12,
+        "p25": 16,
+        "p75": 27,
+        "p90": 33
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.61,
+       "minutesSd": 6.72,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 21.86,
+        "expectedMinutes": 28.61,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|4066354",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.95
+       },
+       "range": {
+        "p10": 12,
+        "p25": 15,
+        "p75": 26,
+        "p90": 31
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.75,
+       "minutesSd": 5.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.95,
+        "expectedMinutes": 26.75,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|2595516",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Norman Powell",
+        "providerAthleteId": "2595516"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.89
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 26,
+        "p90": 31
+       },
+       "playRate": 0.9673,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.92,
+       "minutesSd": 6.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.89,
+        "expectedMinutes": 25.92,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|4711294",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Matas Buzelis",
+        "providerAthleteId": "4711294"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.65
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 25,
+        "p90": 30
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.78,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.65,
+        "expectedMinutes": 25.78,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|5095151",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Caleb Wilson",
+        "providerAthleteId": "5095151"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.39
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 25,
+        "p90": 31
+       },
+       "playRate": 0.9601,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.87,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.39,
+        "expectedMinutes": 24.87,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|4397424",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.64
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 22,
+        "p90": 28
+       },
+       "playRate": 0.9752,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.82,
+       "minutesSd": 6.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.64,
+        "expectedMinutes": 20.82,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-30|v1|e2|pra|401910222|4278067",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nic Claxton",
+        "providerAthleteId": "4278067"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.39
+       },
+       "range": {
+        "p10": 6,
+        "p25": 10,
+        "p75": 19,
+        "p90": 23
+       },
+       "playRate": 0.9757,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.61,
+       "minutesSd": 6.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.39,
+        "expectedMinutes": 20.61,
+        "p90": 23
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 4,
+       "LOW_PLAY_RATE": 17,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "LOW_PLAY_RATE": 18,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 2,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990984",
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066650",
+        "name": "Zach Collins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4395626",
+        "name": "Tre Jones",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397189",
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431687",
+        "name": "Patrick Williams",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683750",
+        "name": "Jordan Hawkins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4848625",
+        "name": "Dailyn Swain",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4898010",
+        "name": "Jaylin Sellers",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5044385",
+        "name": "Leonard Miller",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105555",
+        "name": "Tobe Awaka",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5242496",
+        "name": "Noa Essengue",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|4065648",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.15
+       },
+       "range": {
+        "p10": 20,
+        "p25": 25,
+        "p75": 39,
+        "p90": 45
+       },
+       "playRate": 0.9728,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.14,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.15,
+        "expectedMinutes": 33.14,
+        "p90": 45
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|4251",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.79
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 26,
+        "p90": 32
+       },
+       "playRate": 0.9743,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.12,
+       "minutesSd": 7.25,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.79,
+        "expectedMinutes": 28.12,
+        "p90": 32
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|2595516",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Norman Powell",
+        "providerAthleteId": "2595516"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 19.04
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 24,
+        "p90": 29
+       },
+       "playRate": 0.9673,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.92,
+       "minutesSd": 6.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.04,
+        "expectedMinutes": 25.92,
+        "p90": 29
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|4711294",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Matas Buzelis",
+        "providerAthleteId": "4711294"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.86
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.78,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.86,
+        "expectedMinutes": 25.78,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|5095151",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Caleb Wilson",
+        "providerAthleteId": "5095151"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.63
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9601,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.87,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.63,
+        "expectedMinutes": 24.87,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|3078576",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.22
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.61,
+       "minutesSd": 6.72,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.22,
+        "expectedMinutes": 28.61,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|4871145",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Giddey",
+        "providerAthleteId": "4871145"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 17.1
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.1,
+        "expectedMinutes": 26.86,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|4066354",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.81
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.75,
+       "minutesSd": 5.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.81,
+        "expectedMinutes": 26.75,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|4397424",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.86
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9752,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.82,
+       "minutesSd": 6.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.86,
+        "expectedMinutes": 20.82,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-30|v1|e2|ptsReb|401910222|4278067",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nic Claxton",
+        "providerAthleteId": "4278067"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.41
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.9757,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.61,
+       "minutesSd": 6.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.41,
+        "expectedMinutes": 20.61,
+        "p90": 20
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 4,
+       "LOW_PLAY_RATE": 17,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "LOW_PLAY_RATE": 18,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 2,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990984",
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066650",
+        "name": "Zach Collins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4395626",
+        "name": "Tre Jones",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397189",
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431687",
+        "name": "Patrick Williams",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683750",
+        "name": "Jordan Hawkins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4848625",
+        "name": "Dailyn Swain",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4898010",
+        "name": "Jaylin Sellers",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5044385",
+        "name": "Leonard Miller",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105555",
+        "name": "Tobe Awaka",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5242496",
+        "name": "Noa Essengue",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|4065648",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jayson Tatum",
+        "providerAthleteId": "4065648"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 30,
+        "mean": 30.93
+       },
+       "range": {
+        "p10": 19,
+        "p25": 24,
+        "p75": 37,
+        "p90": 43
+       },
+       "playRate": 0.9728,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.14,
+       "minutesSd": 6.69,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 30.93,
+        "expectedMinutes": 33.14,
+        "p90": 43
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|4251",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Paul George",
+        "providerAthleteId": "4251"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.69
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 25,
+        "p90": 30
+       },
+       "playRate": 0.9743,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.12,
+       "minutesSd": 7.25,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.69,
+        "expectedMinutes": 28.12,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|3078576",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Derrick White",
+        "providerAthleteId": "3078576"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.34
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9737,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 28.61,
+       "minutesSd": 6.72,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.34,
+        "expectedMinutes": 28.61,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|2595516",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Norman Powell",
+        "providerAthleteId": "2595516"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 18,
+        "mean": 18.15
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9673,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.92,
+       "minutesSd": 6.39,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.15,
+        "expectedMinutes": 25.92,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|4066354",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Payton Pritchard",
+        "providerAthleteId": "4066354"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 18.05
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 22,
+        "p90": 28
+       },
+       "playRate": 0.9771,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.75,
+       "minutesSd": 5.86,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.05,
+        "expectedMinutes": 26.75,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|4871145",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Giddey",
+        "providerAthleteId": "4871145"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.77
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 26.86,
+       "minutesSd": 6.59,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.77,
+        "expectedMinutes": 26.86,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|4711294",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Matas Buzelis",
+        "providerAthleteId": "4711294"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.83
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 24
+       },
+       "playRate": 0.972,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 25.78,
+       "minutesSd": 6.43,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.83,
+        "expectedMinutes": 25.78,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|5095151",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Caleb Wilson",
+        "providerAthleteId": "5095151"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.65
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 19,
+        "p90": 24
+       },
+       "playRate": 0.9601,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 24.87,
+       "minutesSd": 8.08,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.65,
+        "expectedMinutes": 24.87,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|4397424",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Neemias Queta",
+        "providerAthleteId": "4397424"
+       },
+       "team": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "opponent": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "homeAway": "away",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.23
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 15,
+        "p90": 19
+       },
+       "playRate": 0.9752,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.82,
+       "minutesSd": 6.03,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.23,
+        "expectedMinutes": 20.82,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 10,
+       "rowId": "2026-12-30|v1|e2|ptsAst|401910222|4278067",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nic Claxton",
+        "providerAthleteId": "4278067"
+       },
+       "team": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "espnAbbr": "CHI",
+        "providerTeamId": "4"
+       },
+       "opponent": {
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "espnAbbr": "BOS",
+        "providerTeamId": "2"
+       },
+       "homeAway": "home",
+       "eventId": "401910222",
+       "tipoffUtc": "2026-12-31T01:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.46
+       },
+       "range": {
+        "p10": 3,
+        "p25": 6,
+        "p75": 13,
+        "p90": 16
+       },
+       "playRate": 0.9757,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 20.61,
+       "minutesSd": 6.19,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2026-12-30T17:29:37Z",
+        "generatedAt": "2026-12-30T17:29:37Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "7211975964d70938ae247f1243e2472502af067c98e2aa9f282e86ff3876f3c1",
+        "gamePayloadSha256": "20899b257d7a35b51366784daae6a3ff26dc5701ff07c1163a60abbaee3975a2"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.46,
+        "expectedMinutes": 20.61,
+        "p90": 16
+       }
+      }
+     ],
+     "eligibleCount": 11,
+     "shownCount": 10,
+     "withheld": {
+      "count": 23,
+      "byPrimaryReason": {
+       "LOW_EXPECTED_MINUTES": 4,
+       "LOW_PLAY_RATE": 17,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 1
+      },
+      "byReason": {
+       "LOW_EXPECTED_MINUTES": 22,
+       "LOW_PLAY_RATE": 18,
+       "MINUTES_TOO_UNCERTAIN": 20,
+       "AVAILABILITY_OUT": 1,
+       "INJURY_DESIGNATION": 2,
+       "NULL_MINUTES": 1,
+       "TEAM_POOL_FALLBACK_RATES": 1,
+       "MISSING_DISTRIBUTION": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2990984",
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3195",
+        "name": "Mike Conley",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4065804",
+        "name": "Sam Hauser",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4066650",
+        "name": "Zach Collins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4277951",
+        "name": "Luka Garza",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4351852",
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4395626",
+        "name": "Tre Jones",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4397189",
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4397251",
+        "name": "Ron Harper Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431687",
+        "name": "Patrick Williams",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433188",
+        "name": "Devin Carter",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4593841",
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4683689",
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4683750",
+        "name": "Jordan Hawkins",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4702745",
+        "name": "Amari Williams",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4848625",
+        "name": "Dailyn Swain",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4898010",
+        "name": "Jaylin Sellers",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5044385",
+        "name": "Leonard Miller",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105555",
+        "name": "Tobe Awaka",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5106283",
+        "name": "Dillon Mitchell",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5142621",
+        "name": "Chris Cenac Jr.",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5175647",
+        "name": "Hugo Gonzalez",
+        "team": "BOS",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5242496",
+        "name": "Noa Essengue",
+        "team": "CHI",
+        "eventId": "401910222",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
   }
  ]
 }
