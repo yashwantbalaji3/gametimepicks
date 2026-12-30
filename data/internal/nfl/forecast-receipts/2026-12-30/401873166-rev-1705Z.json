@@ -1,0 +1,135 @@
+{
+ "providerEventId": "401873166",
+ "canonicalEventId": "nfl-401873166",
+ "matchup": "PIT @ TEN",
+ "home": {
+  "abbr": "TEN",
+  "name": "Tennessee Titans"
+ },
+ "away": {
+  "abbr": "PIT",
+  "name": "Pittsburgh Steelers"
+ },
+ "kickoffUtc": "2027-01-03T18:00Z",
+ "seasonType": 2,
+ "week": 17,
+ "venue": "Nissan Stadium",
+ "state": "PUBLIC_EXPERIMENTAL",
+ "model": {
+  "id": "nfl-regular-season-public-v1",
+  "version": 2,
+  "launchState": "PUBLIC_EXPERIMENTAL",
+  "inputHash": "a34a2a5bcd2567e5",
+  "simulations": 10000,
+  "derivedFrom": [
+   "nfl-win-elo-mov-v1@v1",
+   "nfl-margin-elo-hfa-v1@v1",
+   "nfl-model-v1-elo-analytic@v1",
+   "nfl-gamesim-v1-joint-normal@v1"
+  ],
+  "totalsHead": {
+   "id": "matchup-totals-v3-play-efficiency",
+   "receipt": "matchup-totals-historical-replay-evaluation@2026-09-13T21:50:00Z",
+   "gamesFolded": 7516,
+   "foldedThrough": "2026-12-28",
+   "sigma": 13.32677
+  },
+  "winHead": {
+   "id": "nfl-win-elo-mov-v1",
+   "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
+   "gamesFolded": 7499,
+   "foldedThrough": "2026-12-28"
+  },
+  "marginHead": {
+   "id": "nfl-margin-elo-hfa-v1",
+   "receipt": "win-margin-historical-replay-evaluation@2026-09-14T04:53:31Z",
+   "gamesFolded": 7499,
+   "sigma": 13.03176
+  }
+ },
+ "teamSignal": {
+  "state": "APPLIED",
+  "note": "Team strength moves this forecast: the win chance comes from a team rating that weights margin of victory, tested on 4,281 past games it had never seen (2006–2021) — log loss 0.629 against 0.642 for our previous rating and 0.610 for the sportsbooks' own odds. It has not been shown to beat the sportsbook market."
+ },
+ "generatedAt": "2026-12-30T17:05:50Z",
+ "evidence": {
+  "schedule": "2026-12-29T17:08:38Z",
+  "strengthCutoff": "2026-12-30T17:05:50Z",
+  "strengthGamesFolded": 872,
+  "regressedToSeason": null
+ },
+ "forecastSummary": {
+  "projectedScore": {
+   "home": 18,
+   "away": 24,
+   "convention": "scores-derived-from-total-and-margin-v1"
+  },
+  "winProbability": {
+   "home": 0.261,
+   "away": 0.7157,
+   "tieMass": 0.0233,
+   "homeUnrounded": 0.26103390277520766,
+   "calibration": "From the margin-of-victory Elo win head, published exactly as evaluated on held-out 2006–2021 — no shrink toward 50% is applied, and no claim to out-predict the sportsbook market is made."
+  },
+  "margin": {
+   "median": -7,
+   "p10": -23,
+   "p90": 9
+  },
+  "total": {
+   "median": 42,
+   "p10": 25,
+   "p90": 59,
+   "head": "matchup-totals-v3-play-efficiency"
+  },
+  "scoreRange": {
+   "homeP10": 6,
+   "homeP90": 29,
+   "awayP10": 13,
+   "awayP90": 37
+  },
+  "distribution": {
+   "marginMean": -7.48,
+   "marginSigma": 13.03,
+   "totalMean": 41.9788,
+   "totalSigma": 13.33,
+   "source": "nfl-gamesim-v1-joint-normal"
+  }
+ },
+ "marketComparison": {
+  "state": "NO_MARKET",
+  "note": "No current sportsbook capture covers this game."
+ },
+ "teamInputs": {
+  "version": 1,
+  "consumedByModel": false,
+  "participationAsOf": "2026-12-30T17:05:50Z",
+  "state": "NO_STARTING_QB_ABSENCE",
+  "absences": [],
+  "comparisonWithheld": false,
+  "note": null
+ },
+ "settlementKey": {
+  "canonicalEventId": "nfl-401873166",
+  "settlesAgainst": "official final score",
+  "ledger": "experimental-forecast"
+ },
+ "disclaimer": "Educational and paper-only — not betting advice.",
+ "sideDecision": {
+  "schemaVersion": "side-decision@1",
+  "publishedSide": "AWAY",
+  "rule": "MODEL_FAVORED_V1",
+  "abstention": null,
+  "frozenAt": "2026-12-30T17:05:50Z"
+ },
+ "revisionOf": "401873166.json",
+ "priorInputHash": "849abb1c66e53a4f",
+ "inputs": {
+  "injuries": {
+   "sourceAsOf": "2026-12-30T17:06:11Z"
+  },
+  "rosters": {
+   "sourceAsOf": "2026-12-30T17:05:50Z"
+  }
+ }
+}
