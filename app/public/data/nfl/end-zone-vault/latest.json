@@ -2,18 +2,39 @@
  "schemaVersion": 1,
  "artifact": "nfl-end-zone-vault",
  "dataClass": "PUBLIC_DERIVED",
- "date": "2026-12-30",
- "generatedAt": "2026-12-30T21:10:46Z",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T01:31:45Z",
  "product": {
   "id": "end-zone-vault",
   "version": 2,
   "objective": "Surface the players our model thinks are most likely to score a touchdown, with honest uncertainty."
  },
  "state": "WATCHLIST_ONLY",
- "reason": "193 model candidates · no current comparable touchdown price is available",
+ "reason": "190 model candidates · no current comparable touchdown price is available",
  "isCard": false,
  "selections": [],
  "watchlist": [
+  {
+   "playerId": "nfl-athlete-4429795",
+   "name": "Jahmyr Gibbs",
+   "position": "RB",
+   "team": "DET",
+   "opponent": "CHI",
+   "event": "DET @ CHI",
+   "providerEventId": "401873169",
+   "kickoffUtc": "2027-01-03T21:25Z",
+   "tdProbability": 0.8808,
+   "probabilitySource": "the game's player board — the published anytime-touchdown family",
+   "probabilityRange": {
+    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
+   },
+   "roleState": "ACTIVE_EXPECTED",
+   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
+   "marketPrice": null,
+   "pricingState": "NOT_PROBED",
+   "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
+   "modelVersion": "nfl-anytime-td-opportunity-v1"
+  },
   {
    "playerId": "nfl-athlete-4241416",
    "name": "Chuba Hubbard",
@@ -244,37 +265,10 @@
    "pricingState": "NOT_PROBED",
    "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
    "modelVersion": "nfl-anytime-td-opportunity-v1"
-  },
-  {
-   "playerId": "nfl-athlete-4429096",
-   "name": "Blake Corum",
-   "position": "RB",
-   "team": "LAR",
-   "opponent": "TB",
-   "event": "LAR @ TB",
-   "providerEventId": "401873159",
-   "kickoffUtc": "2027-01-03T18:00Z",
-   "tdProbability": 0.5576,
-   "probabilitySource": "the game's player board — the published anytime-touchdown family",
-   "probabilityRange": {
-    "note": "the board's published anytime-touchdown probability, assuming the player plays; the visible list never sums to 100% because defence, special teams and unlisted players hold the residual"
-   },
-   "roleState": "ACTIVE_EXPECTED",
-   "roleNote": "on the roster with no blocking designation, but game-day actives are not carried by an authorized source",
-   "marketPrice": null,
-   "pricingState": "NOT_PROBED",
-   "shareBasis": "the game's player board (nfl-anytime-td-opportunity-v1)",
-   "modelVersion": "nfl-anytime-td-opportunity-v1"
   }
  ],
- "candidateCount": 193,
+ "candidateCount": 190,
  "withheld": [
-  {
-   "event": "WSH @ JAX",
-   "team": "JAX",
-   "player": "Chris Rodriguez Jr.",
-   "reason": "designated Questionable — only players with no designation are listed"
-  },
   {
    "event": "WSH @ JAX",
    "team": "JAX",
@@ -314,12 +308,6 @@
   {
    "event": "NO @ ATL",
    "team": "ATL",
-   "player": "Bijan Robinson",
-   "reason": "designated Questionable — only players with no designation are listed"
-  },
-  {
-   "event": "NO @ ATL",
-   "team": "ATL",
    "player": "Drake London",
    "reason": "designated Questionable — only players with no designation are listed"
   },
@@ -330,9 +318,21 @@
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
+   "event": "NO @ ATL",
+   "team": "NO",
+   "player": "Audric Estime",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
    "event": "NYG @ DAL",
    "team": "DAL",
    "player": "CeeDee Lamb",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "NYG @ DAL",
+   "team": "DAL",
+   "player": "Tyler Goodson",
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
@@ -345,6 +345,12 @@
    "event": "PIT @ TEN",
    "team": "PIT",
    "player": "Pat Freiermuth",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "BUF @ MIA",
+   "team": "MIA",
+   "player": "Ollie Gordon II",
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
@@ -378,6 +384,18 @@
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
+   "event": "SEA @ CAR",
+   "team": "SEA",
+   "player": "Emanuel Wilson",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "LV @ ARI",
+   "team": "ARI",
+   "player": "Trey McBride",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
    "event": "LV @ ARI",
    "team": "LV",
    "player": "Mike Washington Jr.",
@@ -386,13 +404,7 @@
   {
    "event": "DET @ CHI",
    "team": "DET",
-   "player": "Jahmyr Gibbs",
-   "reason": "designated Questionable — only players with no designation are listed"
-  },
-  {
-   "event": "DET @ CHI",
-   "team": "DET",
-   "player": "Isiah Pacheco",
+   "player": "Sione Vaki",
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
@@ -405,6 +417,12 @@
    "event": "PHI @ SF",
    "team": "SF",
    "player": "Mike Evans",
+   "reason": "designated Questionable — only players with no designation are listed"
+  },
+  {
+   "event": "PHI @ SF",
+   "team": "PHI",
+   "player": "DeVonta Smith",
    "reason": "designated Questionable — only players with no designation are listed"
   },
   {
@@ -442,7 +460,7 @@
   ],
   "tdMarketOffered": true,
   "pricedCandidates": 0,
-  "roleReadyCandidates": 193,
+  "roleReadyCandidates": 190,
   "cardActivation": "FOUNDER_DECISION_PENDING"
  },
  "disclaimer": "Model touchdown probabilities. Educational."

@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "artifact": "nfl-model-differentiation",
+  "dataClass": "PRIVATE_RESEARCH",
+  "generatedAt": "2026-12-31T01:31:45Z",
+  "slateDate": "2026-12-31",
+  "eventCount": 16,
+  "engineVersion": "nfl-regular-season-public-v1@v2",
+  "config": {
+    "lambda": 0.25,
+    "sigmaMargin": 12.9375,
+    "sigmaTotal": 11.1501,
+    "muTotal": 37.3265,
+    "homeAdvantage": -0.6481,
+    "marginSlope": -0.017442
+  },
+  "heads": [
+    {
+      "head": "margin_and_win",
+      "driver": "marginMean = homeAdvantage + lambda * (marginSlope * d), where d is the cutoff-safe Elo difference between the two teams",
+      "eventSpecific": true,
+      "observedVariationIsNoise": false,
+      "teamSignalState": "APPLIED",
+      "tStatistic": -0.5746,
+      "distinctValues": 16,
+      "spread": 0.787744,
+      "classification": "EVENT_SPECIFIC",
+      "declaredSharedPrior": false,
+      "reading": "win probability spans 8.52%-87.30% across 16 events, so the engine is consuming team-specific evidence"
+    },
+    {
+      "head": "total",
+      "headIds": [
+        "matchup-totals-v3-play-efficiency"
+      ],
+      "driver": "matchup-totals-v3-play-efficiency — decayed per-team scoring plus play-by-play efficiency and pace, centred on the current league level, adopted on an ELIGIBLE preregistered receipt (historical replay, 5,878 held-out games 2000-2021: centred within a point in every era, lower error than the league-level baseline in every era and than v2 overall)",
+      "eventSpecific": true,
+      "observedVariationIsNoise": false,
+      "distinctValues": 11,
+      "spread": 13,
+      "classification": "EVENT_SPECIFIC",
+      "declaredSharedPrior": false,
+      "reading": "published totals span 40-53 across 16 events from each matchup's own ratings — a per-game scoring read, evaluated before it was allowed to move a number."
+    }
+  ],
+  "events": [
+    {
+      "canonicalEventId": "nfl-401873156",
+      "matchup": "BAL @ CIN",
+      "kickoffUtc": "2027-01-01T01:15Z",
+      "inputHash": "a512743d25aaad69",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 5,
+        "marginMedian": 5,
+        "totalMedian": 49,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.6918236069861032,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 27,
+          "away": 22,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -11,
+        "marginP90": 22,
+        "totalP10": 32,
+        "totalP90": 66
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873160",
+      "matchup": "WSH @ JAX",
+      "kickoffUtc": "2027-01-02T21:30Z",
+      "inputHash": "3d8a4374b0ec6e0a",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 7,
+        "marginMedian": 7,
+        "totalMedian": 44,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.7400354562118985,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 26,
+          "away": 18,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -9,
+        "marginP90": 24,
+        "totalP10": 27,
+        "totalP90": 61
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873158",
+      "matchup": "KC @ LAC",
+      "kickoffUtc": "2027-01-03T01:00Z",
+      "inputHash": "992fc90db486b580",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": -4,
+        "marginMedian": -4,
+        "totalMedian": 41,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.24781476418339737,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 19,
+          "away": 22,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -21,
+        "marginP90": 13,
+        "totalP10": 25,
+        "totalP90": 59
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873164",
+      "matchup": "NO @ ATL",
+      "kickoffUtc": "2027-01-03T18:00Z",
+      "inputHash": "f89bf3a06e54ad50",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 4,
+        "marginMedian": 4,
+        "totalMedian": 45,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.5699728903126118,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 25,
+          "away": 20,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -13,
+        "marginP90": 22,
+        "totalP10": 28,
+        "totalP90": 62
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873162",
+      "matchup": "IND @ CLE",
+      "kickoffUtc": "2027-01-03T18:00Z",
+      "inputHash": "98a68cc269311b7b",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 5,
+        "marginMedian": 5,
+        "totalMedian": 42,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.6580735204637187,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 24,
+          "away": 18,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -12,
+        "marginP90": 21,
+        "totalP10": 25,
+        "totalP90": 60
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873165",
+      "matchup": "NYG @ DAL",
+      "kickoffUtc": "2027-01-03T18:00Z",
+      "inputHash": "c581a07165b39b49",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 7,
+        "marginMedian": 7,
+        "totalMedian": 53,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.6239474649275863,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 30,
+          "away": 23,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -10,
+        "marginP90": 24,
+        "totalP10": 36,
+        "totalP90": 70
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873166",
+      "matchup": "PIT @ TEN",
+      "kickoffUtc": "2027-01-03T18:00Z",
+      "inputHash": "a34a2a5bcd2567e5",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": -7,
+        "marginMedian": -7,
+        "totalMedian": 42,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.25975104956201933,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 18,
+          "away": 24,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -23,
+        "marginP90": 9,
+        "totalP10": 25,
+        "totalP90": 60
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873161",
+      "matchup": "BUF @ MIA",
+      "kickoffUtc": "2027-01-03T18:00Z",
+      "inputHash": "a38c400113b71371",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": -14,
+        "marginMedian": -14,
+        "totalMedian": 47,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.08520627046403137,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 17,
+          "away": 30,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -30,
+        "marginP90": 3,
+        "totalP10": 30,
+        "totalP90": 64
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873163",
+      "matchup": "MIN @ NYJ",
+      "kickoffUtc": "2027-01-03T18:00Z",
+      "inputHash": "3e0ec1b35a2b5463",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": -6,
+        "marginMedian": -6,
+        "totalMedian": 40,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.36934383268552806,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 17,
+          "away": 23,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -22,
+        "marginP90": 11,
+        "totalP10": 24,
+        "totalP90": 58
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873159",
+      "matchup": "LAR @ TB",
+      "kickoffUtc": "2027-01-03T18:00Z",
+      "inputHash": "a1cabe6dfa705afc",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": -2,
+        "marginMedian": -2,
+        "totalMedian": 46,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.3534538247605023,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 22,
+          "away": 24,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -19,
+        "marginP90": 14,
+        "totalP10": 29,
+        "totalP90": 63
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873167",
+      "matchup": "SEA @ CAR",
+      "kickoffUtc": "2027-01-03T18:00Z",
+      "inputHash": "ff4ce31784fb2c0a",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": -4,
+        "marginMedian": -4,
+        "totalMedian": 46,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.3610039307724199,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 21,
+          "away": 25,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -20,
+        "marginP90": 13,
+        "totalP10": 29,
+        "totalP90": 63
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873168",
+      "matchup": "LV @ ARI",
+      "kickoffUtc": "2027-01-03T21:05Z",
+      "inputHash": "01ccb9feb706be98",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 3,
+        "marginMedian": 3,
+        "totalMedian": 48,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.5442592960431777,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 26,
+          "away": 22,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -14,
+        "marginP90": 20,
+        "totalP10": 31,
+        "totalP90": 64
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873169",
+      "matchup": "DET @ CHI",
+      "kickoffUtc": "2027-01-03T21:25Z",
+      "inputHash": "7cc5454560afac25",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 1,
+        "marginMedian": 1,
+        "totalMedian": 50,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.5557594353848783,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 26,
+          "away": 24,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -16,
+        "marginP90": 17,
+        "totalP10": 32,
+        "totalP90": 67
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873170",
+      "matchup": "PHI @ SF",
+      "kickoffUtc": "2027-01-03T21:25Z",
+      "inputHash": "41cdf876a7b63c19",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 11,
+        "marginMedian": 11,
+        "totalMedian": 45,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.8729502928242828,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 28,
+          "away": 17,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -6,
+        "marginP90": 28,
+        "totalP10": 28,
+        "totalP90": 62
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873157",
+      "matchup": "DEN @ NE",
+      "kickoffUtc": "2027-01-04T01:20Z",
+      "inputHash": "603eddc9f3d8ef74",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": -1,
+        "marginMedian": -1,
+        "totalMedian": 44,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.4166564801161591,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 21,
+          "away": 23,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -18,
+        "marginP90": 15,
+        "totalP10": 27,
+        "totalP90": 61
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    },
+    {
+      "canonicalEventId": "nfl-401873171",
+      "matchup": "HOU @ GB",
+      "kickoffUtc": "2027-01-05T01:15Z",
+      "inputHash": "1c3cb8a9a9a7dee1",
+      "engineVersion": "nfl-regular-season-public-v1@v2",
+      "expected": {
+        "marginMean": 3,
+        "marginMedian": 3,
+        "totalMedian": 44,
+        "totalHead": "matchup-totals-v3-play-efficiency",
+        "winProbHome": 0.5701761675733635,
+        "winProbIsRounded": false,
+        "projected": {
+          "home": 24,
+          "away": 20,
+          "convention": "scores-derived-from-total-and-margin-v1"
+        }
+      },
+      "intervals": {
+        "marginP10": -14,
+        "marginP90": 20,
+        "totalP10": 27,
+        "totalP90": 61
+      },
+      "receiptGeneratedAt": "2026-12-31T01:31:45Z"
+    }
+  ],
+  "fingerprintCollisions": [],
+  "roundedTies": [],
+  "p0": [],
+  "verdict": "FULLY_EVENT_SPECIFIC"
+}
