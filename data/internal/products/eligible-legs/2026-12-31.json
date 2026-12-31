@@ -1,0 +1,304 @@
+{
+ "schemaVersion": 1,
+ "artifact": "product-eligible-legs",
+ "dataClass": "internal",
+ "date": "2026-12-31",
+ "asOf": "2026-12-31T09:40:14Z",
+ "generatedAt": "2026-12-31T09:40:14.758Z",
+ "marketPricedLegPolicy": {
+  "state": "ADMITTED_PENDING_FOUNDER_DECISION",
+  "gate": "F1",
+  "since": "2026-09-21"
+ },
+ "counts": {
+  "total": 6,
+  "eligible": 0
+ },
+ "legs": [
+  {
+   "schemaVersion": 1,
+   "legId": "nfl:nfl-401873156:nfl_moneyline:home",
+   "sport": "nfl",
+   "eventId": "nfl-401873156",
+   "eventStartUtc": "2027-01-01T01:15Z",
+   "entityIds": [
+    "nfl-team-CIN",
+    "nfl-team-BAL"
+   ],
+   "marketFamily": "team_result",
+   "marketKey": "nfl_moneyline",
+   "side": "home",
+   "line": null,
+   "forecastOwner": "nfl/forecasts",
+   "forecastId": "nfl-regular-season-public-v1@v2",
+   "forecastClass": "EXPERIMENTAL_MODEL",
+   "modelStatus": "PUBLIC_EXPERIMENTAL",
+   "probability": null,
+   "marketImpliedProbability": null,
+   "oddsForSide": null,
+   "publishedAt": "2026-12-31T01:31:45Z",
+   "asOf": "2026-12-31T09:40:14Z",
+   "productEligible": false,
+   "eligibilityReasonCodes": [
+    "SPORT_NOT_ELIGIBLE",
+    "FORECAST_EXPERIMENTAL",
+    "PRICE_UNAVAILABLE"
+   ],
+   "correlationKeys": [
+    "sport:nfl",
+    "event:nfl:nfl-401873156",
+    "family:team_result",
+    "entity:nfl:nfl-team-CIN",
+    "entity:nfl:nfl-team-BAL",
+    "start:999314"
+   ],
+   "sourceReceiptRefs": [
+    "nfl/forecasts/latest.json"
+   ],
+   "displayMatchup": "BAL @ CIN",
+   "displaySelection": "Cincinnati Bengals to win",
+   "registryState": "EXPERIMENTAL_PUBLIC"
+  },
+  {
+   "schemaVersion": 1,
+   "legId": "nfl:nfl-401873156:nfl_moneyline:away",
+   "sport": "nfl",
+   "eventId": "nfl-401873156",
+   "eventStartUtc": "2027-01-01T01:15Z",
+   "entityIds": [
+    "nfl-team-BAL",
+    "nfl-team-CIN"
+   ],
+   "marketFamily": "team_result",
+   "marketKey": "nfl_moneyline",
+   "side": "away",
+   "line": null,
+   "forecastOwner": "nfl/forecasts",
+   "forecastId": "nfl-regular-season-public-v1@v2",
+   "forecastClass": "EXPERIMENTAL_MODEL",
+   "modelStatus": "PUBLIC_EXPERIMENTAL",
+   "probability": null,
+   "marketImpliedProbability": null,
+   "oddsForSide": null,
+   "publishedAt": "2026-12-31T01:31:45Z",
+   "asOf": "2026-12-31T09:40:14Z",
+   "productEligible": false,
+   "eligibilityReasonCodes": [
+    "SPORT_NOT_ELIGIBLE",
+    "FORECAST_EXPERIMENTAL",
+    "PRICE_UNAVAILABLE"
+   ],
+   "correlationKeys": [
+    "sport:nfl",
+    "event:nfl:nfl-401873156",
+    "family:team_result",
+    "entity:nfl:nfl-team-BAL",
+    "entity:nfl:nfl-team-CIN",
+    "start:999314"
+   ],
+   "sourceReceiptRefs": [
+    "nfl/forecasts/latest.json"
+   ],
+   "displayMatchup": "BAL @ CIN",
+   "displaySelection": "Baltimore Ravens to win",
+   "registryState": "EXPERIMENTAL_PUBLIC"
+  },
+  {
+   "schemaVersion": 1,
+   "legId": "ufc:401932014:ufc_h2h:Steve Garcia",
+   "sport": "ufc",
+   "eventId": "401932014",
+   "eventStartUtc": null,
+   "entityIds": [
+    "ufc-fighter-name:Steve Garcia",
+    "ufc-fighter-name:Yair Rodriguez"
+   ],
+   "marketFamily": "fight_result",
+   "marketKey": "ufc_h2h",
+   "side": "Steve Garcia",
+   "line": null,
+   "forecastOwner": "ufc/odds-latest",
+   "forecastId": null,
+   "forecastClass": "MARKET_IMPLIED_NO_FORECAST",
+   "modelStatus": "SCAFFOLD_ONLY",
+   "probability": null,
+   "marketImpliedProbability": 0.5689655172413793,
+   "oddsForSide": {
+    "american": -132,
+    "bookmaker": "consensus(6 books)",
+    "capturedAt": "2026-12-29T18:54:01Z",
+    "receipt": "docs/receipts/ODDS_AUTHORIZATION_UFC.md"
+   },
+   "publishedAt": "2026-12-29T18:54:01Z",
+   "asOf": "2026-12-31T09:40:14Z",
+   "productEligible": false,
+   "eligibilityReasonCodes": [
+    "SPORT_NOT_ELIGIBLE",
+    "MARKET_PRICED_NO_FORECAST",
+    "STALE",
+    "MISSING_IDENTITY"
+   ],
+   "correlationKeys": [
+    "sport:ufc",
+    "event:ufc:401932014",
+    "family:fight_result",
+    "entity:ufc:ufc-fighter-name:Steve Garcia",
+    "entity:ufc:ufc-fighter-name:Yair Rodriguez"
+   ],
+   "sourceReceiptRefs": [
+    "ufc/odds-latest.json"
+   ],
+   "displayMatchup": "Steve Garcia vs Yair Rodriguez",
+   "displaySelection": "Steve Garcia to win",
+   "registryState": "SCAFFOLD_ONLY"
+  },
+  {
+   "schemaVersion": 1,
+   "legId": "ufc:401932014:ufc_h2h:Yair Rodriguez",
+   "sport": "ufc",
+   "eventId": "401932014",
+   "eventStartUtc": null,
+   "entityIds": [
+    "ufc-fighter-name:Steve Garcia",
+    "ufc-fighter-name:Yair Rodriguez"
+   ],
+   "marketFamily": "fight_result",
+   "marketKey": "ufc_h2h",
+   "side": "Yair Rodriguez",
+   "line": null,
+   "forecastOwner": "ufc/odds-latest",
+   "forecastId": null,
+   "forecastClass": "MARKET_IMPLIED_NO_FORECAST",
+   "modelStatus": "SCAFFOLD_ONLY",
+   "probability": null,
+   "marketImpliedProbability": 0.47619047619047616,
+   "oddsForSide": {
+    "american": 110,
+    "bookmaker": "consensus(6 books)",
+    "capturedAt": "2026-12-29T18:54:01Z",
+    "receipt": "docs/receipts/ODDS_AUTHORIZATION_UFC.md"
+   },
+   "publishedAt": "2026-12-29T18:54:01Z",
+   "asOf": "2026-12-31T09:40:14Z",
+   "productEligible": false,
+   "eligibilityReasonCodes": [
+    "SPORT_NOT_ELIGIBLE",
+    "MARKET_PRICED_NO_FORECAST",
+    "STALE",
+    "MISSING_IDENTITY"
+   ],
+   "correlationKeys": [
+    "sport:ufc",
+    "event:ufc:401932014",
+    "family:fight_result",
+    "entity:ufc:ufc-fighter-name:Steve Garcia",
+    "entity:ufc:ufc-fighter-name:Yair Rodriguez"
+   ],
+   "sourceReceiptRefs": [
+    "ufc/odds-latest.json"
+   ],
+   "displayMatchup": "Steve Garcia vs Yair Rodriguez",
+   "displaySelection": "Yair Rodriguez to win",
+   "registryState": "SCAFFOLD_ONLY"
+  },
+  {
+   "schemaVersion": 1,
+   "legId": "ufc:401934435:ufc_h2h:Roberto Soldić",
+   "sport": "ufc",
+   "eventId": "401934435",
+   "eventStartUtc": null,
+   "entityIds": [
+    "ufc-fighter-name:Roberto Soldić",
+    "ufc-fighter-name:Daniel Rodriguez"
+   ],
+   "marketFamily": "fight_result",
+   "marketKey": "ufc_h2h",
+   "side": "Roberto Soldić",
+   "line": null,
+   "forecastOwner": "ufc/odds-latest",
+   "forecastId": null,
+   "forecastClass": "MARKET_IMPLIED_NO_FORECAST",
+   "modelStatus": "SCAFFOLD_ONLY",
+   "probability": null,
+   "marketImpliedProbability": 0.8518518518518519,
+   "oddsForSide": {
+    "american": -575,
+    "bookmaker": "consensus(2 books)",
+    "capturedAt": "2026-12-29T18:54:01Z",
+    "receipt": "docs/receipts/ODDS_AUTHORIZATION_UFC.md"
+   },
+   "publishedAt": "2026-12-29T18:54:01Z",
+   "asOf": "2026-12-31T09:40:14Z",
+   "productEligible": false,
+   "eligibilityReasonCodes": [
+    "SPORT_NOT_ELIGIBLE",
+    "MARKET_PRICED_NO_FORECAST",
+    "STALE",
+    "MISSING_IDENTITY"
+   ],
+   "correlationKeys": [
+    "sport:ufc",
+    "event:ufc:401934435",
+    "family:fight_result",
+    "entity:ufc:ufc-fighter-name:Roberto Soldić",
+    "entity:ufc:ufc-fighter-name:Daniel Rodriguez"
+   ],
+   "sourceReceiptRefs": [
+    "ufc/odds-latest.json"
+   ],
+   "displayMatchup": "Roberto Soldić vs Daniel Rodriguez",
+   "displaySelection": "Roberto Soldić to win",
+   "registryState": "SCAFFOLD_ONLY"
+  },
+  {
+   "schemaVersion": 1,
+   "legId": "ufc:401934435:ufc_h2h:Daniel Rodriguez",
+   "sport": "ufc",
+   "eventId": "401934435",
+   "eventStartUtc": null,
+   "entityIds": [
+    "ufc-fighter-name:Roberto Soldić",
+    "ufc-fighter-name:Daniel Rodriguez"
+   ],
+   "marketFamily": "fight_result",
+   "marketKey": "ufc_h2h",
+   "side": "Daniel Rodriguez",
+   "line": null,
+   "forecastOwner": "ufc/odds-latest",
+   "forecastId": null,
+   "forecastClass": "MARKET_IMPLIED_NO_FORECAST",
+   "modelStatus": "SCAFFOLD_ONLY",
+   "probability": null,
+   "marketImpliedProbability": 0.1996007984031936,
+   "oddsForSide": {
+    "american": 401,
+    "bookmaker": "consensus(2 books)",
+    "capturedAt": "2026-12-29T18:54:01Z",
+    "receipt": "docs/receipts/ODDS_AUTHORIZATION_UFC.md"
+   },
+   "publishedAt": "2026-12-29T18:54:01Z",
+   "asOf": "2026-12-31T09:40:14Z",
+   "productEligible": false,
+   "eligibilityReasonCodes": [
+    "SPORT_NOT_ELIGIBLE",
+    "MARKET_PRICED_NO_FORECAST",
+    "PRICE_OUT_OF_RANGE",
+    "STALE",
+    "MISSING_IDENTITY"
+   ],
+   "correlationKeys": [
+    "sport:ufc",
+    "event:ufc:401934435",
+    "family:fight_result",
+    "entity:ufc:ufc-fighter-name:Roberto Soldić",
+    "entity:ufc:ufc-fighter-name:Daniel Rodriguez"
+   ],
+   "sourceReceiptRefs": [
+    "ufc/odds-latest.json"
+   ],
+   "displayMatchup": "Roberto Soldić vs Daniel Rodriguez",
+   "displaySelection": "Daniel Rodriguez to win",
+   "registryState": "SCAFFOLD_ONLY"
+  }
+ ]
+}
