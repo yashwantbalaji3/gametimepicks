@@ -4,8 +4,8 @@
  "rule": "receipt of record = latest generatedAt < eventStart; projected QB = largest pass-attempt median; actuals = verified finals",
  "scoresSpec": "qb-props-scores@2",
  "inputs": {
-  "receiptsRead": 1027,
-  "receiptsDigest": "a538a894165f7799",
+  "receiptsRead": 1028,
+  "receiptsDigest": "b1734b497dac690a",
   "actuals": [
    {
     "file": "data/internal/research/nfl/player-events-v1/2023.json",
@@ -21,10 +21,10 @@
    },
    {
     "file": "data/internal/research/nfl/player-events-v1/2026.json",
-    "contentHash": "3eb2679832d8921e"
+    "contentHash": "69d5f596d9dd827a"
    }
   ],
-  "verifiedFinals": 240,
+  "verifiedFinals": 241,
   "r5": {
    "source": "nflOfficialOfRecord",
    "events": 193,
@@ -38,15 +38,15 @@
   "eventsWithReceipt": 192,
   "generatedAtOrAfterStart": 0,
   "beforeFromDate": 2,
-  "notFinal": 16,
+  "notFinal": 15,
   "unverifiedFinal": 0,
   "projectedQbDidNotPlay": 5,
-  "qbGames": 309,
+  "qbGames": 311,
   "confirmatoryQbGames": 0,
   "byWindow": {
    "CONFIRMATORY": 0,
    "EXPLORATORY_SEEN_WEEKS_5_9": 139,
-   "EXPLORATORY": 170
+   "EXPLORATORY": 172
   }
  },
  "confirmatory": {
@@ -103,203 +103,203 @@
  },
  "exploratory": {
   "passYds": {
-   "n": 170,
+   "n": 172,
    "noModelDistribution": 139,
-   "games": 102,
+   "games": 103,
    "primaryScore": "mean line log loss at 199.5 / 224.5 / 249.5",
    "model": {
-    "primary": 0.6662,
-    "cov80": 0.7765,
-    "width80": 180.1059,
-    "bias": 11.8118,
-    "intervalScore": 267.2824
+    "primary": 0.6666,
+    "cov80": 0.7674,
+    "width80": 180.1453,
+    "bias": 13.343,
+    "intervalScore": 271.7151
    },
-   "pairedN": 162,
+   "pairedN": 164,
    "noBaseline": 8,
    "baseline": {
-    "primary": 0.7602,
-    "cov80": 0.6852
+    "primary": 0.7571,
+    "cov80": 0.6829
    },
-   "modelMinusBaseline": -0.0876,
+   "modelMinusBaseline": -0.0841,
    "modelMinusBaselineCi95": [
-    -0.1712,
-    -0.0104
+    -0.169,
+    -0.0044
    ],
    "secondaryLeague": {
-    "n": 170,
-    "modelMinusLeague": -0.0044
+    "n": 172,
+    "modelMinusLeague": -0.0042
    },
    "ece": {
-    "199.5": 0.0942,
-    "224.5": 0.1018,
-    "249.5": 0.0793
+    "199.5": 0.0972,
+    "224.5": 0.1063,
+    "249.5": 0.0857
    }
   },
   "passCmp": {
-   "n": 170,
+   "n": 172,
    "noModelDistribution": 139,
-   "games": 102,
+   "games": 103,
    "primaryScore": "CRPS (integer grid)",
    "model": {
-    "primary": 3.8178,
-    "cov80": 0.7471,
-    "width80": 14.1647,
-    "bias": -2.4118,
-    "intervalScore": 25.4
+    "primary": 3.8373,
+    "cov80": 0.7442,
+    "width80": 14.1744,
+    "bias": -2.3081,
+    "intervalScore": 25.5698
    },
-   "pairedN": 162,
+   "pairedN": 164,
    "noBaseline": 8,
    "baseline": {
-    "primary": 3.628,
-    "cov80": 0.7593
+    "primary": 3.653,
+    "cov80": 0.7561
    },
-   "modelMinusBaseline": 0.1597,
+   "modelMinusBaseline": 0.1555,
    "modelMinusBaselineCi95": [
-    -0.2321,
-    0.578
+    -0.2417,
+    0.5592
    ],
    "secondaryLeague": {
-    "n": 170,
-    "modelMinusLeague": 0.2587
+    "n": 172,
+    "modelMinusLeague": 0.2368
    }
   },
   "passAtt": {
-   "n": 170,
+   "n": 172,
    "noModelDistribution": 139,
-   "games": 102,
+   "games": 103,
    "primaryScore": "CRPS (integer grid)",
    "model": {
-    "primary": 5.2954,
-    "cov80": 0.7,
-    "width80": 18.6118,
-    "bias": -2.4529,
-    "intervalScore": 34.9647
+    "primary": 5.3728,
+    "cov80": 0.6977,
+    "width80": 18.6163,
+    "bias": -2.2907,
+    "intervalScore": 35.7093
    },
-   "pairedN": 162,
+   "pairedN": 164,
    "noBaseline": 8,
    "baseline": {
-    "primary": 5.2326,
-    "cov80": 0.784
+    "primary": 5.3081,
+    "cov80": 0.7805
    },
-   "modelMinusBaseline": 0.0534,
+   "modelMinusBaseline": 0.0591,
    "modelMinusBaselineCi95": [
-    -0.4943,
-    0.626
+    -0.4915,
+    0.6044
    ],
    "secondaryLeague": {
-    "n": 170,
-    "modelMinusLeague": 0.1967
+    "n": 172,
+    "modelMinusLeague": 0.1908
    }
   },
   "passTd": {
-   "n": 170,
+   "n": 172,
    "noModelDistribution": 139,
-   "games": 102,
+   "games": 103,
    "primaryScore": "count log loss (6+ pooled)",
    "model": {
-    "primary": 1.5295,
-    "cov80": 0.9294,
-    "width80": 2.9882,
-    "bias": 0.0706,
-    "intervalScore": 3.8706
+    "primary": 1.5327,
+    "cov80": 0.9302,
+    "width80": 2.9942,
+    "bias": 0.0814,
+    "intervalScore": 3.8663
    },
-   "pairedN": 170,
+   "pairedN": 172,
    "noBaseline": 0,
    "baseline": {
-    "primary": 1.604,
-    "cov80": 0.9059
+    "primary": 1.6054,
+    "cov80": 0.907
    },
-   "modelMinusBaseline": -0.0745,
+   "modelMinusBaseline": -0.0727,
    "modelMinusBaselineCi95": [
-    -0.15,
-    -0.0043
+    -0.1459,
+    -0.0033
    ],
    "secondaryLeague": {
-    "n": 170,
-    "modelMinusLeague": -0.0273
+    "n": 172,
+    "modelMinusLeague": -0.0302
    },
    "events": {
-    "eligibleQbGames": 170,
-    "total": 254,
+    "eligibleQbGames": 172,
+    "total": 259,
     "byLine": {
      "0.5": {
-      "events": 128,
+      "events": 130,
       "nonEvents": 42,
-      "eventFrequency": 0.7529,
-      "nonEventFrequency": 0.2471,
-      "modelMeanP": 0.8142
+      "eventFrequency": 0.7558,
+      "nonEventFrequency": 0.2442,
+      "modelMeanP": 0.8145
      },
      "1.5": {
-      "events": 76,
-      "nonEvents": 94,
-      "eventFrequency": 0.4471,
-      "nonEventFrequency": 0.5529,
-      "modelMeanP": 0.4802
+      "events": 77,
+      "nonEvents": 95,
+      "eventFrequency": 0.4477,
+      "nonEventFrequency": 0.5523,
+      "modelMeanP": 0.4809
      },
      "2.5": {
-      "events": 35,
-      "nonEvents": 135,
-      "eventFrequency": 0.2059,
-      "nonEventFrequency": 0.7941,
-      "modelMeanP": 0.201
+      "events": 36,
+      "nonEvents": 136,
+      "eventFrequency": 0.2093,
+      "nonEventFrequency": 0.7907,
+      "modelMeanP": 0.2014
      }
     }
    },
    "ece": {
-    "0.5": 0.0612,
-    "1.5": 0.0433,
-    "2.5": 0.0344
+    "0.5": 0.0587,
+    "1.5": 0.0431,
+    "2.5": 0.0391
    }
   },
   "passInt": {
-   "n": 170,
+   "n": 172,
    "noModelDistribution": 139,
-   "games": 102,
+   "games": 103,
    "primaryScore": "count log loss (6+ pooled)",
    "model": {
-    "primary": 1.125,
-    "cov80": 0.9765,
-    "width80": 2.0059,
-    "bias": 0.1,
-    "intervalScore": 2.2412
+    "primary": 1.1198,
+    "cov80": 0.9767,
+    "width80": 2.0058,
+    "bias": 0.093,
+    "intervalScore": 2.2384
    },
-   "pairedN": 170,
+   "pairedN": 172,
    "noBaseline": 0,
    "baseline": {
-    "primary": 1.1699,
-    "cov80": 0.9353
+    "primary": 1.1635,
+    "cov80": 0.936
    },
-   "modelMinusBaseline": -0.0449,
+   "modelMinusBaseline": -0.0437,
    "modelMinusBaselineCi95": [
-    -0.1135,
-    0.0175
+    -0.1143,
+    0.0174
    ],
    "secondaryLeague": {
-    "n": 170,
-    "modelMinusLeague": 0.0192
+    "n": 172,
+    "modelMinusLeague": 0.0181
    },
    "events": {
-    "eligibleQbGames": 170,
+    "eligibleQbGames": 172,
     "total": 121,
     "byLine": {
      "0.5": {
       "events": 86,
-      "nonEvents": 84,
-      "eventFrequency": 0.5059,
-      "nonEventFrequency": 0.4941,
-      "modelMeanP": 0.5307
+      "nonEvents": 86,
+      "eventFrequency": 0.5,
+      "nonEventFrequency": 0.5,
+      "modelMeanP": 0.5302
      },
      "1.5": {
       "events": 32,
-      "nonEvents": 138,
-      "eventFrequency": 0.1882,
-      "nonEventFrequency": 0.8118,
-      "modelMeanP": 0.1913
+      "nonEvents": 140,
+      "eventFrequency": 0.186,
+      "nonEventFrequency": 0.814,
+      "modelMeanP": 0.1909
      }
     }
    },
    "ece": {
-    "0.5": 0.0855,
+    "0.5": 0.0853,
     "1.5": 0.0404
    }
   }
@@ -353,6 +353,13 @@
    "passAtt": 25,
    "passTd": 25,
    "passInt": 25
+  },
+  "2026-w17": {
+   "passYds": 2,
+   "passCmp": 2,
+   "passAtt": 2,
+   "passTd": 2,
+   "passInt": 2
   },
   "2026-w5": {
    "passYds": 0,
@@ -596,203 +603,203 @@
   },
   "true": {
    "passYds": {
-    "n": 166,
+    "n": 168,
     "noModelDistribution": 138,
-    "games": 102,
+    "games": 103,
     "primaryScore": "mean line log loss at 199.5 / 224.5 / 249.5",
     "model": {
-     "primary": 0.6671,
-     "cov80": 0.7952,
-     "width80": 180.1084,
-     "bias": 16.7892,
-     "intervalScore": 242.6988
+     "primary": 0.6675,
+     "cov80": 0.7857,
+     "width80": 180.1488,
+     "bias": 18.2976,
+     "intervalScore": 247.5298
     },
-    "pairedN": 158,
+    "pairedN": 160,
     "noBaseline": 8,
     "baseline": {
-     "primary": 0.7595,
-     "cov80": 0.7025
+     "primary": 0.7563,
+     "cov80": 0.7
     },
-    "modelMinusBaseline": -0.0858,
+    "modelMinusBaseline": -0.0822,
     "modelMinusBaselineCi95": [
-     -0.1708,
-     -0.0082
+     -0.1678,
+     -0.0006
     ],
     "secondaryLeague": {
-     "n": 166,
-     "modelMinusLeague": -0.0014
+     "n": 168,
+     "modelMinusLeague": -0.0011
     },
     "ece": {
-     "199.5": 0.1107,
-     "224.5": 0.1151,
-     "249.5": 0.0889
+     "199.5": 0.1135,
+     "224.5": 0.1196,
+     "249.5": 0.0953
     }
    },
    "passCmp": {
-    "n": 166,
+    "n": 168,
     "noModelDistribution": 138,
-    "games": 102,
+    "games": 103,
     "primaryScore": "CRPS (integer grid)",
     "model": {
-     "primary": 3.4688,
-     "cov80": 0.7651,
-     "width80": 14.1627,
-     "bias": -1.9578,
-     "intervalScore": 22.1747
+     "primary": 3.4929,
+     "cov80": 0.7619,
+     "width80": 14.1726,
+     "bias": -1.8571,
+     "intervalScore": 22.3869
     },
-    "pairedN": 158,
+    "pairedN": 160,
     "noBaseline": 8,
     "baseline": {
-     "primary": 3.3464,
-     "cov80": 0.7785
+     "primary": 3.3756,
+     "cov80": 0.775
     },
-    "modelMinusBaseline": 0.0738,
+    "modelMinusBaseline": 0.0706,
     "modelMinusBaselineCi95": [
-     -0.3106,
-     0.4763
+     -0.308,
+     0.4632
     ],
     "secondaryLeague": {
-     "n": 166,
-     "modelMinusLeague": 0.1995
+     "n": 168,
+     "modelMinusLeague": 0.1778
     }
    },
    "passAtt": {
-    "n": 166,
+    "n": 168,
     "noModelDistribution": 138,
-    "games": 102,
+    "games": 103,
     "primaryScore": "CRPS (integer grid)",
     "model": {
-     "primary": 4.7747,
-     "cov80": 0.7169,
-     "width80": 18.6024,
-     "bias": -1.7771,
-     "intervalScore": 30.1084
+     "primary": 4.8602,
+     "cov80": 0.7143,
+     "width80": 18.6071,
+     "bias": -1.619,
+     "intervalScore": 30.9286
     },
-    "pairedN": 158,
+    "pairedN": 160,
     "noBaseline": 8,
     "baseline": {
-     "primary": 4.7975,
-     "cov80": 0.8038
+     "primary": 4.8804,
+     "cov80": 0.8
     },
-    "modelMinusBaseline": -0.0589,
+    "modelMinusBaseline": -0.0516,
     "modelMinusBaselineCi95": [
-     -0.5969,
-     0.4958
+     -0.5807,
+     0.4852
     ],
     "secondaryLeague": {
-     "n": 166,
-     "modelMinusLeague": 0.1374
+     "n": 168,
+     "modelMinusLeague": 0.132
     }
    },
    "passTd": {
-    "n": 166,
+    "n": 168,
     "noModelDistribution": 138,
-    "games": 102,
+    "games": 103,
     "primaryScore": "count log loss (6+ pooled)",
     "model": {
-     "primary": 1.5269,
-     "cov80": 0.9277,
-     "width80": 2.9819,
-     "bias": 0.1024,
-     "intervalScore": 3.8855
+     "primary": 1.5302,
+     "cov80": 0.9286,
+     "width80": 2.9881,
+     "bias": 0.1131,
+     "intervalScore": 3.881
     },
-    "pairedN": 166,
+    "pairedN": 168,
     "noBaseline": 0,
     "baseline": {
-     "primary": 1.6102,
-     "cov80": 0.9036
+     "primary": 1.6115,
+     "cov80": 0.9048
     },
-    "modelMinusBaseline": -0.0834,
+    "modelMinusBaseline": -0.0813,
     "modelMinusBaselineCi95": [
-     -0.1588,
-     -0.0139
+     -0.1542,
+     -0.0117
     ],
     "secondaryLeague": {
-     "n": 166,
-     "modelMinusLeague": -0.0338
+     "n": 168,
+     "modelMinusLeague": -0.0368
     },
     "events": {
-     "eligibleQbGames": 166,
-     "total": 253,
+     "eligibleQbGames": 168,
+     "total": 258,
      "byLine": {
       "0.5": {
-       "events": 127,
+       "events": 129,
        "nonEvents": 39,
-       "eventFrequency": 0.7651,
-       "nonEventFrequency": 0.2349,
-       "modelMeanP": 0.8141
+       "eventFrequency": 0.7679,
+       "nonEventFrequency": 0.2321,
+       "modelMeanP": 0.8144
       },
       "1.5": {
-       "events": 76,
-       "nonEvents": 90,
-       "eventFrequency": 0.4578,
-       "nonEventFrequency": 0.5422,
-       "modelMeanP": 0.4802
+       "events": 77,
+       "nonEvents": 91,
+       "eventFrequency": 0.4583,
+       "nonEventFrequency": 0.5417,
+       "modelMeanP": 0.4809
       },
       "2.5": {
-       "events": 35,
-       "nonEvents": 131,
-       "eventFrequency": 0.2108,
-       "nonEventFrequency": 0.7892,
-       "modelMeanP": 0.201
+       "events": 36,
+       "nonEvents": 132,
+       "eventFrequency": 0.2143,
+       "nonEventFrequency": 0.7857,
+       "modelMeanP": 0.2014
       }
      }
     },
     "ece": {
-     "0.5": 0.049,
-     "1.5": 0.0398,
-     "2.5": 0.0366
+     "0.5": 0.0466,
+     "1.5": 0.0397,
+     "2.5": 0.0414
     }
    },
    "passInt": {
-    "n": 166,
+    "n": 168,
     "noModelDistribution": 138,
-    "games": 102,
+    "games": 103,
     "primaryScore": "count log loss (6+ pooled)",
     "model": {
-     "primary": 1.1334,
-     "cov80": 0.9759,
+     "primary": 1.128,
+     "cov80": 0.9762,
      "width80": 2.006,
-     "bias": 0.1145,
-     "intervalScore": 2.247
+     "bias": 0.1071,
+     "intervalScore": 2.244
     },
-    "pairedN": 166,
+    "pairedN": 168,
     "noBaseline": 0,
     "baseline": {
-     "primary": 1.1785,
-     "cov80": 0.9337
+     "primary": 1.1719,
+     "cov80": 0.9345
     },
-    "modelMinusBaseline": -0.045,
+    "modelMinusBaseline": -0.0439,
     "modelMinusBaselineCi95": [
-     -0.1142,
-     0.0181
+     -0.1164,
+     0.0194
     ],
     "secondaryLeague": {
-     "n": 166,
-     "modelMinusLeague": 0.0188
+     "n": 168,
+     "modelMinusLeague": 0.0177
     },
     "events": {
-     "eligibleQbGames": 166,
+     "eligibleQbGames": 168,
      "total": 121,
      "byLine": {
       "0.5": {
        "events": 86,
-       "nonEvents": 80,
-       "eventFrequency": 0.5181,
-       "nonEventFrequency": 0.4819,
-       "modelMeanP": 0.5307
+       "nonEvents": 82,
+       "eventFrequency": 0.5119,
+       "nonEventFrequency": 0.4881,
+       "modelMeanP": 0.5301
       },
       "1.5": {
        "events": 32,
-       "nonEvents": 134,
-       "eventFrequency": 0.1928,
-       "nonEventFrequency": 0.8072,
-       "modelMeanP": 0.1914
+       "nonEvents": 136,
+       "eventFrequency": 0.1905,
+       "nonEventFrequency": 0.8095,
+       "modelMeanP": 0.191
       }
      }
     },
     "ece": {
-     "0.5": 0.0882,
+     "0.5": 0.0857,
      "1.5": 0.0401
     }
    }
@@ -801,203 +808,203 @@
  "byEligibility": {
   "PENDING_ELIGIBILITY_CONTRACT": {
    "passYds": {
-    "n": 170,
+    "n": 172,
     "noModelDistribution": 139,
-    "games": 102,
+    "games": 103,
     "primaryScore": "mean line log loss at 199.5 / 224.5 / 249.5",
     "model": {
-     "primary": 0.6662,
-     "cov80": 0.7765,
-     "width80": 180.1059,
-     "bias": 11.8118,
-     "intervalScore": 267.2824
+     "primary": 0.6666,
+     "cov80": 0.7674,
+     "width80": 180.1453,
+     "bias": 13.343,
+     "intervalScore": 271.7151
     },
-    "pairedN": 162,
+    "pairedN": 164,
     "noBaseline": 8,
     "baseline": {
-     "primary": 0.7602,
-     "cov80": 0.6852
+     "primary": 0.7571,
+     "cov80": 0.6829
     },
-    "modelMinusBaseline": -0.0876,
+    "modelMinusBaseline": -0.0841,
     "modelMinusBaselineCi95": [
-     -0.1712,
-     -0.0104
+     -0.169,
+     -0.0044
     ],
     "secondaryLeague": {
-     "n": 170,
-     "modelMinusLeague": -0.0044
+     "n": 172,
+     "modelMinusLeague": -0.0042
     },
     "ece": {
-     "199.5": 0.0942,
-     "224.5": 0.1018,
-     "249.5": 0.0793
+     "199.5": 0.0972,
+     "224.5": 0.1063,
+     "249.5": 0.0857
     }
    },
    "passCmp": {
-    "n": 170,
+    "n": 172,
     "noModelDistribution": 139,
-    "games": 102,
+    "games": 103,
     "primaryScore": "CRPS (integer grid)",
     "model": {
-     "primary": 3.8178,
-     "cov80": 0.7471,
-     "width80": 14.1647,
-     "bias": -2.4118,
-     "intervalScore": 25.4
+     "primary": 3.8373,
+     "cov80": 0.7442,
+     "width80": 14.1744,
+     "bias": -2.3081,
+     "intervalScore": 25.5698
     },
-    "pairedN": 162,
+    "pairedN": 164,
     "noBaseline": 8,
     "baseline": {
-     "primary": 3.628,
-     "cov80": 0.7593
+     "primary": 3.653,
+     "cov80": 0.7561
     },
-    "modelMinusBaseline": 0.1597,
+    "modelMinusBaseline": 0.1555,
     "modelMinusBaselineCi95": [
-     -0.2321,
-     0.578
+     -0.2417,
+     0.5592
     ],
     "secondaryLeague": {
-     "n": 170,
-     "modelMinusLeague": 0.2587
+     "n": 172,
+     "modelMinusLeague": 0.2368
     }
    },
    "passAtt": {
-    "n": 170,
+    "n": 172,
     "noModelDistribution": 139,
-    "games": 102,
+    "games": 103,
     "primaryScore": "CRPS (integer grid)",
     "model": {
-     "primary": 5.2954,
-     "cov80": 0.7,
-     "width80": 18.6118,
-     "bias": -2.4529,
-     "intervalScore": 34.9647
+     "primary": 5.3728,
+     "cov80": 0.6977,
+     "width80": 18.6163,
+     "bias": -2.2907,
+     "intervalScore": 35.7093
     },
-    "pairedN": 162,
+    "pairedN": 164,
     "noBaseline": 8,
     "baseline": {
-     "primary": 5.2326,
-     "cov80": 0.784
+     "primary": 5.3081,
+     "cov80": 0.7805
     },
-    "modelMinusBaseline": 0.0534,
+    "modelMinusBaseline": 0.0591,
     "modelMinusBaselineCi95": [
-     -0.4943,
-     0.626
+     -0.4915,
+     0.6044
     ],
     "secondaryLeague": {
-     "n": 170,
-     "modelMinusLeague": 0.1967
+     "n": 172,
+     "modelMinusLeague": 0.1908
     }
    },
    "passTd": {
-    "n": 170,
+    "n": 172,
     "noModelDistribution": 139,
-    "games": 102,
+    "games": 103,
     "primaryScore": "count log loss (6+ pooled)",
     "model": {
-     "primary": 1.5295,
-     "cov80": 0.9294,
-     "width80": 2.9882,
-     "bias": 0.0706,
-     "intervalScore": 3.8706
+     "primary": 1.5327,
+     "cov80": 0.9302,
+     "width80": 2.9942,
+     "bias": 0.0814,
+     "intervalScore": 3.8663
     },
-    "pairedN": 170,
+    "pairedN": 172,
     "noBaseline": 0,
     "baseline": {
-     "primary": 1.604,
-     "cov80": 0.9059
+     "primary": 1.6054,
+     "cov80": 0.907
     },
-    "modelMinusBaseline": -0.0745,
+    "modelMinusBaseline": -0.0727,
     "modelMinusBaselineCi95": [
-     -0.15,
-     -0.0043
+     -0.1459,
+     -0.0033
     ],
     "secondaryLeague": {
-     "n": 170,
-     "modelMinusLeague": -0.0273
+     "n": 172,
+     "modelMinusLeague": -0.0302
     },
     "events": {
-     "eligibleQbGames": 170,
-     "total": 254,
+     "eligibleQbGames": 172,
+     "total": 259,
      "byLine": {
       "0.5": {
-       "events": 128,
+       "events": 130,
        "nonEvents": 42,
-       "eventFrequency": 0.7529,
-       "nonEventFrequency": 0.2471,
-       "modelMeanP": 0.8142
+       "eventFrequency": 0.7558,
+       "nonEventFrequency": 0.2442,
+       "modelMeanP": 0.8145
       },
       "1.5": {
-       "events": 76,
-       "nonEvents": 94,
-       "eventFrequency": 0.4471,
-       "nonEventFrequency": 0.5529,
-       "modelMeanP": 0.4802
+       "events": 77,
+       "nonEvents": 95,
+       "eventFrequency": 0.4477,
+       "nonEventFrequency": 0.5523,
+       "modelMeanP": 0.4809
       },
       "2.5": {
-       "events": 35,
-       "nonEvents": 135,
-       "eventFrequency": 0.2059,
-       "nonEventFrequency": 0.7941,
-       "modelMeanP": 0.201
+       "events": 36,
+       "nonEvents": 136,
+       "eventFrequency": 0.2093,
+       "nonEventFrequency": 0.7907,
+       "modelMeanP": 0.2014
       }
      }
     },
     "ece": {
-     "0.5": 0.0612,
-     "1.5": 0.0433,
-     "2.5": 0.0344
+     "0.5": 0.0587,
+     "1.5": 0.0431,
+     "2.5": 0.0391
     }
    },
    "passInt": {
-    "n": 170,
+    "n": 172,
     "noModelDistribution": 139,
-    "games": 102,
+    "games": 103,
     "primaryScore": "count log loss (6+ pooled)",
     "model": {
-     "primary": 1.125,
-     "cov80": 0.9765,
-     "width80": 2.0059,
-     "bias": 0.1,
-     "intervalScore": 2.2412
+     "primary": 1.1198,
+     "cov80": 0.9767,
+     "width80": 2.0058,
+     "bias": 0.093,
+     "intervalScore": 2.2384
     },
-    "pairedN": 170,
+    "pairedN": 172,
     "noBaseline": 0,
     "baseline": {
-     "primary": 1.1699,
-     "cov80": 0.9353
+     "primary": 1.1635,
+     "cov80": 0.936
     },
-    "modelMinusBaseline": -0.0449,
+    "modelMinusBaseline": -0.0437,
     "modelMinusBaselineCi95": [
-     -0.1135,
-     0.0175
+     -0.1143,
+     0.0174
     ],
     "secondaryLeague": {
-     "n": 170,
-     "modelMinusLeague": 0.0192
+     "n": 172,
+     "modelMinusLeague": 0.0181
     },
     "events": {
-     "eligibleQbGames": 170,
+     "eligibleQbGames": 172,
      "total": 121,
      "byLine": {
       "0.5": {
        "events": 86,
-       "nonEvents": 84,
-       "eventFrequency": 0.5059,
-       "nonEventFrequency": 0.4941,
-       "modelMeanP": 0.5307
+       "nonEvents": 86,
+       "eventFrequency": 0.5,
+       "nonEventFrequency": 0.5,
+       "modelMeanP": 0.5302
       },
       "1.5": {
        "events": 32,
-       "nonEvents": 138,
-       "eventFrequency": 0.1882,
-       "nonEventFrequency": 0.8118,
-       "modelMeanP": 0.1913
+       "nonEvents": 140,
+       "eventFrequency": 0.186,
+       "nonEventFrequency": 0.814,
+       "modelMeanP": 0.1909
       }
      }
     },
     "ece": {
-     "0.5": 0.0855,
+     "0.5": 0.0853,
      "1.5": 0.0404
     }
    }
@@ -61970,6 +61977,456 @@
       "pOver": {
        "0.5": 0.5310795662270922,
        "1.5": 0.17595572307689844
+      }
+     }
+    }
+   },
+   "window": "EXPLORATORY"
+  },
+  {
+   "eventId": "401873156",
+   "season": 2026,
+   "week": 17,
+   "team": "BAL",
+   "playerId": "nfl-athlete-2578570",
+   "name": "Jacoby Brissett",
+   "receipt": "data/internal/research/nfl/sim-v2/shadow/2026-12-31/401873156-a6fed0cc8cb90e61.json",
+   "receiptGeneratedAt": "2026-12-31T01:35:13Z",
+   "eventStart": "2027-01-01T01:15Z",
+   "starterMatch": true,
+   "eligibility": "PENDING_ELIGIBILITY_CONTRACT",
+   "r5": true,
+   "confirmatory": false,
+   "families": {
+    "passYds": {
+     "actual": 328,
+     "model": {
+      "median": 219,
+      "q10": 132,
+      "q90": 317,
+      "width": 185,
+      "covered80": false,
+      "error": 109,
+      "intervalScore": 295,
+      "primary": 0.7790722573711427,
+      "pOver": {
+       "199.5": 0.6085,
+       "224.5": 0.4658,
+       "249.5": 0.3408
+      }
+     },
+     "baseline": {
+      "median": 245,
+      "q10": 154,
+      "q90": 335,
+      "width": 181,
+      "covered80": true,
+      "error": 83,
+      "intervalScore": 181,
+      "primary": 0.5121829211517211,
+      "pOver": {
+       "199.5": 0.7398511519076036,
+       "224.5": 0.6135864217792251,
+       "249.5": 0.47387659162272333
+      }
+     },
+     "league": {
+      "median": 227,
+      "q10": 134,
+      "q90": 321,
+      "width": 187,
+      "covered80": false,
+      "error": 101,
+      "intervalScore": 257,
+      "primary": 0.6875996859723861,
+      "pOver": {
+       "199.5": 0.6485413811706453,
+       "224.5": 0.515300343597963,
+       "249.5": 0.38031164863567246
+      }
+     }
+    },
+    "passCmp": {
+     "actual": 23,
+     "model": {
+      "median": 23,
+      "q10": 16,
+      "q90": 31,
+      "width": 15,
+      "covered80": true,
+      "error": 0,
+      "intervalScore": 15,
+      "primary": 1.3033513199999998
+     },
+     "baseline": {
+      "median": 21,
+      "q10": 12,
+      "q90": 31,
+      "width": 19,
+      "covered80": true,
+      "error": 2,
+      "intervalScore": 19,
+      "primary": 1.8577696550555884
+     },
+     "league": {
+      "median": 20,
+      "q10": 13,
+      "q90": 28,
+      "width": 15,
+      "covered80": true,
+      "error": 3,
+      "intervalScore": 15,
+      "primary": 1.8524134823337095
+     }
+    },
+    "passAtt": {
+     "actual": 31,
+     "model": {
+      "median": 34,
+      "q10": 25,
+      "q90": 44,
+      "width": 19,
+      "covered80": true,
+      "error": -3,
+      "intervalScore": 19,
+      "primary": 2.25693403
+     },
+     "baseline": {
+      "median": 35,
+      "q10": 23,
+      "q90": 47,
+      "width": 24,
+      "covered80": true,
+      "error": -4,
+      "intervalScore": 24,
+      "primary": 2.9652855379810465
+     },
+     "league": {
+      "median": 32,
+      "q10": 21,
+      "q90": 42,
+      "width": 21,
+      "covered80": true,
+      "error": -1,
+      "intervalScore": 21,
+      "primary": 1.9468463863812238
+     }
+    },
+    "passTd": {
+     "actual": 1,
+     "model": {
+      "median": 1,
+      "q10": 0,
+      "q90": 3,
+      "width": 3,
+      "covered80": true,
+      "error": 0,
+      "intervalScore": 3,
+      "primary": 1.0627626357744124,
+      "pOver": {
+       "0.5": 0.8071,
+       "1.5": 0.4616,
+       "2.5": 0.1772
+      }
+     },
+     "baseline": {
+      "median": 1,
+      "q10": 0,
+      "q90": 2,
+      "width": 2,
+      "covered80": true,
+      "error": 0,
+      "intervalScore": 2,
+      "primary": 1.037682072451781,
+      "pOver": {
+       "0.5": 0.5276334472589853,
+       "1.5": 0.17335853270322432,
+       "2.5": 0.04050543974481391
+      }
+     },
+     "league": {
+      "median": 1,
+      "q10": 0,
+      "q90": 3,
+      "width": 3,
+      "covered80": true,
+      "error": 0,
+      "intervalScore": 3,
+      "primary": 1.0883636740986957,
+      "pOver": {
+       "0.5": 0.7726466809588006,
+       "1.5": 0.43587957712902403,
+       "2.5": 0.18646144085509575
+      }
+     }
+    },
+    "passInt": {
+     "actual": 0,
+     "model": {
+      "median": 1,
+      "q10": 0,
+      "q90": 2,
+      "width": 2,
+      "covered80": true,
+      "error": -1,
+      "intervalScore": 2,
+      "primary": 0.8114803675218101,
+      "pOver": {
+       "0.5": 0.5558,
+       "1.5": 0.2036
+      }
+     },
+     "baseline": {
+      "median": 1,
+      "q10": 0,
+      "q90": 2,
+      "width": 2,
+      "covered80": true,
+      "error": -1,
+      "intervalScore": 2,
+      "primary": 1,
+      "pOver": {
+       "0.5": 0.6321205588285577,
+       "1.5": 0.26424111765711533
+      }
+     },
+     "league": {
+      "median": 1,
+      "q10": 0,
+      "q90": 2,
+      "width": 2,
+      "covered80": true,
+      "error": -1,
+      "intervalScore": 2,
+      "primary": 0.7541666666666667,
+      "pOver": {
+       "0.5": 0.5295975465137142,
+       "1.5": 0.17483569617614036
+      }
+     }
+    }
+   },
+   "window": "EXPLORATORY"
+  },
+  {
+   "eventId": "401873156",
+   "season": 2026,
+   "week": 17,
+   "team": "CIN",
+   "playerId": "nfl-athlete-3915511",
+   "name": "Joe Burrow",
+   "receipt": "data/internal/research/nfl/sim-v2/shadow/2026-12-31/401873156-a6fed0cc8cb90e61.json",
+   "receiptGeneratedAt": "2026-12-31T01:35:13Z",
+   "eventStart": "2027-01-01T01:15Z",
+   "starterMatch": true,
+   "eligibility": "PENDING_ELIGIBILITY_CONTRACT",
+   "r5": true,
+   "confirmatory": false,
+   "families": {
+    "passYds": {
+     "actual": 410,
+     "model": {
+      "median": 232,
+      "q10": 146,
+      "q90": 328,
+      "width": 182,
+      "covered80": false,
+      "error": 178,
+      "intervalScore": 1002,
+      "primary": 0.631923167971982,
+      "pOver": {
+       "199.5": 0.6858,
+       "224.5": 0.5432,
+       "249.5": 0.4032
+      }
+     },
+     "baseline": {
+      "median": 252,
+      "q10": 132,
+      "q90": 373,
+      "width": 241,
+      "covered80": false,
+      "error": 158,
+      "intervalScore": 611,
+      "primary": 0.49795449689452836,
+      "pOver": {
+       "199.5": 0.7123915333306305,
+       "224.5": 0.6159264412656874,
+       "249.5": 0.5116532434745008
+      }
+     },
+     "league": {
+      "median": 227,
+      "q10": 134,
+      "q90": 321,
+      "width": 187,
+      "covered80": false,
+      "error": 183,
+      "intervalScore": 1077,
+      "primary": 0.6875996859723861,
+      "pOver": {
+       "199.5": 0.6485413811706453,
+       "224.5": 0.515300343597963,
+       "249.5": 0.38031164863567246
+      }
+     }
+    },
+    "passCmp": {
+     "actual": 36,
+     "model": {
+      "median": 23,
+      "q10": 16,
+      "q90": 31,
+      "width": 15,
+      "covered80": false,
+      "error": 13,
+      "intervalScore": 65,
+      "primary": 9.684058850000001
+     },
+     "baseline": {
+      "median": 23,
+      "q10": 13,
+      "q90": 32,
+      "width": 19,
+      "covered80": false,
+      "error": 13,
+      "intervalScore": 59,
+      "primary": 9.49725325419567
+     },
+     "league": {
+      "median": 20,
+      "q10": 13,
+      "q90": 28,
+      "width": 15,
+      "covered80": false,
+      "error": 16,
+      "intervalScore": 95,
+      "primary": 12.382756708133906
+     }
+    },
+    "passAtt": {
+     "actual": 59,
+     "model": {
+      "median": 33,
+      "q10": 24,
+      "q90": 43,
+      "width": 19,
+      "covered80": false,
+      "error": 26,
+      "intervalScore": 179,
+      "primary": 21.646821340000002
+     },
+     "baseline": {
+      "median": 34,
+      "q10": 21,
+      "q90": 46,
+      "width": 25,
+      "covered80": false,
+      "error": 25,
+      "intervalScore": 155,
+      "primary": 19.89014924645964
+     },
+     "league": {
+      "median": 32,
+      "q10": 21,
+      "q90": 42,
+      "width": 21,
+      "covered80": false,
+      "error": 27,
+      "intervalScore": 191,
+      "primary": 22.585158741386063
+     }
+    },
+    "passTd": {
+     "actual": 4,
+     "model": {
+      "median": 2,
+      "q10": 0,
+      "q90": 4,
+      "width": 4,
+      "covered80": true,
+      "error": 2,
+      "intervalScore": 4,
+      "primary": 2.556187851792964,
+      "pOver": {
+       "0.5": 0.886,
+       "1.5": 0.6027,
+       "2.5": 0.2959
+      }
+     },
+     "baseline": {
+      "median": 2,
+      "q10": 0,
+      "q90": 4,
+      "width": 4,
+      "covered80": true,
+      "error": 2,
+      "intervalScore": 4,
+      "primary": 2.4054651081081646,
+      "pOver": {
+       "0.5": 0.8646647167633873,
+       "1.5": 0.5939941502901619,
+       "2.5": 0.3233235838169365
+      }
+     },
+     "league": {
+      "median": 1,
+      "q10": 0,
+      "q90": 3,
+      "width": 3,
+      "covered80": false,
+      "error": 3,
+      "intervalScore": 13,
+      "primary": 3.0877585267427285,
+      "pOver": {
+       "0.5": 0.7726466809588006,
+       "1.5": 0.43587957712902403,
+       "2.5": 0.18646144085509575
+      }
+     }
+    },
+    "passInt": {
+     "actual": 0,
+     "model": {
+      "median": 0,
+      "q10": 0,
+      "q90": 2,
+      "width": 2,
+      "covered80": true,
+      "error": 0,
+      "intervalScore": 2,
+      "primary": 0.5440377579721042,
+      "pOver": {
+       "0.5": 0.4196,
+       "1.5": 0.1089
+      }
+     },
+     "baseline": {
+      "median": 0,
+      "q10": 0,
+      "q90": 1,
+      "width": 1,
+      "covered80": true,
+      "error": 0,
+      "intervalScore": 1,
+      "primary": 0.25,
+      "pOver": {
+       "0.5": 0.22119921692859512,
+       "1.5": 0.026499021160743874
+      }
+     },
+     "league": {
+      "median": 1,
+      "q10": 0,
+      "q90": 2,
+      "width": 2,
+      "covered80": true,
+      "error": -1,
+      "intervalScore": 2,
+      "primary": 0.7541666666666667,
+      "pOver": {
+       "0.5": 0.5295975465137142,
+       "1.5": 0.17483569617614036
       }
      }
     }
