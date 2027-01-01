@@ -1,0 +1,785 @@
+{
+ "schemaVersion": 1,
+ "artifact": "nfl-week-reconciliation",
+ "dataClass": "PUBLIC_DERIVED",
+ "period": {
+  "key": "2-17",
+  "seasonType": 2,
+  "week": 17,
+  "label": "Week 17"
+ },
+ "source": "Official final box scores (ESPN). Predictions exactly as published before each kickoff.",
+ "howGraded": {
+  "source": "Every prediction is graded exactly as it was published before its kickoff, against the official final box score.",
+  "winner": "A hit when the team we gave the higher win chance won. A tie is void.",
+  "ranges": "Every total, margin and player number we publish comes with a range that 8 in 10 of our simulations landed inside. A hit is a final number inside that range, as it was shown on the page. About 8 in 10 should land inside: far more means our ranges were too wide, far fewer means too narrow.",
+  "likeliestScorer": "In each game, the player we gave the best chance to score a touchdown. A hit if the official record credits him with a rushing, receiving or return touchdown — throwing one does not count.",
+  "voids": "A player with no line at all in the official box score did not play, so his predictions are void, not misses. A game that is not final yet is pending.",
+  "estimates": "Rushing and passing yards were shown as unvalidated estimates. They are graded the same way and labelled.",
+  "sportsbook": "For context only, not part of any success rate: whether our projected total or the sportsbooks' total was closer to the final.",
+  "sharpness": "A range can always be made to land 8 in 10 times by making it wider. So beside each success rate we show the typical miss (how far the middle of our range was from the final number) and the average width of the range. Getting better means both shrink while about 8 in 10 still land inside."
+ },
+ "summary": {
+  "gamesFinal": 0,
+  "gamesPending": 16,
+  "overall": {
+   "checks": 0,
+   "hits": 0,
+   "rate": null
+  },
+  "props": [
+   {
+    "id": "winner",
+    "label": "Model-favored team won",
+    "group": "team",
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null,
+    "expectedHits": 0
+   },
+   {
+    "id": "total_range",
+    "label": "Total points landed in our range",
+    "group": "team",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "margin_range",
+    "label": "Winning margin landed in our range",
+    "group": "team",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "player_receptions",
+    "label": "Receptions landed in our range",
+    "group": "player",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "player_reception_yds",
+    "label": "Receiving yards landed in our range",
+    "group": "player",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "player_rush_yds",
+    "label": "Rushing yards landed in our range",
+    "group": "player",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "player_pass_yds",
+    "label": "Passing yards landed in our range",
+    "group": "player",
+    "target": 0.8,
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   },
+   {
+    "id": "likeliest_scorer",
+    "label": "Our likeliest touchdown scorer scored",
+    "group": "player",
+    "checks": 0,
+    "hits": 0,
+    "voids": 0,
+    "rate": null
+   }
+  ],
+  "context": {
+   "closerThanSportsbook": {
+    "oursCloser": 0,
+    "booksCloser": 0,
+    "even": 0,
+    "noLine": 0
+   },
+   "touchdowns": {
+    "playersGraded": 0,
+    "expectedScorers": 0,
+    "actualScorers": 0
+   }
+  }
+ },
+ "games": [
+  {
+   "providerEventId": "401873156",
+   "matchup": "BAL @ CIN",
+   "kickoffUtc": "2027-01-01T01:15Z",
+   "away": {
+    "abbr": "BAL",
+    "name": "Baltimore Ravens"
+   },
+   "home": {
+    "abbr": "CIN",
+    "name": "Cincinnati Bengals"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 22,
+     "home": 27
+    },
+    "pick": {
+     "abbr": "CIN",
+     "probability": 0.6956
+    },
+    "total": {
+     "median": 49,
+     "low": 32,
+     "high": 66
+    },
+    "margin": {
+     "median": 5,
+     "low": -12,
+     "high": 22
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873160",
+   "matchup": "WSH @ JAX",
+   "kickoffUtc": "2027-01-02T21:30Z",
+   "away": {
+    "abbr": "WSH",
+    "name": "Washington Commanders"
+   },
+   "home": {
+    "abbr": "JAX",
+    "name": "Jacksonville Jaguars"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 18,
+     "home": 26
+    },
+    "pick": {
+     "abbr": "JAX",
+     "probability": 0.7407
+    },
+    "total": {
+     "median": 44,
+     "low": 27,
+     "high": 61
+    },
+    "margin": {
+     "median": 7,
+     "low": -9,
+     "high": 24
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873158",
+   "matchup": "KC @ LAC",
+   "kickoffUtc": "2027-01-03T01:00Z",
+   "away": {
+    "abbr": "KC",
+    "name": "Kansas City Chiefs"
+   },
+   "home": {
+    "abbr": "LAC",
+    "name": "Los Angeles Chargers"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 22,
+     "home": 19
+    },
+    "pick": {
+     "abbr": "KC",
+     "probability": 0.7221
+    },
+    "total": {
+     "median": 41,
+     "low": 25,
+     "high": 58
+    },
+    "margin": {
+     "median": -4,
+     "low": -20,
+     "high": 13
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873159",
+   "matchup": "LAR @ TB",
+   "kickoffUtc": "2027-01-03T18:00Z",
+   "away": {
+    "abbr": "LAR",
+    "name": "Los Angeles Rams"
+   },
+   "home": {
+    "abbr": "TB",
+    "name": "Tampa Bay Buccaneers"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 24,
+     "home": 22
+    },
+    "pick": {
+     "abbr": "LAR",
+     "probability": 0.6179
+    },
+    "total": {
+     "median": 46,
+     "low": 29,
+     "high": 63
+    },
+    "margin": {
+     "median": -3,
+     "low": -19,
+     "high": 14
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873161",
+   "matchup": "BUF @ MIA",
+   "kickoffUtc": "2027-01-03T18:00Z",
+   "away": {
+    "abbr": "BUF",
+    "name": "Buffalo Bills"
+   },
+   "home": {
+    "abbr": "MIA",
+    "name": "Miami Dolphins"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 30,
+     "home": 17
+    },
+    "pick": {
+     "abbr": "BUF",
+     "probability": 0.8964
+    },
+    "total": {
+     "median": 47,
+     "low": 30,
+     "high": 64
+    },
+    "margin": {
+     "median": -14,
+     "low": -30,
+     "high": 3
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873162",
+   "matchup": "IND @ CLE",
+   "kickoffUtc": "2027-01-03T18:00Z",
+   "away": {
+    "abbr": "IND",
+    "name": "Indianapolis Colts"
+   },
+   "home": {
+    "abbr": "CLE",
+    "name": "Cleveland Browns"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 19,
+     "home": 23
+    },
+    "pick": {
+     "abbr": "CLE",
+     "probability": 0.6577
+    },
+    "total": {
+     "median": 42,
+     "low": 25,
+     "high": 59
+    },
+    "margin": {
+     "median": 4,
+     "low": -12,
+     "high": 21
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873163",
+   "matchup": "MIN @ NYJ",
+   "kickoffUtc": "2027-01-03T18:00Z",
+   "away": {
+    "abbr": "MIN",
+    "name": "Minnesota Vikings"
+   },
+   "home": {
+    "abbr": "NYJ",
+    "name": "New York Jets"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 23,
+     "home": 18
+    },
+    "pick": {
+     "abbr": "MIN",
+     "probability": 0.6021
+    },
+    "total": {
+     "median": 41,
+     "low": 24,
+     "high": 58
+    },
+    "margin": {
+     "median": -6,
+     "low": -22,
+     "high": 11
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873164",
+   "matchup": "NO @ ATL",
+   "kickoffUtc": "2027-01-03T18:00Z",
+   "away": {
+    "abbr": "NO",
+    "name": "New Orleans Saints"
+   },
+   "home": {
+    "abbr": "ATL",
+    "name": "Atlanta Falcons"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 20,
+     "home": 25
+    },
+    "pick": {
+     "abbr": "ATL",
+     "probability": 0.5691
+    },
+    "total": {
+     "median": 45,
+     "low": 28,
+     "high": 62
+    },
+    "margin": {
+     "median": 4,
+     "low": -13,
+     "high": 22
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873165",
+   "matchup": "NYG @ DAL",
+   "kickoffUtc": "2027-01-03T18:00Z",
+   "away": {
+    "abbr": "NYG",
+    "name": "New York Giants"
+   },
+   "home": {
+    "abbr": "DAL",
+    "name": "Dallas Cowboys"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 23,
+     "home": 30
+    },
+    "pick": {
+     "abbr": "DAL",
+     "probability": 0.6257
+    },
+    "total": {
+     "median": 53,
+     "low": 36,
+     "high": 70
+    },
+    "margin": {
+     "median": 7,
+     "low": -10,
+     "high": 25
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873166",
+   "matchup": "PIT @ TEN",
+   "kickoffUtc": "2027-01-03T18:00Z",
+   "away": {
+    "abbr": "PIT",
+    "name": "Pittsburgh Steelers"
+   },
+   "home": {
+    "abbr": "TEN",
+    "name": "Tennessee Titans"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 24,
+     "home": 18
+    },
+    "pick": {
+     "abbr": "PIT",
+     "probability": 0.7139
+    },
+    "total": {
+     "median": 42,
+     "low": 25,
+     "high": 59
+    },
+    "margin": {
+     "median": -7,
+     "low": -24,
+     "high": 10
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873167",
+   "matchup": "SEA @ CAR",
+   "kickoffUtc": "2027-01-03T18:00Z",
+   "away": {
+    "abbr": "SEA",
+    "name": "Seattle Seahawks"
+   },
+   "home": {
+    "abbr": "CAR",
+    "name": "Carolina Panthers"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 25,
+     "home": 21
+    },
+    "pick": {
+     "abbr": "SEA",
+     "probability": 0.6103
+    },
+    "total": {
+     "median": 46,
+     "low": 29,
+     "high": 63
+    },
+    "margin": {
+     "median": -4,
+     "low": -20,
+     "high": 13
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873168",
+   "matchup": "LV @ ARI",
+   "kickoffUtc": "2027-01-03T21:05Z",
+   "away": {
+    "abbr": "LV",
+    "name": "Las Vegas Raiders"
+   },
+   "home": {
+    "abbr": "ARI",
+    "name": "Arizona Cardinals"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 22,
+     "home": 26
+    },
+    "pick": {
+     "abbr": "ARI",
+     "probability": 0.5438
+    },
+    "total": {
+     "median": 48,
+     "low": 31,
+     "high": 65
+    },
+    "margin": {
+     "median": 3,
+     "low": -14,
+     "high": 20
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873169",
+   "matchup": "DET @ CHI",
+   "kickoffUtc": "2027-01-03T21:25Z",
+   "away": {
+    "abbr": "DET",
+    "name": "Detroit Lions"
+   },
+   "home": {
+    "abbr": "CHI",
+    "name": "Chicago Bears"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 24,
+     "home": 26
+    },
+    "pick": {
+     "abbr": "CHI",
+     "probability": 0.5568
+    },
+    "total": {
+     "median": 50,
+     "low": 33,
+     "high": 67
+    },
+    "margin": {
+     "median": 1,
+     "low": -15,
+     "high": 18
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873170",
+   "matchup": "PHI @ SF",
+   "kickoffUtc": "2027-01-03T21:25Z",
+   "away": {
+    "abbr": "PHI",
+    "name": "Philadelphia Eagles"
+   },
+   "home": {
+    "abbr": "SF",
+    "name": "San Francisco 49ers"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 17,
+     "home": 28
+    },
+    "pick": {
+     "abbr": "SF",
+     "probability": 0.8759
+    },
+    "total": {
+     "median": 45,
+     "low": 28,
+     "high": 62
+    },
+    "margin": {
+     "median": 11,
+     "low": -6,
+     "high": 28
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873157",
+   "matchup": "DEN @ NE",
+   "kickoffUtc": "2027-01-04T01:20Z",
+   "away": {
+    "abbr": "DEN",
+    "name": "Denver Broncos"
+   },
+   "home": {
+    "abbr": "NE",
+    "name": "New England Patriots"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 23,
+     "home": 21
+    },
+    "pick": {
+     "abbr": "DEN",
+     "probability": 0.5537
+    },
+    "total": {
+     "median": 44,
+     "low": 27,
+     "high": 61
+    },
+    "margin": {
+     "median": -1,
+     "low": -18,
+     "high": 16
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  },
+  {
+   "providerEventId": "401873171",
+   "matchup": "HOU @ GB",
+   "kickoffUtc": "2027-01-05T01:15Z",
+   "away": {
+    "abbr": "HOU",
+    "name": "Houston Texans"
+   },
+   "home": {
+    "abbr": "GB",
+    "name": "Green Bay Packers"
+   },
+   "published": {
+    "generatedAt": "2027-01-01T00:02:41Z",
+    "projectedScore": {
+     "away": 20,
+     "home": 24
+    },
+    "pick": {
+     "abbr": "GB",
+     "probability": 0.5717
+    },
+    "total": {
+     "median": 44,
+     "low": 27,
+     "high": 61
+    },
+    "margin": {
+     "median": 3,
+     "low": -14,
+     "high": 20
+    },
+    "sportsbookTotal": null
+   },
+   "state": "PENDING",
+   "final": null,
+   "team": [],
+   "players": [],
+   "touchdowns": [],
+   "boardNote": null
+  }
+ ],
+ "disclaimer": "Educational and paper-only — not betting advice. A range is not a bet: these are checks of how often what we published matched what happened.",
+ "generatedAt": "2027-01-01T01:49:29Z"
+}
