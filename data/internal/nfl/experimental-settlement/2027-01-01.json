@@ -4,19 +4,81 @@
  "dataClass": "PRIVATE_PAPER_RECORD",
  "ledger": "experimental-forecast",
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T01:49:29Z",
+ "generatedAt": "2027-01-01T17:24:08Z",
  "modelVersion": "nfl-regular-season-public-v1",
  "scope": "Experimental FORECAST accuracy only. This ledger is separate from validated picks, the market benchmark, MLB, Bank Builder, Moonshot, and Mr. Dub, and can never move money.",
  "whatIsGraded": "A forecast is a distribution, not a wager: winner correctness, margin/total error, 80% interval coverage, Brier and log loss. There is no W-L or ROI here because nothing was staked.",
- "events": [],
- "pending": [
+ "events": [
   {
    "canonicalEventId": "nfl-401873156",
+   "providerEventId": "401873156",
    "matchup": "BAL @ CIN",
-   "state": "AWAITING_OFFICIAL_RESULT",
    "kickoffUtc": "2027-01-01T01:15Z",
-   "observed": "no result row"
-  },
+   "seasonType": 2,
+   "week": 17,
+   "lineage": {
+    "receiptFile": "data/internal/nfl/forecast-receipts/2027-01-01/401873156.json",
+    "model": "nfl-regular-season-public-v1",
+    "modelVersion": 2,
+    "inputHash": "b2c4f4143ecdb799",
+    "forecastGeneratedAt": "2027-01-01T00:02:41Z",
+    "revisionChain": [
+     {
+      "file": "401873156.json",
+      "generatedAt": "2027-01-01T00:02:41Z",
+      "inputHash": "b2c4f4143ecdb799"
+     }
+    ],
+    "marketCapturedAt": null,
+    "resultSource": "espn_scoreboard",
+    "resultObservedAt": "2027-01-01T17:18:17Z",
+    "settledAt": "2027-01-01T17:24:08Z",
+    "settlementVersion": 1
+   },
+   "grade": {
+    "actual": {
+     "home": 37,
+     "away": 30,
+     "margin": 7,
+     "total": 67,
+     "tie": false
+    },
+    "winner": {
+     "outcome": "HOME",
+     "modelFavoured": "HOME",
+     "correct": true,
+     "sideBasis": "PUBLISHED",
+     "rule": null
+    },
+    "margin": {
+     "projected": 5,
+     "actual": 7,
+     "absError": 2,
+     "insideInterval80": true
+    },
+    "total": {
+     "projected": 49,
+     "actual": 67,
+     "absError": 18,
+     "insideInterval80": false
+    },
+    "score": {
+     "projected": {
+      "home": 27,
+      "away": 22,
+      "convention": "scores-derived-from-total-and-margin-v1"
+     },
+     "absError": 18
+    },
+    "probabilistic": {
+     "brier": 0.092659,
+     "logLoss": 0.36298
+    }
+   },
+   "marketBenchmark": null
+  }
+ ],
+ "pending": [
   {
    "canonicalEventId": "nfl-401873157",
    "matchup": "DEN @ NE",
@@ -112,24 +174,24 @@
  "recordElsewhere": [],
  "accounting": {
   "receipts": 16,
-  "settled": 0,
-  "pending": 16,
+  "settled": 1,
+  "pending": 15,
   "quarantined": 0,
   "recordElsewhere": 0,
   "reconciles": true
  },
  "metrics": {
-  "settledForecasts": 0,
-  "decisive": 0,
+  "settledForecasts": 1,
+  "decisive": 1,
   "ties": 0,
-  "winnerCorrect": 0,
-  "winnerAccuracy": null,
-  "marginMAE": null,
-  "totalMAE": null,
-  "marginInterval80Coverage": null,
-  "totalInterval80Coverage": null,
-  "brier": null,
-  "logLoss": null
+  "winnerCorrect": 1,
+  "winnerAccuracy": 1,
+  "marginMAE": 2,
+  "totalMAE": 18,
+  "marginInterval80Coverage": 1,
+  "totalInterval80Coverage": 0,
+  "brier": 0.0927,
+  "logLoss": 0.363
  },
  "marketBenchmark": null,
  "comparison": null
