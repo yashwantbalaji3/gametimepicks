@@ -1,0 +1,821 @@
+{
+ "schemaVersion": 1,
+ "artifact": "nfl-current-event",
+ "dataClass": "PRIVATE_RESEARCH",
+ "generatedAt": "2027-01-01T21:40:14Z",
+ "artifactDate": "2027-01-01",
+ "providerEventId": "401873158",
+ "canonicalEventId": "nfl-401873158",
+ "matchup": "KC @ LAC",
+ "kickoffUtc": "2027-01-03T01:00Z",
+ "seasonType": 2,
+ "week": 17,
+ "evidence": {
+  "schedule": {
+   "asOf": "2027-01-01T17:18:11Z"
+  },
+  "rosters": {
+   "asOf": "2027-01-01T21:40:14Z"
+  },
+  "injuries": {
+   "asOf": "2027-01-01T21:40:39Z"
+  },
+  "odds": {
+   "asOf": "2026-10-11T11:41:55Z"
+  },
+  "strengthCutoff": "2027-01-01T21:40:14Z"
+ },
+ "families": {
+  "teamModel": {
+   "state": "READY_EXCEPT_ODDS",
+   "reason": "odds snapshot missing/stale/post-start or carries no h2h rows — probabilities are withheld until a fresh authorized market exists",
+   "note": "model-v1 applies in the regular season; the research sim below runs the evaluated fit and is RESEARCH_ONLY"
+  },
+  "market": {
+   "state": "NO_MARKET",
+   "reason": "no authorized capture row joined this event"
+  },
+  "playerProps": {
+   "state": "SEE_PROMOTION",
+   "reason": null,
+   "promotion": {
+    "player_pass_yds": {
+     "state": "RESEARCH_ONLY",
+     "evidence": {
+      "beatsRolling": false,
+      "beatsShareVol": false,
+      "coverOk": false,
+      "calOk": false,
+      "n": 580
+     }
+    },
+    "player_rush_yds": {
+     "state": "SHADOW_ELIGIBLE",
+     "evidence": {
+      "beatsRolling": true,
+      "beatsShareVol": true,
+      "coverOk": true,
+      "calOk": false,
+      "n": 1853
+     }
+    },
+    "player_reception_yds": {
+     "state": "PUBLIC_ELIGIBLE",
+     "evidence": {
+      "beatsRolling": true,
+      "beatsShareVol": true,
+      "coverOk": true,
+      "calOk": true,
+      "n": 3575
+     }
+    },
+    "player_receptions": {
+     "state": "PUBLIC_ELIGIBLE",
+     "evidence": {
+      "beatsRolling": true,
+      "beatsShareVol": true,
+      "coverOk": true,
+      "calOk": true,
+      "n": 3575
+     }
+    },
+    "player_pass_int": {
+     "state": "RESEARCH_ONLY",
+     "evidence": {
+      "note": "simulated component, never separately evaluated — cannot promote"
+     }
+    }
+   }
+  },
+  "anytimeTd": {
+   "state": "MODELLED_NOT_PUBLISHABLE",
+   "scorerPriceState": "NO_MARKET — the authorized probe covered this window and returned no anytime-TD market"
+  },
+  "vault": {
+   "state": "SEE_LEDGER",
+   "ledger": "data/internal/nfl/end-zone-vault/ledger.json"
+  }
+ },
+ "research": {
+  "gamesim": {
+   "variant": "REGULAR",
+   "evidenceTier": "REGULAR_SEASON_FIT",
+   "winProbability": {
+    "home": 0.5737,
+    "away": 0.398,
+    "tie": 0.0283,
+    "homeUnrounded": 0.5736813583810434,
+    "head": "elo-logistic (replay-validated); tie mass from the score simulation"
+   },
+   "scores": {
+    "home": {
+     "mean": 23.62,
+     "quantiles": {
+      "p10": 12,
+      "p25": 17,
+      "p50": 24,
+      "p75": 30,
+      "p90": 36
+     }
+    },
+    "away": {
+     "mean": 19.02,
+     "quantiles": {
+      "p10": 7,
+      "p25": 13,
+      "p50": 19,
+      "p75": 25,
+      "p90": 31
+     }
+    },
+    "topBands": [
+     {
+      "band": "21-14",
+      "p": 0.0816
+     },
+     {
+      "band": "21-21",
+      "p": 0.0713
+     },
+     {
+      "band": "14-14",
+      "p": 0.0694
+     },
+     {
+      "band": "28-14",
+      "p": 0.0582
+     },
+     {
+      "band": "14-21",
+      "p": 0.0565
+     }
+    ],
+    "support": "integer, non-negative, 1 snapped to 0 — key-number clustering (3/7) NOT modeled (documented limitation)"
+   },
+   "headAgreementGap": 0.0422
+  },
+  "perTeam": {
+   "LAC": {
+    "participationCounts": {
+     "ACTIVE_PROJECTED": 69,
+     "QUESTIONABLE": 1,
+     "INACTIVE": 10
+    },
+    "props": {
+     "version": 1,
+     "engineId": "nfl-player-props-v1-opportunity-efficiency",
+     "providerEventId": "401873158",
+     "teamAbbr": "LAC",
+     "state": "SIMULATED",
+     "variant": "REGULAR",
+     "evidenceTier": "REGULAR_SEASON_FIT",
+     "seedBasis": "nfl-player-props-v1-opportunity-efficiency::401873158::2027-01-01::REGULAR",
+     "teamScoreCheck": {
+      "ownMean": 23.6678,
+      "oppMean": 19.011,
+      "note": "replayed game-sim stream — must equal the committed team artifact's score means bit-for-bit (compatibility pin)"
+     },
+     "reconciliation": {
+      "iterations": 5000,
+      "passOverflow": 0,
+      "rushOverflow": 0,
+      "receptionsOverTargets": 0,
+      "note": "multinomial allocation makes overflow impossible by construction; counters prove it stayed zero"
+     },
+     "players": [
+      {
+       "playerId": "nfl-athlete-4038941",
+       "name": "Justin Herbert",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.86, g 62, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_pass_yds": {
+         "mean": 124.841,
+         "p10": 20.53,
+         "p25": 56.81,
+         "median": 114.75,
+         "p75": 179.86,
+         "p90": 241.75,
+         "samples": 5000
+        },
+        "player_rush_yds": {
+         "mean": 19.306,
+         "p10": 0,
+         "p25": 3.4,
+         "median": 13.27,
+         "p75": 28.89,
+         "p90": 46.85,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4685382",
+       "name": "Omarion Hampton",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.91, g 25, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_rush_yds": {
+         "mean": 51.124,
+         "p10": 17.71,
+         "p25": 29.88,
+         "median": 46.67,
+         "p75": 67.86,
+         "p90": 90.99,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4429020",
+       "name": "DJ Uiagalelei",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 1.84, g 2, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_pass_yds": {
+         "mean": 55.137,
+         "p10": 0,
+         "p25": 4.57,
+         "median": 37.32,
+         "p75": 85.99,
+         "p90": 139.55,
+         "samples": 5000
+        },
+        "player_rush_yds": {
+         "mean": 6.751,
+         "p10": 0,
+         "p25": 0,
+         "median": 1.03,
+         "p75": 8.97,
+         "p90": 21.46,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4383351",
+       "name": "Trey Lance",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 0.79, g 4, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_rush_yds": {
+         "mean": 13.087,
+         "p10": 0,
+         "p25": 1,
+         "median": 7.54,
+         "p75": 19.17,
+         "p90": 34.93,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4430968",
+       "name": "Kimani Vidal",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.43, g 33, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_rush_yds": {
+         "mean": 17.063,
+         "p10": 0.04,
+         "p25": 3.41,
+         "median": 12.01,
+         "p75": 24.97,
+         "p90": 40.83,
+         "samples": 5000
+        },
+        "player_reception_yds": {
+         "mean": 14.37,
+         "p10": 0,
+         "p25": 0,
+         "median": 8.8,
+         "p75": 22.19,
+         "p90": 37.6,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 1.532,
+         "p10": 0,
+         "p25": 0,
+         "median": 1,
+         "p75": 2,
+         "p90": 4,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4612826",
+       "name": "Ladd McConkey",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.69, g 46, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 38.83,
+         "p10": 2.95,
+         "p25": 14.77,
+         "median": 32.13,
+         "p75": 56.06,
+         "p90": 81.95,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 3.12,
+         "p10": 1,
+         "p25": 2,
+         "median": 3,
+         "p75": 4,
+         "p90": 6,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4686612",
+       "name": "Tre' Harris",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.57, g 28, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 31.44,
+         "p10": 0.59,
+         "p25": 10.13,
+         "median": 25.16,
+         "p75": 45.73,
+         "p90": 70.46,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 2.772,
+         "p10": 1,
+         "p25": 1,
+         "median": 2,
+         "p75": 4,
+         "p90": 5,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4429025",
+       "name": "Quentin Johnston",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.86, g 61, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 32.003,
+         "p10": 0,
+         "p25": 9.34,
+         "median": 25.29,
+         "p75": 47.42,
+         "p90": 71.7,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 2.45,
+         "p10": 0,
+         "p25": 1,
+         "median": 2,
+         "p75": 3,
+         "p90": 5,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-3123076",
+       "name": "David Njoku",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 4.71, g 8, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 22.526,
+         "p10": 0,
+         "p25": 5.12,
+         "median": 17.21,
+         "p75": 33.35,
+         "p90": 52.26,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 2.087,
+         "p10": 0,
+         "p25": 1,
+         "median": 2,
+         "p75": 3,
+         "p90": 4,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4596334",
+       "name": "Keaton Mitchell",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.73, g 14, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_rush_yds": {
+         "mean": 9.088,
+         "p10": 0,
+         "p25": 0.06,
+         "median": 4.6,
+         "p75": 13.17,
+         "p90": 25,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4241263",
+       "name": "Charlie Kolar",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.50, g 12, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 17.323,
+         "p10": 0,
+         "p25": 0.4,
+         "median": 11.7,
+         "p75": 26.46,
+         "p90": 44.14,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 1.623,
+         "p10": 0,
+         "p25": 1,
+         "median": 1,
+         "p75": 2,
+         "p90": 4,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4685553",
+       "name": "Brenen Thompson",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 1.00, g 1, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 13.009,
+         "p10": 0,
+         "p25": 0,
+         "median": 6.48,
+         "p75": 19.94,
+         "p90": 36.62,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 1.202,
+         "p10": 0,
+         "p25": 0,
+         "median": 1,
+         "p75": 2,
+         "p90": 3,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4595342",
+       "name": "Oronde Gadsden",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.86, g 30, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 12.358,
+         "p10": 0,
+         "p25": 0,
+         "median": 6.03,
+         "p75": 19.51,
+         "p90": 34.3,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 1.111,
+         "p10": 0,
+         "p25": 0,
+         "median": 1,
+         "p75": 2,
+         "p90": 3,
+         "samples": 5000
+        }
+       }
+      }
+     ],
+     "publicActivation": "OFF"
+    },
+    "anytimeTdBoard": {
+     "version": 1,
+     "engineId": "nfl-td-engine-v1-team-first",
+     "providerEventId": "401873158",
+     "teamAbbr": "LAC",
+     "ranAt": "2027-01-01T21:40:14Z",
+     "market": "ANYTIME_TOUCHDOWN",
+     "state": "REFUSED",
+     "reason": "share incoherence: residual TD share missing — the visible list is never forced to 100%"
+    }
+   },
+   "KC": {
+    "participationCounts": {
+     "ACTIVE_PROJECTED": 69,
+     "INACTIVE": 11,
+     "QUESTIONABLE": 2
+    },
+    "props": {
+     "version": 1,
+     "engineId": "nfl-player-props-v1-opportunity-efficiency",
+     "providerEventId": "401873158",
+     "teamAbbr": "KC",
+     "state": "SIMULATED",
+     "variant": "REGULAR",
+     "evidenceTier": "REGULAR_SEASON_FIT",
+     "seedBasis": "nfl-player-props-v1-opportunity-efficiency::401873158::2027-01-01::REGULAR",
+     "teamScoreCheck": {
+      "ownMean": 19.011,
+      "oppMean": 23.6678,
+      "note": "replayed game-sim stream — must equal the committed team artifact's score means bit-for-bit (compatibility pin)"
+     },
+     "reconciliation": {
+      "iterations": 5000,
+      "passOverflow": 0,
+      "rushOverflow": 0,
+      "receptionsOverTargets": 0,
+      "note": "multinomial allocation makes overflow impossible by construction; counters prove it stayed zero"
+     },
+     "players": [
+      {
+       "playerId": "nfl-athlete-3139477",
+       "name": "Patrick Mahomes",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.93, g 68, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_pass_yds": {
+         "mean": 222.385,
+         "p10": 120.53,
+         "p25": 165.56,
+         "median": 219.72,
+         "p75": 275.53,
+         "p90": 329.39,
+         "samples": 5000
+        },
+        "player_rush_yds": {
+         "mean": 10.034,
+         "p10": 0,
+         "p25": 0.22,
+         "median": 5.25,
+         "p75": 14.96,
+         "p90": 27.24,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4567048",
+       "name": "Kenneth Walker III",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.50, g 12, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_rush_yds": {
+         "mean": 65.854,
+         "p10": 25.77,
+         "p25": 40.79,
+         "median": 61.17,
+         "p75": 85.91,
+         "p90": 111.64,
+         "samples": 5000
+        },
+        "player_reception_yds": {
+         "mean": 20.383,
+         "p10": 0,
+         "p25": 4.8,
+         "median": 15.54,
+         "p75": 30.77,
+         "p90": 46.81,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 2.25,
+         "p10": 0,
+         "p25": 1,
+         "median": 2,
+         "p75": 3,
+         "p90": 5,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4832955",
+       "name": "Emmett Johnson",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.82, g 15, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_rush_yds": {
+         "mean": 22.136,
+         "p10": 1.12,
+         "p25": 6.61,
+         "median": 16.95,
+         "p75": 31.94,
+         "p90": 50.01,
+         "samples": 5000
+        },
+        "player_reception_yds": {
+         "mean": 16.634,
+         "p10": 0,
+         "p25": 0,
+         "median": 9.85,
+         "p75": 25.56,
+         "p90": 44.72,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 1.462,
+         "p10": 0,
+         "p25": 0,
+         "median": 1,
+         "p75": 2,
+         "p90": 3,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-15847",
+       "name": "Travis Kelce",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.93, g 70, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 50.146,
+         "p10": 9.53,
+         "p25": 23.07,
+         "median": 44.07,
+         "p75": 69.54,
+         "p90": 98.37,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 4.124,
+         "p10": 1,
+         "p25": 2,
+         "median": 4,
+         "p75": 6,
+         "p90": 7,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4428331",
+       "name": "Rashee Rice",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.65, g 44, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 37.934,
+         "p10": 5.71,
+         "p25": 15.8,
+         "median": 32.4,
+         "p75": 53.5,
+         "p90": 76.7,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 3.638,
+         "p10": 1,
+         "p25": 2,
+         "median": 3,
+         "p75": 5,
+         "p90": 7,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4688813",
+       "name": "Josh Downs",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 4.42, g 7, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 25.336,
+         "p10": 0,
+         "p25": 6.54,
+         "median": 19.75,
+         "p75": 37.58,
+         "p90": 57.43,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 2.223,
+         "p10": 0,
+         "p25": 1,
+         "median": 2,
+         "p75": 3,
+         "p90": 4,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4362921",
+       "name": "Tyquan Thornton",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 3.83, g 16, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 33.123,
+         "p10": 0,
+         "p25": 8.68,
+         "median": 25.69,
+         "p75": 48.78,
+         "p90": 75.87,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 2.303,
+         "p10": 0,
+         "p25": 1,
+         "median": 2,
+         "p75": 3,
+         "p90": 5,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4683062",
+       "name": "Xavier Worthy",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.93, g 48, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 18.288,
+         "p10": 0,
+         "p25": 1.61,
+         "median": 12.42,
+         "p75": 27.83,
+         "p90": 45.22,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 1.717,
+         "p10": 0,
+         "p25": 1,
+         "median": 1,
+         "p75": 3,
+         "p90": 4,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4240472",
+       "name": "Noah Gray",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.93, g 66, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 15.655,
+         "p10": 0,
+         "p25": 0,
+         "median": 9.86,
+         "p75": 23.72,
+         "p90": 40.58,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 1.475,
+         "p10": 0,
+         "p25": 0,
+         "median": 1,
+         "p75": 2,
+         "p90": 3,
+         "samples": 5000
+        }
+       }
+      },
+      {
+       "playerId": "nfl-athlete-4912218",
+       "name": "Cyrus Allen",
+       "shareBasis": "corpus-role 2023-26 stint (nEff 5.62, g 13, hl=4, k=0.5, boundary=0.25) — nfl-role-shares-v1-decayed-stint",
+       "markets": {
+        "player_reception_yds": {
+         "mean": 14.612,
+         "p10": 0,
+         "p25": 0,
+         "median": 7.74,
+         "p75": 22.76,
+         "p90": 39.48,
+         "samples": 5000
+        },
+        "player_receptions": {
+         "mean": 1.191,
+         "p10": 0,
+         "p25": 0,
+         "median": 1,
+         "p75": 2,
+         "p90": 3,
+         "samples": 5000
+        }
+       }
+      }
+     ],
+     "publicActivation": "OFF"
+    },
+    "anytimeTdBoard": {
+     "version": 1,
+     "engineId": "nfl-td-engine-v1-team-first",
+     "providerEventId": "401873158",
+     "teamAbbr": "KC",
+     "ranAt": "2027-01-01T21:40:14Z",
+     "market": "ANYTIME_TOUCHDOWN",
+     "state": "REFUSED",
+     "reason": "share incoherence: residual TD share missing — the visible list is never forced to 100%"
+    }
+   }
+  }
+ },
+ "settlementTargets": null,
+ "publicActivation": "OFF"
+}
