@@ -3,19 +3,19 @@
  "artifact": "epl-forward-receipt",
  "dataClass": "PRIVATE_RESEARCH",
  "program": "304",
- "updatedAt": "2027-01-01T01:54:43Z",
+ "updatedAt": "2027-01-01T23:01:19Z",
  "modelId": "epl-model-v2-elo-poisson",
  "controlModelIds": [
   "epl-model-v1-split-poisson"
  ],
  "state": "FORWARD_HOLDING",
  "watch": false,
- "n": 88,
+ "n": 89,
  "needed": 60,
- "modelLogLoss": 1.01775,
- "controlLogLoss": 1.12826,
- "meanDifference": -0.1105,
- "lo95": -0.2676,
- "hi95": 0.0019,
+ "modelLogLoss": 1.01583,
+ "controlLogLoss": 1.12426,
+ "meanDifference": -0.1084,
+ "lo95": -0.2573,
+ "hi95": -0.0009,
  "rule": "Paired per-match log loss, new model minus the model it replaced, forecasts generated on or after adoptedAt. FORWARD_BREACHED when the whole 95% event-bootstrap interval is above zero; the previous model then publishes again."
 }

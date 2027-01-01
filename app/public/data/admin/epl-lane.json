@@ -2,44 +2,44 @@
   "schemaVersion": 1,
   "artifact": "epl-lane-status",
   "dataClass": "INTERNAL_ADMIN",
-  "generatedAt": "2027-01-01T01:54:57Z",
+  "generatedAt": "2027-01-01T23:01:30Z",
   "nextCluster": {
-    "kickoffUtc": "2027-01-01T20:00:00.000Z",
+    "kickoffUtc": "2027-01-02T12:30:00.000Z",
     "fixtures": 1,
-    "hoursAway": 18.08
+    "hoursAway": 13.47
   },
   "freshness": {
     "fixtures": {
       "state": "READ",
-      "stampedAt": "2027-01-01T01:54:13Z",
+      "stampedAt": "2027-01-01T23:01:01Z",
       "ageHours": 0.01
     },
     "odds": {
       "state": "READ",
-      "stampedAt": "2027-01-01T01:54:16Z",
+      "stampedAt": "2027-01-01T23:01:02Z",
       "ageHours": 0.01
     },
     "forecasts": {
       "state": "READ",
-      "stampedAt": "2027-01-01T01:54:46Z",
+      "stampedAt": "2027-01-01T23:01:22Z",
       "ageHours": 0
     },
     "playerProjections": {
       "state": "READ",
-      "stampedAt": "2027-01-01T01:54:55Z",
+      "stampedAt": "2027-01-01T23:01:29Z",
       "ageHours": 0
     },
     "results": {
       "state": "READ",
-      "stampedAt": "2027-01-01T01:54:16Z",
+      "stampedAt": "2027-01-01T23:01:03Z",
       "ageHours": 0.01
     }
   },
   "cadence": {
     "lineupCoverage": {
       "state": "GAP",
-      "clusters": 12,
-      "covered": 7,
+      "clusters": 11,
+      "covered": 6,
       "uncoveredMatches": 10,
       "uncovered": [
         {
@@ -81,30 +81,30 @@
     },
     "budget": {
       "state": "WITHIN_CEILING",
-      "spent": 244,
-      "projectedRemaining": 182,
-      "projectedTotal": 426,
+      "spent": 246,
+      "projectedRemaining": 176,
+      "projectedTotal": 422,
       "ceiling": 500,
-      "headroom": 74,
+      "headroom": 78,
       "kickoffWindowHours": 30,
-      "spendingFirings": 91,
+      "spendingFirings": 88,
       "skippedFirings": 301
     }
   },
   "forecastSet": {
-    "generatedAt": "2027-01-01T01:54:46Z",
+    "generatedAt": "2027-01-01T23:01:22Z",
     "counts": {
-      "CURRENT_PRE_EVENT": 10
+      "CURRENT_PRE_EVENT": 14
     },
-    "rows": 10
+    "rows": 14
   },
   "playerSet": {
-    "generatedAt": "2027-01-01T01:54:55Z",
+    "generatedAt": "2027-01-01T23:01:29Z",
     "validation": "VALIDATED_OUT_OF_SAMPLE",
     "counts": {
-      "fixtures": 10,
+      "fixtures": 14,
       "withLineup": 0,
-      "awaitingLineup": 10
+      "awaitingLineup": 14
     },
     "markets": [
       "anytime_goalscorer",
@@ -113,11 +113,11 @@
   },
   "record": {
     "sampleState": "ACCUMULATING",
-    "matches": 124,
-    "hits": 60,
-    "meanLogLoss": 1.0295946451612898,
-    "playerRows": 8168,
-    "playerVoided": 10700
+    "matches": 125,
+    "hits": 61,
+    "meanLogLoss": 1.0281337599999996,
+    "playerRows": 8212,
+    "playerVoided": 10762
   },
   "gate": {
     "maturity": "SCAFFOLDED",
@@ -146,7 +146,7 @@
     {
       "id": "calibration-backtest",
       "state": "ENGINEERING",
-      "detail": "111 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
+      "detail": "112 matches are now paired with a market baseline, past the 30 the stopping rule needs. The sample no longer blocks this: the preregistered backtest has not been run."
     }
   ]
 }
