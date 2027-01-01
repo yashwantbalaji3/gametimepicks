@@ -1,0 +1,63 @@
+{
+  "public": false,
+  "approvedForProduction": false,
+  "productEligible": false,
+  "kind": "mlb-production-health",
+  "date": "2027-01-01",
+  "workflowRunId": "53119585346",
+  "boardGenerated": true,
+  "teamMarketsGenerated": false,
+  "playerPropsGenerated": false,
+  "simulationGenerated": true,
+  "slateStatus": "NO_GAMES",
+  "missingArtifacts": [
+    "teamMarkets",
+    "playerProps"
+  ],
+  "failureReason": "public build failed (see workflow logs)",
+  "creditsBefore": null,
+  "creditsAfter": null,
+  "creditsSpent": null,
+  "creditsRemaining": null,
+  "buildStatus": "failure",
+  "readyToPublish": true,
+  "publicLabel": "No games scheduled",
+  "artifactCounts": {
+    "boardGames": 0,
+    "teamMarketGames": 0,
+    "playerProps": 0,
+    "simGames": 0,
+    "simPicks": 0
+  },
+  "artifacts": {
+    "board": {
+      "present": true,
+      "games": 0
+    },
+    "simulation": {
+      "present": true,
+      "games": 0,
+      "picks": 0,
+      "runCount": 10000,
+      "artifactHash": "4b55c9c9788e9c1c09ba3f60c2e57c2d08fb9636087966e4991d7a9627fa0620"
+    },
+    "teamMarkets": {
+      "present": false,
+      "games": 0
+    },
+    "playerProps": {
+      "present": false,
+      "props": 0
+    }
+  },
+  "credits": {
+    "before": null,
+    "after": null,
+    "spent": null,
+    "remaining": null,
+    "readings": 0,
+    "floor": 2000,
+    "note": "credits are read from the ingest sidecar (odds-credits.json); this gate never calls the paid API."
+  },
+  "note": "REQUIRED to publish: board + game-simulations. team-markets/player-props are if-available; their absence yields AWAITING_MARKET_DATA, never a fabricated ready state. No fabrication."
+}
