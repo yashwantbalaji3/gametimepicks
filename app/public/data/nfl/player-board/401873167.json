@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "artifact": "nfl-player-board",
  "dataClass": "PUBLIC_DERIVED",
- "generatedAt": "2027-01-01T21:40:14Z",
- "sourceGeneratedAt": "2027-01-01T21:40:14Z",
+ "generatedAt": "2027-01-02T01:51:07Z",
+ "sourceGeneratedAt": "2027-01-02T01:51:07Z",
  "forecastInputHash": "d50025c84bdc6f0d",
  "providerEventId": "401873167",
  "matchup": "SEA @ CAR",
@@ -12,8 +12,8 @@
  "week": 17,
  "participationBasis": "Availability refreshes until kickoff.",
  "availability": {
-  "injuriesCapturedAt": "2027-01-01T21:40:14Z",
-  "roleEvidenceAt": "2027-01-01T21:40:14Z",
+  "injuriesCapturedAt": "2027-01-02T01:51:07Z",
+  "roleEvidenceAt": "2027-01-02T01:51:07Z",
   "injuries": "FRESH",
   "rosters": "FRESH"
  },
@@ -45,6 +45,17 @@
        "nfl-athlete-4685720",
        "nfl-athlete-4240703",
        "nfl-athlete-4685350"
+      ]
+     },
+     {
+      "team": "SEA",
+      "pool": "carries",
+      "originalSum": 1.0144,
+      "normalizedSum": 1,
+      "factor": 0.9858,
+      "playerIds": [
+       "nfl-athlete-4426385",
+       "nfl-athlete-4887558"
       ]
      }
     ]
@@ -119,7 +130,7 @@
  "marketCoverage": {
   "probed": false,
   "priced": 0,
-  "absent": 52,
+  "absent": 49,
   "referenceBook": "draftkings"
  },
  "coverage": {
@@ -197,7 +208,7 @@
       "player_receptions",
       "player_rush_yds"
      ],
-     "participation": "QUESTIONABLE"
+     "participation": "AVAILABLE_ROLE_UNCERTAIN"
     },
     {
      "playerId": "nfl-athlete-4576297",
@@ -238,8 +249,8 @@
   },
   "CAR": {
    "counts": {
-    "PROJECTED": 11,
-    "EXCLUDED_UNAVAILABLE": 1,
+    "PROJECTED": 10,
+    "EXCLUDED_UNAVAILABLE": 2,
     "EXCLUDED_NO_CURRENT_ROLE": 0,
     "WITHHELD_ROLE_UNCERTAIN": 0,
     "NOT_MODELED_BY_FAMILY": 0,
@@ -256,17 +267,6 @@
       "player_rush_yds"
      ],
      "participation": "AVAILABLE_ROLE_UNCERTAIN"
-    },
-    {
-     "playerId": "nfl-athlete-2576925",
-     "name": "Darren Waller",
-     "state": "PROJECTED",
-     "families": [
-      "anytime_td",
-      "player_reception_yds",
-      "player_receptions"
-     ],
-     "participation": "QUESTIONABLE"
     },
     {
      "playerId": "nfl-athlete-4241416",
@@ -366,6 +366,12 @@
      "participation": "AVAILABLE_ROLE_UNCERTAIN"
     },
     {
+     "playerId": "nfl-athlete-2576925",
+     "name": "Darren Waller",
+     "state": "EXCLUDED_UNAVAILABLE",
+     "reason": "designation: Out"
+    },
+    {
      "playerId": "nfl-athlete-4430034",
      "name": "Xavier Legette",
      "state": "EXCLUDED_UNAVAILABLE",
@@ -426,6 +432,33 @@
     "state": "NORMALIZED"
    },
    {
+    "team": "SEA",
+    "pool": "carries",
+    "markets": [
+     "player_rush_yds"
+    ],
+    "sum": 1,
+    "originalSum": 1.0144,
+    "residualOther": 0,
+    "joined": 2,
+    "missed": 0,
+    "state": "NORMALIZED"
+   },
+   {
+    "team": "SEA",
+    "pool": "targets",
+    "markets": [
+     "player_reception_yds",
+     "player_receptions"
+    ],
+    "sum": 0.9306,
+    "originalSum": 0.9306,
+    "residualOther": 0.0694,
+    "joined": 6,
+    "missed": 0,
+    "state": "CONSERVED"
+   },
+   {
     "team": "CAR",
     "pool": "targets",
     "markets": [
@@ -438,33 +471,6 @@
     "joined": 6,
     "missed": 0,
     "state": "CONSERVED"
-   },
-   {
-    "team": "SEA",
-    "pool": "targets",
-    "markets": [
-     "player_reception_yds",
-     "player_receptions"
-    ],
-    "sum": 0.8397,
-    "originalSum": 0.8397,
-    "residualOther": 0.1603,
-    "joined": 5,
-    "missed": 0,
-    "state": "CONSERVED"
-   },
-   {
-    "team": "SEA",
-    "pool": "carries",
-    "markets": [
-     "player_rush_yds"
-    ],
-    "sum": 0.4858,
-    "originalSum": 0.4858,
-    "residualOther": 0.5142,
-    "joined": 1,
-    "missed": 0,
-    "state": "UNDER_ALLOCATED"
    }
   ],
   "violations": 0
@@ -520,11 +526,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-27T21:42Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -568,11 +574,11 @@
      "injuries": {
       "status": null,
       "statedAt": null,
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -614,11 +620,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-27T21:47Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -627,7 +633,7 @@
    "playerId": "nfl-athlete-4426385",
    "name": "Zach Charbonnet",
    "team": "SEA",
-   "participation": "QUESTIONABLE",
+   "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_receptions": {
      "mean": 1.7976,
@@ -648,12 +654,16 @@
      "pricingState": "NOT_PROBED"
     },
     "player_rush_yds": {
-     "mean": 68.1304,
-     "p10": 16.4561,
-     "p25": 31.0379,
-     "median": 56.1066,
-     "p75": 92.3038,
-     "p90": 135.5917,
+     "mean": 67.1632,
+     "p10": 16.2225,
+     "p25": 30.5973,
+     "median": 55.3101,
+     "p75": 90.9935,
+     "p90": 133.6669,
+     "conservation": {
+      "version": "nfl-share-conservation-v1",
+      "factor": 0.9858
+     },
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
@@ -664,19 +674,16 @@
    "eligibility": {
     "state": "ELIGIBLE",
     "reasons": [],
-    "flags": [
-     "QUESTIONABLE"
-    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Questionable",
-      "statedAt": "2027-01-01T00:00Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "status": "Active",
+      "statedAt": "2027-01-01T21:38Z",
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -706,12 +713,16 @@
      "pricingState": "NOT_PROBED"
     },
     "player_rush_yds": {
-     "mean": 64.7098,
-     "p10": 14.5408,
-     "p25": 28.3176,
-     "median": 52.5299,
-     "p75": 88.0289,
-     "p90": 130.8928,
+     "mean": 63.7912,
+     "p10": 14.3344,
+     "p25": 27.9156,
+     "median": 51.7842,
+     "p75": 86.7793,
+     "p90": 129.0347,
+     "conservation": {
+      "version": "nfl-share-conservation-v1",
+      "factor": 0.9858
+     },
      "pricingState": "NOT_PROBED"
     },
     "anytime_td": {
@@ -727,11 +738,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2027-01-01T00:04Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -773,11 +784,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-27T22:01Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -819,11 +830,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-28T18:42Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -865,60 +876,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-26T15:42Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
-     }
-    }
-   }
-  },
-  {
-   "playerId": "nfl-athlete-2576925",
-   "name": "Darren Waller",
-   "team": "CAR",
-   "participation": "QUESTIONABLE",
-   "markets": {
-    "player_receptions": {
-     "mean": 2.525,
-     "p10": 0,
-     "p25": 1,
-     "median": 2,
-     "p75": 4,
-     "p90": 5,
-     "pricingState": "NOT_PROBED"
-    },
-    "player_reception_yds": {
-     "mean": 29.6678,
-     "p10": 1.491,
-     "p25": 11.0379,
-     "median": 23.9721,
-     "p75": 42.0589,
-     "p90": 63.5684,
-     "pricingState": "NOT_PROBED"
-    },
-    "anytime_td": {
-     "probability": 0.2619,
-     "pricingState": "NOT_PROBED"
-    }
-   },
-   "eligibility": {
-    "state": "ELIGIBLE",
-    "reasons": [],
-    "flags": [
-     "QUESTIONABLE"
-    ],
-    "contractVersion": "eligibility@1",
-    "sources": {
-     "injuries": {
-      "status": "Questionable",
-      "statedAt": "2027-01-01T00:23Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
-     },
-     "roster": {
-      "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -955,11 +917,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-28T01:14Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -1001,11 +963,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-26T06:25Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -1047,11 +1009,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-26T15:38Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -1093,11 +1055,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-29T01:44Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -1139,11 +1101,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-30T02:00Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -1180,11 +1142,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-30T01:55Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -1196,12 +1158,12 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_pass_yds": {
-     "mean": 235.23,
-     "p10": 124.38,
-     "p25": 174.36,
-     "median": 231.87,
-     "p75": 293.43,
-     "p90": 350.61,
+     "mean": 235.935,
+     "p10": 124.04,
+     "p25": 174.43,
+     "median": 232.14,
+     "p75": 292.99,
+     "p90": 351.17,
      "tier": "A_CLUB_HISTORY",
      "pricingState": "NOT_PROBED"
     },
@@ -1231,11 +1193,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-27T21:54Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -1272,11 +1234,11 @@
      "injuries": {
       "status": "Active",
       "statedAt": "2026-12-21T15:37Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
@@ -1288,29 +1250,31 @@
    "participation": "AVAILABLE_ROLE_UNCERTAIN",
    "markets": {
     "player_pass_yds": {
-     "mean": 132.201,
-     "p10": 17.65,
-     "p25": 57.57,
-     "median": 120.19,
-     "p75": 191.29,
-     "p90": 262.27,
+     "mean": 130.863,
+     "p10": 17.48,
+     "p25": 56.56,
+     "median": 119.11,
+     "p75": 192.18,
+     "p90": 257.55,
      "tier": "A_CLUB_HISTORY",
      "pricingState": "NOT_PROBED"
     }
    },
    "eligibility": {
     "state": "ELIGIBLE",
-    "reasons": [],
+    "reasons": [
+     "ROSTER_ACTIVE"
+    ],
     "contractVersion": "eligibility@1",
     "sources": {
      "injuries": {
-      "status": "Active",
-      "statedAt": "2026-12-26T06:10Z",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "status": null,
+      "statedAt": null,
+      "fetchedAt": "2027-01-02T01:51:07Z"
      },
      "roster": {
       "status": "active",
-      "fetchedAt": "2027-01-01T21:40:14Z"
+      "fetchedAt": "2027-01-02T01:51:07Z"
      }
     }
    }
