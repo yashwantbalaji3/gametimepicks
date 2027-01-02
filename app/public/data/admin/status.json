@@ -1,6 +1,6 @@
 {
   "_note": "Machine-readable ops status derived from CANONICAL data. Read-only; never a source of truth for money. Regenerate with build-admin-status.mjs.",
-  "generatedAt": "2027-01-02T14:18:53.487Z",
+  "generatedAt": "2027-01-02T15:24:43.864Z",
   "canonical": {
     "record": "47-52",
     "bankroll": 14065.4,
@@ -105,15 +105,15 @@
     "forwardCoverage": {
       "present": true,
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T12:28:54Z",
+      "generatedAt": "2027-01-02T14:23:25Z",
       "sports": [
         {
           "sport": "epl",
           "state": "DERIVED",
           "counts": {
-            "scheduled": 19,
-            "priced": 19,
-            "generated": 14,
+            "scheduled": 18,
+            "priced": 18,
+            "generated": 13,
             "frozen": 0,
             "started": 0
           },
@@ -166,12 +166,17 @@
     "dailyLifecycle": {
       "receiptDate": "2027-01-02",
       "present": true,
-      "generatedAt": "2027-01-02T09:39:48Z",
+      "generatedAt": "2027-01-02T14:23:24Z",
       "watchdog": [
         {
           "product": "homer-nukes",
           "kind": "INCIDENT_OPEN",
           "detail": "NOT_RUN: no Homer Nukes board exists for 2027-01-02"
+        },
+        {
+          "product": "epl-cards",
+          "kind": "STALE_ACTIVE_CARD",
+          "detail": "locked 2027-01-02T01:54:15Z, still ACTIVE"
         }
       ],
       "states": {
@@ -215,16 +220,16 @@
     "pendingApprovals": 4
   },
   "workflowHealth": {
-    "lastRunAt": "2027-01-02T14:18:52.784Z",
+    "lastRunAt": "2027-01-02T15:24:43.296Z",
     "ageHours": 0,
-    "ok": false,
-    "status": "fail",
-    "phase": "mlb-daily-production"
+    "ok": true,
+    "status": "pass",
+    "phase": "nightly-settle"
   },
   "todayReadiness": {
     "_note": "Answers 'is TODAY's slate ready?' — distinct from workflowHealth, which answers 'did the last workflow finish?'.",
     "etDate": "2027-01-02",
-    "etTime": "09:18",
+    "etTime": "10:24",
     "stages": [
       {
         "stage": "schedule",
