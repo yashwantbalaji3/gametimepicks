@@ -6880,6 +6880,6667 @@
      "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
     }
    }
+  },
+  {
+   "edition": 2,
+   "frozenAt": "2027-01-02T14:21:46Z",
+   "source": {
+    "path": "data/internal/research/nba/experimental-v1/forecasts/2027-01-02.json",
+    "sha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+    "artifactGeneratedAt": "2027-01-02T11:30:25Z",
+    "artifactInputAsOf": "2027-01-02T11:30:25Z",
+    "runs": 2,
+    "modelVersion": "nba-sim-v1-coherent"
+   },
+   "gamesOnBoard": 1,
+   "games": [
+    {
+     "eventId": "401910241",
+     "tipoffUtc": "2027-01-02T18:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Charlotte Hornets",
+      "abbr": "CHA",
+      "espnAbbr": "CHA",
+      "providerTeamId": "30"
+     },
+     "away": {
+      "name": "Cleveland Cavaliers",
+      "abbr": "CLE",
+      "espnAbbr": "CLE",
+      "providerTeamId": "5"
+     },
+     "forecastGeneratedAt": "2027-01-02T11:30:25Z",
+     "forecastInputAsOf": "2027-01-02T11:30:25Z",
+     "gamePayloadSha256": "665bdfbfc539e0f2e10abd1aedeeb696b53533ababab88dd480857a1236af09a",
+     "state": "ON_EARLIER_EDITION",
+     "flags": []
+    },
+    {
+     "eventId": "401910242",
+     "tipoffUtc": "2027-01-02T22:00Z",
+     "label": "NBA REGULAR SEASON — SHADOW",
+     "home": {
+      "name": "Denver Nuggets",
+      "abbr": "DEN",
+      "espnAbbr": "DEN",
+      "providerTeamId": "7"
+     },
+     "away": {
+      "name": "New York Knicks",
+      "abbr": "NYK",
+      "espnAbbr": "NY",
+      "providerTeamId": "18"
+     },
+     "forecastGeneratedAt": "2027-01-02T14:21:46Z",
+     "forecastInputAsOf": "2027-01-02T14:21:46Z",
+     "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6",
+     "state": "ON_BOARD",
+     "flags": []
+    }
+   ],
+   "boards": {
+    "points": {
+     "category": "points",
+     "label": "Points",
+     "stat": "pts",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2027-01-02|v1|e2|points|401910242|3936299",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 26,
+        "mean": 26.31
+       },
+       "range": {
+        "p10": 16,
+        "p25": 20,
+        "p75": 32,
+        "p90": 37
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.48,
+       "minutesSd": 6.94,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 26.31,
+        "expectedMinutes": 38.48,
+        "p90": 37
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2027-01-02|v1|e2|points|401910242|3112335",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 25,
+        "mean": 25.12
+       },
+       "range": {
+        "p10": 14,
+        "p25": 19,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.36,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.12,
+        "expectedMinutes": 37.36,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2027-01-02|v1|e2|points|401910242|3934672",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jalen Brunson",
+        "providerAthleteId": "3934672"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 25,
+        "mean": 25.11
+       },
+       "range": {
+        "p10": 15,
+        "p25": 19,
+        "p75": 30,
+        "p90": 36
+       },
+       "playRate": 0.9738,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.52,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 25.11,
+        "expectedMinutes": 37.52,
+        "p90": 36
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2027-01-02|v1|e2|points|401910242|3136195",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Karl-Anthony Towns",
+        "providerAthleteId": "3136195"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.38
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 25,
+        "p90": 30
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.12,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.38,
+        "expectedMinutes": 34.12,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2027-01-02|v1|e2|points|401910242|3147657",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Mikal Bridges",
+        "providerAthleteId": "3147657"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 13,
+        "mean": 13.68
+       },
+       "range": {
+        "p10": 6,
+        "p25": 9,
+        "p75": 18,
+        "p90": 22
+       },
+       "playRate": 0.9747,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.82,
+       "minutesSd": 7.51,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13.68,
+        "expectedMinutes": 33.82,
+        "p90": 22
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2027-01-02|v1|e2|points|401910242|4431767",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.58
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 21
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.65,
+       "minutesSd": 8.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.58,
+        "expectedMinutes": 32.65,
+        "p90": 21
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2027-01-02|v1|e2|points|401910242|3138196",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.98
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 16,
+        "p90": 20
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.79,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.98,
+        "expectedMinutes": 29.18,
+        "p90": 20
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2027-01-02|v1|e2|points|401910242|3062679",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Hart",
+        "providerAthleteId": "3062679"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 10,
+        "mean": 10.93
+       },
+       "range": {
+        "p10": 4,
+        "p25": 7,
+        "p75": 14,
+        "p90": 18
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.07,
+       "minutesSd": 6.89,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 10.93,
+        "expectedMinutes": 33.07,
+        "p90": 18
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2027-01-02|v1|e2|points|401910242|2991139",
+       "category": "points",
+       "stat": "pts",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kris Dunn",
+        "providerAthleteId": "2991139"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.26
+       },
+       "range": {
+        "p10": 1,
+        "p25": 3,
+        "p75": 9,
+        "p90": 12
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 23.89,
+       "minutesSd": 7.56,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.26,
+        "expectedMinutes": 23.89,
+        "p90": 12
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "LOW_EXPECTED_MINUTES": 2,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 3,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 15,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 17,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 9,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528426",
+        "name": "Jordan Clarkson",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3914044",
+        "name": "Landry Shamet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3934719",
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3936099",
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066648",
+        "name": "Rui Hachimura",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4277869",
+        "name": "Jose Alvarado",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431823",
+        "name": "Miles McBride",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432808",
+        "name": "James Wiseman",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433225",
+        "name": "Tyler Kolek",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683730",
+        "name": "Jaden Akins",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4838721",
+        "name": "Tyler Nickel",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4897943",
+        "name": "Dalton Knecht",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5211983",
+        "name": "Pacome Dadiet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5289900",
+        "name": "Mohamed Diawara",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6585",
+        "name": "Andre Drummond",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebounds": {
+     "category": "rebounds",
+     "label": "Rebounds",
+     "stat": "reb",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|3136195",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Karl-Anthony Towns",
+        "providerAthleteId": "3136195"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 12.8
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 16,
+        "p90": 19
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.12,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 12.8,
+        "expectedMinutes": 34.12,
+        "p90": 19
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|3112335",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 11,
+        "mean": 11.42
+       },
+       "range": {
+        "p10": 6,
+        "p25": 8,
+        "p75": 14,
+        "p90": 17
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.36,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 11.42,
+        "expectedMinutes": 37.36,
+        "p90": 17
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|3062679",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Hart",
+        "providerAthleteId": "3062679"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 7,
+        "mean": 7.11
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 9,
+        "p90": 11
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.07,
+       "minutesSd": 6.89,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 7.11,
+        "expectedMinutes": 33.07,
+        "p90": 11
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|3936299",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.75
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.48,
+       "minutesSd": 6.94,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.75,
+        "expectedMinutes": 38.48,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|4431767",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 4,
+        "mean": 4.71
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.65,
+       "minutesSd": 8.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.71,
+        "expectedMinutes": 32.65,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|3147657",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Mikal Bridges",
+        "providerAthleteId": "3147657"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.72
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9747,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.82,
+       "minutesSd": 7.51,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.72,
+        "expectedMinutes": 33.82,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|3138196",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.71
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 7
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.79,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.71,
+        "expectedMinutes": 29.18,
+        "p90": 7
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|3934672",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jalen Brunson",
+        "providerAthleteId": "3934672"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.43
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9738,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.52,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.43,
+        "expectedMinutes": 37.52,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2027-01-02|v1|e2|rebounds|401910242|2991139",
+       "category": "rebounds",
+       "stat": "reb",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kris Dunn",
+        "providerAthleteId": "2991139"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.32
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 23.89,
+       "minutesSd": 7.56,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.32,
+        "expectedMinutes": 23.89,
+        "p90": 6
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "LOW_EXPECTED_MINUTES": 2,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 3,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 15,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 17,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 9,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528426",
+        "name": "Jordan Clarkson",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3914044",
+        "name": "Landry Shamet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3934719",
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3936099",
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066648",
+        "name": "Rui Hachimura",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4277869",
+        "name": "Jose Alvarado",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431823",
+        "name": "Miles McBride",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432808",
+        "name": "James Wiseman",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433225",
+        "name": "Tyler Kolek",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683730",
+        "name": "Jaden Akins",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4838721",
+        "name": "Tyler Nickel",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4897943",
+        "name": "Dalton Knecht",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5211983",
+        "name": "Pacome Dadiet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5289900",
+        "name": "Mohamed Diawara",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6585",
+        "name": "Andre Drummond",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "assists": {
+     "category": "assists",
+     "label": "Assists",
+     "stat": "ast",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|3112335",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.55
+       },
+       "range": {
+        "p10": 5,
+        "p25": 7,
+        "p75": 12,
+        "p90": 14
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.36,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.55,
+        "expectedMinutes": 37.36,
+        "p90": 14
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|3936299",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.55
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 8,
+        "p90": 10
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.48,
+       "minutesSd": 6.94,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.55,
+        "expectedMinutes": 38.48,
+        "p90": 10
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|3934672",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jalen Brunson",
+        "providerAthleteId": "3934672"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 6,
+        "mean": 6.51
+       },
+       "range": {
+        "p10": 3,
+        "p25": 5,
+        "p75": 8,
+        "p90": 10
+       },
+       "playRate": 0.9738,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.52,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 6.51,
+        "expectedMinutes": 37.52,
+        "p90": 10
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|3062679",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Hart",
+        "providerAthleteId": "3062679"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 5,
+        "mean": 4.73
+       },
+       "range": {
+        "p10": 2,
+        "p25": 3,
+        "p75": 6,
+        "p90": 8
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.07,
+       "minutesSd": 6.89,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 4.73,
+        "expectedMinutes": 33.07,
+        "p90": 8
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|3136195",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Karl-Anthony Towns",
+        "providerAthleteId": "3136195"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.66
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.12,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.66,
+        "expectedMinutes": 34.12,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|2991139",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kris Dunn",
+        "providerAthleteId": "2991139"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.41
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 6
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 23.89,
+       "minutesSd": 7.56,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.41,
+        "expectedMinutes": 23.89,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|3147657",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Mikal Bridges",
+        "providerAthleteId": "3147657"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.28
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.9747,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.82,
+       "minutesSd": 7.51,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.28,
+        "expectedMinutes": 33.82,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|4431767",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.63
+       },
+       "range": {
+        "p10": 1,
+        "p25": 1,
+        "p75": 4,
+        "p90": 5
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.65,
+       "minutesSd": 8.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.63,
+        "expectedMinutes": 32.65,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2027-01-02|v1|e2|assists|401910242|3138196",
+       "category": "assists",
+       "stat": "ast",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.46
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 5
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.79,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.46,
+        "expectedMinutes": 29.18,
+        "p90": 5
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "LOW_EXPECTED_MINUTES": 2,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 3,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 15,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 17,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 9,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528426",
+        "name": "Jordan Clarkson",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3914044",
+        "name": "Landry Shamet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3934719",
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3936099",
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066648",
+        "name": "Rui Hachimura",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4277869",
+        "name": "Jose Alvarado",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431823",
+        "name": "Miles McBride",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432808",
+        "name": "James Wiseman",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433225",
+        "name": "Tyler Kolek",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683730",
+        "name": "Jaden Akins",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4838721",
+        "name": "Tyler Nickel",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4897943",
+        "name": "Dalton Knecht",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5211983",
+        "name": "Pacome Dadiet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5289900",
+        "name": "Mohamed Diawara",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6585",
+        "name": "Andre Drummond",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "threes": {
+     "category": "threes",
+     "label": "3PM",
+     "stat": "threePm",
+     "marketBasis": "MARGINAL",
+     "basisText": "single simulated statistic",
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|3936299",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 3,
+        "mean": 3.3
+       },
+       "range": {
+        "p10": 1,
+        "p25": 2,
+        "p75": 4,
+        "p90": 6
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.48,
+       "minutesSd": 6.94,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 3.3,
+        "expectedMinutes": 38.48,
+        "p90": 6
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|3934672",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jalen Brunson",
+        "providerAthleteId": "3934672"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.41
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 5
+       },
+       "playRate": 0.9738,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.52,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.41,
+        "expectedMinutes": 37.52,
+        "p90": 5
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|3147657",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Mikal Bridges",
+        "providerAthleteId": "3147657"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 2.02
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9747,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.82,
+       "minutesSd": 7.51,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 2.02,
+        "expectedMinutes": 33.82,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|3138196",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 2,
+        "mean": 1.91
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 3,
+        "p90": 4
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.79,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.91,
+        "expectedMinutes": 29.18,
+        "p90": 4
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|3062679",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Hart",
+        "providerAthleteId": "3062679"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.65
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.07,
+       "minutesSd": 6.89,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.65,
+        "expectedMinutes": 33.07,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|3112335",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.59
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.36,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.59,
+        "expectedMinutes": 37.36,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|3136195",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Karl-Anthony Towns",
+        "providerAthleteId": "3136195"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.59
+       },
+       "range": {
+        "p10": 0,
+        "p25": 1,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.12,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.59,
+        "expectedMinutes": 34.12,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|4431767",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 1.4
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 2,
+        "p90": 3
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.65,
+       "minutesSd": 8.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 1.4,
+        "expectedMinutes": 32.65,
+        "p90": 3
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2027-01-02|v1|e2|threes|401910242|2991139",
+       "category": "threes",
+       "stat": "threePm",
+       "marketBasis": "MARGINAL",
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kris Dunn",
+        "providerAthleteId": "2991139"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 1,
+        "mean": 0.81
+       },
+       "range": {
+        "p10": 0,
+        "p25": 0,
+        "p75": 1,
+        "p90": 2
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 23.89,
+       "minutesSd": 7.56,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 0.81,
+        "expectedMinutes": 23.89,
+        "p90": 2
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "LOW_EXPECTED_MINUTES": 2,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 3,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 15,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 17,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 9,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528426",
+        "name": "Jordan Clarkson",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3914044",
+        "name": "Landry Shamet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3934719",
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3936099",
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066648",
+        "name": "Rui Hachimura",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4277869",
+        "name": "Jose Alvarado",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431823",
+        "name": "Miles McBride",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432808",
+        "name": "James Wiseman",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433225",
+        "name": "Tyler Kolek",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683730",
+        "name": "Jaden Akins",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4838721",
+        "name": "Tyler Nickel",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4897943",
+        "name": "Dalton Knecht",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5211983",
+        "name": "Pacome Dadiet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5289900",
+        "name": "Mohamed Diawara",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6585",
+        "name": "Andre Drummond",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "pra": {
+     "category": "pra",
+     "label": "PRA",
+     "stat": "pra",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|3112335",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 46,
+        "mean": 46.09
+       },
+       "range": {
+        "p10": 30,
+        "p25": 37,
+        "p75": 54,
+        "p90": 62
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.36,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 46.09,
+        "expectedMinutes": 37.36,
+        "p90": 62
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|3936299",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 37,
+        "mean": 37.61
+       },
+       "range": {
+        "p10": 24,
+        "p25": 30,
+        "p75": 45,
+        "p90": 51
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.48,
+       "minutesSd": 6.94,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 37.61,
+        "expectedMinutes": 38.48,
+        "p90": 51
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|3136195",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Karl-Anthony Towns",
+        "providerAthleteId": "3136195"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 36,
+        "mean": 36.84
+       },
+       "range": {
+        "p10": 24,
+        "p25": 29,
+        "p75": 44,
+        "p90": 51
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.12,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 36.84,
+        "expectedMinutes": 34.12,
+        "p90": 51
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|3934672",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jalen Brunson",
+        "providerAthleteId": "3934672"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 35,
+        "mean": 35.05
+       },
+       "range": {
+        "p10": 23,
+        "p25": 28,
+        "p75": 41,
+        "p90": 48
+       },
+       "playRate": 0.9738,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.52,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 35.05,
+        "expectedMinutes": 37.52,
+        "p90": 48
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|3062679",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Hart",
+        "providerAthleteId": "3062679"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 22,
+        "mean": 22.77
+       },
+       "range": {
+        "p10": 13,
+        "p25": 17,
+        "p75": 28,
+        "p90": 33
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.07,
+       "minutesSd": 6.89,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 22.77,
+        "expectedMinutes": 33.07,
+        "p90": 33
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|3147657",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Mikal Bridges",
+        "providerAthleteId": "3147657"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 20,
+        "mean": 20.68
+       },
+       "range": {
+        "p10": 11,
+        "p25": 15,
+        "p75": 26,
+        "p90": 31
+       },
+       "playRate": 0.9747,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.82,
+       "minutesSd": 7.51,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 20.68,
+        "expectedMinutes": 33.82,
+        "p90": 31
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|4431767",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 19,
+        "mean": 19.92
+       },
+       "range": {
+        "p10": 10,
+        "p25": 14,
+        "p75": 25,
+        "p90": 30
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.65,
+       "minutesSd": 8.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 19.92,
+        "expectedMinutes": 32.65,
+        "p90": 30
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|3138196",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 18.15
+       },
+       "range": {
+        "p10": 9,
+        "p25": 13,
+        "p75": 23,
+        "p90": 28
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.79,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.15,
+        "expectedMinutes": 29.18,
+        "p90": 28
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2027-01-02|v1|e2|pra|401910242|2991139",
+       "category": "pra",
+       "stat": "pra",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kris Dunn",
+        "providerAthleteId": "2991139"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 12,
+        "mean": 13
+       },
+       "range": {
+        "p10": 5,
+        "p25": 8,
+        "p75": 17,
+        "p90": 22
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 23.89,
+       "minutesSd": 7.56,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 13,
+        "expectedMinutes": 23.89,
+        "p90": 22
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "LOW_EXPECTED_MINUTES": 2,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 3,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 15,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 17,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 9,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528426",
+        "name": "Jordan Clarkson",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3914044",
+        "name": "Landry Shamet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3934719",
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3936099",
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066648",
+        "name": "Rui Hachimura",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4277869",
+        "name": "Jose Alvarado",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431823",
+        "name": "Miles McBride",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432808",
+        "name": "James Wiseman",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433225",
+        "name": "Tyler Kolek",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683730",
+        "name": "Jaden Akins",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4838721",
+        "name": "Tyler Nickel",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4897943",
+        "name": "Dalton Knecht",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5211983",
+        "name": "Pacome Dadiet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5289900",
+        "name": "Mohamed Diawara",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6585",
+        "name": "Andre Drummond",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsReb": {
+     "category": "ptsReb",
+     "label": "P+R",
+     "stat": "ptsReb",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "reb"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|3112335",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 36,
+        "mean": 36.54
+       },
+       "range": {
+        "p10": 23,
+        "p25": 29,
+        "p75": 44,
+        "p90": 50
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.36,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 36.54,
+        "expectedMinutes": 37.36,
+        "p90": 50
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|3136195",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Karl-Anthony Towns",
+        "providerAthleteId": "3136195"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 32,
+        "mean": 33.18
+       },
+       "range": {
+        "p10": 21,
+        "p25": 26,
+        "p75": 40,
+        "p90": 46
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.12,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 33.18,
+        "expectedMinutes": 34.12,
+        "p90": 46
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|3936299",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 31,
+        "mean": 31.06
+       },
+       "range": {
+        "p10": 19,
+        "p25": 25,
+        "p75": 37,
+        "p90": 43
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.48,
+       "minutesSd": 6.94,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 31.06,
+        "expectedMinutes": 38.48,
+        "p90": 43
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|3934672",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jalen Brunson",
+        "providerAthleteId": "3934672"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 28,
+        "mean": 28.54
+       },
+       "range": {
+        "p10": 18,
+        "p25": 22,
+        "p75": 34,
+        "p90": 40
+       },
+       "playRate": 0.9738,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.52,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 28.54,
+        "expectedMinutes": 37.52,
+        "p90": 40
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|3062679",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Hart",
+        "providerAthleteId": "3062679"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 18.04
+       },
+       "range": {
+        "p10": 10,
+        "p25": 13,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.07,
+       "minutesSd": 6.89,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 18.04,
+        "expectedMinutes": 33.07,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|3147657",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Mikal Bridges",
+        "providerAthleteId": "3147657"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.4
+       },
+       "range": {
+        "p10": 9,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9747,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.82,
+       "minutesSd": 7.51,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.4,
+        "expectedMinutes": 33.82,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|4431767",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 17,
+        "mean": 17.29
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 22,
+        "p90": 27
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.65,
+       "minutesSd": 8.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 17.29,
+        "expectedMinutes": 32.65,
+        "p90": 27
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|3138196",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.69
+       },
+       "range": {
+        "p10": 7,
+        "p25": 11,
+        "p75": 20,
+        "p90": 25
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.79,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.69,
+        "expectedMinutes": 29.18,
+        "p90": 25
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2027-01-02|v1|e2|ptsReb|401910242|2991139",
+       "category": "ptsReb",
+       "stat": "ptsReb",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "reb"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kris Dunn",
+        "providerAthleteId": "2991139"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.58
+       },
+       "range": {
+        "p10": 3,
+        "p25": 6,
+        "p75": 13,
+        "p90": 17
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 23.89,
+       "minutesSd": 7.56,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.58,
+        "expectedMinutes": 23.89,
+        "p90": 17
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "LOW_EXPECTED_MINUTES": 2,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 3,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 15,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 17,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 9,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528426",
+        "name": "Jordan Clarkson",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3914044",
+        "name": "Landry Shamet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3934719",
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3936099",
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066648",
+        "name": "Rui Hachimura",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4277869",
+        "name": "Jose Alvarado",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431823",
+        "name": "Miles McBride",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432808",
+        "name": "James Wiseman",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433225",
+        "name": "Tyler Kolek",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683730",
+        "name": "Jaden Akins",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4838721",
+        "name": "Tyler Nickel",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4897943",
+        "name": "Dalton Knecht",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5211983",
+        "name": "Pacome Dadiet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5289900",
+        "name": "Mohamed Diawara",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6585",
+        "name": "Andre Drummond",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "ptsAst": {
+     "category": "ptsAst",
+     "label": "P+A",
+     "stat": "ptsAst",
+     "marketBasis": "JOINT_SIMULATED_SUM",
+     "basisText": "joint sum of the player's own simulated components, draw by draw (same simulation, shared minutes kept)",
+     "components": [
+      "pts",
+      "ast"
+     ],
+     "state": "RANKED",
+     "rankingMetric": "MODEL_MEAN",
+     "rows": [
+      {
+       "rank": 1,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|3112335",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Nikola Jokic",
+        "providerAthleteId": "3112335"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 34,
+        "mean": 34.67
+       },
+       "range": {
+        "p10": 22,
+        "p25": 28,
+        "p75": 41,
+        "p90": 48
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.36,
+       "minutesSd": 7.13,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 34.67,
+        "expectedMinutes": 37.36,
+        "p90": 48
+       }
+      },
+      {
+       "rank": 2,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|3936299",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jamal Murray",
+        "providerAthleteId": "3936299"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 32,
+        "mean": 32.86
+       },
+       "range": {
+        "p10": 21,
+        "p25": 26,
+        "p75": 39,
+        "p90": 45
+       },
+       "playRate": 0.9733,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 38.48,
+       "minutesSd": 6.94,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 32.86,
+        "expectedMinutes": 38.48,
+        "p90": 45
+       }
+      },
+      {
+       "rank": 3,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|3934672",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Jalen Brunson",
+        "providerAthleteId": "3934672"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 31,
+        "mean": 31.62
+       },
+       "range": {
+        "p10": 20,
+        "p25": 25,
+        "p75": 38,
+        "p90": 44
+       },
+       "playRate": 0.9738,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 37.52,
+       "minutesSd": 6.42,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 31.62,
+        "expectedMinutes": 37.52,
+        "p90": 44
+       }
+      },
+      {
+       "rank": 4,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|3136195",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Karl-Anthony Towns",
+        "providerAthleteId": "3136195"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 23,
+        "mean": 24.04
+       },
+       "range": {
+        "p10": 14,
+        "p25": 18,
+        "p75": 29,
+        "p90": 35
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 34.12,
+       "minutesSd": 6.6,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 24.04,
+        "expectedMinutes": 34.12,
+        "p90": 35
+       }
+      },
+      {
+       "rank": 5,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|3147657",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Mikal Bridges",
+        "providerAthleteId": "3147657"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 16,
+        "mean": 16.96
+       },
+       "range": {
+        "p10": 8,
+        "p25": 12,
+        "p75": 21,
+        "p90": 26
+       },
+       "playRate": 0.9747,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.82,
+       "minutesSd": 7.51,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 16.96,
+        "expectedMinutes": 33.82,
+        "p90": 26
+       }
+      },
+      {
+       "rank": 6,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|3062679",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Josh Hart",
+        "providerAthleteId": "3062679"
+       },
+       "team": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "opponent": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "homeAway": "away",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.66
+       },
+       "range": {
+        "p10": 8,
+        "p25": 11,
+        "p75": 20,
+        "p90": 24
+       },
+       "playRate": 0.9749,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 33.07,
+       "minutesSd": 6.89,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.66,
+        "expectedMinutes": 33.07,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 7,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|4431767",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Christian Braun",
+        "providerAthleteId": "4431767"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 15,
+        "mean": 15.21
+       },
+       "range": {
+        "p10": 7,
+        "p25": 10,
+        "p75": 19,
+        "p90": 24
+       },
+       "playRate": 0.9763,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 32.65,
+       "minutesSd": 8.14,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 15.21,
+        "expectedMinutes": 32.65,
+        "p90": 24
+       }
+      },
+      {
+       "rank": 8,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|3138196",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Cameron Johnson",
+        "providerAthleteId": "3138196"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 14,
+        "mean": 14.44
+       },
+       "range": {
+        "p10": 6,
+        "p25": 10,
+        "p75": 19,
+        "p90": 23
+       },
+       "playRate": 0.9748,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 29.18,
+       "minutesSd": 7.79,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 14.44,
+        "expectedMinutes": 29.18,
+        "p90": 23
+       }
+      },
+      {
+       "rank": 9,
+       "rowId": "2027-01-02|v1|e2|ptsAst|401910242|2991139",
+       "category": "ptsAst",
+       "stat": "ptsAst",
+       "marketBasis": "JOINT_SIMULATED_SUM",
+       "components": [
+        "pts",
+        "ast"
+       ],
+       "rankingMetric": "MODEL_MEAN",
+       "player": {
+        "name": "Kris Dunn",
+        "providerAthleteId": "2991139"
+       },
+       "team": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN",
+        "espnAbbr": "DEN",
+        "providerTeamId": "7"
+       },
+       "opponent": {
+        "name": "New York Knicks",
+        "abbr": "NYK",
+        "espnAbbr": "NY",
+        "providerTeamId": "18"
+       },
+       "homeAway": "home",
+       "eventId": "401910242",
+       "tipoffUtc": "2027-01-02T22:00Z",
+       "projection": {
+        "p50": 9,
+        "mean": 9.68
+       },
+       "range": {
+        "p10": 3,
+        "p25": 6,
+        "p75": 13,
+        "p90": 17
+       },
+       "playRate": 0.9759,
+       "quantileConditioning": "CONDITIONAL_ON_PLAYING",
+       "expectedMinutes": 23.89,
+       "minutesSd": 7.56,
+       "injuryStatus": null,
+       "marketLine": null,
+       "marketOdds": null,
+       "edge": null,
+       "marketReason": "NO_AUTHORIZED_PRICE",
+       "confidence": null,
+       "confidenceReason": "no calibrated confidence until the preregistered bars are met",
+       "updated": {
+        "inputAsOf": "2027-01-02T14:21:46Z",
+        "generatedAt": "2027-01-02T14:21:46Z"
+       },
+       "modelVersion": "nba-sim-v1-coherent",
+       "family": "v1",
+       "receipt": {
+        "forecastSha256": "b39d8d85a92dcba96baa3e55023d7ba665e71ff54e1c686c38a7c83f58495de6",
+        "gamePayloadSha256": "d714803939b19ab40fb1a5b969259032dcf4c0f18668121380af46b7cd56fdb6"
+       },
+       "flags": [],
+       "sortKeys": {
+        "projection": 9.68,
+        "expectedMinutes": 23.89,
+        "p90": 17
+       }
+      }
+     ],
+     "eligibleCount": 9,
+     "shownCount": 9,
+     "withheld": {
+      "count": 25,
+      "byPrimaryReason": {
+       "LOW_PLAY_RATE": 13,
+       "LOW_EXPECTED_MINUTES": 2,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 3,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "byReason": {
+       "LOW_PLAY_RATE": 15,
+       "LOW_EXPECTED_MINUTES": 17,
+       "MINUTES_TOO_UNCERTAIN": 17,
+       "AVAILABILITY_OUT": 6,
+       "INJURY_DESIGNATION": 9,
+       "NULL_MINUTES": 6,
+       "TEAM_POOL_FALLBACK_RATES": 6,
+       "MISSING_DISTRIBUTION": 6,
+       "INSUFFICIENT_HISTORY": 1
+      },
+      "players": [
+       {
+        "providerAthleteId": "2528426",
+        "name": "Jordan Clarkson",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "3135046",
+        "name": "Tyus Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "3914044",
+        "name": "Landry Shamet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3934719",
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "3936099",
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4065813",
+        "name": "Alpha Diallo",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4066648",
+        "name": "Rui Hachimura",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4277848",
+        "name": "Marvin Bagley III",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4277869",
+        "name": "Jose Alvarado",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4431823",
+        "name": "Miles McBride",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4432181",
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4432808",
+        "name": "James Wiseman",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433225",
+        "name": "Tyler Kolek",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433607",
+        "name": "DaRon Holmes II",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4433629",
+        "name": "Ryan Nembhard",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4565698",
+        "name": "Bryce Hopkins",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "4592427",
+        "name": "Spencer Jones",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "4683730",
+        "name": "Jaden Akins",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INSUFFICIENT_HISTORY",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INSUFFICIENT_HISTORY"
+       },
+       {
+        "providerAthleteId": "4698719",
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_EXPECTED_MINUTES"
+       },
+       {
+        "providerAthleteId": "4838721",
+        "name": "Tyler Nickel",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "INJURY_DESIGNATION",
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "INJURY_DESIGNATION"
+       },
+       {
+        "providerAthleteId": "4897943",
+        "name": "Dalton Knecht",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5105592",
+        "name": "Cam Whitmore",
+        "team": "DEN",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5211983",
+        "name": "Pacome Dadiet",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       },
+       {
+        "providerAthleteId": "5289900",
+        "name": "Mohamed Diawara",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "AVAILABILITY_OUT",
+         "INJURY_DESIGNATION",
+         "NULL_MINUTES",
+         "TEAM_POOL_FALLBACK_RATES",
+         "MISSING_DISTRIBUTION"
+        ],
+        "primaryReason": "AVAILABILITY_OUT"
+       },
+       {
+        "providerAthleteId": "6585",
+        "name": "Andre Drummond",
+        "team": "NYK",
+        "eventId": "401910242",
+        "reasons": [
+         "LOW_PLAY_RATE",
+         "LOW_EXPECTED_MINUTES",
+         "MINUTES_TOO_UNCERTAIN"
+        ],
+        "primaryReason": "LOW_PLAY_RATE"
+       }
+      ]
+     },
+     "emptyReason": null
+    },
+    "rebAst": {
+     "category": "rebAst",
+     "label": "R+A",
+     "stat": null,
+     "marketBasis": "NOT_MODELLED",
+     "basisText": "not modelled — no family simulates it jointly, and adding marginal projections is not its distribution",
+     "components": [
+      "reb",
+      "ast"
+     ],
+     "state": "NOT_MODELLED",
+     "rankingMetric": null,
+     "rows": [],
+     "eligibleCount": 0,
+     "shownCount": 0,
+     "withheld": {
+      "count": 0,
+      "byPrimaryReason": {},
+      "byReason": {},
+      "players": []
+     },
+     "emptyReason": "R+A is not modelled: no forecast family simulates reb + ast jointly, and adding marginal projections is not its distribution — it is never computed"
+    }
+   }
   }
  ]
 }
