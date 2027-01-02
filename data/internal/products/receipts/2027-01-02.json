@@ -3,7 +3,7 @@
  "artifact": "daily-product-receipt",
  "dataClass": "PRIVATE_OPERATING_RECORD",
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T17:22:03Z",
+ "generatedAt": "2027-01-02T17:41:54Z",
  "states": [
   "NOT_RUN",
   "INPUTS_MISSING",
@@ -43,24 +43,41 @@
    "events": 77
   },
   "nflModelEligible": false,
-  "portfolioSource": null,
+  "portfolioSource": "published mr-dub/daily-portfolio.json",
   "nflNote": "NFL contributes NO legs: PUBLIC_EXPERIMENTAL — sportsbook prices are not a GameTimePicks pick"
  },
  "products": [
   {
    "product": "bank-builder",
    "label": "Bank Builder",
-   "state": "OFF_SEASON",
-   "reason": "MLB is out of season for 2027-01-02: MLB is out of season: the 2027 regular season starts 2027-03-24. Bank Builder is not in the daily product universe until games return.",
+   "state": "NO_PLAY",
+   "reason": "the daily evaluation completed over a real candidate pool and nothing met policy — a hold is the product's answer, not an outage",
    "candidatesEvaluated": 0,
-   "rejections": [],
+   "rejections": [
+    {
+     "lane": "A",
+     "step": 2,
+     "status": "awaiting",
+     "legsFound": 0,
+     "legsRequired": 2,
+     "reason": "MLB is out of season — the 2027 regular season starts 2027-03-24"
+    },
+    {
+     "lane": "B",
+     "step": 1,
+     "status": "awaiting",
+     "legsFound": 0,
+     "legsRequired": 2,
+     "reason": "MLB is out of season — the 2027 regular season starts 2027-03-24"
+    }
+   ],
    "card": null,
    "lifecycle": {
-    "state": "OFF_SEASON",
+    "state": "NO_PLAY",
     "policyVersion": "bank-builder@1",
     "evidence": {
      "policyVersion": "bank-builder@1",
-     "reason": "MLB is out of season for 2027-01-02: MLB is out of season: the 2027 regular season starts 2027-03-24. Bank Builder is not in the daily product universe until games return."
+     "reason": "the daily evaluation completed over a real candidate pool and nothing met policy — a hold is the product's answer, not an outage"
     },
     "transitions": [
      {
@@ -68,8 +85,8 @@
       "runId": "open:bank-builder:2027-01-02"
      },
      {
-      "to": "OFF_SEASON",
-      "runId": "eval:2027-01-02:off-season"
+      "to": "NO_PLAY",
+      "runId": "eval:2027-01-02:e7fe357ed50e"
      }
     ]
    }
@@ -77,17 +94,34 @@
   {
    "product": "moonshot",
    "label": "Moonshot",
-   "state": "OFF_SEASON",
-   "reason": "MLB is out of season for 2027-01-02: MLB is out of season: the 2027 regular season starts 2027-03-24. Moonshot is not in the daily product universe until games return.",
+   "state": "NO_PLAY",
+   "reason": "the daily evaluation completed over a real candidate pool and nothing met policy — a hold is the product's answer, not an outage",
    "candidatesEvaluated": 0,
-   "rejections": [],
+   "rejections": [
+    {
+     "lane": "A",
+     "step": 2,
+     "status": "awaiting",
+     "legsFound": 0,
+     "legsRequired": 2,
+     "reason": "MLB is out of season — the 2027 regular season starts 2027-03-24"
+    },
+    {
+     "lane": "B",
+     "step": 1,
+     "status": "awaiting",
+     "legsFound": 0,
+     "legsRequired": 2,
+     "reason": "MLB is out of season — the 2027 regular season starts 2027-03-24"
+    }
+   ],
    "card": null,
    "lifecycle": {
-    "state": "OFF_SEASON",
+    "state": "NO_PLAY",
     "policyVersion": "moonshot@2",
     "evidence": {
      "policyVersion": "moonshot@2",
-     "reason": "MLB is out of season for 2027-01-02: MLB is out of season: the 2027 regular season starts 2027-03-24. Moonshot is not in the daily product universe until games return."
+     "reason": "the daily evaluation completed over a real candidate pool and nothing met policy — a hold is the product's answer, not an outage"
     },
     "transitions": [
      {
@@ -95,8 +129,8 @@
       "runId": "open:moonshot:2027-01-02"
      },
      {
-      "to": "OFF_SEASON",
-      "runId": "eval:2027-01-02:off-season"
+      "to": "NO_PLAY",
+      "runId": "eval:2027-01-02:e7fe357ed50e"
      }
     ]
    }
@@ -338,18 +372,18 @@
   {
    "product": "mlb-cards",
    "label": "MLB suggested cards",
-   "state": "OFF_SEASON",
-   "reason": "MLB is out of season for 2027-01-02: MLB is out of season: the 2027 regular season starts 2027-03-24",
+   "state": "NO_PLAY",
+   "reason": "no priced card in this tier on today's slate · no priced card in this tier on today's slate · no priced card in this tier on today's slate · no priced card in this tier on today's slate",
    "candidatesEvaluated": 0,
    "rejections": [],
    "card": null,
    "ledgerOwned": true,
    "lifecycle": {
-    "state": "OFF_SEASON",
+    "state": "NO_PLAY",
     "policyVersion": "mlb-cards@1",
     "evidence": {
      "policyVersion": "mlb-cards@1",
-     "reason": "MLB is out of season for 2027-01-02: MLB is out of season: the 2027 regular season starts 2027-03-24"
+     "reason": "no priced card in this tier on today's slate · no priced card in this tier on today's slate · no priced card in this tier on today's slate · no priced card in this tier on today's slate"
     },
     "transitions": [
      {
@@ -357,8 +391,8 @@
       "runId": "open:mlb-cards:2027-01-02"
      },
      {
-      "to": "OFF_SEASON",
-      "runId": "eval:2027-01-02:off-season"
+      "to": "NO_PLAY",
+      "runId": "eval:2027-01-02:e7fe357ed50e"
      }
     ]
    }
