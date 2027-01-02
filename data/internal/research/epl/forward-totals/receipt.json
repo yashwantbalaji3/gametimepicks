@@ -3,74 +3,73 @@
  "artifact": "epl-totals-shadow-receipt",
  "dataClass": "PRIVATE_RESEARCH",
  "program": "305-F",
- "updatedAt": "2027-01-01T23:01:19Z",
+ "updatedAt": "2027-01-02T17:05:33Z",
  "shadowModelId": "epl-totals-shadow-v1-goal-ratios",
  "liveModelId": "epl-model-v2-elo-poisson",
  "state": "SHADOW_INCONCLUSIVE",
- "n": 89,
+ "n": 95,
  "needed": 60,
  "pairedTotalLogLoss": {
-  "meanDifference": -0.0056,
-  "lo95": -0.0162,
-  "hi95": 0.0053
+  "meanDifference": -0.0079,
+  "lo95": -0.0183,
+  "hi95": 0.0031
  },
  "shadow": {
-  "totalLogLoss": 1.83128,
-  "over15Brier": 0.16152,
-  "over25Brier": 0.25009,
-  "over35Brier": 0.19763,
-  "over15Ece": 0.03423,
-  "over25Ece": 0.08856,
-  "over35Ece": 0.03218,
-  "level": 1.04523,
-  "oneXTwoLogLoss": 1.01513,
-  "oneXTwoEce": 0.02737
+  "totalLogLoss": 1.86932,
+  "over15Brier": 0.16514,
+  "over25Brier": 0.24928,
+  "over35Brier": 0.19856,
+  "over15Ece": 0.02604,
+  "over25Ece": 0.07431,
+  "over35Ece": 0.02805,
+  "level": 1.02434,
+  "oneXTwoLogLoss": 1.00163,
+  "oneXTwoEce": 0.02902
  },
  "control": {
-  "totalLogLoss": 1.83684,
-  "over15Brier": 0.16227,
-  "over25Brier": 0.25395,
-  "over35Brier": 0.19838,
-  "over15Ece": 0.02983,
-  "over25Ece": 0.07971,
-  "over35Ece": 0.03709,
-  "level": 1.05371,
-  "oneXTwoLogLoss": 1.01583,
-  "oneXTwoEce": 0.0246
+  "totalLogLoss": 1.8772,
+  "over15Brier": 0.16671,
+  "over25Brier": 0.25376,
+  "over35Brier": 0.19993,
+  "over15Ece": 0.02155,
+  "over25Ece": 0.07652,
+  "over35Ece": 0.03308,
+  "level": 1.03285,
+  "oneXTwoLogLoss": 1.00222,
+  "oneXTwoEce": 0.02635
  },
  "bars": {
   "overLinesCalibrated": {
    "pass": false,
    "required": "over 1.5 / 2.5 / 3.5 reliability ECE each <= 0.03",
    "observed": {
-    "over15Ece": 0.03423,
-    "over25Ece": 0.08856,
-    "over35Ece": 0.03218
+    "over15Ece": 0.02604,
+    "over25Ece": 0.07431,
+    "over35Ece": 0.02805
    }
   },
   "level": {
-   "pass": false,
+   "pass": true,
    "required": "mean predicted total / mean actual within [0.97,1.03]",
-   "observed": 1.04523
+   "observed": 1.02434
   },
   "oneXTwoNotWorse": {
    "pass": true,
    "required": "1X2 log loss at most 0.001 above P304 and 1X2 ECE at most 0.005 above P304's, on the same matches",
    "observed": {
     "logLoss": [
-     1.01513,
-     1.01583
+     1.00163,
+     1.00222
     ],
     "ece": [
-     0.02737,
-     0.0246
+     0.02902,
+     0.02635
     ]
    }
   }
  },
  "failedBars": [
-  "overLinesCalibrated",
-  "level"
+  "overLinesCalibrated"
  ],
  "rule": "Paired per-match total-goals log loss, shadow minus live P304, over graded P304 forecasts that carried the shadow block, made on or after startedAt. SHADOW_BETTER needs the whole 95% event-bootstrap interval below zero and every bar; SHADOW_WORSE the whole interval above zero. Nothing publishes from this receipt; public adoption is a founder decision."
 }

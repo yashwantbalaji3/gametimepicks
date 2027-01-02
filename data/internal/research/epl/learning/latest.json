@@ -3,7 +3,7 @@
  "artifact": "epl-learning-report",
  "dataClass": "INTERNAL_RESEARCH",
  "public": false,
- "generatedAt": "2027-01-02T03:06:37Z",
+ "generatedAt": "2027-01-02T17:05:18Z",
  "corpus": {
   "historical": 1520,
   "currentSeason": 181,
@@ -11,29 +11,29 @@
   "season": "2026-27"
  },
  "sample": {
-  "graded": 125,
-  "pairedWithMarket": 112,
+  "graded": 131,
+  "pairedWithMarket": 117,
   "minSampleForComparison": 30,
   "scope": "ALL_MODELS"
  },
  "liveModel": {
   "modelId": "epl-model-v2-elo-poisson",
-  "n": 89,
-  "logLoss": 1.01583,
-  "brier": 0.609539,
-  "pairedWithMarket": 82,
+  "n": 95,
+  "logLoss": 1.002218,
+  "brier": 0.60053,
+  "pairedWithMarket": 87,
   "comparison": {
    "state": "MODEL_BEHIND",
    "onPairedMatches": {
     "model": {
-     "logLoss": 1.010731,
-     "brier": 0.606606
+     "logLoss": 0.998813,
+     "brier": 0.59883
     },
     "market": {
-     "logLoss": 0.9719,
-     "brier": 0.578947
+     "logLoss": 0.963111,
+     "brier": 0.57319
     },
-    "logLossDelta": 0.038831
+    "logLossDelta": 0.035702
    }
   }
  },
@@ -61,33 +61,33 @@
   },
   "epl-model-v2-elo-poisson": {
    "modelId": "epl-model-v2-elo-poisson",
-   "n": 89,
-   "logLoss": 1.01583,
-   "brier": 0.609539,
-   "pairedWithMarket": 82,
+   "n": 95,
+   "logLoss": 1.002218,
+   "brier": 0.60053,
+   "pairedWithMarket": 87,
    "comparison": {
     "state": "MODEL_BEHIND",
     "onPairedMatches": {
      "model": {
-      "logLoss": 1.010731,
-      "brier": 0.606606
+      "logLoss": 0.998813,
+      "brier": 0.59883
      },
      "market": {
-      "logLoss": 0.9719,
-      "brier": 0.578947
+      "logLoss": 0.963111,
+      "brier": 0.57319
      },
-     "logLossDelta": 0.038831
+     "logLossDelta": 0.035702
     }
    }
   }
  },
  "coverage": {
-  "paired": 112,
+  "paired": 117,
   "unpaired": {
-   "total": 13,
+   "total": 14,
    "byCause": {
     "UNRECORDED_CAUSE_PRE_P196": 5,
-    "UNPLACEABLE_OUTCOME_NAME": 8
+    "UNPLACEABLE_OUTCOME_NAME": 9
    }
   },
   "engineeringOwnedCauses": [
@@ -95,24 +95,24 @@
   ]
  },
  "model": {
-  "n": 125,
-  "logLoss": 1.028134,
-  "brier": 0.62252
+  "n": 131,
+  "logLoss": 1.017699,
+  "brier": 0.615391
  },
  "comparison": {
   "state": "MODEL_BEHIND",
-  "detail": "the model's mean log loss is 0.026448 HIGHER than the market's over 112 matches — it is losing to the price it stood next to.",
+  "detail": "the model's mean log loss is 0.024651 HIGHER than the market's over 117 matches — it is losing to the price it stood next to.",
   "onPairedMatches": {
    "model": {
-    "logLoss": 1.027069,
-    "brier": 0.623157
+    "logLoss": 1.017509,
+    "brier": 0.616668
    },
    "market": {
-    "logLoss": 1.000621,
-    "brier": 0.59999
+    "logLoss": 0.992858,
+    "brier": 0.59481
    },
-   "logLossDelta": 0.026448,
-   "brierDelta": 0.023167
+   "logLossDelta": 0.024651,
+   "brierDelta": 0.021858
   }
  },
  "stoppingRule": {

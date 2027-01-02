@@ -4,13 +4,15 @@
  "dataClass": "DERIVED_POLICY_VIEW",
  "moneyClass": "NON_MONEY",
  "sport": "epl",
- "date": "2027-01-02",
- "generatedAt": "2027-01-02T01:54:16Z",
+ "date": "2027-01-03",
+ "generatedAt": "2027-01-02T17:05:41Z",
  "state": "PUBLISHED",
  "bandsUnreachable": [
+  "low",
+  "high",
   "longshot"
  ],
- "calmestAvailable": "low",
+ "calmestAvailable": "medium",
  "tiers": [
   {
    "id": "bronze",
@@ -20,9 +22,13 @@
    "bands": [
     "low"
    ],
-   "offered": 1,
-   "emptyToday": false,
-   "substitute": null
+   "offered": 0,
+   "emptyToday": true,
+   "substitute": {
+    "band": "medium",
+    "slipId": "epl-medium-2027-01-03",
+    "reason": "Nothing on today's board priced in this range. The calmest card available is medium risk, which is a longer price than this bankroll is normally shown — its own record is attached."
+   }
   },
   {
    "id": "silver",
@@ -33,7 +39,7 @@
     "low",
     "medium"
    ],
-   "offered": 2,
+   "offered": 1,
    "emptyToday": false,
    "substitute": null
   },
@@ -47,7 +53,7 @@
     "medium",
     "high"
    ],
-   "offered": 3,
+   "offered": 1,
    "emptyToday": false,
    "substitute": null
   },
@@ -62,7 +68,7 @@
     "high",
     "longshot"
    ],
-   "offered": 3,
+   "offered": 1,
    "emptyToday": false,
    "substitute": null
   }
@@ -71,9 +77,9 @@
   {
    "tier": "bronze",
    "band": "low",
-   "state": "OFFERED",
-   "slipId": "epl-low-2027-01-02",
-   "reason": null
+   "state": "NO_CARD",
+   "slipId": null,
+   "reason": "no combination of today's prices lands in this band — 2 legs → +143 (medium) … +426 (high)"
   },
   {
    "tier": "bronze",
@@ -99,15 +105,15 @@
   {
    "tier": "silver",
    "band": "low",
-   "state": "OFFERED",
-   "slipId": "epl-low-2027-01-02",
-   "reason": null
+   "state": "NO_CARD",
+   "slipId": null,
+   "reason": "no combination of today's prices lands in this band — 2 legs → +143 (medium) … +426 (high)"
   },
   {
    "tier": "silver",
    "band": "medium",
    "state": "OFFERED",
-   "slipId": "epl-medium-2027-01-02",
+   "slipId": "epl-medium-2027-01-03",
    "reason": null
   },
   {
@@ -127,23 +133,23 @@
   {
    "tier": "gold",
    "band": "low",
-   "state": "OFFERED",
-   "slipId": "epl-low-2027-01-02",
-   "reason": null
+   "state": "NO_CARD",
+   "slipId": null,
+   "reason": "no combination of today's prices lands in this band — 2 legs → +143 (medium) … +426 (high)"
   },
   {
    "tier": "gold",
    "band": "medium",
    "state": "OFFERED",
-   "slipId": "epl-medium-2027-01-02",
+   "slipId": "epl-medium-2027-01-03",
    "reason": null
   },
   {
    "tier": "gold",
    "band": "high",
-   "state": "OFFERED",
-   "slipId": "epl-high-2027-01-02",
-   "reason": null
+   "state": "NO_CARD",
+   "slipId": null,
+   "reason": "not enough eligible priced fixtures to build a card"
   },
   {
    "tier": "gold",
@@ -155,23 +161,23 @@
   {
    "tier": "diamond",
    "band": "low",
-   "state": "OFFERED",
-   "slipId": "epl-low-2027-01-02",
-   "reason": null
+   "state": "NO_CARD",
+   "slipId": null,
+   "reason": "no combination of today's prices lands in this band — 2 legs → +143 (medium) … +426 (high)"
   },
   {
    "tier": "diamond",
    "band": "medium",
    "state": "OFFERED",
-   "slipId": "epl-medium-2027-01-02",
+   "slipId": "epl-medium-2027-01-03",
    "reason": null
   },
   {
    "tier": "diamond",
    "band": "high",
-   "state": "OFFERED",
-   "slipId": "epl-high-2027-01-02",
-   "reason": null
+   "state": "NO_CARD",
+   "slipId": null,
+   "reason": "not enough eligible priced fixtures to build a card"
   },
   {
    "tier": "diamond",
@@ -183,120 +189,40 @@
  ],
  "cards": [
   {
-   "band": "low",
-   "slipId": "epl-low-2027-01-02",
-   "combinedAmerican": -112,
-   "combinedDecimal": 1.89,
+   "band": "medium",
+   "slipId": "epl-medium-2027-01-03",
+   "combinedAmerican": 143,
+   "combinedDecimal": 2.435,
    "legs": [
     {
      "sport": "epl",
-     "eventId": "soccer:epl:coventry-city-v-liverpool:20270102t1500",
+     "eventId": "soccer:epl:chelsea-v-newcastle-united:20270103t1400",
      "player": null,
-     "matchup": "Liverpool v Coventry City",
-     "kickoffUtc": "2027-01-02T15:00:00Z",
-     "team": "Liverpool",
-     "market": "match_result",
-     "marketLabel": "Match result",
-     "side": "home",
-     "line": null,
-     "odds": -450,
-     "decimal": 1.2222222222222223,
-     "books": 9
-    },
-    {
-     "sport": "epl",
-     "eventId": "soccer:epl:hull-city-v-sunderland:20270102t1500",
-     "player": null,
-     "matchup": "Sunderland v Hull City",
-     "kickoffUtc": "2027-01-02T15:00:00Z",
+     "matchup": "Chelsea v Newcastle United",
+     "kickoffUtc": "2027-01-03T14:00:00Z",
      "team": null,
      "market": "total_goals",
      "marketLabel": "Total goals 2.5",
-     "side": "under",
+     "side": "over",
      "line": 2.5,
-     "odds": -183,
-     "decimal": 1.5464480874316942,
-     "books": 3
-    }
-   ],
-   "status": "pending",
-   "record": null
-  },
-  {
-   "band": "medium",
-   "slipId": "epl-medium-2027-01-02",
-   "combinedAmerican": 144,
-   "combinedDecimal": 2.444,
-   "legs": [
-    {
-     "sport": "epl",
-     "eventId": "soccer:epl:aston-villa-v-bournemouth:20270102t1730",
-     "player": null,
-     "matchup": "Bournemouth v Aston Villa",
-     "kickoffUtc": "2027-01-02T17:30:00Z",
-     "team": null,
-     "market": "total_goals",
-     "marketLabel": "Total goals 3.5",
-     "side": "under",
-     "line": 3.5,
-     "odds": -178,
-     "decimal": 1.5617977528089888,
-     "books": 1
-    },
-    {
-     "sport": "epl",
-     "eventId": "soccer:epl:brentford-v-crystal-palace:20270102t1500",
-     "player": null,
-     "matchup": "Brentford v Crystal Palace",
-     "kickoffUtc": "2027-01-02T15:00:00Z",
-     "team": "Brentford",
-     "market": "match_result",
-     "marketLabel": "Match result",
-     "side": "home",
-     "line": null,
-     "odds": -177,
-     "decimal": 1.5649717514124295,
-     "books": 9
-    }
-   ],
-   "status": "pending",
-   "record": null
-  },
-  {
-   "band": "high",
-   "slipId": "epl-high-2027-01-02",
-   "combinedAmerican": 314,
-   "combinedDecimal": 4.141,
-   "legs": [
-    {
-     "sport": "epl",
-     "eventId": "soccer:epl:brighton-hove-albion-v-manchester-united:20270102t1230",
-     "player": null,
-     "matchup": "Brighton and Hove Albion v Manchester United",
-     "kickoffUtc": "2027-01-02T12:30:00Z",
-     "team": null,
-     "market": "total_goals",
-     "marketLabel": "Total goals 3",
-     "side": "under",
-     "line": 3,
-     "odds": 102,
-     "decimal": 2.02,
+     "odds": -182,
+     "decimal": 1.5494505494505495,
      "books": 2
     },
     {
      "sport": "epl",
-     "eventId": "soccer:epl:arsenal-v-ipswich-town:20270102t1500",
+     "eventId": "soccer:epl:manchester-city-v-tottenham-hotspur:20270103t1630",
      "player": null,
-     "matchup": "Arsenal v Ipswich Town",
-     "kickoffUtc": "2027-01-02T15:00:00Z",
+     "matchup": "Manchester City v Tottenham Hotspur",
+     "kickoffUtc": "2027-01-03T16:30:00Z",
      "team": null,
      "market": "total_goals",
-     "marketLabel": "Total goals 3.5",
+     "marketLabel": "Total goals 2.5",
      "side": "over",
-     "line": 3.5,
-     "odds": 105,
-     "decimal": 2.05,
-     "books": 5
+     "line": 2.5,
+     "odds": -175,
+     "decimal": 1.5714285714285714,
+     "books": 3
     }
    ],
    "status": "pending",
